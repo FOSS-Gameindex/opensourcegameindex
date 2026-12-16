@@ -6956,10 +6956,10 @@
           "url": "../developers/R.html#ricardo_quesada"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://batnav.sourceforge.net/batnav-en.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official project page describes Batalla Naval as a networked multiplayer game and says both versions include a server plus clients, which supports hosting games on a LAN. The latest listed release was 1.0.4 on 17 April 2002; the project is inactive and does not meet the actively maintained games guidance."
     },
     {
       "title": "Batrachians",
