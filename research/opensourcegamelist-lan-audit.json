@@ -3001,10 +3001,10 @@
           "url": "../developers/Z.html#zukero"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://andorstrail.gitbook.io/docs",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project documentation explicitly describes Andor’s Trail as a single-player RPG. The current official store listing also labels it single-player and says no internet access is required. The project is maintained, but no multiplayer or LAN mode is documented."
     },
     {
       "title": "android-chess",
