@@ -70109,10 +70109,10 @@
           "url": "../developers/N.html#nicu_pavel"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/nicupavel/openpanzer",
+      "decision": "excluded-local-only",
+      "notes": "The official project describes an HTML5 turn-based Panzer General 2 remake and its code and feature list show an AI opponent and local save/load. No network play, multiplayer lobby, or server is documented or present in the official README. The original Panzer General II has LAN play, but that is not implemented by this separate rewrite."
     },
     {
       "title": "Open Quartz",
