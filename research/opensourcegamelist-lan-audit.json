@@ -32960,10 +32960,10 @@
           "url": "../developers/X.html#xaphier"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://el-wiki.holy-eternalland.de/index.php?title=Servers",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The official site describes an online MMORPG and an open-source client. Documentation lists official online servers, and the community server reference gives no current official self-hosted game server for LAN. A derivative wiki has an old localhost entry, but it does not document a supported server package or current LAN setup for Eternal Lands itself. LAN support is therefore unconfirmed."
     },
     {
       "title": "EternalWinterWars",
