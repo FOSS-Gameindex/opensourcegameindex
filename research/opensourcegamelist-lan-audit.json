@@ -6671,10 +6671,10 @@
           "url": "../developers/S.html#stephen_branley"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/Yottskry/Barkout",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is an Arkanoid/Breakout clone in which one player moves a bat to bounce a ball and clear bricks. The README documents no multiplayer or networking."
     },
     {
       "title": "Barony",
