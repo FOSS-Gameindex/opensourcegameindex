@@ -99787,10 +99787,11 @@
           "url": "https://github.com/solaris-games/solaris.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/solaris-games/solaris",
+      "decision": "added",
+      "notes": "The official repository documents running the API, jobs processor, and browser client locally at localhost:8080, and describes games with up to 64 players. A LAN host can run that instance and share its address; current repository activity is 2026-11-19.",
+      "osgi_id": "solaris"
     },
     {
       "title": "SolarWolf",
