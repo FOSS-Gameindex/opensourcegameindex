@@ -1,0 +1,71 @@
+{
+  "game_id": "bzflag",
+  "title": "BZFlag",
+  "description": {
+    "de": "Ein quelloffenes 3D-Panzerspiel mit Capture-the-Flag-Modus und lokal hostbaren LAN-Servern.",
+    "en": "An open-source 3D tank battle game with capture-the-flag play and locally hosted LAN servers.",
+    "fr": "Un jeu de combat de chars en 3D open source avec capture du drapeau et serveurs LAN hébergés localement."
+  },
+  "publisher": "BZFlag Developers",
+  "genre": "First-person shooter",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.bzflag.org/",
+  "download_url": "https://www.bzflag.org/downloads/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/B.html#bzflag",
+  "media": {
+    "image_url": "https://www.bzflag.org/assets/images/home/bzteaser.jpg",
+    "image_source_url": "https://www.bzflag.org/",
+    "video_url": "https://www.youtube.com/watch?v=L3iCenGGF18",
+    "video_title": "BZFlag - GamePlay [4K]"
+  },
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://www.bzflag.org/"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://www.bzflag.org/downloads/"
+    },
+    {
+      "label": "LAN server instructions",
+      "url": "https://wiki.bzflag.org/Creating_A_Server"
+    },
+    {
+      "label": "Source",
+      "url": "https://github.com/BZFlag-Dev/bzflag"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
