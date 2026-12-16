@@ -8425,10 +8425,10 @@
           "url": "../developers/T.html#tyler"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-supported-direct-ip-ecosystem-sharing",
+      "lan_evidence_url": "https://biogenesis.sourceforge.net/manual.en.php",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official manual documents a Network menu where separate Biogenesis instances can connect by IP address and port; organisms entering a transfer area move to the other instance. This is LAN-capable collaborative ecosystem exchange, not competitive player-versus-player gameplay. The latest official base-game files were posted in 2018, so it fails the active-maintenance criterion for a new OSGI entry."
     },
     {
       "title": "Birth of the Empires",
