@@ -129921,10 +129921,10 @@
           "url": "../developers/X.html#xpilot_admins"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.xpilot.org/about/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The classic XPilot client/server supports local network play: official docs describe server hosting, and the client discovers or joins a server on the attached network. The listed XPilot/XPilot NG releases are stale (last XPilot NG release 4.7.3 in 2010 per SourceForge) and the official development page points to legacy development lines, so it does not meet the active-maintenance rule."
     },
     {
       "title": "XPilot NG",
