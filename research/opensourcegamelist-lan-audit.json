@@ -128406,10 +128406,10 @@
           "url": "../developers/X.html#xblast_development_team"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://xblast.sourceforge.net/doc/nettrouble.html",
+      "decision": "excluded-source-already-crawled",
+      "notes": "The official network documentation describes LAN game discovery by broadcast, a visible-in-LAN server option, and the default server port 16168/TCP. The official XBlast website URL was already in crawled_urls.json before this audit, so the repository rule excludes a new entry. The site news and documentation are also very old, indicating the project is not actively maintained."
     },
     {
       "title": "Xconq",
