@@ -8958,10 +8958,10 @@
           "url": "../developers/B.html#blake_dayman"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "incomplete-remake-no-playable-multiplayer-evidence",
+      "lan_evidence_url": "https://github.com/zombieman1041/BlakedAwesomenaughts",
+      "decision": "excluded-incomplete",
+      "notes": "The repository is a 2015-era web remake of Awesomenauts. Its README still describes the generic melonJS boilerplate rather than a playable game, and no multiplayer or LAN implementation is documented. OSGL reports the project inactive since 2015."
     },
     {
       "title": "Blasphemer",
