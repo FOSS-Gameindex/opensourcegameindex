@@ -1907,10 +1907,10 @@
           "url": "../developers/T.html#trajansrow"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-peer-to-peer-lan-and-co-op-up-to-8-players",
+      "lan_evidence_url": "https://alephone.lhowon.org/",
+      "decision": "excluded-proprietary-game",
+      "notes": "The official site confirms peer-to-peer multiplayer and co-op over LAN, up to 8 players. The Aleph One engine is GPL-licensed and actively maintained (version 1.11.1 released 2026-09-30), but it requires separate Marathon scenario/game data. The project states Bungie granted it only a limited distribution license for those files and that the content has no formal public license; OSGL also marks the original commercial content as required. Excluded from the open-source game catalog because the required playable game content is not open-licensed."
     },
     {
       "title": "Alex the Allegator 4",
