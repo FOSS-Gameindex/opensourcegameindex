@@ -29801,10 +29801,10 @@
           "url": "../developers/R.html#rapiz"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/yujqiao/DungeonRush/blob/master/README.md",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official README labels a multiplayer/LAN mode and says players on the same network can connect directly by IP. The project is marked inactive since 2020, and the author says some included assets have unknown or non-commercial licenses, so it is excluded from active OSGI additions."
     },
     {
       "title": "Dunnet",
