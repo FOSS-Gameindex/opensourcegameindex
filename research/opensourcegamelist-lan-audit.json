@@ -70058,10 +70058,10 @@
           "url": "../developers/X.html#xfirekatx"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/OpenMeridian/Meridian59",
+      "decision": "excluded-source-already-crawled",
+      "notes": "This catalog title is a Meridian 59 community server/client project. Its official source and Open Meridian project site were already crawled for the Meridian 59 entry, so the repository exclusion rule prevents adding it as a separate duplicate entry. The shared upstream README documents running a local server/client but states that the required artwork, rooms, and audio are not included or covered by the code license."
     },
     {
       "title": "Open Panzer",
