@@ -23032,10 +23032,10 @@
           "url": "../developers/V.html#vaclav_muller"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.daimonin.org/",
+      "decision": "excluded-license-nonfree",
+      "notes": "The project officially says its code permits running a basic server, so a private server is technically possible. However, the game world, maps, quests, and artwork use separate non-open licenses and the project explicitly says this permits forking but not cloning the game; excluded from the open-source catalog."
     },
     {
       "title": "Danger from the Deep",
