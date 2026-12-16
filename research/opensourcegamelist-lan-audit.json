@@ -7110,10 +7110,10 @@
           "url": "../developers/R.html#riley_w"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-multiplayer-no-lan-hosting-documented",
+      "lan_evidence_url": "https://github.com/Deceth/Battle-City",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "This entry is Deceth’s online Battle City project: its README describes a real-time city-building/tank game and an online persistent world. No LAN or self-hosted local-network mode is documented, so it is not confirmed as LAN-capable."
     },
     {
       "title": "Battle Tanks",
