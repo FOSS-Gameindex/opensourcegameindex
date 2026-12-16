@@ -66756,10 +66756,10 @@
           "url": "../developers/Z.html#zachary_uram"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.netrek.org/about/",
+      "decision": "added",
+      "notes": "The official Netrek site explicitly says you can run a server on a local machine for a LAN party; the official build guide includes both a client and server, and clients connect to a chosen host. Official Netrek server source received commits through November 2026. Up to 16 players per match; open-source clients/server; Linux, Windows, macOS clients listed, with Linux server setup documented."
     },
     {
       "title": "NetStatsBaseball",
