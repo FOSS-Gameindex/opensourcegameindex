@@ -11033,10 +11033,10 @@
           "url": "../developers/T.html#trevor_slocum"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://bgammon.org/faq/",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The official FAQ confirms that the open-source bgammon-server can be self-hosted, but the Boxcars client defaults to the hosted wss://ws.bgammon.org:1338 endpoint and hides its server settings in the standard build. I found no supported LAN connection workflow for the released client, so LAN capability is unconfirmed."
     },
     {
       "title": "Brain / Out",
