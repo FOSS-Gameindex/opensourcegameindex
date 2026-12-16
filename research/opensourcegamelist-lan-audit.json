@@ -53944,10 +53944,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://docs.kde.org/stable_kf6/en/knetwalk/knetwalk/knetwalk.pdf",
+      "decision": "excluded-local-only",
+      "notes": "The current official KDE handbook calls KNetWalk a single-player logic game and lists one possible player. “LAN” in the puzzle description refers to wiring a fictional network on the board, not multiplayer."
     },
     {
       "title": "KnightOfWor",
