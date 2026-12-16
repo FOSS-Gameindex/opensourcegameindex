@@ -32880,10 +32880,10 @@
           "url": "../developers/Z.html#zturtleman"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://etlegacy.readthedocs.io/en/latest/manual.html",
+      "decision": "excluded-source-already-crawled",
+      "notes": "Official manual says the server browser can show Local servers, accepts direct IP connections, and listen servers work well on a LAN. Active project with recent 2.86.2 stable release and snapshot builds. Requires the original proprietary Wolfenstein: Enemy Territory game data. Excluded because the official website and source repository were already listed in crawled_urls.json before this audit, as required by the repo rules."
     },
     {
       "title": "Eternal Lands",
