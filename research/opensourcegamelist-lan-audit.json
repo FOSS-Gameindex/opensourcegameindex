@@ -108915,10 +108915,10 @@
           "url": "https://bitbucket.org/SteveSmith16384/teamtactics.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-described-but-lan-unconfirmed",
+      "lan_evidence_url": "https://web.archive.org/web/20210128083635/https://stephensmith.itch.io/team-tactics",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The listed Bitbucket source is inaccessible and the archived itch page did not load. The OSGL records the project inactive since 2016, and the available records do not establish LAN hosting or joining; excluded as stale, with LAN support unconfirmed."
     },
     {
       "title": "TecnoballZ",
