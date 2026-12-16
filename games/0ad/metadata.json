@@ -45,7 +45,7 @@
     "archive": {
       "file": "0ad.tar.gz",
       "format": "tar.gz",
-      "sha256": "8947d842b55b941c84c09d3fc52c9676b2b445228e0dba800d622f1e7389de56",
+      "sha256": "571bf54a5ca3fe98163324f04bc1e7c8b045511230739784e190b32c651afc30",
       "version_file": "version.ini"
     }
   },

@@ -8,7 +8,7 @@
   },
   "publisher": "Bombermaaan Project",
   "genre": "Action",
-  "lan_supported": true,
+  "lan_supported": false,
   "runtime_support": [
     "native"
   ],
@@ -59,7 +59,7 @@
       "editable_files": []
     }
   },
-  "size_gb": null,
+  "size_gb": 0.1,
   "master_required": null,
   "game_start": {"file": "","args": []}
 }

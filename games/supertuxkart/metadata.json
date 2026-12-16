@@ -1,7 +1,7 @@
 {
   "game_id": "supertuxkart",
   "title": "SuperTuxKart",
-  "description":   {
+  "description": {
     "de": "Ein quelloffenes Kart-Rennspiel mit lokalem Netzwerkspiel, Splitscreen und Online-Mehrspieler.",
     "en": "An open-source kart racer with local network play, split-screen, and online multiplayer.",
     "fr": "Un jeu de course de karts open source avec jeu en réseau local, écran partagé et multijoueur en ligne."
@@ -17,10 +17,10 @@
   "community_url": "https://supertuxkart.net/STK_Evolution_FAQ",
   "download_url": "https://github.com/supertuxkart/stk-code/releases",
   "media": {
-    "image_url": "https://www.supertuxkart.net/assets/gallery/STK1.0_2.jpg",
-    "image_source_url": "https://www.supertuxkart.net/History_of_SuperTuxKart",
-    "video_url": "https://www.youtube.com/watch?v=tzTJgzzymBs",
-    "video_title": "SuperTuxKart release video"
+    "image_url": "https://www.supertuxkart.net/generated/assets/wiki/STK-Evolution-logo-preview-800-599b16731.jpg",
+    "image_source_url": "https://www.supertuxkart.net/",
+    "video_url": "https://www.youtube.com/watch?v=H1Lo7PlTGBk",
+    "video_title": "SuperTuxKart 1.5 official trailer"
   },
   "links": [
     {
@@ -41,30 +41,35 @@
     }
   ],
   "category": "Racing",
-
-  "version": "",
-  "game_provider_type": "",
-  "runner": "",
+  "version": "20261215",
+  "game_provider_type": "ouisync",
+  "runner": "native",
   "installer_tasks": [],
   "distribution": {
     "schema_version": 1,
     "archive": {
-      "file": "",
-      "format": "",
-      "sha256": "",
-      "version_file": ""
+      "file": "supertuxkart.tar.gz",
+      "format": "tar.gz",
+      "sha256": "9def48907802849798e114bf943649303a6c0174cb816ac8cc526921f4672385",
+      "version_file": "version.ini"
     }
   },
   "llng": {
     "schema_version": 1,
     "distribution": {
-      "provider": "",
-      "read_token": "",
-      "info_hash": "",
-      "editable_files": []
+      "provider": "ouisync",
+      "read_token": "https://ouisync.net/r#AwEg-ThJXS8AvOSMhT0aUVJtA1iLbxW8BglRoyuz6xpT_SsgliSjk8OWZvXBXO1DmNm2no76BqPrBV1RCPphnjtMXyo?name=supertuxkart",
+      "info_hash": "a8667b5386683db10e7b31785b21f085478a12ec",
+      "editable_files": [
+        "game_start.cmd",
+        "game_start.sh"
+      ]
     }
   },
-  "size_gb": null,
-  "master_required": null,
-  "game_start": {"file": "","args": []}
+  "size_gb": 1.8,
+  "master_required": false,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
 }
