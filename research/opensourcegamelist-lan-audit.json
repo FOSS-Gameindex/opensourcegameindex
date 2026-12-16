@@ -64141,10 +64141,10 @@
           "url": "../developers/M.html#minko_gechev"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/mgechev/mk.js",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official README documents a two-player network mode, a Node server on port 55555, and joining by a shared game name, so it can work on a LAN. However, the upstream project has been inactive since 2013, so it does not meet the repository guidance to add actively maintained games."
     },
     {
       "title": "Mmpong",
