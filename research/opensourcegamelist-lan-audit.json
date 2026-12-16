@@ -50273,10 +50273,11 @@
           "url": "../developers/B.html#big_bad_waffle"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://gitlab.com/Isleward/isleward/-/raw/master/CONTRIBUTING.md",
+      "decision": "added",
+      "notes": "The official setup guide starts the local database, backend game server, and client server together and says to open localhost:4000. Other players on the same LAN can connect to that self-hosted web game; the current GitLab project activity is 2026-12-15.",
+      "osgi_id": "isleward"
     },
     {
       "title": "Isolmoa",
