@@ -6182,10 +6182,10 @@
           "url": "../developers/Z.html#zygahedron"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-documented",
+      "lan_evidence_url": "https://github.com/lilybeevee/bab-be-u",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a work-in-progress puzzle fangame based on Baba Is You. Its README and project description document a single-player puzzle game and no multiplayer/network mode."
     },
     {
       "title": "back-to-nature-c64-remake",
