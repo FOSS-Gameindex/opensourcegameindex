@@ -83017,10 +83017,10 @@
           "url": "../developers/R.html#renaud_bedard"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/henkboom/pax-britannica",
+      "decision": "excluded-local-only",
+      "notes": "The official project and its archived game page describe a local multiplayer strategy game designed for several players sharing one computer. No network mode, remote clients, or server is documented in the source project, so its multiplayer does not work over LAN."
     },
     {
       "title": "PCExhumed",
