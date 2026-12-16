@@ -5935,10 +5935,10 @@
           "url": "../developers/V.html#vadim_gaidukevich"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://dosgames.com/game/avanor/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a DOS roguelike. The game FAQ explicitly states that Avanor is single-player and does not support multiplayer; the official page describes a solo roguelike."
     },
     {
       "title": "Awkaster",
