@@ -47722,10 +47722,10 @@
           "url": "../developers/M.html#morgan_freshour"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-mode-documented; self-hosting-requires-facebook-login",
+      "lan_evidence_url": "https://github.com/mgfreshour/hexwar",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The repository is a Rails/jQuery browser game and its setup guide requires creating a Facebook App for login; it documents no LAN mode or offline LAN play. GitHub reports the last push as 2018-07-03, so it is also inactive by OSGI’s maintenance criterion."
     },
     {
       "title": "HHexen",
