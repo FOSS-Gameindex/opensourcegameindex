@@ -8704,10 +8704,10 @@
           "url": "../svn://svn.icculus.org/blackshades/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://www.icculus.org/blackshades/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official Wolfire description presents Black Shades as a single-player psychic-bodyguard shooter against AI assassins. The official Linux port page links the original gameplay instructions and documents no multiplayer or network mode; historical catalog data likewise marks multiplayer and network play unavailable."
     },
     {
       "title": "Black Shades Elite",
