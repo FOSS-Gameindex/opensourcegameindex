@@ -1,0 +1,84 @@
+{
+  "game_id": "simutrans",
+  "title": "Simutrans",
+  "description": {
+    "de": "Open-Source-Transportsimulation mit kooperativem Netzwerkspiel über private Server und LAN. Für das Spiel wird zusätzlich ein Grafikset (Pakset) benötigt.",
+    "en": "An open-source transport simulation with cooperative network play on private servers and over LAN. A graphics and gameplay packset is also required.",
+    "fr": "Une simulation de transport open source avec jeu coopératif en réseau sur serveur privé et en LAN. Un ensemble de graphismes et de contenu (pakset) est également requis."
+  },
+  "publisher": "Simutrans Team",
+  "release_year": 2000,
+  "genre": "Transport simulation",
+  "lan_supported": true,
+  "max_players": "14",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.simutrans.com/en/",
+  "community_url": "https://forum.simutrans.com/",
+  "download_url": "https://www.simutrans.com/en/download/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/S.html#simutrans",
+  "links": [
+    {
+      "label": "Project website",
+      "url": "https://www.simutrans.com/en/"
+    },
+    {
+      "label": "Downloads and required paksets",
+      "url": "https://www.simutrans.com/en/download/"
+    },
+    {
+      "label": "LAN and private multiplayer (official)",
+      "url": "https://www.simutrans.com/en/about/"
+    },
+    {
+      "label": "Server setup guide",
+      "url": "https://forum.simutrans.com/index.php/topic,8230.0.html"
+    },
+    {
+      "label": "LAN server discussion",
+      "url": "https://forum.simutrans.com/index.php?topic=7244.0"
+    },
+    {
+      "label": "Source (Artistic License)",
+      "url": "https://github.com/aburch/simutrans"
+    },
+    {
+      "label": "Development releases",
+      "url": "https://github.com/aburch/simutrans/releases"
+    },
+    {
+      "label": "Project downloads",
+      "url": "https://sourceforge.net/projects/simutrans/"
+    }
+  ],
+  "category": "Simulation",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

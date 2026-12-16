@@ -97986,10 +97986,10 @@
           "url": "../developers/V.html#vaclav_macurek"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.simutrans.com/en/about/",
+      "decision": "added",
+      "notes": "Official project page explicitly confirms LAN games and personal servers. Official forum gives direct-address join/server command details; default port 13353. Up to 14 players per project listing. Current official download says 125.0 and requires a separately selected pakset."
     },
     {
       "title": "Sinatra",
