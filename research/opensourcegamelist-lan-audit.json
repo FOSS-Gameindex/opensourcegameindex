@@ -69467,10 +69467,10 @@
           "url": "https://svn.openfortress.fun/svn/open_fortress/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://openfortress.fun/download/",
+      "decision": "excluded-license-nonfree",
+      "notes": "The project is a Team Fortress 2 / Source SDK 2013 Multiplayer mod, and the official download page says both are required. The OSGL license listing is CC-BY-NC-SA-4.0 plus Custom; the non-commercial restriction means it is not an open-source title suitable for this catalog."
     },
     {
       "title": "Open Golf",
