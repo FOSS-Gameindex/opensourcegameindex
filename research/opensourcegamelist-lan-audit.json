@@ -7846,10 +7846,10 @@
           "url": "../developers/X.html#xtreme8000"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.hotdogc.org/xtreme8000/BetterSpades/blob/standalone/README.md",
+      "decision": "excluded-incomplete",
+      "notes": "The client README documents connecting to a server by aos:// address, including localhost, and the project has local server discovery. The source project is a client for the legacy Ace of Spades game and does not provide the complete server/game content; its build also downloads an external resource pack whose asset rights are unclear, so it is excluded from OSGI."
     },
     {
       "title": "Beyond All Reason",
