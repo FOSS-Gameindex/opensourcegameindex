@@ -7329,10 +7329,10 @@
           "url": "../developers/D.html#david_kamphausen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-planned-not-implemented",
+      "lan_evidence_url": "https://gamedev.net/forums/topic/393848-wanted-artists-and-developers-for-battles-of-antargis-rts/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project originally planned multiplayer after completing its single-player campaign, but the game documentation and code repository do not document a shipped network mode. A 2006 game listing marked both multiplayer and network play as unavailable; no LAN evidence was found. The project is inactive since 2014."
     },
     {
       "title": "Beat Feet",
