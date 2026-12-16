@@ -17327,10 +17327,10 @@
           "url": "../developers/J.html#jazztickets"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://choria.gitlab.io/game-guide/",
+      "decision": "added",
+      "notes": "The official guide says a player can host directly from the game or run a dedicated server; clients browse the LAN server list or connect by host address. It specifies default port 31234 and supports battles with up to 8 players on each side. The current official release is v1.1.2 (2026-03-01), with GPL-3.0 source and Windows/Linux downloads."
     },
     {
       "title": "Chroma",
