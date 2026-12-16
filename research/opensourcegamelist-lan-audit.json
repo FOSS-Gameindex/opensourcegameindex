@@ -2416,10 +2416,10 @@
           "url": "../developers/P.html#patrick_j_naughton"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-LAN-mode-found; maintenance-inactive-since-2008",
+      "lan_evidence_url": "https://packages.debian.org/stable/games/amphetamine",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Debian describes Amphetamine as a jump’n’run and the available package and archived project descriptions provide no evidence of LAN multiplayer. OSGL marks the project beta and inactive since 2008, so it does not meet the actively maintained catalog criteria."
     },
     {
       "title": "Anagramarama",
