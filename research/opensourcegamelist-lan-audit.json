@@ -7800,10 +7800,10 @@
           "url": "../developers/Z.html#zachary_murray"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "design-phase-no-playable-multiplayer-documentation",
+      "lan_evidence_url": "https://sourceforge.net/projects/bm-game/",
+      "decision": "excluded-incomplete",
+      "notes": "The project page describes Betrayer’s Moon as a strategy-action RPG still in the design phase; SourceForge labels it Pre-Alpha and its last update was 2013. No playable multiplayer or LAN mode is documented."
     },
     {
       "title": "BetterSpades",
