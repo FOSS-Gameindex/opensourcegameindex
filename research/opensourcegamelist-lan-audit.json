@@ -7421,10 +7421,10 @@
           "url": "../developers/T.html#tygyh-f6d8c73d"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://f-droid.org/packages/com.serwylo.beatgame/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a rhythm-based platform skill game where one player jumps across procedurally generated rooftops to music. The official project description and F-Droid listing document no multiplayer or LAN mode."
     },
     {
       "title": "Beat Harvester",
