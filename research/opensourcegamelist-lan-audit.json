@@ -114395,10 +114395,10 @@
           "url": "../developers/A.html#aymeric_chauvin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/halftheopposite/TOSIOS",
+      "decision": "added",
+      "notes": "The official README says the game is intended to be hosted by anyone, documents Docker/Yarn self-hosting, and instructs players to share the host’s local IP and port 3001. The source is MIT licensed; the current package/site identifies version 0.16.1."
     },
     {
       "title": "Total Annihilation 3D",
