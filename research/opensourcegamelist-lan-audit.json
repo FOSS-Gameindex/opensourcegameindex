@@ -68890,10 +68890,10 @@
           "url": "../developers/J.html#justin_love"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://onehouronelife.wiki.gg/wiki/Advanced_Settings",
+      "decision": "added",
+      "notes": "The official game site says its source bundle includes the client and server and can be used to run a private server. The official wiki documents entering a private server IP, so LAN clients can join the hosted server. Source and assets are public domain, but the author reserves title/game marks and restricts operating a separate multiplayer service to verified customers; metadata and README record this condition. Current official site shows an August 2026 update."
     },
     {
       "title": "One is enough",

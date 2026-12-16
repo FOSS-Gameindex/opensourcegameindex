@@ -1,0 +1,75 @@
+{
+  "game_id": "one-hour-one-life",
+  "title": "One Hour One Life",
+  "description": {
+    "de": "Kooperatives Survival-Spiel über Familie und den Aufbau einer Zivilisation über Generationen. Der öffentliche Quellcode enthält Client und Server; Clients können sich mit einem privaten Server im LAN verbinden. Das offizielle Spiel wird vom Autor verkauft; eigene Multiplayer-Dienste sind laut Rechtehinweis auf bestätigte Kunden beschränkt.",
+    "en": "A cooperative survival game about parenting and building a civilization across generations. The public source includes the client and server, and clients can connect to a private server on a LAN. The official game is sold by its author; separate multiplayer services are restricted to verified customers under the rights notice.",
+    "fr": "Un jeu de survie coopératif sur la famille et la construction d'une civilisation au fil des générations. Le code source public comprend le client et le serveur, et les clients peuvent se connecter à un serveur privé sur le réseau local. Le jeu officiel est vendu par son auteur ; les services multijoueurs séparés sont réservés aux clients vérifiés selon l'avis de droits."
+  },
+  "publisher": "Jason Rohrer",
+  "release_year": 2018,
+  "genre": "Survival",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://onehouronelife.com/",
+  "community_url": "https://onehouronelife.com/forums/",
+  "download_url": "https://onehouronelife.com/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/O.html#one-hour-one-life",
+  "links": [
+    {
+      "label": "Official game, downloads, and purchase",
+      "url": "https://onehouronelife.com/"
+    },
+    {
+      "label": "Public domain source code, client, and server",
+      "url": "https://github.com/jasonrohrer/OneLife"
+    },
+    {
+      "label": "Rights and public domain notice",
+      "url": "https://github.com/jasonrohrer/OneLife/blob/master/no_copyright.txt"
+    },
+    {
+      "label": "Set a private server IP",
+      "url": "https://onehouronelife.wiki.gg/wiki/Advanced_Settings"
+    },
+    {
+      "label": "Official community forums",
+      "url": "https://onehouronelife.com/forums/"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/O.html#one-hour-one-life"
+    }
+  ],
+  "category": "Survival",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
