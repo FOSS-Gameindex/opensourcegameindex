@@ -94835,10 +94835,10 @@
           "url": "../developers/D.html#donkyhotay"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/Scorched-Moon/scorched-moon.github.io/wiki/OMBCfacts",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The project wiki documents a distinct LAN-game port, so network play is confirmed. The official project site says it entered hibernation in 2017; the client and server repositories have not been updated since July 2017. Excluded under the active-maintenance criterion."
     },
     {
       "title": "Scorched3D",
