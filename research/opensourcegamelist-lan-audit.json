@@ -92974,10 +92974,10 @@
           "url": "../developers/R.html#ryan_wise"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/CamHenlin/Roguish",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The official repository calls Roguish a multiplayer roguelike and provides instructions for serving its browser files locally with Python SimpleHTTPServer. It does not document a multiplayer network service, LAN hosting, or how separate players connect; the static web server instructions alone do not prove LAN multiplayer. OSGL reports the project inactive since 2015."
     },
     {
       "title": "Room for Change",
