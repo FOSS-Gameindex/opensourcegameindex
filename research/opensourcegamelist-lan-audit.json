@@ -22190,10 +22190,11 @@
           "url": "../developers/T.html#thomas_jarrand"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/Curvytron/curvytron/blob/master/doc/installation.md",
+      "decision": "added-curvytron",
+      "notes": "The official repository describes Curvytron as a web multiplayer game and links a local server installation guide. The guide gives Node.js >=24, build and launch instructions, localhost URL, and default port 8020. A self-hosted instance can serve LAN browser clients. GitHub organization activity shows upstream updates in 2026. Max player count is not specified. No media was added because image/video provenance was not established.",
+      "osgi_id": "curvytron"
     },
     {
       "title": "CuteMaze",

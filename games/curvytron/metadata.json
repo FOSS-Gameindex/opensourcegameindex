@@ -1,0 +1,71 @@
+{
+  "game_id": "curvytron",
+  "title": "Curvytron",
+  "description": {
+    "de": "Browserbasiertes Tron-Spiel für mehrere Personen. Der offizielle Quellcode dokumentiert den Bau und Start eines eigenen Servers, der im LAN bereitgestellt werden kann.",
+    "en": "A browser-based Tron game for multiple players. The official source documents building and running a self-hosted server that can be made available on a LAN.",
+    "fr": "Un jeu Tron multijoueur dans le navigateur. Le code source officiel explique comment compiler et lancer son propre serveur, qui peut être mis à disposition sur un réseau local."
+  },
+  "publisher": "Curvytron",
+  "release_year": 2015,
+  "genre": "Arcade",
+  "lan_supported": true,
+  "max_players": "Not specified",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.curvytron.com/",
+  "download_url": "https://github.com/Curvytron/curvytron",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/C.html#curvytron",
+  "links": [
+    {
+      "label": "Official website",
+      "url": "https://www.curvytron.com/"
+    },
+    {
+      "label": "Source code and local server setup (MIT)",
+      "url": "https://github.com/Curvytron/curvytron"
+    },
+    {
+      "label": "Installation guide",
+      "url": "https://github.com/Curvytron/curvytron/blob/master/doc/installation.md"
+    },
+    {
+      "label": "Configuration guide",
+      "url": "https://github.com/Curvytron/curvytron/blob/master/doc/configuration.md"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/C.html#curvytron"
+    }
+  ],
+  "category": "Arcade",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
