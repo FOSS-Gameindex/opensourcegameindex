@@ -108732,10 +108732,10 @@
           "url": "../developers/Z.html#zeta"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/servusdei2018/TankistOnline",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The archived official repository documents a separate multiplayer client and server and says users may run the server on their own computer. It does not show how clients select a LAN host or confirm LAN connectivity; its server guide only lists a public server. The repository was archived in 2021, so it is also stale for inclusion under the actively maintained games guidance."
     },
     {
       "title": "Tanks of Freedom",
