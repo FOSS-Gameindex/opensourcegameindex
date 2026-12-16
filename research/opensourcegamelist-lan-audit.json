@@ -24782,10 +24782,10 @@
           "url": "http://cvs.schmorp.de/deliantra/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://www.deliantra.net/news.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Deliantra is a client/server cooperative RPG and has a server package, but I could not verify current LAN connection instructions. Official news and project activity are many years old; the latest known client/server release dates back to 2012/2010, so it is not actively maintained."
     },
     {
       "title": "DemiGod",
