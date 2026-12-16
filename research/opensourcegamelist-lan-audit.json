@@ -4247,10 +4247,10 @@
           "url": "../developers/Z.html#zaxtor"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://whitepaper.argentumonline.org/create-server",
+      "decision": "added",
+      "notes": "AO Libre publishes the client and server under the AGPL and its official guide explicitly describes creating a private server to play with friends. Its official website links a client/server installation tutorial, and the client supports connecting to an IP and port. The active AO Libre server repository had updates in October 2026. No fixed server player limit was found."
     },
     {
       "title": "Arkade",

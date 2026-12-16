@@ -1,0 +1,84 @@
+{
+  "game_id": "argentum-online",
+  "title": "Argentum Online",
+  "description": {
+    "de": "Kostenloses 2D-MMORPG mit offenem Client und Server. AO Libre veröffentlicht beide unter der AGPL und dokumentiert eigene Server, zu denen sich Mitspieler per IP verbinden können; so ist gemeinsames Spielen im LAN möglich.",
+    "en": "A free 2D MMORPG with an open-source client and server. AO Libre releases both under the AGPL and documents how to host a private server and connect clients by IP, enabling LAN play.",
+    "fr": "Un MMORPG 2D gratuit avec un client et un serveur open source. AO Libre publie les deux sous AGPL et explique comment héberger un serveur privé et connecter les clients par IP afin de jouer sur un réseau local."
+  },
+  "publisher": "AO Libre",
+  "release_year": 1999,
+  "genre": "MMORPG",
+  "lan_supported": true,
+  "max_players": "Massively multiplayer; server capacity not specified",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://argentumonline.org/",
+  "community_url": "https://github.com/ao-libre/ao-server/issues",
+  "download_url": "https://argentumonline.org/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/A.html#argentum_online",
+  "media": {
+    "video_url": "https://www.youtube.com/watch?v=tC9yIH38M1c",
+    "video_title": "Instalación de Cliente y Servidor de Argentum Online"
+  },
+  "links": [
+    {
+      "label": "AO Libre game and downloads (AGPL)",
+      "url": "https://argentumonline.org/"
+    },
+    {
+      "label": "Create and host your own server",
+      "url": "https://whitepaper.argentumonline.org/create-server"
+    },
+    {
+      "label": "Client source code (AGPL)",
+      "url": "https://github.com/ao-libre/ao-cliente"
+    },
+    {
+      "label": "Server source code (AGPL)",
+      "url": "https://github.com/ao-libre/ao-server"
+    },
+    {
+      "label": "Local client and server installation video",
+      "url": "https://www.youtube.com/watch?v=tC9yIH38M1c"
+    },
+    {
+      "label": "Official project information and community",
+      "url": "https://docs.argentumonline.com.ar/"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/A.html#argentum_online"
+    }
+  ],
+  "category": "RPG",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
