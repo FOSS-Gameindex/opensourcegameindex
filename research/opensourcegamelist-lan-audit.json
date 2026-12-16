@@ -53400,10 +53400,10 @@
           "url": "../developers/S.html#steve_smith"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-split-screen-only",
+      "lan_evidence_url": "https://github.com/SteveSmith16384/KillerCrates",
+      "decision": "excluded-local-only",
+      "notes": "The official repository describes the game as a split-screen multiplayer stealth FPS; no network/LAN play is documented. Latest repository activity is old (the OSGL mirror reports inactive since 2020)."
     },
     {
       "title": "King under the Mountain",
