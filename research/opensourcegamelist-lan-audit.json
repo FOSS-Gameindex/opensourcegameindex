@@ -6569,10 +6569,10 @@
           "url": "../developers/P.html#pyguy2"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/BenjaminRi/Banania",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The JavaScript port is a single-player platform/puzzle game: one character collects banana peels, avoids enemies, and solves levels. The README documents no multiplayer or networking. The port also uses extracted assets and game logic from the proprietary 1992 release."
     },
     {
       "title": "Barbarian",
