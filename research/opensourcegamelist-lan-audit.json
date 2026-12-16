@@ -99448,10 +99448,10 @@
           "url": "https://github.com/Eliastik/snakeia.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-self-hosted-server-and-custom-client-endpoint",
+      "lan_evidence_url": "https://github.com/Eliastik/snakeia-server",
+      "decision": "added",
+      "notes": "GPL-3.0 client and official Socket.IO server; server README documents local hosting on port 3000 and 20 players per room by default. Client OnlineClient.connect(url, port, callback) supports a supplied server endpoint. Current client/server repositories have recent 2026 releases."
     },
     {
       "title": "Snelps",
