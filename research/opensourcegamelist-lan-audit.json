@@ -5361,10 +5361,10 @@
           "url": "../developers/U.html#ubr47k"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-supported-direct-ip-host-client",
+      "lan_evidence_url": "https://git.code.sf.net/p/atanks/atanks",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official source README documents network multiplayer with a host and clients connecting to the host's IP address, so it works over a LAN. The latest official release (6.6) is from 2021, and the SourceForge source repository's latest commit is also from August 2021; no more recent development was found. Excluded from OSGI because the project is no longer actively maintained, despite confirmed LAN support."
     },
     {
       "title": "Atomiks",
