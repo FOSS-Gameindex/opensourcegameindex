@@ -16903,10 +16903,10 @@
           "url": "../developers/R.html#robert_blackhart"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://gitlab.com/ChildrenOfUr/coUclient/-/raw/master/README.md",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official setup docs allow running the web server and client locally and point the client at localhost, so LAN-hosted play is technically possible. The server repository last changed in 2024 and client in 2020; local server setup also requires working API keys that the repo does not provide, and no active maintenance is evident."
     },
     {
       "title": "Childsplay",
