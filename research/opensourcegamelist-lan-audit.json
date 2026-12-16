@@ -5175,10 +5175,10 @@
           "url": "https://github.com/nkzw-tech/athena-crisis.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/nkzw-tech/athena-crisis",
+      "decision": "excluded-proprietary-game",
+      "notes": "The official repository states that the multiplayer mode, campaign, art, music, and game content are not open source; it also says the backend and server configuration are closed. The public MIT repository provides reusable core technology, not the complete LAN-capable game."
     },
     {
       "title": "ativayeban",
