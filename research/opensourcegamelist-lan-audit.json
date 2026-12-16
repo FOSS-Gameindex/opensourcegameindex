@@ -44892,10 +44892,10 @@
           "url": "https://invent.kde.org/games/granatier.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/granatier/",
+      "decision": "excluded-local-only",
+      "notes": "The KDE project describes Granatier as a Bomberman clone for local play; handbook/game controls are local, and no network mode/server is documented. Current KDE releases exist, but its multiplayer is same-device only."
     },
     {
       "title": "Gravitation",
@@ -55099,10 +55099,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/kspaceduel/",
+      "decision": "excluded-local-only",
+      "notes": "The KDE project documents a two-player arcade game with one ship per player and a built-in AI opponent; the game runs locally on one device and has no network mode."
     },
     {
       "title": "KSquares",
@@ -57863,10 +57863,10 @@
           "url": "https://en.wikipedia.org/wiki/Autoconf"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.gnu.org/software/liquidwar6/manual/liquidwar6.pdf#page=31",
+      "decision": "excluded-maintenance-stale",
+      "notes": "GNU Liquid War 6 explicitly supports LAN games and a node/server network model. However, the official manual describes version 0.0.7beta with network play still “in the near future”; OSGL reports the project inactive since 2015, so it fails the current-maintenance requirement."
     },
     {
       "title": "Liquid Wars",
@@ -107696,10 +107696,10 @@
           "url": "https://en.wikipedia.org/wiki/Make_(software)"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://anti.itch.io/super-tux-party",
+      "decision": "excluded-local-only",
+      "notes": "The project distribution labels the game local multiplayer and lists 1–4 players on one system; no network multiplayer is documented. Current published release is from 2022."
     },
     {
       "title": "Supremacy",
