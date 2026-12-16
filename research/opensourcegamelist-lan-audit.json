@@ -8362,10 +8362,10 @@
           "url": "https://codeberg.org/osgames/biniax.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-original; no-network-play-documented",
+      "lan_evidence_url": "https://happypenguin.yeold.org/games/biniax.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The original Biniax is a single-player puzzle/action game; historical Linux Game Tome metadata explicitly marks both multiplayer and network play as unavailable. Biniax-2 is a separate sequel with same-device local multiplayer, but that is not this title and is not LAN. OSGL reports the original project inactive since 2012."
     },
     {
       "title": "Biogenesis",
