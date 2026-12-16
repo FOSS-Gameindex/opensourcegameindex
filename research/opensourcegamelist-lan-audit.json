@@ -4600,10 +4600,10 @@
           "url": "../developers/S.html#scott_schiller"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-supported-two-human-players-custom-peerjs-server-over-lan",
+      "lan_evidence_url": "https://github.com/scottschiller/ArmorAlley/blob/master/src/js/UI/preferences.js",
+      "decision": "excluded-license-nonfree",
+      "notes": "The active browser remake supports two human players in PvP or co-op. The developer documents running PeerJS locally on the LAN and passing its IP/port to both game clients; gameplay traffic then uses WebRTC peer-to-peer. However, the game code is licensed CC BY-NC 3.0, which restricts commercial use and is not an open-source license accepted for OSGI additions. The original game art is separately used under ISC permission."
     },
     {
       "title": "Artillery Duel Reloaded",
