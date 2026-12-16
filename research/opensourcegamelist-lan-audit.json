@@ -2214,10 +2214,10 @@
           "url": "../developers/M.html#mikolaj_konarski"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "shared-screen-only-internal-client-server; no-network-transport",
+      "lan_evidence_url": "https://github-wiki-see.page/m/LambdaHack/LambdaHack/wiki/Client-server-architecture",
+      "decision": "excluded-local-only",
+      "notes": "The game changelog mentions experimental multiplayer modes, but the upstream LambdaHack client-server documentation says clients and server communicate through local in-process channels and explicitly describes network communication as future work. This supports local/shared-screen multiplayer architecture, not LAN play. The latest source commit inspected is 2023-11-17. Excluded because LAN multiplayer is not supported."
     },
     {
       "title": "Ambermoon.net",
