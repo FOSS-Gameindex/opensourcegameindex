@@ -6218,10 +6218,10 @@
           "url": "https://github.com/gborp/back-to-nature-c64-remake.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/gborp/back-to-nature-c64-remake",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project README describes a tribute to the C64 game where one frog must eat 64 bugs to survive the night, with three difficulty levels. No multiplayer or network play is documented."
     },
     {
       "title": "BaKGL",
