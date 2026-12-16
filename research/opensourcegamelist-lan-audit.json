@@ -8246,10 +8246,10 @@
           "url": "../developers/Z.html#zecrus2"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-supported-custom-spads-server",
+      "lan_evidence_url": "https://github.com/Yaribz/SPADS/wiki/Beyond-All-Reason-LAN-server-quick-install-guide-%28Linux%29",
+      "decision": "excluded-license-nonfree",
+      "notes": "A community SPADS guide documents a dedicated Linux LAN server; this requires an extensive setup and downloads roughly 1.1 GB of game files plus 15 GB of maps. The official FAQ says self-hosting is difficult and recommends official hosted servers; its private-server feature remains online-hosted. The game code is GPL-2.0-or-later, but individual art/audio assets have project-only, awaiting-license, stock/purchased, or other restrictive licenses, so the complete game is not consistently free-licensed for OSGI inclusion. Current GitHub activity confirms active maintenance."
     },
     {
       "title": "Billiards",
