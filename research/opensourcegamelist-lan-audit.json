@@ -5871,10 +5871,10 @@
           "url": "https://codeberg.org/osgames/Aussenposten.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-documented",
+      "lan_evidence_url": "https://oberhamsi.itch.io/aussenposten",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The available game description presents a solo space-colony/base-building simulation, including managing colonists and up to three bases owned by the player. It documents no multiplayer or network mode; the archived project is also inactive."
     },
     {
       "title": "Avanor",
