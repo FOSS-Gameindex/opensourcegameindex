@@ -5579,10 +5579,10 @@
           "url": "../developers/L.html#lippy13"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/atrinik/atrinik",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The maintained Atrinik Classic release includes a client and server, but current official docs describe server/client local development and a Cloudflare QUIC rendezvous service. Although the server can bind all IPv4 interfaces, I found no user-facing documentation that lets separate LAN clients directly discover or join a locally hosted server. LAN support is therefore not confirmed for the current release."
     },
     {
       "title": "Attal: Lords of doom",
