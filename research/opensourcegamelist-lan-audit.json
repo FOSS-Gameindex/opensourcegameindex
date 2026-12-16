@@ -20748,10 +20748,10 @@
           "url": "../developers/M.html#michael_fogleman"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/fogleman/Craft",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official README documents self-hosting the Python server and joining it by host and port (`/online HOST [PORT]`), which supports LAN multiplayer. The author dates the project to April 2013 and OSGL lists it inactive since 2017, so it does not meet the repository guidance to prioritize actively maintained games."
     },
     {
       "title": "CrappyBird",
