@@ -115772,10 +115772,10 @@
           "url": "../developers/W.html#wisconsin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://forums.triplea-game.org/topic/2137/is-there-a-members-list-and-a-way-of-messaging-people-by-there-username/12",
+      "decision": "added",
+      "notes": "The official forum confirms that host and client can connect directly using the host LAN address without the lobby; the official hosting guide documents TCP port 3300. The official download page supports Windows, macOS, and Linux and requires Java 8+. Added as a map-based strategy engine; player count varies by map."
     },
     {
       "title": "TROPHY",
