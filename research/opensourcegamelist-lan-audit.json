@@ -3733,10 +3733,10 @@
           "url": "../developers/M.html#mark_snellgrove"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-up-to-2-human-players; network-support-still-planned",
+      "lan_evidence_url": "https://www.freshports.org/games/apricots/",
+      "decision": "excluded-local-only",
+      "notes": "The current Apricots 0.2.9 port description supports up to two human-controlled planes, with the remaining aircraft controlled by the computer. It explicitly states that network support is still in the to-do list, so this is local play only and not LAN multiplayer."
     },
     {
       "title": "aquastax",
