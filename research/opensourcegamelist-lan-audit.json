@@ -3069,10 +3069,10 @@
           "url": "../developers/T.html#timmyt123"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-play-via-third-party-servers; no-LAN-mode-documented",
+      "lan_evidence_url": "https://play.google.com/store/apps/details?id=jwtc.android.chess",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The current official listing describes offline engine play and online chess via Lichess or FICS. No local-network/LAN mode is documented in the project listing or F-Droid package information; not eligible for the LAN catalog."
     },
     {
       "title": "Angband",
