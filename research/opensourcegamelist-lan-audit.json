@@ -2367,10 +2367,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "base-game-single-player; third-party-GPL-co-op-mod-supports-direct-IP-LAN-2-players",
+      "lan_evidence_url": "https://github.com/bogdanspbm/amnesia-the-dark-descent-coop",
+      "decision": "excluded-proprietary-game",
+      "notes": "The original game is single-player, but a current third-party GPL-3.0 co-op mod supports direct-IP LAN play for 2 players (UDP 27960). The mod README says each player needs their own licensed Steam/GOG copy of the original game; the mod does not include game files. Linux/macOS builds are untested in-game, and full Steam lobby testing is pending. Excluded from OSGI because the required playable content is commercial/proprietary, despite the mod’s LAN support."
     },
     {
       "title": "Amphetamine",
