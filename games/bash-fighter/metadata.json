@@ -1,0 +1,72 @@
+{
+  "game_id": "bash-fighter",
+  "title": "Bash Fighter",
+  "description": {
+    "de": "Open-Source-Plattformkampfspiel im Browser für bis zu 20 Spieler. Der Quellcode enthält den Node.js-Matchserver und den Webclient; lokal gestartet können Geräte im selben Netzwerk über die Netzwerkadresse des Hosts beitreten.",
+    "en": "An open-source browser platform fighter for up to 20 players. The source includes a Node.js match server and web client; when hosted locally, devices on the same network can join through the host’s network URL.",
+    "fr": "Un jeu de combat de plateforme open source dans le navigateur pour jusqu’à 20 joueurs. Le code source comprend le serveur de match Node.js et le client web ; en hébergeant le jeu localement, les appareils du même réseau peuvent rejoindre via l’adresse réseau de l’hôte."
+  },
+  "publisher": "Bash Entertainment",
+  "genre": "Platform fighter",
+  "lan_supported": true,
+  "max_players": "20",
+  "website_url": "https://bashfighter.com/",
+  "community_url": "https://github.com/Bash-Entertainment/bash-fighter/discussions",
+  "download_url": "https://bashfighter.com/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/B.html#bash_fighter",
+  "media": {
+    "image_url": "https://raw.githubusercontent.com/Bash-Entertainment/bash-fighter/main/docs/images/gameplay-ffa.png",
+    "image_source_url": "https://github.com/Bash-Entertainment/bash-fighter/blob/main/README.md"
+  },
+  "links": [
+    {
+      "label": "Play in browser",
+      "url": "https://bashfighter.com/"
+    },
+    {
+      "label": "Source code (AGPL-3.0)",
+      "url": "https://github.com/Bash-Entertainment/bash-fighter"
+    },
+    {
+      "label": "Local host and development setup",
+      "url": "https://github.com/Bash-Entertainment/bash-fighter#running-it-locally"
+    },
+    {
+      "label": "Community and issue tracker",
+      "url": "https://github.com/Bash-Entertainment/bash-fighter/discussions"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/B.html#bash_fighter"
+    }
+  ],
+  "category": "Action",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

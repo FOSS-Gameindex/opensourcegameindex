@@ -6807,10 +6807,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_Affero_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/Bash-Entertainment/bash-fighter#running-it-locally",
+      "decision": "added",
+      "notes": "The open-source project includes an authoritative Node.js match server and Vite client. Its local setup documents running both services, and the app dev server listens on 0.0.0.0 with a network URL for devices on the same Wi-Fi. This supports LAN matches through a self-hosted web build; the official play site is an online service. Capacity is 20 players and the project is AGPL-3.0."
     },
     {
       "title": "Bash Theft Auto",
