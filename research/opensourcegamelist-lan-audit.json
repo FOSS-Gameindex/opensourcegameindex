@@ -7455,10 +7455,10 @@
           "url": "../developers/O.html#olli_etuaho"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-documented",
+      "lan_evidence_url": "https://libregamewiki.org/GPL_games",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Beat Harvester is a single-player shoot-’em-up focused on timing, sound, and 2D visuals. The available project/release descriptions do not document multiplayer or networking; the last release was beta 0.4.5 in 2008."
     },
     {
       "title": "Belote",
