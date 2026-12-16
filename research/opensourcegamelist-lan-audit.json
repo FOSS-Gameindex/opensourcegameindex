@@ -162,10 +162,10 @@
           "url": "../developers/V.html#vanadar"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://en.wikipedia.org/wiki/A_Dark_Room",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes A Dark Room as a minimalist text adventure; its game mode is listed as single-player. No LAN or other multiplayer mode is documented. The game is active/open-source but does not fit the LAN multiplayer catalog scope."
     },
     {
       "title": "A Planet's Revenge",
