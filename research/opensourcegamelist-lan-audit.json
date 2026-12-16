@@ -24215,10 +24215,10 @@
           "url": "../developers/0.html#72e7aee0"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://ddnet.org/",
+      "decision": "excluded-source-already-crawled",
+      "notes": "The official project URL was already in crawled_urls.json before this audit, so the repository rule excludes a new addition. LAN-specific support was not re-verified in this pass."
     },
     {
       "title": "Dead Ascend",
@@ -38021,10 +38021,10 @@
           "url": "../developers/W.html#wintertime"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://www.freecol.org/",
+      "decision": "excluded-source-already-crawled",
+      "notes": "The official project URL was already in crawled_urls.json before this audit, so the repository rule excludes a new addition. LAN-specific support was not re-verified in this pass."
     },
     {
       "title": "FreeCS",
@@ -46854,10 +46854,10 @@
           "url": "../developers/Z.html#zorg"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://hedgewars.org/wiki/Server%20administration",
+      "decision": "already-in-osgi",
+      "notes": "The LAN server administration guide is already in crawled_urls.json, and the game is already cataloged in OSGI; no duplicate is needed."
     },
     {
       "title": "Helion",
@@ -111273,10 +111273,10 @@
           "url": "../developers/L.html#lukasz_dobrogowski"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://www.wesnoth.org/",
+      "decision": "excluded-source-already-crawled",
+      "notes": "The official project URL was already in crawled_urls.json before this audit, so the repository rule excludes a new addition. LAN-specific support was not re-verified in this pass."
     },
     {
       "title": "The Bub's Brothers",
