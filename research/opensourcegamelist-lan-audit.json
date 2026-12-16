@@ -75257,10 +75257,11 @@
           "url": "../developers/Y.html#yuri"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://openlierox.net/faq/",
+      "decision": "already-in-osgi",
+      "notes": "The official FAQ explicitly documents hosting an Internet/LAN server from Net Play and gives network port 23400. OSGI already has OpenLieroX with lan_supported=true. Its source repository URL was already in crawled_urls.json before this audit, so no duplicate catalog entry is needed.",
+      "osgi_id": "openlierox"
     },
     {
       "title": "OpenLoco",
