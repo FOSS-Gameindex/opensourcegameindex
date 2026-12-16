@@ -37597,10 +37597,11 @@
           "url": "../developers/T.html#tom_von_schwerdtner"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/freeciv/freeciv-web",
+      "decision": "already-in-osgi",
+      "notes": "The web client can be self-hosted with Vagrant or Docker and lets LAN users join the locally served browser game. It is a web frontend for Freeciv, which is already in OSGI with LAN support, so a duplicate entry is unnecessary.",
+      "osgi_id": "freeciv"
     },
     {
       "title": "Freeciv21",
