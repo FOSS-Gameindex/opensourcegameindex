@@ -3257,10 +3257,10 @@
           "url": "../developers/T.html#tom_morton"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only; multiplayer-variants-are-separate-projects",
+      "lan_evidence_url": "https://github.com/angband/angband",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official Angband manual and source repository describe the game as single-player. MAngband and TomeNET are separate multiplayer variants, not a LAN mode in the listed Angband game; no LAN support is documented for this entry."
     },
     {
       "title": "Angry Birds in Python",
