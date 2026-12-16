@@ -3402,10 +3402,10 @@
           "url": "../developers/S.html#scott_mcclaugherty"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-not-implemented-in-current-port",
+      "lan_evidence_url": "https://github.com/arescentral/antares",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project README says Antares is a port of Ares to modern systems, but lists multiplayer as an exception to planned Ares feature parity and says its timeline is uncertain. No multiplayer or LAN mode is currently available in the listed port."
     },
     {
       "title": "Anteform",
