@@ -4341,10 +4341,10 @@
           "url": "../developers/0.html#646826"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-browser-games-no-network-code",
+      "lan_evidence_url": "https://arkai.win/about/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official portal describes its 13 titles as standalone browser puzzle and arcade games. It states each game runs as a self-contained file and contains no code that reaches the network; scores stay in the local browser. Neither multiplayer nor LAN play is documented, so this collection does not qualify for the LAN catalog."
     },
     {
       "title": "Armagetron Advanced",
