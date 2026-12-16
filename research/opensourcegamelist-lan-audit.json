@@ -51072,10 +51072,10 @@
           "url": "../developers/D.html#dan_r"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://de4th.dev/jazz2/docs/multiplayer.html",
+      "decision": "excluded-incomplete",
+      "notes": "The current port supports network play over LAN with local discovery and a dedicated server, but its official setup requires the original Jazz Jackrabbit 2 game data in Source. This source project does not provide those required game files, so the complete playable game is not independently available as open content."
     },
     {
       "title": "jClassicRPG",
