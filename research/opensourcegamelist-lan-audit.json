@@ -1517,10 +1517,10 @@
           "url": "../developers/Y.html#yuri_myasoedov"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "current-solo-only; historical-network-strings-have-no-code-counterpart",
+      "lan_evidence_url": "https://github.com/GNOME/aisleriot/blob/master/README.md",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The current GNOME project describes Aisleriot as a collection of 80+ solitaire games, and the current source has no network-game implementation. Old translation catalogs still contain generic GGZ menu strings, but the strings have no counterpart in current source; legacy GNOME Games documentation about network-enabled games does not identify Aisleriot as one of them. Excluded because the current game is single-player only."
     },
     {
       "title": "Ajax3d",
