@@ -6260,10 +6260,10 @@
           "url": "https://github.com/xavieran/BaKGL.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-documented",
+      "lan_evidence_url": "https://github.com/xavieran/BaKGL",
+      "decision": "excluded-no-multiplayer",
+      "notes": "BaKGL is a reimplementation of the single-player RPG Betrayal at Krondor. Its feature list covers story, exploration, shops, quests, and combat in progress; it documents no multiplayer/network mode. Running it also requires original proprietary game data."
     },
     {
       "title": "Balder2D",
