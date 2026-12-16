@@ -5136,10 +5136,10 @@
           "url": "../developers/V.html#viewizard"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-space-scroll-shooter-no-network-mode",
+      "lan_evidence_url": "https://github.com/viewizard/astromenace",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official project describes AstroMenace as a 3D space scroll-shooter and lists its single-player campaign missions; the current source contains no multiplayer or networking implementation. The project is maintained (version 1.4.3, with source changes in 2026), but it has no LAN mode and is not relevant to the LAN catalog."
     },
     {
       "title": "Athena Crisis",
