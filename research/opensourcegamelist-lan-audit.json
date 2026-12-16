@@ -70835,10 +70835,10 @@
           "url": "../developers/D.html#daniel_mecke"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/dmecke/OpenSoccerStar",
+      "decision": "excluded-incomplete",
+      "notes": "The source README provides steps to install the PHP browser game on a web server, so a private copy could be exposed on an intranet. However, the author explicitly describes the repository as a Symfony2 project skeleton and says that the next step is to make the game a very simple playable MVP. No completed, maintained game or LAN multiplayer feature is verified."
     },
     {
       "title": "Open Surge",
