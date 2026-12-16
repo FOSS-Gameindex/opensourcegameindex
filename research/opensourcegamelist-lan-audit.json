@@ -8910,10 +8910,10 @@
           "url": "../developers/B.html#blackvoxel"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "tcp-ip-external-scratch-control-not-multiplayer",
+      "lan_evidence_url": "https://www.blackvoxel.com/view.php?node=1713",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Blackvoxel is a sandbox game with no documented multiplayer game mode. Its TCP/IP feature is an HTTP/Scratch interface that lets an external Scratch client control a remote robot in one game instance; this is a programming/remote-control API, not LAN multiplayer between players."
     },
     {
       "title": "BlakedAwesomenaughts",
