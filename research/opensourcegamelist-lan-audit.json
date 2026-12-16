@@ -105000,10 +105000,10 @@
           "url": "../developers/Y.html#yoriy"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://stendhalgame.org/wiki/Host_a_Stendhal_Server",
+      "decision": "added",
+      "notes": "Official guide provides a self-hosted local game server, and the client supports connecting by server host name. On a LAN, other clients can use the server host machine’s local IP; no automatic LAN discovery is documented. Current project news reports Stendhal 1.49.1 (2026-11-13); Java client and server are GPL-2.0-or-later."
     },
     {
       "title": "StepMania",
