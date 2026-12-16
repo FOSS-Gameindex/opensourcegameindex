@@ -836,10 +836,10 @@
           "url": "../developers/A.html#andy_southgate"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-play",
+      "lan_evidence_url": "https://happypenguin.yeold.org/games/adanaxis.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The Linux Game Tome explicitly marks multiplayer and network play unavailable. The project’s latest known release is 1.5.14 from 2020, with no newer upstream maintenance found; it is also tagged single-player in OSGL. Excluded as stale and not LAN-capable."
     },
     {
       "title": "AdaVenture",
