@@ -118022,10 +118022,10 @@
           "url": "../developers/S.html#siarhei_siamashka"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-self-hosted-server",
+      "lan_evidence_url": "https://www.ufopaedia.org/Setting_up_an_UFO2000_server",
+      "decision": "excluded-maintenance-stale",
+      "notes": "LAN-capable: clients can select a server address and port; documented self-host server listens on TCP 2000, with 32 players per server configured by default. However the latest SourceForge release is 0.9.1176 from 2012-03-05 and project metadata says last updated 2013-04-25, so it does not meet OSGI’s active-maintenance criterion."
     },
     {
       "title": "UFO: Alien Invasion",
