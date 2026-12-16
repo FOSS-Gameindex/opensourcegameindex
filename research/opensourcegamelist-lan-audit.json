@@ -11880,10 +11880,10 @@
           "url": "../developers/W.html#william_bowers"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/mozilla/BrowserQuest/blob/master/server/README.md",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The Mozilla source includes a self-hostable Node.js multiplayer server, and its client documentation allows configuring the WebSocket host and port, so a private server on a LAN is feasible. The repository labels the game deprecated and was archived by Mozilla in January 2024; excluded under the active-maintenance criterion."
     },
     {
       "title": "Brutal Chess",
