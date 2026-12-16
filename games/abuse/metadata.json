@@ -1,0 +1,76 @@
+{
+  "game_id": "abuse",
+  "title": "Abuse",
+  "description": {
+    "de": "Seitlich scrollender Run-and-Gun-Platformer. Der aktuelle Port unterstützt LAN- und Direct-IP-Koop sowie Deathmatch für bis zu acht Spieler. Der Quellcode ist frei; die gebündelten Spieldaten haben unterschiedliche Lizenzhistorien. Für eindeutig lizenzierte Inhalte verweist der Maintainer auf den gemeinfreien Shareware-Datenbestand.",
+    "en": "A side-scrolling run-and-gun platformer. The current port supports LAN and direct-IP co-op and deathmatch for up to eight players. The source code is open; bundled game data has mixed licensing history. The maintainer points users seeking clearly licensed content to the public-domain shareware data subset.",
+    "fr": "Un jeu de plateforme et de tir à défilement horizontal. Le port actuel prend en charge la coopération et le deathmatch en LAN ou par IP directe, jusqu’à huit joueurs. Le code source est libre ; les données incluses ont des licences diverses. Le mainteneur recommande le sous-ensemble de données shareware dans le domaine public pour un contenu clairement licencié."
+  },
+  "publisher": "Crack dot Com; current community port by metinc",
+  "release_year": 1996,
+  "genre": "Run-and-gun platformer",
+  "lan_supported": true,
+  "max_players": "8",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/metinc/abuse",
+  "community_url": "https://github.com/metinc/abuse/issues",
+  "download_url": "https://github.com/metinc/abuse/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/A.html#abuse",
+  "links": [
+    {
+      "label": "Current project and build instructions",
+      "url": "https://github.com/metinc/abuse"
+    },
+    {
+      "label": "Downloads and releases",
+      "url": "https://github.com/metinc/abuse/releases"
+    },
+    {
+      "label": "LAN and direct-IP options, player limit, and data licensing notes",
+      "url": "https://github.com/metinc/abuse"
+    },
+    {
+      "label": "Issue tracker and community support",
+      "url": "https://github.com/metinc/abuse/issues"
+    },
+    {
+      "label": "Original source port project",
+      "url": "https://abuse.zoy.org/"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/A.html#abuse"
+    }
+  ],
+  "category": "Action",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

@@ -502,10 +502,10 @@
           "url": "https://en.wikipedia.org/wiki/Public_domain"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-direct-ip-and-server; up-to-8-players",
+      "lan_evidence_url": "https://github.com/metinc/abuse",
+      "decision": "added",
+      "notes": "The current metinc/abuse port documents LAN and direct-IP networking, host/server options, and up to eight players. Its v1.0.9 release was published 2026-10-07 and release notes confirm ongoing multiplayer fixes. Code is open source/public domain-derived; the bundled game data has mixed licensing history, and the maintainer points users seeking clearly licensed content to the public-domain shareware subset. Added with this caveat documented."
     },
     {
       "title": "Abuse 1996",
