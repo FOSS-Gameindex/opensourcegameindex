@@ -127724,10 +127724,10 @@
           "url": "../developers/Z.html#zzorn"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.worldforge.org/",
+      "decision": "excluded-not-a-game",
+      "notes": "WorldForge is a free-software toolkit and infrastructure project for creating virtual worlds, not a single game title. It provides clients and servers and a default Deeds world, but cataloging the platform as a game would conflate the engine/framework with a specific playable world."
     },
     {
       "title": "WTF?! Adventure",
