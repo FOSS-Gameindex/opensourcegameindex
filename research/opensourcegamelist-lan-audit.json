@@ -6320,10 +6320,10 @@
           "url": "../developers/R.html#ryan_bundy"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-supported-lan-and-direct-ip-network-game",
+      "lan_evidence_url": "https://libregamewiki.org/GPL_games",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Balder2D supports multiplayer through a network game host/lobby; the game guide documents both LAN and direct-IP connection. The project is marked inactive since 2009, with no recent maintenance found, so it is excluded from OSGI despite LAN support."
     },
     {
       "title": "Ball and Paddle",
