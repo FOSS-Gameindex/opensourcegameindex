@@ -7518,10 +7518,10 @@
           "url": "../developers/B.html#bernard_sarter"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-game-ui-no-network-mode-documented",
+      "lan_evidence_url": "https://gitlab.com/bsarter/Belote",
+      "decision": "excluded-local-only",
+      "notes": "The project is a Java Swing Belote framework with an API for bots to compete against bots or a human player. Its overview and repository describe local simulations and bot play, not a networked multiplayer server or LAN mode."
     },
     {
       "title": "Bemuse",
