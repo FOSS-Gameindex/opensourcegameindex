@@ -2321,10 +2321,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-or-lan-mode-documented",
+      "lan_evidence_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239200/manuals/Manual.pdf?t=1727954562#page=3",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official manual describes Amnesia: A Machine for Pigs as a single-player horror game; no multiplayer or LAN mode is documented. The source release is GPL-3.0, but OSGL marks the original commercial content as required to play it. Excluded because it has no multiplayer mode."
     },
     {
       "title": "Amnesia: The Dark Descent",
