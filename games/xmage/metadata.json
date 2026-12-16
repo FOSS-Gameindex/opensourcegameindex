@@ -1,0 +1,84 @@
+{
+  "game_id": "xmage",
+  "title": "XMage",
+  "description": {
+    "de": "Open-Source-Regel-Engine und Client für Mehrspieler-Kartenspiele im Magic-Stil. Ein privater Server kann im LAN laufen; Partien unterstützen je nach Format bis zu zehn Spieler. XMage ist in Java geschrieben und läuft auf Windows, Linux und macOS.",
+    "en": "An open-source rules engine and client for multiplayer Magic-style card games. A private server can run on a LAN, and formats support up to ten players. XMage is written in Java and runs on Windows, Linux, and macOS.",
+    "fr": "Un moteur de règles et un client open source pour des jeux de cartes multijoueurs de type Magic. Un serveur privé peut fonctionner sur un réseau local et les formats prennent en charge jusqu’à dix joueurs. XMage est écrit en Java et fonctionne sous Windows, Linux et macOS."
+  },
+  "publisher": "XMage contributors",
+  "genre": "Collectible card game",
+  "lan_supported": true,
+  "max_players": "10 (format dependent)",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://xmage.today/",
+  "community_url": "https://github.com/magefree/mage/issues",
+  "discord_url": "https://discord.gg/Pqf42yn",
+  "download_url": "https://xmage.today/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/X.html#xmage",
+  "media": {
+    "video_url": "https://www.youtube.com/watch?v=iWmJ1K_mO2o",
+    "video_title": "XMage UI Tutorial"
+  },
+  "links": [
+    {
+      "label": "Official website and downloads",
+      "url": "https://xmage.today/"
+    },
+    {
+      "label": "Source code (MIT)",
+      "url": "https://github.com/magefree/mage"
+    },
+    {
+      "label": "Private LAN server setup",
+      "url": "https://github.com/magefree/mage/wiki/Hosting-an-XMage-server"
+    },
+    {
+      "label": "Community and issue tracker",
+      "url": "https://github.com/magefree/mage/issues"
+    },
+    {
+      "label": "Discord",
+      "url": "https://discord.gg/Pqf42yn"
+    },
+    {
+      "label": "XMage UI tutorial",
+      "url": "https://www.youtube.com/watch?v=iWmJ1K_mO2o"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/X.html#xmage"
+    }
+  ],
+  "category": "Card game",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

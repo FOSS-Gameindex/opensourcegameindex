@@ -129725,10 +129725,10 @@
           "url": "../developers/Z.html#zach_h"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/magefree/mage/wiki/Hosting-an-XMage-server",
+      "decision": "added",
+      "notes": "The official hosting guide explicitly documents a private LAN-only server and explains connecting clients through local DNS or hosts-file entries. It lists TCP port 17171 and a secondary TCP port. The active MIT-licensed project supports up to 10 players in formats such as Commander and runs on Windows, Linux, and macOS."
     },
     {
       "title": "Xonotic",
