@@ -37434,10 +37434,10 @@
           "url": "../developers/0.html#23417ab9"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/F.html#freeciv",
+      "decision": "already-in-osgi",
+      "notes": "The LAN-capable Freeciv entry is already present in OSGI at games/freeciv; no duplicate is needed."
     },
     {
       "title": "Freeciv Alpha Centauri project",
@@ -65143,10 +65143,10 @@
           "url": "../developers/W.html#webgeek1234"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/Javanaise/mrboom-libretro",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The official repository describes RetroArch netplay and an 8-player game, but the game source does not document local LAN discovery or direct local server connections. Frontend netplay support alone was not treated as a verified game LAN mode."
     },
     {
       "title": "Mrfuze",
@@ -103956,10 +103956,10 @@
           "url": "../developers/Y.html#yukita_mayako"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.wiki.srb2.org/wiki/Multiplayer",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The SRB2 wiki documents network games over LAN and direct IP; LAN is verified. The official Kart-Public repository and release history show the latest Kart release/activity in 2024, so current maintenance of this title is not confirmed, despite continued maintenance of the separate SRB2 project."
     },
     {
       "title": "Standard of Iron",
