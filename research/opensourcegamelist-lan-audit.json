@@ -6601,10 +6601,10 @@
           "url": "languages.html#basic"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-evidence-found-network-mode-unconfirmed",
+      "lan_evidence_url": "https://barbarian.1987.free.fr/indexEN.htm",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The project page and creator posts identify this as a remake of the 1987 Barbarian game and mention AI, but do not document any LAN/network multiplayer mode or connection setup. Local two-player play, where available in versions, would not establish LAN support. Excluded because LAN capability could not be verified."
     },
     {
       "title": "Barkout",
