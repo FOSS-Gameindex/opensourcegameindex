@@ -1,0 +1,74 @@
+{
+  "game_id": "wolfpack-empire",
+  "title": "Wolfpack Empire",
+  "description": {
+    "de": "Echtzeit-Strategiespiel mit Client-Server-Architektur. Der Server kann selbst kompiliert und lokal betrieben werden; Mitspieler verbinden sich über Hostname und Port.",
+    "en": "A real-time strategy wargame with a client/server architecture. The server can be compiled and self-hosted; other players connect using its host name and port.",
+    "fr": "Un jeu de stratégie en temps réel avec une architecture client-serveur. Le serveur peut être compilé et hébergé soi-même ; les autres joueurs s'y connectent à l'aide de son nom d'hôte et de son port."
+  },
+  "publisher": "Wolfpack Empire project",
+  "genre": "Strategy",
+  "lan_supported": true,
+  "max_players": "Usually 4–100 players per game",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.wolfpackempire.com/",
+  "download_url": "https://www.wolfpackempire.com/clients.html",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/W.html#wolfpack_empire",
+  "links": [
+    {
+      "label": "Official project website",
+      "url": "https://www.wolfpackempire.com/"
+    },
+    {
+      "label": "Official clients and downloads",
+      "url": "https://www.wolfpackempire.com/clients.html"
+    },
+    {
+      "label": "How to compile and run a game server",
+      "url": "https://empserver.sourceforge.net/howtorun.html"
+    },
+    {
+      "label": "Server and client FAQ",
+      "url": "https://empserver.sourceforge.net/faq.html"
+    },
+    {
+      "label": "Official server source repository",
+      "url": "http://git.pond.sub.org/empserver"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/W.html#wolfpack_empire"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

@@ -127284,10 +127284,11 @@
           "url": "../developers/S.html#saltmine"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://empserver.sourceforge.net/howtorun.html",
+      "decision": "added-wolfpack-empire",
+      "notes": "The official project documents compiling and running a server and describes clients connecting by host and port. The client/server architecture supports a self-hosted game on a LAN. The official FAQ says games usually have 4–100 players. The OSGL entry lists the project as active; a public mirror of the official source shows development activity through 2026. No image or video was added because provenance was not confirmed.",
+      "osgi_id": "wolfpack-empire"
     },
     {
       "title": "Word War vi",
