@@ -18901,10 +18901,10 @@
           "url": "../developers/X.html#xiendev"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://colobot.info/",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The official project page describes multiplayer as a planned game mode. Current project builds and CodeBattles exist, but no network or LAN connection mode is documented in the official project sources."
     },
     {
       "title": "Colonization too",
@@ -65947,10 +65947,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://pangeasoft.net/nano2/files/localizedmanuals/Nanosaur%202%20Instructions.pdf",
+      "decision": "excluded-local-only",
+      "notes": "Official manual describes Nano vs. Nano modes with both players on the same computer in split screen; no LAN mode documented. Modern source port maintains the original game."
     },
     {
       "title": "Naval Battle",
@@ -94743,10 +94743,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/kenamick/savagewheels",
+      "decision": "excluded-local-only",
+      "notes": "Official repository describes a two-player hot-seat mode and AI melee; no network mode documented."
     },
     {
       "title": "sccopter",
@@ -103409,10 +103409,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/dbeef/spelunky-psp",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "Official PSP remake repository describes the remake but does not document any multiplayer or network feature; OSGL labels local multiplayer, with no LAN evidence found."
     },
     {
       "title": "Spice Trade",
@@ -126468,10 +126468,10 @@
           "url": "../developers/T.html#toth_andras"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/widelands/widelands/issues/3830",
+      "decision": "excluded-source-already-crawled",
+      "notes": "Official source issue shows Multiplayer > LAN / Direct IP hosting and direct-address client joining; latest release line is 1.3.1. Excluded because the official website and download page were already in crawled_urls.json before this audit."
     },
     {
       "title": "Windstille",
