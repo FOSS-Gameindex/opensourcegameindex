@@ -98743,10 +98743,10 @@
           "url": "../developers/J.html#jonas_bystrom"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/highfestiva/life",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The listed source is a homebrew physics game engine repository containing a Slime Volleyball game; its README and accessible project page show no network mode. A separate Slime Volleyball implementation documents network play, but it is not the OSGL-listed source. Do not conflate the projects."
     },
     {
       "title": "SliMind",
