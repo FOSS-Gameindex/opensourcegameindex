@@ -631,10 +631,10 @@
           "url": "../developers/S.html#simon_lydell"
         }
       ],
-      "lan_audit": "verified",
+      "lan_audit": "local-multiplayer-same-device-only",
       "lan_evidence_url": "https://github.com/SimonAlling/kurve",
       "decision": "excluded-local-only",
-      "notes": "The official browser version describes the classic game and launches on a single browser/device; its listed multiplayer is local single-device play, not a network mode."
+      "notes": "The OSGL-listed browser remake documents local keyboard multiplayer, with up to six players sharing a keyboard in a current recreation. Its official repository’s run instructions start a browser-hosted local instance and document no remote/LAN multiplayer. Exclude from the LAN catalog."
     },
     {
       "title": "ACM",
