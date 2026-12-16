@@ -1,0 +1,71 @@
+{
+  "game_id": "mineclonia",
+  "title": "Mineclonia",
+  "description": {
+    "de": "Open-Source-Sandboxspiel im Minecraft-Stil für die Luanti-Engine mit Mehrspieler über LAN und Internet.",
+    "en": "An open-source Minecraft-style sandbox game for the Luanti engine, with multiplayer over LAN and the internet.",
+    "fr": "Un jeu bac à sable open source inspiré de Minecraft pour le moteur Luanti, avec multijoueur en LAN et sur Internet."
+  },
+  "publisher": "Mineclonia Project",
+  "genre": "Sandbox",
+  "lan_supported": true,
+  "max_players": "8 by default; configurable",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://mineclonia.codeberg.page/wiki/",
+  "community_url": "",
+  "download_url": "https://content.luanti.org/packages/ryvnf/mineclonia/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/M.html#mineclonia",
+  "links": [
+    {
+      "label": "Project wiki",
+      "url": "https://mineclonia.codeberg.page/wiki/"
+    },
+    {
+      "label": "Game package",
+      "url": "https://content.luanti.org/packages/ryvnf/mineclonia/"
+    },
+    {
+      "label": "Source code",
+      "url": "https://codeberg.org/mineclonia/mineclonia"
+    },
+    {
+      "label": "Luanti server and multiplayer guide",
+      "url": "https://docs.luanti.org/for-players/servers/"
+    },
+    {
+      "label": "Luanti FAQ and self-hosted servers",
+      "url": "https://docs.luanti.org/about/faq/"
+    }
+  ],
+  "category": "Sandbox",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

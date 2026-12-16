@@ -63136,10 +63136,10 @@
           "url": "../developers/R.html#ryvnf"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://docs.luanti.org/for-players/servers/",
+      "decision": "added",
+      "notes": "Mineclonia is a game package for the Luanti engine; its official wiki describes it as a game for Luanti. Luanti officially supports hosting a server and joining it by address, which supports LAN sessions with Mineclonia. The official Mineclonia repository received commits on 16 December 2026. Requires Luanti; GPL-3.0 game content. No fixed player cap documented."
     },
     {
       "title": "Minecraft",
