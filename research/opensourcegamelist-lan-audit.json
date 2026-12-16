@@ -76267,10 +76267,10 @@
           "url": "../developers/T.html#tuomas_virtanen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/omf2097/openomf/blob/master/NETWORKING.md",
+      "decision": "added",
+      "notes": "Official networking documentation confirms direct peer-to-peer play for two players without the public lobby; UDP. Requires freeware One Must Fall 2097 game data. MIT engine; active project."
     },
     {
       "title": "OpenRA",
