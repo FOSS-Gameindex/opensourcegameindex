@@ -1,0 +1,76 @@
+{
+  "game_id": "seven-kingdoms-ancient-adversaries",
+  "title": "Seven Kingdoms: Ancient Adversaries",
+  "description": {
+    "de": "Open-Source-Echtzeitstrategie und Aufbau eines Imperiums. Die aktuelle Version unterstützt Mehrspieler über LAN/WAN-TCP/IP mit bis zu sieben Teilnehmenden. Offizielle Builds gibt es für Windows, Linux und macOS.",
+    "en": "An open-source real-time strategy and empire-building game. The current release supports multiplayer over LAN/WAN TCP/IP with up to seven participants. Official builds are available for Windows, Linux, and macOS.",
+    "fr": "Un jeu de stratégie en temps réel et de construction d'empire open source. La version actuelle prend en charge le multijoueur via TCP/IP en LAN/WAN jusqu'à sept participants. Des versions officielles sont disponibles pour Windows, Linux et macOS."
+  },
+  "publisher": "Enlight Software (community maintained)",
+  "release_year": 1997,
+  "genre": "Real-time strategy",
+  "lan_supported": true,
+  "max_players": "7",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://7kfans.com/",
+  "community_url": "https://7kfans.com/forums/",
+  "download_url": "https://www.7kfans.com/download/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/S.html#seven_kingdoms_ancient_adversaries",
+  "links": [
+    {
+      "label": "Official project website and news",
+      "url": "https://7kfans.com/"
+    },
+    {
+      "label": "Official downloads and manual",
+      "url": "https://www.7kfans.com/download/"
+    },
+    {
+      "label": "LAN/WAN multiplayer manual (v2.15.7)",
+      "url": "https://sourceforge.net/projects/skfans/files/7KAA%202.15.7/7kaa-manual-2.15.7.pdf/download"
+    },
+    {
+      "label": "Source code and project files (GPL)",
+      "url": "https://sourceforge.net/projects/skfans/"
+    },
+    {
+      "label": "Community forum",
+      "url": "https://7kfans.com/forums/"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/S.html#seven_kingdoms_ancient_adversaries"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

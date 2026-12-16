@@ -96251,10 +96251,10 @@
           "url": "../developers/U.html#undescriptdev"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://sourceforge.net/projects/skfans/files/7KAA%202.15.7/7kaa-manual-2.15.7.pdf/download",
+      "decision": "added",
+      "notes": "The official v2.15.7 manual explicitly lists LAN IPX and LAN/WAN TCP/IP multiplayer. The official project site says community maintained and offers current Windows, Linux, and macOS releases. Added using the official current 2.15.7 download and source project."
     },
     {
       "title": "sh3redux",
