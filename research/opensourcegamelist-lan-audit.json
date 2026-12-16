@@ -4636,10 +4636,10 @@
           "url": "https://codeberg.org/osgames/artillery_duel_reloaded.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-same-device-only-two-players; no-network-code",
+      "lan_evidence_url": "https://codeberg.org/osgames/artillery_duel_reloaded",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The game offers one-player versus CPU and two-player play, but the menu and turn logic run both players on the same local game instance; no networking or LAN mode is documented or present in the game sources. The original project is marked inactive since 2010. The 2025 mirror commit only added a README, so it is not actively maintained for OSGI."
     },
     {
       "title": "Arx Libertatis",
