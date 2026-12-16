@@ -34971,10 +34971,10 @@
           "url": "../developers/O.html#ovidiu_chereches"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/ovidiuch/flatris/blob/master/multiplayer.md",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The project is a two-player networked game with server components and a Docker Compose setup publishing port 3000, so it can be hosted on a LAN. The latest official repository commit is dated 2020-12-12, so it does not meet the active-maintenance criterion."
     },
     {
       "title": "FlightGear",
