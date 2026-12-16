@@ -7233,10 +7233,10 @@
           "url": "../developers/B.html#brett"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-only-no-server",
+      "lan_evidence_url": "https://battlefieldjava.sourceforge.net/Features.html",
+      "decision": "excluded-local-only",
+      "notes": "The project pits user-created rulers against each other, but its feature list explicitly says there is no game server and rulers must be loaded and run within one UI. It is local play, not LAN multiplayer; the project has been inactive since 2013."
     },
     {
       "title": "Battleround",
