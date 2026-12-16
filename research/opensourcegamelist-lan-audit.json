@@ -58115,10 +58115,11 @@
           "url": "../developers/S.html#simon_naarmann"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/SimonN/LixD",
+      "decision": "added",
+      "notes": "Official README documents private multiplayer by direct host-IP connection and a standalone server on UDP 22934; same-LAN play needs no router port forwarding. CC0 covers code and most game assets. Official GitHub release v0.10.36 and latest push were both 2026-10-11; 2–8 players.",
+      "osgi_id": "lix"
     },
     {
       "title": "LMarbles",
