@@ -4823,10 +4823,10 @@
           "url": "../developers/T.html#tim_pietrusky"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-simon-memory-game-no-network-code",
+      "lan_evidence_url": "https://timpietrusky.github.io/asdf/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official page describes asdf as a keyboard-only remake of the Simon memory game. The source repository contains no multiplayer or networking implementation; play is a solo sequence-memory challenge. No LAN mode is available."
     },
     {
       "title": "AssaultCube",
