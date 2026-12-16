@@ -83819,10 +83819,10 @@
           "url": "../developers/S.html#steve_smith"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-described-but-no-network-lan-join-documented",
+      "lan_evidence_url": "https://github.com/SteveSmith16384/PhysicsSpaceWar",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official repository describes a multiplayer physics shooter but provides no documented network server, LAN lobby, or IP connection instructions. The OSGL records the project inactive since 2019, so it is excluded from new additions regardless."
     },
     {
       "title": "PianOli",
