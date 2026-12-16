@@ -5061,10 +5061,10 @@
           "url": "../developers/W.html#wwwtyro"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-keyboard-maze-no-multiplayer-or-network-mode",
+      "lan_evidence_url": "https://wwwtyro.github.io/Astray/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official demo presents a solo 3D maze controlled by arrow or H/J/K/L keys. The project README describes only this single-player browser game, with no multiplayer or networking implementation. OSGL marks the project inactive since 2022, so it is not eligible for the actively maintained LAN catalog."
     },
     {
       "title": "AstroMenace",
