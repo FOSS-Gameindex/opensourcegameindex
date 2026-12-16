@@ -2040,10 +2040,10 @@
           "url": "../developers/M.html#m374lx"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/M374LX/alexvsbus",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official README and manual describe a single-player platform runner, and the source has no multiplayer or network-play implementation. The repository is actively maintained (latest inspected commit 2026-12-14), but the game has no multiplayer mode. Excluded because it is single-player only."
     },
     {
       "title": "Alien Assault Traders",
