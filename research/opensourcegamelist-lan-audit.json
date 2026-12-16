@@ -3637,10 +3637,10 @@
           "url": "../developers/0.html#kernel_panic"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://f-droid.org/packages/ch.logixisland.anuto/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Anuto TD is a single-player tower defense game. The official store listing labels it single-player/offline, and neither its F-Droid listing nor project source documents multiplayer or networking. The project remains active, but is outside the LAN catalog scope."
     },
     {
       "title": "Apple Flinger",
