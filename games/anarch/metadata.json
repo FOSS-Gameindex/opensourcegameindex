@@ -1,0 +1,72 @@
+{
+  "game_id": "anarch",
+  "title": "Anarch",
+  "description": "A compact, public-domain retro first-person shooter with an official peer-to-peer cooperative mod for up to four players over UDP/IPv4.",
+  "publisher": "Drummyfish",
+  "release_year": 2019,
+  "genre": "First-person shooter",
+  "lan_supported": true,
+  "max_players": "4",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://drummyfish.gitlab.io/anarch/",
+  "community_url": "https://gitlab.com/drummyfish/anarch",
+  "download_url": "https://drummyfish.itch.io/anarch",
+  "page_url": "https://drummyfish.gitlab.io/anarch/",
+  "media": {
+    "image_url": "https://raw.githubusercontent.com/szymor/anarch/master/media/screenshot_mp.png",
+    "image_source_url": "https://github.com/szymor/anarch/blob/master/media/screenshot_mp.png"
+  },
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://drummyfish.gitlab.io/anarch/"
+    },
+    {
+      "label": "Source",
+      "url": "https://gitlab.com/drummyfish/anarch"
+    },
+    {
+      "label": "Active source mirror",
+      "url": "https://github.com/szymor/anarch"
+    },
+    {
+      "label": "Co-op mod documentation and source patch",
+      "url": "https://github.com/szymor/anarch/blob/master/mods/coop_multiplayer/coop_multiplayer.diff"
+    },
+    {
+      "label": "Download",
+      "url": "https://drummyfish.itch.io/anarch"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

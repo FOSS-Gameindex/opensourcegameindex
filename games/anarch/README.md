@@ -1,0 +1,1 @@
+Anarch is a compact, CC0 first-person shooter inspired by classic 1990s FPS games. Its cooperative multiplayer mod supports up to four players through peer-to-peer UDP connections, including play over a local network. The mod currently supports the SDL frontend.

@@ -2522,10 +2522,10 @@
           "url": "../developers/D.html#drummyfish"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "official-co-op-mod-peer-to-peer-UDP-IPv4-up-to-4-players",
+      "lan_evidence_url": "https://github.com/szymor/anarch/blob/master/mods/coop_multiplayer/coop_multiplayer.diff",
+      "decision": "added",
+      "notes": "The project-authored CC0 cooperative mod supports up to four players and uses peer-to-peer UDP over IPv4; players connect by address, so it supports LAN play. The mod currently supports the SDL frontend and requires players to use compatible builds/mods. The upstream GitLab project has been quiet since 2023, while the public source mirror had activity in 2026; the game and mod remain openly licensed."
     },
     {
       "title": "Ancient Beast",
