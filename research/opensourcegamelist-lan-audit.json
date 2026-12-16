@@ -2476,10 +2476,10 @@
           "url": "../developers/T.html#toby_a_inkster"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-network-mode-documented; maintenance-inactive-since-2002",
+      "lan_evidence_url": "https://identicalsoftware.com/anagramarama/index.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The project page describes a timed word puzzle in which the player finds words from a scrambled word; no multiplayer or network mode is documented. OSGL marks the game beta and inactive since 2002, so it does not meet the actively maintained catalog criteria."
     },
     {
       "title": "Anarch",
