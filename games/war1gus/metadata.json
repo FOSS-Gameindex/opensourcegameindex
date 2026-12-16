@@ -1,0 +1,65 @@
+{
+  "game_id": "war1gus",
+  "title": "War1gus",
+  "description": {
+    "de": "Eine quelloffene Neuimplementierung von Warcraft: Orcs & Humans mit der Stratagus-Engine. LAN-Mehrspieler wird von der Engine unterstützt; die Spieldaten des Originals werden benötigt.",
+    "en": "An open-source reimplementation of Warcraft: Orcs & Humans using the Stratagus engine. The engine supports LAN multiplayer; original game data is required.",
+    "fr": "Une réimplémentation open source de Warcraft: Orcs & Humans avec le moteur Stratagus. Le moteur prend en charge le multijoueur en LAN ; les données du jeu original sont requises."
+  },
+  "publisher": "Wargus / Stratagus Project",
+  "genre": "Real-time strategy",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://stratagus.com/war1gus.html",
+  "download_url": "https://github.com/Wargus/war1gus/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/W.html#war1gus",
+  "links": [
+    {
+      "label": "Project and downloads",
+      "url": "https://stratagus.com/war1gus.html"
+    },
+    {
+      "label": "Source and releases",
+      "url": "https://github.com/Wargus/war1gus"
+    },
+    {
+      "label": "Stratagus network guide",
+      "url": "https://stratagus.com/doxygen/NetworkModule.html"
+    },
+    {
+      "label": "Stratagus engine",
+      "url": "https://stratagus.com/stratagus.html"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

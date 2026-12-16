@@ -125109,10 +125109,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://stratagus.com/doxygen/NetworkModule.html",
+      "decision": "added",
+      "notes": "War1gus is built on Stratagus; official engine documentation describes its UDP peer-to-peer multiplayer protocol and LAN use. The official War1gus repository had source updates through June 2026 and builds unstable packages on commits. Requires original Warcraft: Orcs & Humans game data."
     },
     {
       "title": "Warcraft Remake",
