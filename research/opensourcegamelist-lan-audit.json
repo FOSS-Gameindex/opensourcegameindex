@@ -1627,10 +1627,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/dalerank/Akhenaten",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The current official README describes an in-progress Pharaoh engine reimplementation and requires original Pharaoh + Cleopatra game data. Its current release page and official itch.io page describe a single-player city-building/simulation game and do not document network or LAN multiplayer. The OSGL competitive tag is not supported by an official LAN/multiplayer claim."
     },
     {
       "title": "Aklabeth",
