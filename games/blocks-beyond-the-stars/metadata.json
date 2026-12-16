@@ -1,0 +1,75 @@
+{
+  "game_id": "blocks-beyond-the-stars",
+  "title": "Blocks Beyond the Stars",
+  "description": {
+    "de": "Ein quelloffenes Weltraum-Sandboxspiel zum Erkunden, Bauen und Craften mit lokal gehosteten Welten für LAN-Partien.",
+    "en": "An open-source space sandbox for exploring, building, and crafting, with locally hosted worlds for LAN play.",
+    "fr": "Un bac à sable spatial open source d'exploration, de construction et de fabrication, avec des mondes hébergés localement pour jouer en LAN."
+  },
+  "publisher": "JuMaVe Games",
+  "release_year": 2026,
+  "genre": "Sandbox",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.blocksbeyondthestars.com/en",
+  "download_url": "https://github.com/marceld23/BlocksBeyondTheStars/releases",
+  "community_url": "https://github.com/marceld23/BlocksBeyondTheStars/discussions",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/B.html#blocks_beyond_the_stars",
+  "media": {
+    "video_url": "https://www.youtube.com/watch?v=Y84RUTme5q8",
+    "video_title": "Blocks Beyond the Stars – First Trailer"
+  },
+  "links": [
+    {
+      "label": "Website and downloads",
+      "url": "https://www.blocksbeyondthestars.com/en"
+    },
+    {
+      "label": "LAN and self-hosting guide",
+      "url": "https://github.com/marceld23/BlocksBeyondTheStars/blob/main/docs/developer/SELF_HOSTING.md"
+    },
+    {
+      "label": "Source (AGPL-3.0-or-later)",
+      "url": "https://github.com/marceld23/BlocksBeyondTheStars"
+    },
+    {
+      "label": "Downloads and releases",
+      "url": "https://github.com/marceld23/BlocksBeyondTheStars/releases"
+    },
+    {
+      "label": "Community discussions",
+      "url": "https://github.com/marceld23/BlocksBeyondTheStars/discussions"
+    }
+  ],
+  "category": "Sandbox",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

@@ -9786,10 +9786,11 @@
           "url": "../developers/M.html#marcel_dutscher"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/marceld23/BlocksBeyondTheStars/blob/main/docs/developer/SELF_HOSTING.md",
+      "decision": "added",
+      "notes": "Official site describes LAN play by hosting a world on the local PC; official self-hosting guide says clients connect to the host IP and the gameplay server binds to all interfaces by default. AGPL-3.0-or-later; official release v2026.12.15 published 2026-12-14. Early beta, multiplayer behavior may change.",
+      "osgi_id": "blocks-beyond-the-stars"
     },
     {
       "title": "Bloodmasters",
