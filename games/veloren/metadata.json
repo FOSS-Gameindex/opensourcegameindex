@@ -1,0 +1,77 @@
+{
+  "game_id": "veloren",
+  "title": "Veloren",
+  "description": {
+    "de": "Ein quelloffenes Voxel-Rollenspiel, dessen offizielles Handbuch das Hosten eines lokalen LAN-Servers beschreibt.",
+    "en": "An open-source voxel role-playing game whose official manual describes hosting a local LAN server.",
+    "fr": "Un jeu de rôle voxel open source dont le manuel officiel explique comment héberger un serveur sur un réseau local."
+  },
+  "publisher": "Veloren Community",
+  "genre": "Role-playing game",
+  "lan_supported": true,
+  "max_players": "100 (default server setting)",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://veloren.net/",
+  "community_url": "https://veloren.net/joinus/",
+  "download_url": "https://veloren.net/download/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/V.html#veloren",
+  "media": {
+    "image_url": "https://book.veloren.net/contributors/journalists/data/screenshots/Savannah%20Exploration.jpg",
+    "image_source_url": "https://book.veloren.net/contributors/journalists/press-kit.html",
+    "video_url": "https://www.youtube.com/watch?v=yNxxCwwKyes",
+    "video_title": "Official Veloren Trailer (2024)"
+  },
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://veloren.net/"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://veloren.net/download/"
+    },
+    {
+      "label": "LAN server guide",
+      "url": "https://book.veloren.net/players/server-hosting/on-your-pc.html"
+    },
+    {
+      "label": "Community",
+      "url": "https://veloren.net/joinus/"
+    },
+    {
+      "label": "Source",
+      "url": "https://gitlab.com/veloren/veloren"
+    }
+  ],
+  "category": "Role-playing",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

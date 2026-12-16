@@ -122971,10 +122971,11 @@
           "url": "https://gitlab.com/veloren/veloren.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://book.veloren.net/players/server-hosting/on-your-pc.html",
+      "decision": "added",
+      "notes": "Official manual explicitly documents joining over the same LAN via the host local IP. Server defaults to 100 players; authentication defaults to the official auth service unless configured otherwise. GitLab has recent commits in 2026; GPL-3.0-or-later.",
+      "osgi_id": "veloren"
     },
     {
       "title": "Venzone",
