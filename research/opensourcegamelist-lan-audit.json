@@ -100896,10 +100896,10 @@
           "url": "../developers/S.html#smcameron"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://smcameron.github.io/space-nerds-in-space/",
+      "decision": "added",
+      "notes": "Official guide says the game was designed for LAN, explains running one lobby/server host, and tells other stations to connect by the host hostname or IP. GPL-2.0; Linux; v1.1.1 released 2026-08-09 and repository activity continues in late 2026. A second official YouTube video from 2025 is linked. No player cap published; no screenshot added because image license provenance was not explicit."
     },
     {
       "title": "Space Opera",
