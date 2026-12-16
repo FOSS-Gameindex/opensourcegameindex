@@ -88698,10 +88698,10 @@
           "url": "https://github.com/id-Software/Quake-2.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "listed-lan-tag",
+      "lan_evidence_url": "https://github.com/id-Software/Quake-2",
+      "decision": "excluded-maintenance-stale",
+      "notes": "OSGL tags this title for LAN play. The official repository is only the legacy GPL source release; the playable game data remains proprietary and the upstream source/game has no recent maintenance activity. It therefore fails the active-maintenance and open-content criteria for new entries."
     },
     {
       "title": "Quake II Rerelease",
@@ -88741,10 +88741,10 @@
           "url": "https://github.com/id-Software/quake2-rerelease-dll.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "listed-lan-tag",
+      "lan_evidence_url": "https://github.com/id-Software/quake2-rerelease-dll",
+      "decision": "excluded-proprietary-game",
+      "notes": "OSGL tags LAN support. The official source repository says it contains the game code DLL for the 2023 rerelease and reference code; the full game remains a commercial Steam release, so it is not an open-source game entry."
     },
     {
       "title": "Quake Source Release",
