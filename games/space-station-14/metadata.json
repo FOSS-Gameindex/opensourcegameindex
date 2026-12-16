@@ -1,0 +1,74 @@
+{
+  "game_id": "space-station-14",
+  "title": "Space Station 14",
+  "description": {
+    "de": "Multiplayer-Rollenspiel auf einer Raumstation. Mit einem selbst gehosteten Server und direkter Verbindung zur lokalen IP lässt sich eine private LAN-Runde spielen.",
+    "en": "A multiplayer role-playing game set on a space station. Host a server and connect directly to its local IP for a private LAN game.",
+    "fr": "Un jeu de rôle multijoueur dans une station spatiale. Hébergez un serveur et connectez-vous directement à son adresse IP locale pour jouer en réseau privé."
+  },
+  "publisher": "Space Wizards Federation",
+  "genre": "Role-playing",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://spacestation14.com/",
+  "community_url": "https://discord.gg/ss14",
+  "download_url": "https://spacestation14.com/about/download/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/S.html#space_station_14",
+  "links": [
+    {
+      "label": "Project website",
+      "url": "https://spacestation14.com/"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://spacestation14.com/about/download/"
+    },
+    {
+      "label": "Server hosting guide (local server and direct connect)",
+      "url": "https://docs.spacestation14.com/en/general-development/setup/server-hosting-tutorial.html"
+    },
+    {
+      "label": "Server network ports and local network guide",
+      "url": "https://docs.spacestation14.com/en/server-hosting/port-forwarding.html"
+    },
+    {
+      "label": "Source (MIT code)",
+      "url": "https://github.com/space-wizards/space-station-14"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/space-wizards/space-station-14/releases"
+    }
+  ],
+  "category": "Role-playing",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

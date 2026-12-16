@@ -102635,10 +102635,10 @@
           "url": "https://github.com/space-wizards/space-station-14.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://docs.spacestation14.com/en/general-development/setup/server-hosting-tutorial.html",
+      "decision": "added",
+      "notes": "Official guide documents a self-hosted server and direct-connect client; local host joins via localhost, while peers can connect to the host using its LAN IP. Default gameplay port UDP 1212; project provides Windows/Linux/macOS clients and servers. MIT code; media and other assets have separate licensing."
     },
     {
       "title": "Space Station 3D",
