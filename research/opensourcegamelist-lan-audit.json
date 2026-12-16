@@ -877,10 +877,10 @@
           "url": "../developers/F.html#fastrgv"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/fastrgv/AdaVenture",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The developer describes AdaVenture as a point-and-click 3D adventure about one player returning a chalice; an independent game listing also identifies it as single-player. The project is actively maintained (version 2.4.10, May 2026) and available for Linux, Windows, and macOS, but it has no documented LAN mode."
     },
     {
       "title": "Advanced Strategic Command",
