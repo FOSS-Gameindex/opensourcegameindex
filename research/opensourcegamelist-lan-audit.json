@@ -31377,10 +31377,10 @@
           "url": "../developers/X.html#xansta"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://daid.github.io/EmptyEpsilon/",
+      "decision": "excluded-source-already-crawled",
+      "notes": "OSGL tags online + LAN; the official website URL was already in crawled_urls.json before this audit, so the repository rule excludes it from a new addition."
     },
     {
       "title": "Enchanted Fortress",
@@ -74068,10 +74068,10 @@
           "url": "https://github.com/openfrontio/OpenFrontIO.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/openfrontio/OpenFrontIO/blob/main/README.md",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "Official project is an actively maintained browser RTS, but documents only development servers and relies on a closed-source Cloudflare API for auth and game data. No supported self-hosted LAN game connection is documented; local dev mode alone does not establish a LAN mode."
     },
     {
       "title": "OpenGGS",
@@ -76165,10 +76165,10 @@
           "url": "../developers/P.html#paperjack93"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://opennox.github.io/docs/opennox/features/index.html",
+      "decision": "excluded-source-already-crawled",
+      "notes": "Official docs distinguish LAN from online play and document a headless dedicated server; original Nox assets are required. Excluded because the official GitHub source URL was already in crawled_urls.json before this audit."
     },
     {
       "title": "OpenOMF",
@@ -103136,10 +103136,10 @@
           "url": "../developers/M.html#mrevenga"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://spacezero.sourceforge.net/manual.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Official manual describes a two-player client/server network game and says it works on a local network. SourceForge last update was 2022-11-23; FreeBSD marked upstream abandoned in 2023, so current maintenance is not confirmed."
     },
     {
       "title": "Speed Dreams",
@@ -124864,10 +124864,10 @@
           "url": "https://gitlab.com/mohofobodaktyl/mwalic.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://gitlab.com/mohofobodaktyl/mwalic",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Project documentation describes hosting a server and joining by IP, so LAN play is supported. GitLab API/repository activity stops at 2021-01-31; excluded because maintenance is stale."
     },
     {
       "title": "WallBall",
