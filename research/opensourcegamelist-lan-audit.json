@@ -6855,10 +6855,10 @@
           "url": "../developers/S.html#stuffbymax"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-documented",
+      "lan_evidence_url": "https://github.com/stuffbymax/Bash-Theft-Auto",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project describes itself as a GTA-like terminal game. Its repository documentation does not describe any multiplayer or network mode; no LAN capability is documented."
     },
     {
       "title": "Bastet",
