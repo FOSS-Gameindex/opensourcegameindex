@@ -5977,10 +5977,10 @@
           "url": "../developers/F.html#fedor_kalugin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/TheMozg/awk-raycaster",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project README describes a terminal pseudo-3D shooter where one player explores a dungeon, kills monsters, and reaches an exit. It documents no multiplayer or networking."
     },
     {
       "title": "Azimuth",
