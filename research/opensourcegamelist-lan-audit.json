@@ -572,10 +572,10 @@
           "url": "../developers/X.html#xenoveritas"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-in-this-port",
+      "lan_evidence_url": "https://www.pcgamingwiki.com/wiki/Abuse",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The OSGL entry points to Antonio Radojkovic’s 2016 SDL2 port. PCGamingWiki distinguishes this Abuse SDL port from later ports and states that Abuse SDL has no multiplayer support. The OSGL port has been inactive since 2016. The separately listed Abuse title has a current multiplayer-enabled fork and is catalogued independently."
     },
     {
       "title": "Achtung, die Kurve!",
