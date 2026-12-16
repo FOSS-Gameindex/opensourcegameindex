@@ -1671,10 +1671,10 @@
           "url": "../developers/P.html#paul_robson"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-rpg-no-network-mode-documented",
+      "lan_evidence_url": "https://codeberg.org/osgames/aklabeth",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project README and source describe a solo remake of Akalabeth; no network or multiplayer implementation is documented in the source tree. OSGL lists the project inactive since 2004. Excluded because it has no multiplayer mode."
     },
     {
       "title": "Alchemy Quest",
