@@ -8483,10 +8483,10 @@
           "url": "../developers/V.html#vuto-bote"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-explicit-lan-multiplayer",
+      "lan_evidence_url": "https://github.com/bote-team/bote",
+      "decision": "excluded-license-nonfree",
+      "notes": "The project README explicitly describes turn-based multiplayer over LAN and Internet. It is not eligible for OSGI: the project terms limit use to private use, prohibit third-party distribution without the copyright holder’s consent, and restrict commercial/public use; game art also carries third-party copyright restrictions. The listed release history is inactive since 2016."
     },
     {
       "title": "Bitfighter",
