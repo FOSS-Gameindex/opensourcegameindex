@@ -962,10 +962,10 @@
           "url": "../developers/V.html#valuial"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reported-lan-third-party; official-docs-describe-hot-seat-and-play-by-email",
+      "lan_evidence_url": "https://revuo.gg/g/advanced-strategic-command",
+      "decision": "excluded-maintenance-stale",
+      "notes": "A third-party game listing reports LAN multiplayer, but the official ASC site and repository README describe sequential hot-seat/Play-by-Mail and Project Battle Planets without documenting a LAN mode. The official site says active engine development is suspended; SourceForge’s latest general binaries are ASC 2.6.0 dated 2015-12-06. A 2026 Mac port is noted on the project site, but this does not establish ongoing maintenance of the game engine. Do not add to OSGI under its active-maintenance criterion; LAN capability remains plausible but not officially confirmed."
     },
     {
       "title": "Afternoon Stalker",
