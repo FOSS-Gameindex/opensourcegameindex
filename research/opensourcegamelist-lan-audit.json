@@ -96126,10 +96126,10 @@
           "url": "../developers/T.html#tom_pratt"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github-wiki-see.page/m/jsettlers/settlers-remake/wiki/JSettlers-Manual",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The manual documents network games and a waiting-game list but provides no evidence of LAN discovery or direct connection over a local IP. The upstream repository was archived in 2022 and the fork it identified as active was itself archived in July 2026. Excluded for stale maintenance."
     },
     {
       "title": "Seven Kingdoms: Ancient Adversaries",
