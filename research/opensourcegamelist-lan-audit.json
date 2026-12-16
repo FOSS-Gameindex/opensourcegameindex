@@ -92272,10 +92272,10 @@
           "url": "../developers/W.html#weblate_bot"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://docs.rigsofrods.org/gameplay/multiplayer-server-setup/",
+      "decision": "added",
+      "notes": "The current official server guide documents local-only private servers and direct IP connection via mode=lan. The official source repository is GPL-3.0 and the latest release is 2026.01; native Windows and Linux builds are provided."
     },
     {
       "title": "Riiablo",

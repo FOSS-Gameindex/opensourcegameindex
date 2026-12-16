@@ -1,0 +1,70 @@
+{
+  "game_id": "rigs-of-rods",
+  "title": "Rigs of Rods",
+  "description": {
+    "de": "Ein quelloffener Fahrzeugsimulator mit Soft-Body-Physik und eigenem Mehrspieler-Server, der im LAN-Modus betrieben werden kann.",
+    "en": "An open-source vehicle simulator with soft-body physics and a dedicated multiplayer server that can run in LAN mode.",
+    "fr": "Un simulateur de véhicules open source avec physique de corps souples et serveur multijoueur dédié pouvant fonctionner en mode LAN."
+  },
+  "publisher": "Rigs of Rods Community",
+  "genre": "Vehicle simulation",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.rigsofrods.org/",
+  "community_url": "https://forum.rigsofrods.org/",
+  "download_url": "https://www.rigsofrods.org/download/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/R.html#rigs_of_rods",
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://www.rigsofrods.org/"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://www.rigsofrods.org/download/"
+    },
+    {
+      "label": "LAN server setup",
+      "url": "https://docs.rigsofrods.org/gameplay/multiplayer-server-setup/"
+    },
+    {
+      "label": "Dedicated server source",
+      "url": "https://github.com/RigsOfRods/ror-server"
+    },
+    {
+      "label": "Source",
+      "url": "https://github.com/RigsOfRods/rigs-of-rods"
+    }
+  ],
+  "category": "Simulation",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
