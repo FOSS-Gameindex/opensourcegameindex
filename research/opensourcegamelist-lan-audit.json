@@ -98499,10 +98499,10 @@
           "url": "../developers/J.html#jason_rohrer"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-explicit-lan-instructions",
+      "lan_evidence_url": "https://github.com/jasonrohrer/SleepIsDeath/blob/master/documentation/Readme.txt",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Official documentation explicitly says the game is designed for LAN, describes two computers on Wi-Fi/Ethernet, and says the Controller listens on port 7778 by default; it supports exactly two asymmetric roles. The project is inactive (OSGL: since 2018; GitHub last pushed 2022-07-05), so it is excluded from new OSGI additions."
     },
     {
       "title": "SliJewel",
