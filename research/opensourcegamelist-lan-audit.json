@@ -11078,10 +11078,10 @@
           "url": "https://gradle.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/desertkun/brainout/blob/master/Readme.md",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The project documents building and running a local server plus clients, including an offline localhost connection, so a private network session appears technically possible. The latest official repository commit is dated 2024-11-12, and the game is not currently maintained to the catalog’s active-title standard."
     },
     {
       "title": "Brain Workshop",
