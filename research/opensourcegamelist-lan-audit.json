@@ -1979,10 +1979,10 @@
           "url": "../developers/P.html#paul_wise"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://allegator.sourceforge.net/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official Alex the Allegator page describes Alex 4 as a single-character platform game, and its source contains no second-player or network implementation. The same page distinguishes Alex 1 and Alex 2 as older entries with local 1–2 player modes; those are separate games, not Alex 4. Excluded because Alex 4 has no multiplayer mode."
     },
     {
       "title": "Alex vs Bus: The Race",
