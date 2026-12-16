@@ -5414,10 +5414,10 @@
           "url": "../developers/M.html#mateusz_viste"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-documented",
+      "lan_evidence_url": "https://sourceforge.net/projects/atomiks/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project describes Atomiks as a faithful remake of the single-player Atomix molecule puzzle; the official project page and linked code do not document multiplayer or networking. It is not LAN-tauglich."
     },
     {
       "title": "Atomix",
