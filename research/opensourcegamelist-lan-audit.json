@@ -109215,10 +109215,10 @@
           "url": "../developers/Z.html#zwelf"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/teeworlds/teeworlds",
+      "decision": "already-in-osgi",
+      "notes": "The existing OSGI entry at games/teeworlds already records LAN support, dedicated-server play, and a 16-player limit; no duplicate is needed."
     },
     {
       "title": "TekwarGDX",
