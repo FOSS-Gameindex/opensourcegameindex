@@ -1122,10 +1122,10 @@
           "url": "https://code.google.com/archive/p/aiwars/source"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-self-hosted-network-server-and-client; LAN-suitable-but-stale",
+      "lan_evidence_url": "https://github.com/suprafun/aiwars/blob/master/source/run_server.py",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The original project includes a turn-based strategy game server and network clients: the server accepts a configurable host and port, and AI clients connect to that endpoint; the bundled launch scripts use localhost:7777. This supports a self-hosted LAN setup in principle, although the documented client is an AI client rather than a human-facing multiplayer client. OSGL and the source history show the project has been inactive since 2010 (last source commit 2010-05-23), so it is excluded as stale."
     },
     {
       "title": "Airstrike",
