@@ -3557,10 +3557,10 @@
           "url": "../developers/Y.html#yiotro"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "hotseat-local-same-device-up-to-10-players; no-LAN-mode-documented",
+      "lan_evidence_url": "https://github.com/yiotro/Antiyoy",
+      "decision": "excluded-local-only",
+      "notes": "The project README explicitly supports hotseat multiplayer for up to ten players, which is played on the same device. No network or LAN mode is documented for this source version; the separate Antiyoy Online edition is not the listed game."
     },
     {
       "title": "Anuto",
