@@ -6465,10 +6465,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-hotseat-only-no-network-mode",
+      "lan_evidence_url": "https://baller.tuxfamily.org/doc/anleitung.html",
+      "decision": "excluded-local-only",
+      "notes": "The official manual documents human-versus-human, human-versus-computer, and computer-versus-computer modes controlled on one machine. It documents no network/LAN play, so it is local hot-seat multiplayer only."
     },
     {
       "title": "Ballistica",
