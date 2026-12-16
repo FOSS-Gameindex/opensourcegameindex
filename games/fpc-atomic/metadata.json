@@ -1,0 +1,72 @@
+{
+  "game_id": "fpc-atomic",
+  "title": "FPC Atomic",
+  "description": {
+    "de": "Open-Source-Neuimplementierung des Netzwerkspiels Atomic Bomberman. Ersetzt IPX durch TCP/IP, unterstützt LAN-Spiele mit automatischer Serversuche und bietet einen dedizierten Server. Kostenlose generierte Grafik- und Audiopakete machen die Originaldateien optional.",
+    "en": "An open-source reimplementation of Atomic Bomberman’s network gameplay. It replaces IPX with TCP/IP, supports LAN matches with automatic server discovery, and includes a dedicated server. Free generated graphics and audio make the original game files optional.",
+    "fr": "Une réimplémentation open source du mode réseau d’Atomic Bomberman. Le jeu remplace IPX par TCP/IP, prend en charge les parties en réseau local avec découverte automatique des serveurs et inclut un serveur dédié. Des graphismes et sons générés gratuitement rendent les fichiers du jeu original facultatifs."
+  },
+  "publisher": "Uwe Schächterle (Corpsman)",
+  "release_year": 2018,
+  "genre": "Action",
+  "lan_supported": true,
+  "max_players": "Not specified; supports multiplayer network matches",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/PascalCorpsman/fpc_atomic",
+  "community_url": "https://github.com/PascalCorpsman/fpc_atomic/issues",
+  "download_url": "https://github.com/PascalCorpsman/fpc_atomic/releases/latest",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/F.html#fpc_atomic",
+  "links": [
+    {
+      "label": "Source code, setup, and project overview",
+      "url": "https://github.com/PascalCorpsman/fpc_atomic"
+    },
+    {
+      "label": "LAN and network game manual",
+      "url": "https://github.com/PascalCorpsman/fpc_atomic/blob/main/MANUAL.md"
+    },
+    {
+      "label": "Latest downloads and release notes",
+      "url": "https://github.com/PascalCorpsman/fpc_atomic/releases/latest"
+    },
+    {
+      "label": "Issue tracker and community",
+      "url": "https://github.com/PascalCorpsman/fpc_atomic/issues"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/F.html#fpc_atomic"
+    }
+  ],
+  "category": "Action",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

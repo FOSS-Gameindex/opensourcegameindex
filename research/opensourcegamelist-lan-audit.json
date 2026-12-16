@@ -36337,10 +36337,11 @@
           "url": "https://github.com/PascalCorpsman/fpc_atomic.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/PascalCorpsman/fpc_atomic/blob/main/MANUAL.md",
+      "decision": "added",
+      "notes": "The official manual explicitly supports LAN games: each player runs the client, the host starts a network game, and the launcher discovers local games or joins by IP/port. A dedicated server is also available. Current release 0.14002 was published 2026-11-06. Free generated graphics/audio sets allow play without original commercial assets.",
+      "osgi_id": "fpc-atomic"
     },
     {
       "title": "FQuake3",
