@@ -3442,10 +3442,10 @@
           "url": "../developers/E.html#eric_w_brown"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://feneric.itch.io/anteform",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project page and game listings describe Anteform as a single-player detective RPG. Its PICO-8 design notes also describe severe technical limits, and no multiplayer or network functionality is documented."
     },
     {
       "title": "AntiChess",
