@@ -119409,10 +119409,10 @@
           "url": "../developers/Y.html#yattong_the_mackerel"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/yairm210/Unciv/blob/master/docs/Other/Multiplayer.md",
+      "decision": "added",
+      "notes": "Official guide documents self-hosting UncivServer.jar and connecting other devices by the host IP; default port 8080. The turn-based multiplayer saves/syncs through this server rather than running in real time. Active upstream release 5.0.7 (2026-12-13)."
     },
     {
       "title": "Underworld Adventures",
