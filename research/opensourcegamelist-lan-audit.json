@@ -4295,10 +4295,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-only-two-player-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/KDE/arkade/blob/main/games/fourinline/contents/ui/Game.qml",
+      "decision": "excluded-local-only",
+      "notes": "The current official source lists Block Tennis, Connect Four, and Samegame. Connect Four supports two local players on one instance: the game code alternates currentPlayer in memory. The project docs and inspected game sources document no network or LAN mode. The project is still in development, but it does not qualify for the LAN catalog."
     },
     {
       "title": "Arkai games",
