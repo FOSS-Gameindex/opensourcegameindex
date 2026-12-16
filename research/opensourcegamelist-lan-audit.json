@@ -102579,10 +102579,10 @@
           "url": "../developers/0.html#69dcda21"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.byond.com/docs/publish",
+      "decision": "added",
+      "notes": "The official /tg/station server guide documents building and locally starting a private server on a chosen port. BYOND documents direct IP:port connection to a hosted world. The codebase is actively maintained and licensed AGPL-3.0; playing requires the proprietary BYOND platform. Added specifically as the /tg/station codebase to avoid implying every SS13 branch is identical."
     },
     {
       "title": "Space Station 14",
