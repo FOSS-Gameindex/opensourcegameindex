@@ -54981,10 +54981,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://docs.kde.org/trunk_kf6/en/ksirk/ksirk/using-kapp.html",
+      "decision": "added",
+      "notes": "The official KDE handbook documents starting a TCP/IP network game, selecting a host TCP port, and having clients join by host IP or hostname. The official app page supports 1–6 human or computer players, lists current 2026 releases, and identifies the GPL-2.0-or-later license."
     },
     {
       "title": "KSnakeDuel",

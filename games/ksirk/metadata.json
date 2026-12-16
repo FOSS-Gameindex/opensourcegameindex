@@ -1,0 +1,79 @@
+{
+  "game_id": "ksirk",
+  "title": "KsirK",
+  "description": {
+    "de": "KDE-Strategiespiel nach dem Vorbild von Risk mit Netzwerkpartien für bis zu sechs menschliche oder KI-Spieler. Der Host startet ein TCP/IP-Spiel und wählt einen Port; andere treten über IP-Adresse oder Hostnamen bei.",
+    "en": "KDE’s Risk-inspired strategy game with network matches for up to six human or computer players. The host starts a TCP/IP game and selects a port; others join using the host’s IP address or hostname.",
+    "fr": "Jeu de stratégie KDE inspiré de Risk, avec des parties en réseau jusqu’à six joueurs humains ou contrôlés par l’IA. L’hôte démarre une partie TCP/IP et choisit un port ; les autres rejoignent avec son adresse IP ou son nom d’hôte."
+  },
+  "publisher": "KDE community",
+  "genre": "Turn-based strategy",
+  "lan_supported": true,
+  "max_players": "6",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://apps.kde.org/ksirk/",
+  "community_url": "https://discuss.kde.org/",
+  "download_url": "https://flathub.org/en/apps/org.kde.ksirk",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/K.html#ksirk",
+  "links": [
+    {
+      "label": "Official KDE page and releases",
+      "url": "https://apps.kde.org/ksirk/"
+    },
+    {
+      "label": "Network game instructions",
+      "url": "https://docs.kde.org/trunk_kf6/en/ksirk/ksirk/using-kapp.html"
+    },
+    {
+      "label": "Download on Flathub",
+      "url": "https://flathub.org/en/apps/org.kde.ksirk"
+    },
+    {
+      "label": "Source code (GPL-2.0-or-later)",
+      "url": "https://invent.kde.org/games/ksirk"
+    },
+    {
+      "label": "KDE community forum",
+      "url": "https://discuss.kde.org/"
+    },
+    {
+      "label": "Bug tracker",
+      "url": "https://bugs.kde.org/enter_bug.cgi?product=ksirk"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/K.html#ksirk"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
