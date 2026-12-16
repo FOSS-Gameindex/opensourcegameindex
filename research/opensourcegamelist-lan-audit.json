@@ -78207,10 +78207,10 @@
           "url": "../developers/M.html#marco"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/delight-im/OpenSoccer",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The official README labels OpenSoccer unmaintained and gives setup steps for a PHP/MySQL web server with two configured subdomains and scheduled jobs. It is an online soccer manager, but the documentation does not explain how to host or join a LAN game, and self-hosting an arbitrary web application does not establish a LAN mode."
     },
     {
       "title": "OpenSolomonsKey",
