@@ -3994,10 +3994,10 @@
           "url": "../developers/S.html#steve_smith"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only; maintenance-inactive-since-2016",
+      "lan_evidence_url": "https://www.moddb.com/games/aresdogfighter",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The available game listing describes Ares:Dogfighter as a single-player space combat simulation; its current public demo is version 0.0.5 from 2016. OSGL marks the project inactive since 2016, and no multiplayer or LAN mode is documented."
     },
     {
       "title": "Argentum Online",
