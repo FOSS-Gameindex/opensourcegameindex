@@ -9020,10 +9020,10 @@
           "url": "../developers/J.html#jute_gyte"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "iwad-content-package-engine-provides-any-network-mode",
+      "lan_evidence_url": "https://github.com/Blasphemer/blasphemer",
+      "decision": "excluded-not-a-game",
+      "notes": "Blasphemer is an IWAD/free content package for Heretic-compatible engines, not a standalone executable game. It requires a separate engine/port to run; any multiplayer or LAN mode comes from that engine, not from Blasphemer itself. Therefore it is not an OSGI LAN game entry."
     },
     {
       "title": "Blinken",
