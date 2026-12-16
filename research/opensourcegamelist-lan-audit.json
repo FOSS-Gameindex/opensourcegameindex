@@ -127014,10 +127014,10 @@
           "url": "../developers/Y.html#yakgorgon"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://sourceforge.net/projects/wograld/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Wograld is a server-based MMORPG, but SourceForge lists its last update as 2020-08-30 and there is no current official LAN or self-hosting guide. It does not meet the active-maintenance criterion."
     },
     {
       "title": "Wolf3dX",
