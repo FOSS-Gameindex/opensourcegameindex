@@ -2279,10 +2279,10 @@
           "url": "../developers/P.html#pyrdacor"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-rpg-no-network-or-lan-mode-documented",
+      "lan_evidence_url": "https://github.com/Pyrdacor/Ambermoon.net",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes Ambermoon.net as a C# rewrite of the single-player RPG Ambermoon. Its current README, changelog and source document no multiplayer or networking feature. The project is actively maintained (latest inspected commit 2026-12-16; README lists version 1.14.3 from 2026-10-18). Excluded because it has no multiplayer mode."
     },
     {
       "title": "Amnesia: A Machine for Pigs",
