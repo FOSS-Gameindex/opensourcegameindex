@@ -1049,10 +1049,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-described-lan-unconfirmed",
+      "lan_evidence_url": "https://github.com/FolkertVanVerseveld/aoe",
+      "decision": "excluded-incomplete",
+      "notes": "The README says the project currently has only very basic gameplay and multiplayer sessions; it does not document LAN or direct-IP play. The user guide is explicitly incomplete, there are no binary releases, and a legitimate original Age of Empires copy with its proprietary data is required. Excluded as too incomplete for the LAN catalog despite ongoing project activity."
     },
     {
       "title": "Agent 8-Ball",
