@@ -787,10 +787,10 @@
           "url": "../developers/F.html#fastrgv"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/fastrgv/AdaGate",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The developer describes AdaGate as a first-person Sokoban puzzle game with single-player rooms and provides no multiplayer or network mode. The game is actively maintained (version 7.5.1, May 2026) and available for Linux, Windows, and macOS, but it does not fit the LAN multiplayer scope."
     },
     {
       "title": "Adanaxis",
