@@ -123983,10 +123983,10 @@
           "url": "../developers/Z.html#zander_otavka"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/vircadia/vircadia-native-core",
+      "decision": "excluded-not-a-game",
+      "notes": "The official repository describes Vircadia as an open-source metaverse ecosystem/platform, and marks the native-core project deprecated in favor of Vircadia World. It enables users to create virtual worlds and social experiences rather than providing a complete standalone game, so it is excluded from the game catalog."
     },
     {
       "title": "Virus Attack",
