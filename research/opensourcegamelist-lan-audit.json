@@ -75168,10 +75168,10 @@
           "url": "../developers/G.html#gliptic"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.liero.be/",
+      "decision": "excluded-local-only",
+      "notes": "OSGL identifies OpenLiero as Liero 1.36 and tags its multiplayer as split-screen. The official Liero site explicitly says the 1.36 version has no network play. Multiplayer is local on one computer, so it is not LAN-capable."
     },
     {
       "title": "OpenLieroX",
