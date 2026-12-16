@@ -99903,10 +99903,10 @@
           "url": "../developers/U.html#urraka"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/smokku/soldank",
+      "decision": "excluded-incomplete",
+      "notes": "The project exposes a server bind address/port and clients connect directly to an address, so LAN hosting is technically supported. The upstream README still lists the game interface and core networking as in-progress; it is semi-playable and not yet a complete LAN-party-ready game."
     },
     {
       "title": "Soldat",
@@ -108817,10 +108817,10 @@
           "url": "../developers/W.html#wojciech_chojnacki"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/Navaneethan3/Tanks-of-Freedom",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The project README says online play does not currently work and requires a separate server for online functionality; the documented skirmish alternative is local hot-seat on one computer. No working LAN mode was verified."
     },
     {
       "title": "Taponium",
