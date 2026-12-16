@@ -131134,10 +131134,10 @@
           "url": "../developers/M.html#mage"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "same-keyboard-only",
+      "lan_evidence_url": "https://zatacka.sourceforge.net/",
+      "decision": "excluded-local-only",
+      "notes": "The official site explicitly describes 2–6 players sharing one keyboard; no network mode is documented. Latest release 0.1.8 was announced 2007-11-24, so it is also inactive."
     },
     {
       "title": "Zatacka X",
