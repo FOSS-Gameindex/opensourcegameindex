@@ -116371,10 +116371,10 @@
           "url": "../developers/E.html#eaglgenes101"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/digiholic/universalSmashSystem",
+      "decision": "excluded-local-only",
+      "notes": "The official README gives separate keyboard bindings for Player 1 and Player 2 and supports gamepads. It documents simultaneous local play, but no network mode, server, or LAN connection procedure."
     },
     {
       "title": "Tux Builder",
