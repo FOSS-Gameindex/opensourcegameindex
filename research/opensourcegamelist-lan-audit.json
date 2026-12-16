@@ -70225,10 +70225,10 @@
           "url": "http://svn.uktrainsim.com/svn/openrails"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/openrails/openrails/blob/master/Source/Documentation/Manual/start.rst",
+      "decision": "added",
+      "notes": "The official manual explicitly supports multiple computers on a local network and documents LAN host addressing. Official stable and testing builds are published; the testing build was updated 27 November 2026. GPL-3.0; Windows only. The simulator can use free routes/content, while some third-party rolling stock and routes may have separate requirements."
     },
     {
       "title": "Open Rodent's Revenge",
