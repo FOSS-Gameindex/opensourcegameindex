@@ -289,10 +289,10 @@
           "url": "../developers/K.html#kenta_cho"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-network-play",
+      "lan_evidence_url": "https://happypenguin.yeold.org/games/a7xpg.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The developer’s description is single-player chase action, and The Linux Game Tome explicitly marks both multiplayer and network play as unavailable. The title is inactive and its gameplay has no LAN mode."
     },
     {
       "title": "AAAAXY",
