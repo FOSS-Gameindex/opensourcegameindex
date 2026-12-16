@@ -4541,10 +4541,10 @@
           "url": "../developers/G.html#german_blando"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-or-network-mode-found; inactive-since-2014",
+      "lan_evidence_url": "https://sourceforge.net/projects/armies/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "SourceForge describes Armies as a turn-based strategy game and reports its last project update as 2014-05-10. The surviving source mirror was last committed in 2018; its game/editor sources contain no LAN or network-play implementation or documentation. It is inactive and not eligible for the actively maintained LAN catalog."
     },
     {
       "title": "Armor Alley",
