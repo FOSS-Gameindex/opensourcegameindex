@@ -58335,10 +58335,10 @@
           "url": "../developers/A.html#andrew_sillers"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "self-hostable-browser-multiplayer-server",
+      "lan_evidence_url": "https://github.com/apsillers/lords-of-the-fey",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official README explains how to run a local Node.js/MongoDB server on port 8080 and invite another browser client by opening the game URL. This is LAN-capable when clients use the host machine address, but the OSGL records the project inactive since 2018; no current maintenance was found."
     },
     {
       "title": "LordsAWar!",
