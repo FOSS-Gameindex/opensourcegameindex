@@ -52154,10 +52154,10 @@
           "url": "https://invent.kde.org/games/kajongg.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://docs.kde.org/trunk_kf6/en/kajongg/kajongg/humanplay.html",
+      "decision": "added",
+      "notes": "The current KDE handbook explains how to start a local Kajongg server and have other players connect using the host IP address and port; it explicitly distinguishes Local Game, which is not accessible from other computers. KDE publishes current application releases (26.08.1 listed in 2026). Four players per Mahjong table; GPL-2.0+; Linux/KDE app."
     },
     {
       "title": "KaM Remake",
