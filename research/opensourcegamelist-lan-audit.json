@@ -6372,10 +6372,10 @@
           "url": "../developers/E.html#eric_p_hutchins"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-documented",
+      "lan_evidence_url": "https://libregamewiki.org/Arcade_games",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The available project descriptions identify Ball and Paddle as a simple extensible ball-and-paddle arcade game; neither its GNU project page nor project overview documents a multiplayer or network mode."
     },
     {
       "title": "Ball And Wall",
