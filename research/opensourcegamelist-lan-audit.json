@@ -3352,10 +3352,10 @@
           "url": "../developers/D.html#delphadesign"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "LAN-and-internet-multiplayer-supported; up-to-4-player-format-reported",
+      "lan_evidence_url": "https://ishmaru.itch.io/annex",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The available game descriptions explicitly list LAN and internet games, with 1v1/2v2 play. The title is based on MegaGlest. Its Bitbucket source repository was last updated in March 2017 and OSGL marks it inactive since 2014, so it is not eligible under the actively maintained catalog criteria despite LAN support."
     },
     {
       "title": "Antares",
