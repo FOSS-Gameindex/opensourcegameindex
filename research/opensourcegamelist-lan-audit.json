@@ -6996,10 +6996,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-multiplayer-documented",
+      "lan_evidence_url": "https://gvlsywt.cluster051.hosting.ovh.net/dev/batrachians.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a Frog Bog clone in which a frog eats flies. Its official page lists version 0.2.0 (May 2024) but documents no network/LAN multiplayer. No LAN feature was found in the release information."
     },
     {
       "title": "Battery",
