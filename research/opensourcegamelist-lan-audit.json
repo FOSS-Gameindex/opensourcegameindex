@@ -94408,10 +94408,10 @@
           "url": "../developers/X.html#xtarsia"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://wiki.ryzom.dev/ryzomcore/Connecting-to-the-Shard-From-the-Internet-and-LAN_15925252",
+      "decision": "excluded-incomplete",
+      "notes": "The official documentation explicitly explains how LAN clients connect to a self-hosted shard, and the community actively maintains the source and build documentation. However, the project describes Ryzom Core as a toolkit/framework for building MMORPG worlds; its FAQ says the original internal level-design files and some audio were not released. It is not a complete standalone game entry suitable for OSGI."
     },
     {
       "title": "S.C.O.U.R.G.E.",
