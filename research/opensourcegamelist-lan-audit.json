@@ -2106,10 +2106,10 @@
           "url": "../developers/T.html#tarnus"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "self-hostable-web-multiplayer; LAN-deployment-possible-but-no-explicit-LAN-mode-documented",
+      "lan_evidence_url": "https://github.com/tarnus/aatraders/blob/master/README.md",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The source describes Alien Assault Traders as an online, web-based, turn-based multiplayer game. It includes a PHP/MySQL installation path, so a private server on a LAN is technically possible, but the project documents no explicit LAN mode or LAN-specific setup. The project is inactive (the inspected GitHub repository’s latest commit is 2016-06-27; OSGL says inactive since 2009), and a current game directory lists the public service as closed. Excluded as stale; LAN play is not explicitly confirmed."
     },
     {
       "title": "Alien Invasion",
