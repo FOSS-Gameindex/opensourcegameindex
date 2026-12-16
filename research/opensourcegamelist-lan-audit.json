@@ -7277,10 +7277,10 @@
           "url": "../developers/L.html#leon_liefting"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-multiplayer-documented",
+      "lan_evidence_url": "https://github.com/Leejjon/Battleround",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The available project description only calls Battleround a round-based RPG; it does not document multiplayer, network play, a server, or LAN setup. No LAN support could be verified, and the repository is inactive."
     },
     {
       "title": "Battles of Antargis",
