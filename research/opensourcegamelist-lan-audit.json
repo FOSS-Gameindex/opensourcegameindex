@@ -8306,10 +8306,10 @@
           "url": "../developers/D.html#dimitris_papavasiliou"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "networked-play-listed-as-missing-feature",
+      "lan_evidence_url": "https://www.nongnu.org/billiards/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official project page describes Billiards as a simulator for practicing alone and lists networked play among features the game still lacks. No playable multiplayer or LAN mode is documented. The OSGL entry reports the project inactive since 2012."
     },
     {
       "title": "Biniax",
