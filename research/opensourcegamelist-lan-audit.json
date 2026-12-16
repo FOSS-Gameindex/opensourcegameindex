@@ -85710,10 +85710,10 @@
           "url": "../developers/L.html#lothar_may"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-client-hosting-and-self-hosted-server",
+      "lan_evidence_url": "https://github.com/pokerth/pokerth/blob/stable/docs/server_setup_howto.txt",
+      "decision": "added",
+      "notes": "Current official guide documents hosting directly in the client and joining by IP on TCP 7234, plus a self-hosted dedicated server; current LAN instructions support PokerTH 2.1.12, released 2026-11-30. Tables support up to 10 players plus spectators. AGPL-3.0."
     },
     {
       "title": "Poland can into Space",

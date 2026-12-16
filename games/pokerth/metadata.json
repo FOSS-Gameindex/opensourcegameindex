@@ -1,0 +1,88 @@
+{
+  "game_id": "pokerth",
+  "title": "PokerTH",
+  "description": {
+    "de": "Open-Source-Texas-Hold’em-Poker mit Einzelspieler-, Online- und LAN-Modus. Eine Partie kann direkt im Client gehostet und per IP-Adresse beigetreten werden; alternativ lässt sich ein eigener Server betreiben.",
+    "en": "Open-source Texas Hold’em poker with single-player, online, and LAN modes. A game can be hosted directly in the client and joined by IP address, or players can run a private server.",
+    "fr": "Jeu de poker Texas Hold’em open source avec modes solo, en ligne et LAN. Une partie peut être hébergée directement depuis le client et rejointe par adresse IP, ou les joueurs peuvent lancer leur propre serveur."
+  },
+  "publisher": "PokerTH team",
+  "release_year": 2006,
+  "genre": "Card game",
+  "lan_supported": true,
+  "max_players": "10 per table, plus spectators",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.pokerth.net/",
+  "community_url": "https://www.pokerth.net/",
+  "download_url": "https://github.com/pokerth/pokerth/releases/latest",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/P.html#pokerth",
+  "media": {
+    "video_url": "https://www.youtube.com/watch?v=Qw6qz0Z-wtA",
+    "video_title": "PokerTH gameplay video"
+  },
+  "links": [
+    {
+      "label": "Official website and community forum",
+      "url": "https://www.pokerth.net/"
+    },
+    {
+      "label": "Desktop client and dedicated server source (AGPL-3.0)",
+      "url": "https://github.com/pokerth/pokerth"
+    },
+    {
+      "label": "Latest desktop release",
+      "url": "https://github.com/pokerth/pokerth/releases/latest"
+    },
+    {
+      "label": "LAN and dedicated server setup guide",
+      "url": "https://github.com/pokerth/pokerth/blob/stable/docs/server_setup_howto.txt"
+    },
+    {
+      "label": "Official downloads and source code",
+      "url": "https://www.pokerth.net/app.php/download"
+    },
+    {
+      "label": "Self-hosted browser client and LAN guide",
+      "url": "https://webclient.pokerth.net/host-a-server"
+    },
+    {
+      "label": "Browser client source (AGPL-3.0)",
+      "url": "https://github.com/narmod/pokerth-web-client"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/P.html#pokerth"
+    }
+  ],
+  "category": "Card",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
