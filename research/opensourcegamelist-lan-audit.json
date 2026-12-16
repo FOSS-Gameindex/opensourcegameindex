@@ -3822,10 +3822,10 @@
           "url": "https://github.com/stephank/arashi-js.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "incomplete-single-player-clone; no-multiplayer-or-network-mode-documented",
+      "lan_evidence_url": "https://github.com/stephank/arashi-js",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The project README calls ArashiJS an incomplete work-in-progress Tempest clone and documents only local browser play. The repository was archived by its owner and OSGL lists it inactive since 2010; no multiplayer or LAN mode is documented."
     },
     {
       "title": "ArchaicQuest II",
