@@ -5219,10 +5219,10 @@
           "url": "../developers/C.html#cong"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-falldown-clone-no-multiplayer-or-network-mode",
+      "lan_evidence_url": "https://github.com/Nebuleon/ativayeban",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The archived official repository describes ativayeban as a Falldown clone in which one ball falls through holes to avoid being crushed; it documents no multiplayer or networking. GitHub archived the repository in 2020, and OSGL marks development inactive since 2015. No LAN mode is available and the title is not actively maintained."
     },
     {
       "title": "Atlantik",
