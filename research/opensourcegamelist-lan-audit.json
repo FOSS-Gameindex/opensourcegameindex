@@ -8847,10 +8847,10 @@
           "url": "../developers/T.html#themightydude"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://sourceforge.net/projects/blacknova/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "BlackNova Traders is a PHP/MySQL browser multiplayer game that can be installed on a locally hosted web server, allowing LAN users to play through a browser. However, the official SourceForge project lists its last update as 2018-09-16, and the OSGL entry marks it inactive since 2012. A 2023 community installation guide does not establish active upstream game development."
     },
     {
       "title": "Blackvoxel",
