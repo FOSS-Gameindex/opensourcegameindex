@@ -8643,10 +8643,10 @@
           "url": "../developers/V.html#venkamikaze"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/VenKamikaze/BitRiot",
+      "decision": "excluded-local-only",
+      "notes": "BitRiot is a local multi-player BugBomber remake, but its official README explicitly lists network play as a feature that probably will never be implemented. It therefore has no LAN or online multiplayer mode."
     },
     {
       "title": "Black Shades",
