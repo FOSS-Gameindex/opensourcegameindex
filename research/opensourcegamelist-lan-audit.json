@@ -10433,10 +10433,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/i-bardinov/bomberman-sdl2",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes a classic Bomberman clone with single-player rules (defeat enemies, find the exit) and provides no multiplayer or networking mode. The OSGL multiplayer tag is not supported by the project documentation."
     },
     {
       "title": "Bombic",
