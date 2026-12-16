@@ -32504,10 +32504,10 @@
           "url": "https://github.com/tautvilas/epoh.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/tautvilas/epoh/blob/master/README.md",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The project identifies itself as a multiplayer browser strategy game, but the official README says “Multiplayer server: Offline” and only links a single-player demo. No LAN or self-hosted multiplayer instructions are documented; the official repository last changed in 2019."
     },
     {
       "title": "Erebus",
