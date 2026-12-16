@@ -5659,10 +5659,10 @@
           "url": "../developers/V.html#verrier_cyrille"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-multiplayer-local-hosted-server",
+      "lan_evidence_url": "https://git.codeberg.org/osgames/attal/src/branch/main/src/INSTALL",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The project is a networked turn-based strategy game. Its installation guide starts a separate attal-server and client locally, so players can connect over a LAN. SourceForge reports the last project update as 2012-12-06 and the OSGL entry marks it inactive since 2008; it is excluded from OSGI because it is not actively maintained."
     },
     {
       "title": "Augustus",
