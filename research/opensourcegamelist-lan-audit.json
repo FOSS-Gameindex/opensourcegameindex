@@ -7680,10 +7680,10 @@
           "url": "../developers/M.html#martin_stransky"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-cooperative-puzzle-no-network-mode",
+      "lan_evidence_url": "https://www.anakreon.cz/berusky1.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Berusky is a Sokoban-style logic puzzle. Up to five bugs cooperate under the control of one player; this is not multiplayer. The official page documents no network or LAN mode."
     },
     {
       "title": "Berusky II",
