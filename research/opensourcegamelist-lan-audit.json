@@ -5822,10 +5822,10 @@
           "url": "../developers/W.html#william_hardy_gest"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-documented",
+      "lan_evidence_url": "https://github.com/Keriew/augustus",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Augustus is an actively maintained open-source Caesar III reimplementation focused on single-player city-building. Its current project description, documentation, and repository do not document multiplayer or LAN networking. It also requires proprietary Caesar III game assets, but LAN absence is the deciding reason here."
     },
     {
       "title": "Aussenposten",
