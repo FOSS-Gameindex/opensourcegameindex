@@ -27569,10 +27569,11 @@
           "url": "https://github.com/KartKrewDev/RingRacers.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.kartkrew.org/news/2025-11-02_dr-robotniks-ring-racers-version-24.html",
+      "decision": "added",
+      "notes": "Official v2.4 notes state security checks are disabled on a physical LAN; official 2026 v2.5 preview confirms continued development. v2.0 release announcement documents local split-screen up to 4 and online up to 16. Source is GPL-2.0; this is a fan game and is not affiliated with Sega.",
+      "osgi_id": "dr-robotniks-ring-racers"
     },
     {
       "title": "Dragon History - Dračí Historie",
