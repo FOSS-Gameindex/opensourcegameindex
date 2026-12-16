@@ -109545,10 +109545,10 @@
           "url": "../developers/V.html#vincent_gee"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-multiplayer-mentioned-but-no-lan-mode-documented",
+      "lan_evidence_url": "https://github.com/fr1tz/terminal-overload",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The project describes a networked FPS but its official README has no LAN host/join instructions or LAN mode claim. The official GitHub repository was last pushed 2016-02-05 and the OSGL marks it inactive since 2016; excluded as stale."
     },
     {
       "title": "terrarium",
