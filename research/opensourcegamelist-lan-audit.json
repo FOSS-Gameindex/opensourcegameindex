@@ -8588,10 +8588,11 @@
           "url": "../developers/V.html#vittorio_giovara"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/bitfighter/bitfighter/blob/master/zap/config.cpp",
+      "decision": "added",
+      "notes": "Official source config includes the default LAN broadcast search and LAN server player limit; the repository supports dedicated servers and is GPL-2.0. GitHub reports repository activity through 2026-12-07; stable release 022 dates to 2021.",
+      "osgi_id": "bitfighter"
     },
     {
       "title": "BitRiot",

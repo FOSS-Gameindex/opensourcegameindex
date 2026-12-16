@@ -1,0 +1,77 @@
+{
+  "game_id": "bitfighter",
+  "title": "Bitfighter",
+  "description": {
+    "de": "Ein quelloffenes 2D-Weltraumkampfspiel mit lokal hostbaren Servern und LAN-Suche.",
+    "en": "An open-source 2D space combat game with locally hosted servers and LAN search.",
+    "fr": "Un jeu de combat spatial 2D open source avec des serveurs locaux et une recherche LAN."
+  },
+  "publisher": "Bitfighter developers",
+  "release_year": 2008,
+  "genre": "Shooter",
+  "lan_supported": true,
+  "max_players": "127",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://bitfighter.org/",
+  "download_url": "https://bitfighter.org/downloads/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/B.html#bitfighter",
+  "media": {
+    "image_url": "https://raw.githubusercontent.com/bitfighter/bitfighter/master/screenshot.png",
+    "image_source_url": "https://github.com/bitfighter/bitfighter",
+    "video_url": "https://www.youtube.com/watch?v=Np23fmcm52o",
+    "video_title": "Let's Play Bitfighter - Oldschool Space Shooter - Build 018a"
+  },
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://bitfighter.org/"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://bitfighter.org/downloads/"
+    },
+    {
+      "label": "Release history",
+      "url": "https://bitfighter.org/releases/"
+    },
+    {
+      "label": "LAN configuration",
+      "url": "https://github.com/bitfighter/bitfighter/blob/master/zap/config.cpp"
+    },
+    {
+      "label": "Source (GPL-2.0)",
+      "url": "https://github.com/bitfighter/bitfighter"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
