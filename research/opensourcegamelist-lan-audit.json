@@ -1569,10 +1569,10 @@
           "url": "../developers/E.html#eben_upton"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-demo-no-network-or-lan-mode-documented",
+      "lan_evidence_url": "https://ajax3d.sourceforge.net/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The linked Ajax3d demo is a Zarch-inspired browser game/3D-engine demo with mouse controls for flying and shooting; its project page documents no multiplayer or LAN mode. SourceForge lists the project inactive since 2007 and its latest update as 2013-03-07. Excluded as stale and not documented as LAN-capable."
     },
     {
       "title": "Akhenaten",
