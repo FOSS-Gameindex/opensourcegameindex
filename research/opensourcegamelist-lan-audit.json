@@ -61616,10 +61616,10 @@
           "url": "../developers/X.html#xfirekatx"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/Meridian59/Meridian59",
+      "decision": "excluded-incomplete",
+      "notes": "The official source includes the MMO client and server, and its README documents running a local server and pointing a client at localhost. The same README explicitly says the license does not cover the artwork, rooms, and audio, which are not included; those required game files must be obtained elsewhere. The complete playable game is therefore not available as open content for OSGI."
     },
     {
       "title": "Meritous",
