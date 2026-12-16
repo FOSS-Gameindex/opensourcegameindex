@@ -7729,10 +7729,10 @@
           "url": "../developers/M.html#martin_stransky"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-no-network-mode",
+      "lan_evidence_url": "https://www.anakreon.cz/berusky2.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Berusky II is a 3D logic puzzle that expands the first game’s puzzle elements and structure. The official project page documents no multiplayer or LAN mode."
     },
     {
       "title": "Betrayer's Moon Tactics",
