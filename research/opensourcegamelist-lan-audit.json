@@ -1003,10 +1003,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://gvlsywt.cluster051.hosting.ovh.net/dev/afternoonstalker.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The developer’s current page describes a single-character arcade game and documents only keyboard controls, with no multiplayer or network play. The game received version 1.2.0 in May 2024, so it is newer than OSGL’s stale status suggests, but it still has no LAN mode."
     },
     {
       "title": "Age of Empires Free Software Remake",
