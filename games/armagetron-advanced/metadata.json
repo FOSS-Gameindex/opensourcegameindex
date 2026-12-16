@@ -1,0 +1,73 @@
+{
+  "game_id": "armagetron-advanced",
+  "title": "Armagetron Advanced",
+  "description": {
+    "de": "Ein quelloffenes 3D-Lightcycle-Spiel mit LAN-Serverbrowser und lokalem Hosting.",
+    "en": "An open-source 3D light-cycle game with a LAN server browser and local hosting.",
+    "fr": "Un jeu de cycles lumineux en 3D open source avec navigateur de serveurs LAN et hébergement local."
+  },
+  "publisher": "Armagetron Advanced Development Team",
+  "release_year": 2004,
+  "genre": "Arcade",
+  "lan_supported": true,
+  "max_players": "16",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://armagetronad.org/",
+  "download_url": "https://armagetronad.org/downloads.php",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/A.html#armagetron_advanced",
+  "media": {
+    "image_url": "https://armagetronad.org/screenshots/screenshot_2.png",
+    "image_source_url": "https://armagetronad.org/screenshots.php",
+    "video_url": "https://www.youtube.com/watch?v=gPgq7LlAfwo",
+    "video_title": "Armagetron Advanced 0.2.9.3.0 (2026) - Gameplay"
+  },
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://armagetronad.org/"
+    },
+    {
+      "label": "LAN instructions",
+      "url": "https://wiki.armagetronad.org/index.php/PlayingGettingStarted"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://armagetronad.org/downloads.php"
+    },
+    {
+      "label": "Source",
+      "url": "https://github.com/ArmagetronAd/armagetronad"
+    }
+  ],
+  "category": "Arcade",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

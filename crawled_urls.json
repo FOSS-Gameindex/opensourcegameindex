@@ -307,7 +307,6 @@
     "https://osgameclones.com/counter-strike/",
     "https://www.icculus.org/~marco/freecs/",
     "https://forum.freegamedev.net/viewtopic.php?f=22&t=7372",
-    "https://github.com/eukara/freecs",
     "https://opengraph.githubassets.com/683752ee7bd2e913125b9fa1796c81eed8be018d6fadbcb0a0a0200285e3418c/eukara/freecs",
     "https://osgameclones.com/natural-selection/",
     "https://www.unknownworlds.com/ns",
@@ -352,8 +351,7 @@
     "https://github.com/blue-nebula/base",
     "https://github.com/blue-nebula/release/releases/tag/continuous",
     "https://raw.githubusercontent.com/blue-nebula/base/master/README.md",
-    "https://api.github.com/repos/blue-nebula/base"
-    ,
+    "https://api.github.com/repos/blue-nebula/base",
     "https://docs.openmohaa.org/",
     "https://github.com/openmoh/openmohaa",
     "https://github.com/openmoh/openmohaa/releases",
@@ -419,6 +417,20 @@
     "https://www.youtube.com/watch?v=1GUyB2CXGMI",
     "https://devcraft.fandom.com/wiki/Devcraft_Wiki",
     "https://github.com/nenamoree9/devcraft",
-    "https://www.youtube.com/watch?v=MRpn85OTQCQ"
+    "https://www.youtube.com/watch?v=MRpn85OTQCQ",
+    "https://trilarion.github.io/opensourcegames/index.html",
+    "https://trilarion.github.io/opensourcegames/games/index.html",
+    "https://trilarion.github.io/opensourcegames/games/A.html",
+    "https://armagetronad.org/",
+    "https://armagetronad.org/about.php",
+    "https://armagetronad.org/downloads.php",
+    "https://armagetronad.org/screenshots.php",
+    "https://armagetronad.org/screenshots/screenshot_2.png",
+    "https://wiki.armagetronad.org/index.php/PlayingGettingStarted",
+    "https://wiki.armagetronad.org/index.php/Playing_the_Game",
+    "https://wiki.armagetronad.org/index.php/Armagetron_Advanced",
+    "https://github.com/ArmagetronAd/armagetronad",
+    "https://github.com/ArmagetronAd/armagetronad/releases",
+    "https://www.youtube.com/watch?v=gPgq7LlAfwo"
   ]
 }
