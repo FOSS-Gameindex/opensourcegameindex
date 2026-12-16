@@ -7,7 +7,6 @@
     "fr": "Jeu de poker Texas Hold’em open source avec modes solo, en ligne et LAN. Une partie peut être hébergée directement depuis le client et rejointe par adresse IP, ou les joueurs peuvent lancer leur propre serveur."
   },
   "publisher": "PokerTH team",
-  "release_year": 2006,
   "genre": "Card game",
   "lan_supported": true,
   "max_players": "10 per table, plus spectators",
@@ -18,10 +17,6 @@
   "community_url": "https://www.pokerth.net/",
   "download_url": "https://github.com/pokerth/pokerth/releases/latest",
   "page_url": "https://trilarion.github.io/opensourcegames/games/P.html#pokerth",
-  "media": {
-    "video_url": "https://www.youtube.com/watch?v=Qw6qz0Z-wtA",
-    "video_title": "PokerTH gameplay video"
-  },
   "links": [
     {
       "label": "Official website and community forum",
