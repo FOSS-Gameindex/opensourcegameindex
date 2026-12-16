@@ -6416,10 +6416,10 @@
           "url": "../developers/K.html#krzysztof_budnik"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://ballandwall.com/how-to-play.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a single-player Arkanoid/Breakout-style browser game: one player moves a paddle to clear levels. Its controls and rules describe no multiplayer or networking."
     },
     {
       "title": "Ballerburg SDL",
