@@ -6520,10 +6520,10 @@
           "url": "https://en.wikipedia.org/wiki/Microsoft_Visual_Studio"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://fg.ballistica.net/downloads?display=changelog",
+      "decision": "excluded-proprietary-game",
+      "notes": "Current BombSquad/Ballistica changelog explicitly describes local network play, LAN broadcast discovery, and Bonjour/NSD discovery for nearby games. The source repository states that some assets and prebuilt components are proprietary and prohibits distributing complete copies of BombSquad; the catalog is for open-source games, so this is excluded."
     },
     {
       "title": "Banania",
