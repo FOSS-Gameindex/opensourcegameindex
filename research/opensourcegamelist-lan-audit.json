@@ -6900,10 +6900,10 @@
           "url": "../developers/F.html#federico_poloni"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/fph/bastet",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Bastet is a terminal falling-block puzzle game in the Tetris family. Its official source repository and description do not document multiplayer or network play."
     },
     {
       "title": "Batalla Naval",
