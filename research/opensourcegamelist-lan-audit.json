@@ -3514,10 +3514,10 @@
           "url": "../developers/T.html#tamer_karatekin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-hotseat-2-or-4-players; no-network-code",
+      "lan_evidence_url": "https://gitlab.com/osgames/antichess",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The archived Java project supports two-player and four-player board games within one application instance; source inspection found no socket/network play. Its source project is inactive (OSGL lists inactive since 2003), so it is excluded from the actively maintained LAN catalog."
     },
     {
       "title": "antiyoy",
