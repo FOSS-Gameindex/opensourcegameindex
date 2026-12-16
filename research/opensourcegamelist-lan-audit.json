@@ -4775,10 +4775,10 @@
           "url": "../developers/T.html#thomas_l"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-multiplayer-implementation",
+      "lan_evidence_url": "https://bugs.arx-libertatis.org/arx/issues/407",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Arx Libertatis is an active, GPL-licensed cross-platform port of Arx Fatalis, but its official issue tracker explains that the engine, game logic, physics, scripts, and story assume a single player; multiplayer would require major rewrites. The official download page also requires original Arx Fatalis game data. No multiplayer or LAN mode is available."
     },
     {
       "title": "asdf",
