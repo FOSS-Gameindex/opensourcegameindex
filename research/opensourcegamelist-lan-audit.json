@@ -42128,10 +42128,10 @@
           "url": "../developers/V.html#valerio_colella"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/Gang-Garrison-2/Gang-Garrison-2",
+      "decision": "added",
+      "notes": "Official game guide supports private hosted servers, manual IP connections and a player-configurable port; disabling lobby announcements keeps the game private. Current website download is 2.9.2; project site states MPL-2.0."
     },
     {
       "title": "Garith",
