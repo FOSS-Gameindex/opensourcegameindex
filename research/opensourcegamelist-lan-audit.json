@@ -7619,10 +7619,10 @@
           "url": "../developers/V.html#vivaan_verma"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-party-feature-no-network-gameplay-mode",
+      "lan_evidence_url": "https://bemuse.ninja/project/docs/bms-support/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Bemuse is an online rhythm game; its documentation explicitly says gameplay is currently single-player and only BMS PLAYER 1 is supported. Party mode helps friends start songs together but is not a networked LAN game mode, and no LAN hosting is documented."
     },
     {
       "title": "Berusky",
