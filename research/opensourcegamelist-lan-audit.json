@@ -52033,10 +52033,10 @@
           "url": "../developers/K.html#kaetram"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/Kaetram/Kaetram-Open/blob/develop/README.md",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The archived open-source version has a local Node.js server/client setup and multiplayer networking, but its README warns that it has not been updated for years and is no longer open source; it explicitly says no support will be provided for this version."
     },
     {
       "title": "Kai ‘Opua",
