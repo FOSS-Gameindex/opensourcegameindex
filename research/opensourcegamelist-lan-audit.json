@@ -48027,10 +48027,10 @@
           "url": "../developers/M.html#martin_trautmann"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://holtz.sourceforge.io/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official Holtz site explicitly supports network play for Zèrtz, Dvonn, Relax, and Bloks; a host sets up a network server and clients connect to it. The latest official release is 1.5.0 and SourceForge news shows the last release in 2013, so it is not actively maintained."
     },
     {
       "title": "HolySpirit",
