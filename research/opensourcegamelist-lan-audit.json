@@ -1172,10 +1172,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "third-party-multiplayer-tag; LAN-mode-unconfirmed; official-page-says-unfinished",
+      "lan_evidence_url": "https://icculus.org/airstrike/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official project page says Airstrike is unfinished and not yet playable, and describes only an old playable version; it documents no multiplayer or LAN mode. A third-party wiki tags it as multiplayer but provides no LAN evidence. The official page was last updated 2005-06-10 and OSGL lists the project inactive since 2014, so it is excluded as stale and LAN support remains unconfirmed."
     },
     {
       "title": "Aisleriot",
