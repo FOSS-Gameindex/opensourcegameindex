@@ -89097,10 +89097,10 @@
           "url": "../developers/M.html#magnus_gross"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/vimpostor/quickcurver",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The README allows direct host-IP connections and says players outside the same local network need port forwarding, so same-LAN multiplayer works. Excluded from OSGI additions because the official GitHub API reports last push 2024-09-09 and the latest stable release is v0.1 from 2021-08-19; current maintenance is not confirmed."
     },
     {
       "title": "R.E.L.I.V.E.",
