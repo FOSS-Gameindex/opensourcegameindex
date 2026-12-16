@@ -434,10 +434,10 @@
           "url": "../developers/P.html#pedro_izecksohn"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://abe.sourceforge.net/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official page describes a scrolling platform adventure with single-player keyboard controls and documents no network mode; a game database lists one player and no co-op. The source project is marked inactive since 2005, so it is not eligible for the actively maintained LAN catalog."
     },
     {
       "title": "Abuse",
