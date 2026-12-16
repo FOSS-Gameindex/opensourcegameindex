@@ -70498,10 +70498,10 @@
           "url": "../developers/Z.html#zachariah_knight"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/Open-RSC/Core-Framework/blob/develop/Linux%20Getting%20Started%20Guide.md",
+      "decision": "added",
+      "notes": "The project officially supports running a self-hosted game server locally, with client and server port configuration documented. A local host can be used as the server endpoint for LAN clients; this needs server/client configuration rather than automatic LAN discovery. AGPL-3.0; requires Java 8+ and includes the game framework/client/server. Active upstream (OpenRSC GitLab; GitHub mirror)."
     },
     {
       "title": "Open Saucer",
