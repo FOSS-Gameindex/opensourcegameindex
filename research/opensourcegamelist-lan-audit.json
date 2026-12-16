@@ -631,10 +631,10 @@
           "url": "../developers/S.html#simon_lydell"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/SimonAlling/kurve",
+      "decision": "excluded-local-only",
+      "notes": "The official browser version describes the classic game and launches on a single browser/device; its listed multiplayer is local single-device play, not a network mode."
     },
     {
       "title": "ACM",
@@ -29913,10 +29913,10 @@
           "url": "../developers/W.html#wuzzy"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/juzzlin/DustRacing2D",
+      "decision": "excluded-local-only",
+      "notes": "Official README specifies a two-player split-screen mode on one computer and does not document network multiplayer."
     },
     {
       "title": "DXX-Rebirth",
@@ -104734,10 +104734,10 @@
           "url": "../developers/U.html#urtzi_odriozola"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/notapixelstudio/starship-olympics",
+      "decision": "excluded-local-only",
+      "notes": "Official project describes a local party game for 1–4 players on one system; no network multiplayer is documented. Asset licensing also differs by code and assets."
     },
     {
       "title": "Starun",
@@ -112879,10 +112879,10 @@
           "url": "../developers/0.html#abba58c7"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/TheXTech/TheXTech",
+      "decision": "excluded-local-only",
+      "notes": "Official project describes same-device shared/split-screen multiplayer. Netplay is only discussed as a possible idea, not an implemented feature."
     },
     {
       "title": "thiefcatcher",
