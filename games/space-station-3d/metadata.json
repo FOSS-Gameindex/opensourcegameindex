@@ -1,0 +1,80 @@
+{
+  "game_id": "space-station-3d",
+  "title": "Space Station 3D",
+  "description": {
+    "de": "Ein Open-Source-3D-Remake von Space Station 13 in der Pre-Alpha. Das Projekt bietet Windows- und Linux-Client-/Server-Builds, nutzt Mirror-Netzwerkbetrieb und dokumentiert Hosting mit direkter IP-Verbindung, auch im LAN. Inhalte und Systeme sind noch begrenzt und unfertig. Der Code steht unter MIT; die Art-Assets unter CC BY-NC-SA 4.0 und sind damit auf nichtkommerzielle Nutzung beschränkt.",
+    "en": "An open-source 3D remake of Space Station 13, currently in pre-alpha. The project provides Windows and Linux client/server builds, uses Mirror networking, and documents direct-IP hosting for friends, including on a LAN. Content and systems are still limited and unfinished. The code is MIT licensed; art assets use CC BY-NC-SA 4.0 and are restricted to non-commercial use.",
+    "fr": "Un remake 3D open source de Space Station 13, actuellement en pré-alpha. Le projet fournit des versions client/serveur pour Windows et Linux, utilise le réseau Mirror et documente l'hébergement par connexion IP directe, y compris sur un LAN. Le contenu et les systèmes restent limités et inachevés. Le code est sous licence MIT ; les illustrations sont sous licence CC BY-NC-SA 4.0 et réservées à un usage non commercial."
+  },
+  "publisher": "RE:SS3D Team",
+  "release_year": 2018,
+  "genre": "Multiplayer simulation",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://ss3d.space/",
+  "community_url": "https://discord.gg/3ny9tdH",
+  "discord_url": "https://discord.gg/3ny9tdH",
+  "download_url": "https://ss3d.space/download/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/S.html#space_station_3d",
+  "links": [
+    {
+      "label": "Official project site and updates",
+      "url": "https://ss3d.space/"
+    },
+    {
+      "label": "Official downloads (v0.20.0)",
+      "url": "https://ss3d.space/download/"
+    },
+    {
+      "label": "FAQ: networking and licenses",
+      "url": "https://ss3d.space/faq/"
+    },
+    {
+      "label": "Source code (MIT; art assets CC BY-NC-SA 4.0)",
+      "url": "https://github.com/RE-SS3D/SS3D"
+    },
+    {
+      "label": "Direct-IP hosting reference",
+      "url": "https://www.reddit.com/r/SS13/comments/gwdu38/re_ss3d_devblog_may_2020_v035_release/"
+    },
+    {
+      "label": "Discord community",
+      "url": "https://discord.gg/3ny9tdH"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/S.html#space_station_3d"
+    }
+  ],
+  "category": "Simulation",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

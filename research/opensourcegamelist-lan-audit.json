@@ -102681,10 +102681,10 @@
           "url": "https://en.wikipedia.org/wiki/Creative_Commons_license"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.reddit.com/r/SS13/comments/gwdu38/re_ss3d_devblog_may_2020_v035_release/",
+      "decision": "added",
+      "notes": "A developer post says friends can join a hosted game by IP address; the official FAQ confirms Mirror networking and the official download page offers separate Windows and Linux server builds (v0.20.0). Added with prominent caveats: project remains pre-alpha, and art assets are CC BY-NC-SA 4.0 while code is MIT."
     },
     {
       "title": "Space Trader for Android",
