@@ -1,0 +1,76 @@
+{
+  "game_id": "crossfire",
+  "title": "Crossfire",
+  "description": {
+    "de": "Ein kooperatives Fantasy-Action-Rollenspiel mit Client-Server-Mehrspieler und eigenem LAN-Server.",
+    "en": "A cooperative fantasy action RPG with client-server multiplayer and a self-hostable LAN server.",
+    "fr": "Un jeu de rôle d’action fantastique coopératif avec multijoueur client-serveur et serveur LAN privé."
+  },
+  "publisher": "Crossfire Development Team",
+  "release_year": 1992,
+  "genre": "Role-playing game",
+  "lan_supported": true,
+  "max_players": "Unlimited",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://crossfire.real-time.com/",
+  "community_url": "https://forum.cross-fire.org/",
+  "download_url": "https://crossfire.real-time.com/download/index.html",
+  "page_url": "https://crossfire.real-time.com/start/",
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://crossfire.real-time.com/"
+    },
+    {
+      "label": "Getting started",
+      "url": "https://crossfire.real-time.com/start/"
+    },
+    {
+      "label": "Private and LAN server FAQ",
+      "url": "https://wiki.cross-fire.org/faq"
+    },
+    {
+      "label": "Download",
+      "url": "https://crossfire.real-time.com/download/index.html"
+    },
+    {
+      "label": "Source",
+      "url": "https://sourceforge.net/p/crossfire/crossfire-server/ci/master/tree/"
+    },
+    {
+      "label": "Crossfire project files",
+      "url": "https://sourceforge.net/projects/crossfire/files/"
+    }
+  ],
+  "category": "RPG",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

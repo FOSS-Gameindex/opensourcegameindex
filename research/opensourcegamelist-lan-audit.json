@@ -21355,10 +21355,10 @@
           "url": "../developers/T.html#todd_mitchell"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://wiki.cross-fire.org/faq",
+      "decision": "added",
+      "notes": "Official FAQ documents running a private server and joining it by hostname or IP; the Windows server guide explicitly says LAN players connect to the host IP. Server source HEAD was updated 2026-12-05 and official 2026 website updates include installation guidance; GPL-2.0, cooperative RPG, no player cap published."
     },
     {
       "title": "CrossUO",
