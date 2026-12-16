@@ -64844,10 +64844,10 @@
           "url": "https://en.wikipedia.org/wiki/Autoconf"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://moubootaurlegends.org/",
+      "decision": "excluded-source-already-crawled",
+      "notes": "The official project website was already listed in crawled_urls.json before this title was audited, so the repository rule excludes it from a new entry. It is an MMORPG project related to The Mana World; no separate LAN mode was confirmed in this pass."
     },
     {
       "title": "movbizz",
