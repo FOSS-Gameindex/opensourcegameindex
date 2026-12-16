@@ -37645,10 +37645,11 @@
           "url": "https://github.com/longturn/freeciv21.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://longturn.readthedocs.io/en/latest/Playing/faq.html",
+      "decision": "added",
+      "notes": "Official FAQ gives LAN play steps; official server manual documents running a local freeciv21-server on port 5556 and joining via the host IP. GPL-3.0. Official GitHub releases show stable v3.1.3 and active development releases in September 2026.",
+      "osgi_id": "freeciv21"
     },
     {
       "title": "FreeCol",

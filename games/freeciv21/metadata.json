@@ -1,0 +1,65 @@
+{
+  "game_id": "freeciv21",
+  "title": "Freeciv21",
+  "description": {
+    "de": "Ein quelloffenes, rundenbasiertes Strategiespiel zum Aufbau eines Reichs mit lokal hostbarem Mehrspieler-Server und dokumentiertem LAN-Modus.",
+    "en": "An open-source, turn-based empire-building strategy game with a locally hostable multiplayer server and documented LAN play.",
+    "fr": "Un jeu de stratégie open source au tour par tour où l'on bâtit un empire, avec un serveur multijoueur hébergeable localement et un mode LAN documenté."
+  },
+  "publisher": "Longturn Community",
+  "genre": "Strategy",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/longturn/freeciv21",
+  "download_url": "https://github.com/longturn/freeciv21/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/F.html#freeciv21",
+  "links": [
+    {
+      "label": "Project and source (GPL-3.0)",
+      "url": "https://github.com/longturn/freeciv21"
+    },
+    {
+      "label": "Downloads and releases",
+      "url": "https://github.com/longturn/freeciv21/releases"
+    },
+    {
+      "label": "LAN multiplayer FAQ",
+      "url": "https://longturn.readthedocs.io/en/latest/Playing/faq.html"
+    },
+    {
+      "label": "Server setup",
+      "url": "https://longturn.readthedocs.io/en/latest/Manuals/Server/intro.html"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
