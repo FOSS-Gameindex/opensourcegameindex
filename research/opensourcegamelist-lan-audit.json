@@ -21483,10 +21483,10 @@
           "url": "../developers/Y.html#yazgoo"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://crossuo.com/book/launcher/tab-server.html",
+      "decision": "excluded-not-a-game",
+      "notes": "The official project explicitly identifies CrossUO as an open-source Ultima Online client. Its launcher allows a user to enter a server IP and port, so it can connect to a self-hosted shard on a LAN, but the client project is not a standalone game or server and requires Ultima Online game data. It is not independently playable as an OSGI game entry."
     },
     {
       "title": "Crosswords",
