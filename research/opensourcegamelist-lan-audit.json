@@ -8758,10 +8758,10 @@
           "url": "../developers/D.html#david_rosen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://happypenguin.yeold.org/games/black-shades-elite.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Black Shades Elite is a fork of the single-player psychic-bodyguard shooter Black Shades. Its gameplay description is about protecting the VIP from AI assassins, and historical Linux game catalog metadata explicitly marks multiplayer and network play unavailable. OSGL reports the fork inactive since 2007."
     },
     {
       "title": "BlackNova Traders",
