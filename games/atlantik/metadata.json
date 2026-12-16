@@ -1,0 +1,71 @@
+{
+  "game_id": "atlantik",
+  "title": "Atlantik",
+  "description": "A KDE client for Monopoly-like network board games. LAN play requires a monopd server running on the local network; connect by hostname or IP and TCP port (default 1234).",
+  "publisher": "KDE community",
+  "release_year": 2003,
+  "genre": "Board game / strategy",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://apps.kde.org/atlantik/",
+  "community_url": "https://discuss.kde.org/",
+  "download_url": "https://flathub.org/en/apps/org.kde.atlantik",
+  "page_url": "https://apps.kde.org/atlantik/",
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://apps.kde.org/atlantik/"
+    },
+    {
+      "label": "Download",
+      "url": "https://flathub.org/en/apps/org.kde.atlantik"
+    },
+    {
+      "label": "Source",
+      "url": "https://github.com/KDE/atlantik"
+    },
+    {
+      "label": "LAN setup handbook",
+      "url": "https://docs.kde.org/trunk_kf6/en/atlantik/atlantik/atlantik.pdf"
+    },
+    {
+      "label": "Game server (monopd)",
+      "url": "https://sourceforge.net/projects/monopd/"
+    },
+    {
+      "label": "Community",
+      "url": "https://discuss.kde.org/"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

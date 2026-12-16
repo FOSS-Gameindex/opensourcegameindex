@@ -5259,10 +5259,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-supported-with-monopd-server-on-local-network",
+      "lan_evidence_url": "https://docs.kde.org/trunk_kf6/en/atlantik/atlantik/atlantik.pdf",
+      "decision": "added",
+      "notes": "Atlantik is a KDE client for Monopoly-like board games. The current KDE handbook explicitly supports local/LAN play by entering the server hostname and port; it requires the separate monopd server on the host. The default monopd TCP port is 1234. Atlantik is GPL-2.0 and its KDE repository received code changes in November 2026. Added to OSGI with the monopd dependency and LAN setup documented."
     },
     {
       "title": "Atomic Tanks",
