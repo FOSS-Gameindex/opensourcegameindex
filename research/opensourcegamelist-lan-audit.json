@@ -66582,10 +66582,10 @@
           "url": "../developers/H.html#heiko_schafer"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-client-and-self-hostable-server",
+      "lan_evidence_url": "https://sourceforge.net/projects/netmaumau/files/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The project description says friends can play over the network and provides a standalone server; the client accepts a server host/IP. LAN play is therefore possible. SourceForge explicitly says client development has ceased, with last project update 2015-08-22; excluded as inactive."
     },
     {
       "title": "NetPanzer",
