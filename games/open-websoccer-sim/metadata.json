@@ -1,0 +1,74 @@
+{
+  "game_id": "open-websoccer-sim",
+  "title": "OpenWebSoccer-Sim",
+  "description": {
+    "de": "Browserbasiertes Fußball-Manager-Spiel: Spieler verwalten eigene Teams und treten in einer gemeinsamen Liga gegeneinander an. Eine lokal gehostete Instanz kann im LAN oder Firmenintranet genutzt werden; die aktuelle Installation ist mit Docker Compose dokumentiert.",
+    "en": "A browser-based football management game where players manage their own teams and compete in a shared league. A locally hosted instance can be used on a LAN or company intranet; the current Docker Compose setup is documented by the project.",
+    "fr": "Un jeu de gestion de football dans un navigateur où les joueurs dirigent leurs équipes et jouent dans une ligue partagée. Une instance hébergée localement peut être utilisée sur un réseau local ou un intranet d'entreprise ; le projet documente l'installation avec Docker Compose."
+  },
+  "publisher": "OpenWebSoccer-Sim project",
+  "genre": "Football management simulation",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/ihofmann/open-websoccer",
+  "community_url": "https://github.com/ihofmann/open-websoccer/issues",
+  "download_url": "https://github.com/ihofmann/open-websoccer/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/O.html#openwebsoccer-sim",
+  "links": [
+    {
+      "label": "Official project and source code (LGPL-3.0)",
+      "url": "https://github.com/ihofmann/open-websoccer"
+    },
+    {
+      "label": "Docker setup and LAN play on an intranet",
+      "url": "https://github.com/ihofmann/open-websoccer#run-locally"
+    },
+    {
+      "label": "Installation guide",
+      "url": "https://github.com/ihofmann/open-websoccer/wiki/01.-Installation"
+    },
+    {
+      "label": "Latest releases",
+      "url": "https://github.com/ihofmann/open-websoccer/releases"
+    },
+    {
+      "label": "Issue tracker and community",
+      "url": "https://github.com/ihofmann/open-websoccer/issues"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/O.html#openwebsoccer-sim"
+    }
+  ],
+  "category": "Sports",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

@@ -79378,10 +79378,10 @@
           "url": "../developers/I.html#ingo_hofmann"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/ihofmann/open-websoccer",
+      "decision": "added",
+      "notes": "The official README explicitly supports playing against colleagues on a company intranet. It documents Docker Compose self-hosting; the browser application is exposed on port 8080 by default. Latest official release inspected: 6.0.1 (September 2026). GPL-family code license is LGPL-3.0. No fixed player limit was found."
     },
     {
       "title": "OpenXcom",
