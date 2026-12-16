@@ -5016,10 +5016,10 @@
           "url": "../developers/T.html#toca"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-supported-subnet-auto-discovery-up-to-16-registered-clients",
+      "lan_evidence_url": "https://assault.cubers.net/docs/server.html",
+      "decision": "excluded-license-nonfree",
+      "notes": "Official server documentation confirms that a server automatically serves LAN clients on the same subnet, discoverable through Multiplayer > Join a LAN server; up to 16 clients may be registered with the master server. The game code has a zlib-like license, but the official license for the complete packaged game is freeware with a non-commercial restriction, and other files have individual/copyright restrictions. This is not an open-source game package suitable for OSGI additions."
     },
     {
       "title": "Astray",
