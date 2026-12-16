@@ -106342,10 +106342,10 @@
           "url": "https://codeberg.org/osgames/sumwars.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-host-and-join-address-port; current-development-active",
+      "lan_evidence_url": "https://github.com/SummoningWars/summoning-wars",
+      "decision": "added",
+      "notes": "Current official repository supports 2–8-player multiplayer and has Host/Join UI fields for a host address and port, allowing direct LAN connections. Project commits resumed in Nov 2026 after the OSGL’s older inactive status; GPL-3.0."
     },
     {
       "title": "SunDog Resurrection",

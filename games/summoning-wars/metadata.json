@@ -1,0 +1,71 @@
+{
+  "game_id": "summoning-wars",
+  "title": "Summoning Wars",
+  "description": {
+    "de": "Open-Source-Action-Rollenspiel mit Einzelspieler- und Mehrspielermodus für bis zu acht Personen. Die Spieloberfläche unterstützt das Hosten einer Partie und das Beitreten über Hostadresse und Port.",
+    "en": "Open-source action RPG with single-player and multiplayer for up to eight people. The game interface supports hosting a match and joining with a host address and port.",
+    "fr": "Jeu de rôle et d’action open source avec modes solo et multijoueur jusqu’à huit personnes. L’interface permet d’héberger une partie et de la rejoindre avec l’adresse de l’hôte et un port."
+  },
+  "publisher": "Summoning Wars team",
+  "genre": "Action RPG",
+  "lan_supported": true,
+  "max_players": "8",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://sumwars.org/",
+  "community_url": "https://discord.gg/3K7VZbQ",
+  "download_url": "https://github.com/SummoningWars/summoning-wars",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/S.html#summoning_wars",
+  "links": [
+    {
+      "label": "Official project website",
+      "url": "https://sumwars.org/"
+    },
+    {
+      "label": "Current source repository (GPL-3.0)",
+      "url": "https://github.com/SummoningWars/summoning-wars"
+    },
+    {
+      "label": "Community Discord",
+      "url": "https://discord.gg/3K7VZbQ"
+    },
+    {
+      "label": "Official legacy release and project files",
+      "url": "https://sourceforge.net/projects/sumwars/"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/S.html#summoning_wars"
+    }
+  ],
+  "category": "RPG",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
