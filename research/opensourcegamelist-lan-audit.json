@@ -60207,10 +60207,10 @@
           "url": "../developers/H.html#hannah_heninger"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/chrisheninger/matchimals.fun/blob/main/src/App.tsx",
+      "decision": "excluded-local-only",
+      "notes": "The project supports 1–4 players, but its official app creates a local boardgame.io Client without multiplayer networking or a server connection. This is same-device/pass-and-play multiplayer, not LAN multiplayer."
     },
     {
       "title": "Maxit",
