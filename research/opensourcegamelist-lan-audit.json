@@ -248,10 +248,10 @@
           "url": "../developers/L.html#luckey_productions"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-same-device-only-2-players",
+      "lan_evidence_url": "https://luckeyproductions.itch.io/amazingurho",
+      "decision": "excluded-local-only",
+      "notes": "The developer’s itch.io page and January 2025 devlog describe two-player local multiplayer, and the PCGamingWiki network table identifies local play for two players without listing LAN play. Current Linux release is active, but multiplayer is limited to one device; exclude from the LAN catalog."
     },
     {
       "title": "A7Xpg",
