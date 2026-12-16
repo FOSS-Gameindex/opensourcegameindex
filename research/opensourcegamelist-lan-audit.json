@@ -5510,10 +5510,10 @@
           "url": "../developers/Y.html#yosef_or_boczko"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-documented",
+      "lan_evidence_url": "https://github.com/GNOME/atomix",
+      "decision": "excluded-no-multiplayer",
+      "notes": "GNOME describes Atomix as a puzzle game in which one player arranges atoms into molecules. The official project description and source repository do not document a multiplayer mode or network code."
     },
     {
       "title": "Atrinik",
