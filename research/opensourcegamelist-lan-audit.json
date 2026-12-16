@@ -3876,10 +3876,10 @@
           "url": "../developers/N.html#naughty_mole_games"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/ArchaicQuest/ArchaicQuest-II/wiki/Getting-started",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official setup guide documents a locally run game engine and browser client, with the server listening on all interfaces, so LAN clients can connect. Repository activity and open issues stop around 2023 despite the OSGL active label; excluded because current maintenance is not confirmed."
     },
     {
       "title": "Ardentryst",
@@ -93397,10 +93397,10 @@
           "url": "https://en.wikipedia.org/wiki/Make_(software)"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/2003scape/rsc-c/blob/master/README.md",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The client accepts an arbitrary server IP, and the 2003Scape rsc-server can be run locally, so a private LAN setup is possible. However, the LAN server and login/data-server components have had no upstream maintenance since 2023 (npm stable release from 2021); only the client remains active in 2026. Excluded because the complete self-hostable game stack is not actively maintained."
     },
     {
       "title": "RufasCube",
