@@ -6760,10 +6760,10 @@
           "url": "../developers/W.html#wall_of_justice"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.baronygame.com/faq",
+      "decision": "excluded-source-already-crawled",
+      "notes": "OSGL tags online + LAN; OSGI already has the official Barony website and presskit URLs in crawled_urls.json, so the repository rule excludes a new addition."
     },
     {
       "title": "Bash Fighter",
@@ -16547,10 +16547,10 @@
           "url": "../developers/S.html#stuart_riddell"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/DataRealms/CCOSS",
+      "decision": "already-in-osgi",
+      "notes": "OSGL tags the title as LAN-capable; an entry for this game already exists in OSGI."
     },
     {
       "title": "Celestron",
@@ -19608,10 +19608,10 @@
           "url": "../developers/T.html#the_bucketeer"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/Robosturm/Commander_Wars",
+      "decision": "excluded-source-already-crawled",
+      "notes": "OSGL tags online + LAN; the official GitHub source and releases URLs were already in crawled_urls.json before this audit, so the repository rule excludes a new addition."
     },
     {
       "title": "CommandoJS",
@@ -23515,10 +23515,10 @@
           "url": "../developers/W.html#wincent_holm"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://darkflameuniverse.org/",
+      "decision": "excluded-source-already-crawled",
+      "notes": "Official FAQ recommends hosting a private server for friends/family; source or official project URLs were already in crawled_urls.json before this audit, so the repository rule excludes a new addition."
     },
     {
       "title": "DarkFO",
@@ -28348,10 +28348,10 @@
           "url": "http://svn.icculus.org/duke3d/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/D.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "OSGL lists LAN multiplayer, but the referenced Duke3D source port lineage is legacy and its source/game assets are unmaintained; no current upstream maintenance suitable for a new OSGI entry was verified."
     },
     {
       "title": "Duke3d_w32",
@@ -28388,10 +28388,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/D.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "OSGL lists LAN multiplayer, but the referenced Duke3D source port lineage is legacy and its source/game assets are unmaintained; no current upstream maintenance suitable for a new OSGI entry was verified."
     },
     {
       "title": "DukeGDX",
@@ -28427,10 +28427,10 @@
           "url": "https://gitlab.com/m210/DukeGDX.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "http://m210.duke4.net/",
+      "decision": "excluded-source-already-crawled",
+      "notes": "OSGL tags online + LAN and the listed project homepage was already in crawled_urls.json before this audit, so the repository rule excludes a new addition."
     },
     {
       "title": "Dune Dynasty",
@@ -38070,10 +38070,10 @@
           "url": "../developers/E.html#eukara"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://sourceforge.net/projects/freecs-1-5/",
+      "decision": "already-in-osgi",
+      "notes": "OSGL tags the title as LAN-capable; an entry for this game already exists in OSGI."
     },
     {
       "title": "Freedoom",
@@ -38789,10 +38789,10 @@
           "url": "../developers/X.html#xylemon"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/eukara/freehl",
+      "decision": "excluded-source-already-crawled",
+      "notes": "OSGL tags LAN; the official GitHub source URL was already in crawled_urls.json before this audit, so the repository rule excludes a new addition."
     },
     {
       "title": "Freekick 3",
@@ -74677,10 +74677,10 @@
           "url": "../developers/Z.html#zimmermann_gyula"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://openhv.itch.io/openhv",
+      "decision": "already-in-osgi",
+      "notes": "OSGL tags the title as LAN-capable; an entry for this game already exists in OSGI."
     },
     {
       "title": "OpenITG",
@@ -75447,10 +75447,10 @@
           "url": "../developers/L.html#lrflew"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/OpenMC2/OpenMC2",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Official repository says the project is abandoned and states networking is not implemented. It depends on Midnight Club II assets; no playable LAN multiplayer is currently confirmed."
     },
     {
       "title": "OpenMoHAA",
@@ -76849,10 +76849,10 @@
           "url": "../developers/Z.html#zimmermann_gyula"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "http://www.openra.net/",
+      "decision": "already-in-osgi",
+      "notes": "OSGL tags the title as LAN-capable; an entry for this game already exists in OSGI."
     },
     {
       "title": "OpenRaider",
@@ -78056,10 +78056,10 @@
           "url": "../developers/Z.html#zimmermann_gyula"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.moddb.com/mods/opensa/",
+      "decision": "excluded-source-already-crawled",
+      "notes": "OSGL tags online + LAN; the project page was already in crawled_urls.json before this audit, so the repository rule excludes a new addition."
     },
     {
       "title": "OpenSC2K",
@@ -79196,10 +79196,10 @@
           "url": "../developers/Y.html#yuri_kunde_schlesner"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/KScl/opentyrian2000",
+      "decision": "excluded-source-already-crawled",
+      "notes": "OSGL tags online + LAN; the official GitHub source and releases URLs were already in crawled_urls.json before this audit, so the repository rule excludes a new addition."
     },
     {
       "title": "OpenVic",
@@ -88860,10 +88860,10 @@
           "url": "../developers/T.html#toku"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/ec-/Quake3e",
+      "decision": "excluded-source-already-crawled",
+      "notes": "OSGL tags LAN; the official GitHub source URL was already in crawled_urls.json before this audit, so the repository rule excludes a new addition."
     },
     {
       "title": "QuakeJS",
@@ -90637,10 +90637,10 @@
           "url": "https://gitlab.com/m210/RedneckGDX.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "http://m210.duke4.net/",
+      "decision": "excluded-source-already-crawled",
+      "notes": "OSGL tags online + LAN; its listed project homepage was already in crawled_urls.json before this audit, so the repository rule excludes a new addition."
     },
     {
       "title": "Rednukem",
@@ -103571,10 +103571,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://tetris.spludlow.co.uk/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Official page explicitly documents running a local network server and connecting from other computers; source is GPL-3.0. Its version history ends at v1.9 in 2019 and OSGL lists the project inactive since 2018, so it does not meet the current-maintenance requirement."
     },
     {
       "title": "Spooker Framework",
@@ -115451,10 +115451,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/TrinityCore/TrinityCore",
+      "decision": "excluded-not-a-game",
+      "notes": "TrinityCore is server software for the commercial World of Warcraft client; its own source labels it a WoW emulator. It can host a private server locally, but is not itself an independently playable open-source game entry."
     },
     {
       "title": "Trip on the Funny Boat",
@@ -117878,10 +117878,10 @@
           "url": "../developers/Z.html#zaop"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/UchuServer/Uchu",
+      "decision": "excluded-not-a-game",
+      "notes": "Uchu is an AGPL-3.0 server implementation for LEGO Universe and requires the original game client and resources. It can run locally, but it is a server emulator rather than an independently playable open-source game entry."
     },
     {
       "title": "Uebergame",
@@ -124635,10 +124635,10 @@
           "url": "https://git.minetest.land/VoxeLibre/VoxeLibre.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://git.minetest.land/VoxeLibre/VoxeLibre",
+      "decision": "already-in-osgi",
+      "notes": "OSGL tags the title as LAN-capable; an entry for this game already exists in OSGI."
     },
     {
       "title": "Vulture's Eye",
@@ -128563,10 +128563,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/D.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "OSGL lists LAN multiplayer, but the referenced Duke3D source port lineage is legacy and its source/game assets are unmaintained; no current upstream maintenance suitable for a new OSGI entry was verified."
     },
     {
       "title": "Xenowar",
@@ -131759,10 +131759,10 @@
           "url": "../developers/D.html#damarkov"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://web.archive.org/web/20240620060652/https://zzone.lewe.com/zed-online-game/",
+      "decision": "already-in-osgi",
+      "notes": "OSGL tags the title as LAN-capable; an entry for this game already exists in OSGI."
     },
     {
       "title": "Zelda Classic",
@@ -132984,10 +132984,10 @@
           "url": "../developers/S.html#stanislas_dolcini"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://play0ad.com/",
+      "decision": "already-in-osgi",
+      "notes": "OSGL tags the title as LAN-capable; an entry for this game already exists in OSGI."
     },
     {
       "title": "1255 Burgomaster",
