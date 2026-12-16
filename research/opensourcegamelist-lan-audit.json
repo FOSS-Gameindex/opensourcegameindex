@@ -49199,10 +49199,10 @@
           "url": "../developers/Z.html#zot1"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/Illarion-eV/Illarion-Server",
+      "decision": "already-in-osgi",
+      "notes": "Duplicate OSGL listing for the same Illarion project, with German-language links and title spelling Ilarion. Audited with the Illarion row; one catalog entry is sufficient."
     },
     {
       "title": "Illarion",
@@ -49384,10 +49384,10 @@
           "url": "../developers/Z.html#zot1"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/Illarion-eV/Illarion-Server",
+      "decision": "added",
+      "notes": "The project provides an official local Docker development server and the client offers a user-defined server connection. The server and client repositories are actively maintained. This supports LAN play via the host machine, but setup is development-oriented and requires Docker, the client/server and maps/content repositories, and a database. Added once; the separate OSGL entry Ilarion refers to the same project."
     },
     {
       "title": "IMaze",
