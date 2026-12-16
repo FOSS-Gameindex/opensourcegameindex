@@ -1719,10 +1719,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-same-device-2-player-mode; no-network-or-lan-code",
+      "lan_evidence_url": "https://gitlab.com/dulsi/alchemyquest/-/blob/master/src/states/TitleState.cpp",
+      "decision": "excluded-local-only",
+      "notes": "Alchemy Quest has a two-player mode. The game source creates both human players inside one process and draws a dedicated two-player layout; no network client/server code or LAN join mode is documented. Excluded from the LAN catalog as same-device local multiplayer only. The project is still receiving source updates (latest inspected commit 2026-06-06)."
     },
     {
       "title": "Aleph One",
