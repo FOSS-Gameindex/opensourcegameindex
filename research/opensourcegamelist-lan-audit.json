@@ -64673,10 +64673,10 @@
           "url": "../developers/S.html#steve_smith"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-self-hosted-network-server",
+      "lan_evidence_url": "https://github.com/SteveSmith16384/MoonbaseAssault",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The repository includes a dedicated Java server and client code that connects to a supplied IP address and port, so it is network/LAN-capable. The official GitHub repository was last pushed in 2021-08; no later maintenance is evident, so it misses OSGI’s active-maintenance criterion."
     },
     {
       "title": "Mop(e)snake",
