@@ -94579,10 +94579,10 @@
           "url": "../developers/I.html#in0finite"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/in0finite/SanAndreasUnity/releases",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Upstream README describes dedicated server and client hosting; v3.3 release notes explicitly add LAN server discovery. GitHub history and latest release page show latest upstream activity/release in 2023 (v4.0), so current maintenance is not confirmed. Requires the user to own original GTA: San Andreas assets."
     },
     {
       "title": "sandspiel",
