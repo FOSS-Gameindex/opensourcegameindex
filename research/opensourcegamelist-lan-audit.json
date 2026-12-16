@@ -6049,10 +6049,10 @@
           "url": "../developers/M.html#matthew_d_steele"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://mdsteele.games/azimuth/manual.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official manual describes a solo metroidvania campaign: a single pilot explores a planet, fights enemies, and advances the story. It documents no multiplayer or LAN mode."
     },
     {
       "title": "BAB BE U",
