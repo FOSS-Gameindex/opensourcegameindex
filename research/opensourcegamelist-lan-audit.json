@@ -2807,10 +2807,10 @@
           "url": "../developers/Z.html#zaryanz"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-multiplayer-currently-unavailable; LAN-not-documented",
+      "lan_evidence_url": "https://play.ancientbeast.com/",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The project is actively developed and the current game page advertises 1v1/2v2 play, but multiplayer status is still listed as ETA v0.6 while the live version is v0.5.1-alpha. No LAN or direct local join mode is documented; exclude until LAN support is verified."
     },
     {
       "title": "Andor's Trail",
