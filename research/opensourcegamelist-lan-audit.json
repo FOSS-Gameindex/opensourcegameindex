@@ -18479,10 +18479,10 @@
           "url": "../developers/V.html#voxpire"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/ClassicUO/ClassicUO",
+      "decision": "excluded-not-a-game",
+      "notes": "ClassicUO is an open-source implementation of the Ultima Online client, not a standalone game or server. Its official installation guide requires a separately obtained Ultima Online client/data installation. While it can connect to an externally hosted shard, the ClassicUO project itself does not provide a complete LAN game or a self-hostable game server."
     },
     {
       "title": "Clonepoint",
