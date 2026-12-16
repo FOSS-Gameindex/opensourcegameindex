@@ -65993,10 +65993,11 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/knavalbattle/",
+      "decision": "added",
+      "notes": "The official KDE guide documents hosting a network game on a chosen port and connecting by the host machine name; two players can play against each other. KDE published a new release on 2026-12-10.",
+      "osgi_id": "naval-battle"
     },
     {
       "title": "NBlood",
