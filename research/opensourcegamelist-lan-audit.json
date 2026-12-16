@@ -110295,10 +110295,10 @@
           "url": "https://github.com/loudsmilestudios/TetraForce.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github-wiki-see.page/m/loudsmilestudios/TetraForce/wiki/How-to-test-multiplayer",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The official repository and project site describe online multiplayer; the official testing guide explains manual host/join but does not document joining across a LAN or a LAN server. A developer article describes the multiplayer backend running on AWS. I could not confirm LAN compatibility from official material, so it is excluded from the LAN catalog pending clearer evidence."
     },
     {
       "title": "TetraVex",
