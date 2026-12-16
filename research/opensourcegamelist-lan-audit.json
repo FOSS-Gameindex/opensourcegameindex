@@ -112174,10 +112174,11 @@
           "url": "../developers/W.html#wushin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://wiki.themanaworld.org/wiki/Development:How_to_Develop",
+      "decision": "added",
+      "notes": "The current official developer guide shows how to build and run the complete local login/character/map server and connect a client to 127.0.0.1; it explicitly documents LAN-IP testing. The server page says other clients can connect to any self-hosted instance, and current server maintenance docs were updated in 2026.",
+      "osgi_id": "the-mana-world"
     },
     {
       "title": "The Powder Toy",
