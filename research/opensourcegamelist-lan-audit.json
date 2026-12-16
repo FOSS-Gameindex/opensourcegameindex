@@ -110238,10 +110238,10 @@
           "url": "../developers/E.html#uel_gueve"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/TES3MP/TES3MP/releases",
+      "decision": "excluded-source-already-crawled",
+      "notes": "The official release URL is already present in crawled_urls.json. Per repository rules, this title is excluded without repeating that crawl; no new LAN audit was performed."
     },
     {
       "title": "TetraForce",
