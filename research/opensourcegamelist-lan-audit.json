@@ -85209,10 +85209,10 @@
           "url": "../developers/W.html#weltall"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://www.planeshift.it/License",
+      "decision": "excluded-proprietary-game",
+      "notes": "PlaneShift is a centralized online MMORPG. Its official content license says players may connect only to official PlaneShift servers and that unofficial hosting is prohibited; the assets are not open source, so it cannot be self-hosted as an OSGI LAN game."
     },
     {
       "title": "Planet Conquest",
