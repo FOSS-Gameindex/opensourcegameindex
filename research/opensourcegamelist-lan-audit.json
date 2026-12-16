@@ -54046,10 +54046,10 @@
           "url": "https://github.com/sdthompson1/knights.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-mode-current-open-source-release",
+      "lan_evidence_url": "https://www.knightsgame.org.uk/archives",
+      "decision": "added",
+      "notes": "Current open-source version 29 (released 2026-12-02) supports LAN and local play; the previous internet server is shut down. LAN discovery uses mDNS. Source builds are available for Linux and Windows; GPL-2.0-or-later. The OSGL inactive status is outdated."
     },
     {
       "title": "Kobo Deluxe",
