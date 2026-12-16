@@ -7,7 +7,6 @@
     "fr": "Une réimplémentation open source du mode réseau d’Atomic Bomberman. Le jeu remplace IPX par TCP/IP, prend en charge les parties en réseau local avec découverte automatique des serveurs et inclut un serveur dédié. Des graphismes et sons générés gratuitement rendent les fichiers du jeu original facultatifs."
   },
   "publisher": "Uwe Schächterle (Corpsman)",
-  "release_year": 2018,
   "genre": "Action",
   "lan_supported": true,
   "max_players": "Not specified; supports multiplayer network matches",
