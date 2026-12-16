@@ -72242,10 +72242,10 @@
           "url": "../developers/C.html#carlos_h_m_s"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/WickedPeanuts/OpenBound",
+      "decision": "excluded-incomplete",
+      "notes": "The project has local/public IP configuration and a self-hosted login/lobby/game server stack, so private-network matches are technically feasible. However, the game cannot be built or played from the repository alone: its required Gunbound textures belong to their owners and are not included; users must separately obtain a proprietary texture pack."
     },
     {
       "title": "OpenBVE",
