@@ -3298,10 +3298,10 @@
           "url": "../developers/E.html#estevao_fonseca"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-network-mode-documented; maintenance-stale",
+      "lan_evidence_url": "https://github.com/estevaofon/angry-birds-python",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The project README describes a Pygame/Pymunk Angry Birds clone with instructions to run one local game instance and documents no multiplayer or networking. The repository has had no source push since 2023, and OSGL lists it inactive since 2017; not eligible for the actively maintained LAN catalog."
     },
     {
       "title": "Annex: Conquer the World",
