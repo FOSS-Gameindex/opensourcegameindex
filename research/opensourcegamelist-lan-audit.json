@@ -3686,10 +3686,10 @@
           "url": "https://gradle.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-hotseat-2-players; no-LAN-mode-documented",
+      "lan_evidence_url": "https://github.com/ar-/apple-flinger",
+      "decision": "excluded-local-only",
+      "notes": "The project README describes one- or two-player games with players taking turns on one device; the developer describes playing with someone sitting next to you. No network or LAN multiplayer is documented."
     },
     {
       "title": "Apricots",
