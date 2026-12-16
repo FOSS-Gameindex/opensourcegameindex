@@ -16038,10 +16038,10 @@
           "url": "../developers/R.html#rrfvtgb"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://catchchallenger.herman-brule.com/rules.html",
+      "decision": "added",
+      "notes": "Official project describes CatchChallenger as a LAN game, says it is fully open source under GPL-3.0, and invites users to reopen their own server. Client/server and datapack repositories were active through October 2026. Client/server README documents separate game-server builds; player cap not published. No media added because asset provenance is mixed/unclear."
     },
     {
       "title": "Catch The Cat",
