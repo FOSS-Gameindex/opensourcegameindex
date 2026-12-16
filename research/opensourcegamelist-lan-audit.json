@@ -2151,10 +2151,10 @@
           "url": "https://github.com/cykod/AlienInvasion.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-demo-no-network-or-lan-mode-documented",
+      "lan_evidence_url": "https://github.com/cykod/AlienInvasion/blob/master/README.md",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes Alien Invasion as a demo game for mobile HTML5 development, and its source implements a solo arcade shooter with no network or multiplayer mode. The repository has had no commits since 2019 and OSGL lists the game inactive since 2014. Excluded because it is single-player only."
     },
     {
       "title": "Allure of the Stars",
