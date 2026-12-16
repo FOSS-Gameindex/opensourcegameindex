@@ -731,10 +731,10 @@
           "url": "../developers/O.html#onewingedshark"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-planned-only-no-playable-game",
+      "lan_evidence_url": "https://github.com/AdaDoom3/AdaDoom3",
+      "decision": "excluded-incomplete",
+      "notes": "The project README says the engine is mostly incomplete; responsive multiplayer is only a planned feature. An independent Doom 3 clone catalog also marks AdaDoom3 unplayable and development halted. It has no usable LAN game to catalog."
     },
     {
       "title": "AdaGate",
