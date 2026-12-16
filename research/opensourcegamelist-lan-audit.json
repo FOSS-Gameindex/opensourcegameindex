@@ -10088,10 +10088,10 @@
           "url": "https://github.com/ddyer0/boardspace.net.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github-wiki-see.page/m/ddyer0/boardspace.net/wiki/Features-Guide",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The source project includes a custom online game server, but its documented LAN TCP/UDP mode is for companion/table devices and private-information display; normal game multiplayer is described as online through the central server. No local-network multiplayer play mode was verified."
     },
     {
       "title": "BobBall",
