@@ -3777,10 +3777,10 @@
           "url": "../developers/S.html#steve_longhurst"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-original; no-multiplayer-or-network-mode-documented-for-remake",
+      "lan_evidence_url": "https://github.com/LongSteve/aquastax",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a remake of the 2007 AquaStax mobile puzzle game, which is listed as single-player. Its repository documents the remake project and MIT code license but no multiplayer or network feature; no LAN mode is evidenced."
     },
     {
       "title": "Arashi-JS",
