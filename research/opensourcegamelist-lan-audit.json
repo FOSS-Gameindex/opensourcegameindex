@@ -7185,10 +7185,10 @@
           "url": "../developers/V.html#vladimir_zhuravlev"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-supported-client-joins-host-over-lan",
+      "lan_evidence_url": "https://manpages.debian.org/bookworm/btanks/btanks.6.en.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official game documentation and Debian manpage describe host/client networking: a multiplayer server can be joined over LAN, including mixed split-screen and network play. SourceForge reports the last update in 2012, and the OSGL entry marks the project inactive since 2009, so it is excluded from OSGI on maintenance grounds."
     },
     {
       "title": "Battlefield Java",
