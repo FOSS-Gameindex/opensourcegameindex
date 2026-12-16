@@ -678,10 +678,10 @@
           "url": "../developers/R.html#riley_rainey"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-broadcast-based-same-lan-play",
+      "lan_evidence_url": "https://www.gnu.org/software/acm/manual/acm.pdf",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The GNU ACM manual says network play uses DIS broadcast and both players must be on the same LAN with broadcast traffic enabled; launch options include unique -dis-site and a -team. Current Debian source version is 6.0+20200416; no newer upstream maintenance found, so excluded as stale."
     },
     {
       "title": "AdaDoom3",
