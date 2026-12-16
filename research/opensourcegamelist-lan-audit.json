@@ -18284,10 +18284,10 @@
           "url": "../developers/V.html#vocaned"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.classicube.net/forum/viewpost/1329-connect_to_local_server/",
+      "decision": "added",
+      "notes": "The project documents compatible self-hosted servers; its community support page explains connecting to a server on the same LAN by local address. Latest official release is 1.4.0 (2026). The compatible server software is supplied separately."
     },
     {
       "title": "ClassicUO",

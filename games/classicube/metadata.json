@@ -1,0 +1,70 @@
+{
+  "game_id": "classicube",
+  "title": "ClassiCube",
+  "description": {
+    "de": "Ein quelloffenes Voxel-Sandboxspiel im Stil des klassischen Minecraft. Mit einem kompatiblen selbst gehosteten Server können Spieler per lokaler IP-Adresse beitreten.",
+    "en": "An open-source voxel sandbox game in the style of classic Minecraft. Players can join a compatible self-hosted server by local IP address.",
+    "fr": "Un jeu bac à sable voxel open source dans le style du Minecraft classique. Les joueurs peuvent rejoindre un serveur compatible auto-hébergé par adresse IP locale."
+  },
+  "publisher": "ClassiCube Project",
+  "genre": "Sandbox",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.classicube.net/",
+  "community_url": "https://www.classicube.net/forum/",
+  "download_url": "https://www.classicube.net/download/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/C.html#classicube",
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://www.classicube.net/"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://www.classicube.net/download/"
+    },
+    {
+      "label": "Server hosting guide",
+      "url": "https://www.classicube.net/server/host/"
+    },
+    {
+      "label": "Connect to a local server",
+      "url": "https://www.classicube.net/forum/viewpost/1329-connect_to_local_server/"
+    },
+    {
+      "label": "Source",
+      "url": "https://github.com/ClassiCube/ClassiCube"
+    }
+  ],
+  "category": "Sandbox",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
