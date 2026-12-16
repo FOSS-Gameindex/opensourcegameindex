@@ -49933,10 +49933,11 @@
           "url": "../developers/M.html#mbays"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://mbays.sdf.org/intricacy/BUILD",
+      "decision": "added",
+      "notes": "The official build guide documents a self-hostable intricacy-server listening on TCP port 27001 by default; clients can use an arbitrary server address, so a host on the LAN can be reached locally. GPL-3.0-or-later. Repository HEAD was updated 2026-09-06 (version 0.9.1.1). No player cap or media license confirmed.",
+      "osgi_id": "intricacy"
     },
     {
       "title": "IO Reboot",
