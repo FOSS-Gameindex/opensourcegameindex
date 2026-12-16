@@ -7053,10 +7053,10 @@
           "url": "../developers/Y.html#yurii_mazurevich"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://sourceforge.net/projects/battery/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a browser-based Java shooter in which a single player controls an airplane against enemy aircraft and tanks. Its project description and archived homepage do not document multiplayer or networking."
     },
     {
       "title": "Battle City",
