@@ -21074,10 +21074,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/jorio/CroMagRally",
+      "decision": "excluded-local-only",
+      "notes": "The current official port supports up to four split-screen players, but its README says the original NetSprockets network multiplayer has not been restored. The current build therefore supports local same-screen play only."
     },
     {
       "title": "Cross The Road",
