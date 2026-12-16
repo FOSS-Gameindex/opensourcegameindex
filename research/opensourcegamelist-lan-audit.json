@@ -59570,10 +59570,10 @@
           "url": "https://en.wikipedia.org/wiki/Make_(software)"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://wiki.themanaworld.org/wiki/Development:How_to_Develop",
+      "decision": "excluded-maintenance-stale",
+      "notes": "ManaPlus is a networked client for The Mana World and can connect to a self-hosted server, but the official TMW downloads page says it was superseded by Manaverse in 2021 and no longer provides support. The current LAN-capable title is cataloged separately as The Mana World."
     },
     {
       "title": "ManiaDrive",
