@@ -55972,10 +55972,10 @@
           "url": "../developers/W.html#wushin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://wiki.themanaworld.org/wiki/Servers",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Land of Fire is a The Mana World clone that used a network server, but the current official The Mana World server list classifies it among servers known offline; its own site is only available as a 2020 archive. It is not maintained or currently playable as a LAN candidate."
     },
     {
       "title": "Laser Kombat",
