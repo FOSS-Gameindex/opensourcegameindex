@@ -20426,10 +20426,10 @@
           "url": "../developers/E.html#eric_fry"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://github.com/yuv422/cosmo-engine",
+      "decision": "exclude",
+      "notes": "Cosmo-Engine is a GPL-2.0 source port/engine for the single-player DOS platform game Cosmo’s Cosmic Adventure. The repository and project descriptions provide no multiplayer or network mode; it also requires original commercial game data outside the shareware episode. Excluded for lack of LAN support."
     },
     {
       "title": "Cosmore",
