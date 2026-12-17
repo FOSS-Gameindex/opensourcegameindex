@@ -16597,10 +16597,10 @@
           "url": "../developers/D.html#daniel_foerster"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-network-mode-documented",
+      "lan_evidence_url": "https://sourceforge.net/projects/celestron/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "SourceForge describes Celestron as a beta top-down space shooter and reports its last update as 2016-10-11. No multiplayer or LAN mode is documented in the project listing or available release information. Not actively maintained; exclude."
     },
     {
       "title": "chainreaction",
