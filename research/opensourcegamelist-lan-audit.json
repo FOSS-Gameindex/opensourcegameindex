@@ -33672,10 +33672,10 @@
           "url": "../developers/S.html#steven_bell"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-racing-game; no-multiplayer-in-current-code",
+      "lan_evidence_url": "https://sourceforge.net/projects/extremetuxracer/files/releases/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The current Extreme Tux Racer 0.8.4 code contains no network or multiplayer implementation; its player list is for local profiles and high scores. The SourceForge releases page confirms the current 0.8.4 release. A historical Tux Racer commercial edition had multiplayer, but that is a different proprietary game. Extreme Tux Racer is not LAN-capable and is excluded."
     },
     {
       "title": "Exult",
