@@ -79891,10 +79891,10 @@
           "url": "../developers/O.html#olivier_grech"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-documented",
+      "lan_evidence_url": "https://github.com/OpMonTeam/OpMon",
+      "decision": "excluded-no-lan",
+      "notes": "OPMon ist ein Pokémon-inspiriertes Rollenspielprojekt. Die offiziellen Quellcode- und Daten-Repositories dokumentieren keinen LAN-Mehrspielermodus."
     },
     {
       "title": "Orbit-Hopper",
