@@ -72469,10 +72469,10 @@
           "url": "https://github.com/C7-Game/OpenCiv3.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no multiplayer or network mode documented for pre-alpha OpenCiv3",
+      "lan_evidence_url": "https://openciv3.org/",
+      "decision": "exclude-no-lan-mode",
+      "notes": "OpenCiv3 is an actively developed, rudimentary playable Civilization III reimagining in pre-alpha. The official site describes the current game and release but provides no multiplayer or networking feature; no LAN mode is documented."
     },
     {
       "title": "OpenClaw",
