@@ -66274,10 +66274,10 @@
           "url": "../developers/P.html#pawel_marczewski"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://pwmarcz.pl/netacka/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Netacka supports network multiplayer: players can join or start a server, which is usable on a LAN. However, the project’s own page says development has been stopped for some time; the last known source activity dates to 2017, so it fails the active-maintenance criterion despite OSGL’s “active” label."
     },
     {
       "title": "NetHack",
