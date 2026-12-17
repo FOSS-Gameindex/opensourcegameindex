@@ -12688,10 +12688,10 @@
           "url": "https://codeberg.org/osgames/cadaver.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-remake-no-network-implementation",
+      "lan_evidence_url": "https://codeberg.org/osgames/cadaver",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The linked C++ remake README describes it as a 2009 remake and lists unfinished gameplay bugs. Source inspection found a single Player object; TCP stream classes are unused and there is no multiplayer or LAN implementation. OSGL marks the project inactive since 2009."
     },
     {
       "title": "CaesarIA",
