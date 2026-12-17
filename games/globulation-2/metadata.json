@@ -1,0 +1,90 @@
+{
+  "game_id": "globulation-2",
+  "title": "Globulation 2",
+  "description": {
+    "de": "Ein quelloffenes Echtzeit-Strategiespiel über den Aufbau einer Kolonie autonomer Einheiten. Unterstützt Mehrspieler direkt über ein lokales Netzwerk.",
+    "en": "An open-source real-time strategy game about growing a colony of autonomous units. Supports direct multiplayer over a local network.",
+    "fr": "Un jeu de stratégie en temps réel open source où l'on développe une colonie d'unités autonomes. Le jeu prend en charge le multijoueur direct sur réseau local."
+  },
+  "publisher": "Globulation 2 Project",
+  "release_year": 2004,
+  "genre": "Real-time strategy",
+  "lan_supported": true,
+  "version": "0.11.9.6",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://glob2.online/",
+  "community_url": "https://glob2.online/community/",
+  "discord_url": "https://discord.gg/rQn3Br6AFA",
+  "download_url": "https://glob2.online/downloads/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/G.html#globulation_2",
+  "media": {
+    "image_url": "https://glob2.online/images/economy-v0.11.6.1-hd.webp",
+    "image_source_url": "https://glob2.online/credits/",
+    "video_url": "https://www.youtube.com/watch?v=ePjCwY8fryc",
+    "video_title": "Globulation 2 gameplay trailer"
+  },
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://glob2.online/"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://glob2.online/downloads/"
+    },
+    {
+      "label": "LAN and multiplayer information",
+      "url": "https://glob2.online/privacy/"
+    },
+    {
+      "label": "LAN multiplayer documentation",
+      "url": "https://github.com/Globulation2/glob2/blob/master/docs/multiplayer/lan.md"
+    },
+    {
+      "label": "Community",
+      "url": "https://glob2.online/community/"
+    },
+    {
+      "label": "Discord",
+      "url": "https://discord.gg/rQn3Br6AFA"
+    },
+    {
+      "label": "Source (GPL-3.0)",
+      "url": "https://github.com/Globulation2/glob2"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/G.html#globulation_2"
+    }
+  ],
+  "category": "Strategy",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

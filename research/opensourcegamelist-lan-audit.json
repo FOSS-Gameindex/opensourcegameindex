@@ -43165,10 +43165,10 @@
           "url": "https://bitbucket.org/giszmo/glob2"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Direct LAN multiplayer; no account or internet required",
+      "lan_evidence_url": "https://github.com/Globulation2/glob2/blob/master/docs/multiplayer/lan.md; https://github.com/Globulation2/glob2/blob/master/docs/multiplayer/lan-playtest.md; https://glob2.online/privacy/",
+      "decision": "added-to-osgi",
+      "notes": "The current project README documents LAN multiplayer, and the official privacy page states that LAN games connect devices directly on the same local network without accounts or contact with the online service. The official download page offers current native builds, the public GPL-3.0 repository and project pages show active development, and the official site credits current game screenshots under GPL-3. Added with current project/download/community information and media provenance."
     },
     {
       "title": "Gloomy Dungeons",
