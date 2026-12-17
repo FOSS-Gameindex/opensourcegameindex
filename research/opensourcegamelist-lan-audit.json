@@ -10384,10 +10384,10 @@
           "url": "../developers/J.html#jerome_bigot"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "same-device-local-multiplayer-only; official-FAQ-says-no-network-support",
+      "lan_evidence_url": "https://bombermaaan.sourceforge.net/faq.php.html",
+      "decision": "excluded-local-only",
+      "notes": "The official FAQ explicitly answers that network support is not planned; the game instead supports several joysticks on the same computer. SourceForge reports no progress in 2019, and OSGL marks it inactive since 2010. It has local multiplayer but no LAN mode and is not actively maintained."
     },
     {
       "title": "Bomberman SDL2",
