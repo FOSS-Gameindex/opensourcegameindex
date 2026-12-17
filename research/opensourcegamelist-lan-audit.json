@@ -30102,10 +30102,10 @@
           "url": "../developers/R.html#remi_verschelde"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-up-to-4-on-one-device; no-network-lan-mode",
+      "lan_evidence_url": "https://github.com/akien-mga/dynadungeons",
+      "decision": "excluded-inactive-local-only",
+      "notes": "The official README explicitly describes local multiplayer for up to four players, but only on the same device; it documents no network or LAN mode. The repository says the learning project is no longer actively developed (since 2015). Exclude from the LAN catalog."
     },
     {
       "title": "Earth 2140 on OpenRA",
