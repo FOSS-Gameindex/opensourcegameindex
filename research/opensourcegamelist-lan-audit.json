@@ -16753,10 +16753,10 @@
           "url": "../developers/P.html#phrohdoh"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-playable-game-or-multiplayer-mode-documented",
+      "lan_evidence_url": "https://github.com/ChariotEngine/Chariot",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Chariot is an Age of Empires engine reimplementation, not a complete game, and requires original Age of Empires data. Its README says it was not playable as of 2016-07-08 and documents no LAN or multiplayer mode. The project is inactive; exclude from the LAN game catalog."
     },
     {
       "title": "Chess3D",
