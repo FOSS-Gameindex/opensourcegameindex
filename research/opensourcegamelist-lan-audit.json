@@ -26247,10 +26247,10 @@
           "url": "https://github.com/pixeljam/DinoRunDX.git"
         }
       ],
-      "lan_audit": "Single-player city simulation; no multiplayer or LAN mode documented",
-      "lan_evidence_url": "https://github.com/Team--Rocket/divercity",
-      "decision": "excluded-no-multiplayer",
-      "notes": "The official repository describes Divercity as a Micropolis-based city simulation, with gameplay focused on one city and no networking or multiplayer functionality documented. Despite its GPL-3.0 source, it does not fit the LAN multiplayer scope."
+      "lan_audit": "pending",
+      "lan_evidence_url": "",
+      "decision": "pending",
+      "notes": ""
     },
     {
       "title": "Divercity",
@@ -26308,10 +26308,10 @@
           "url": "../developers/T.html#tony"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player city simulation; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://github.com/Team--Rocket/divercity",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes Divercity as a Micropolis-based city simulation, with gameplay focused on one city and no networking or multiplayer functionality documented. Despite its GPL-3.0 source, it does not fit the LAN multiplayer scope."
     },
     {
       "title": "Dmomd",
