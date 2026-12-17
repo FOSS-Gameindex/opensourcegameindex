@@ -10007,10 +10007,10 @@
           "url": "../developers/Z.html#zaquest"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan; built-in LAN search/connect and local-server discovery",
+      "lan_evidence_url": "https://github.com/blue-nebula/base/blob/master/config/menus/servers.cfg#L516",
+      "decision": "added",
+      "notes": "The current source includes a Search LAN option and LAN Connect action in the server browser, with LAN broadcast server discovery and local-server hosting. Official site confirms free/libre open source, Linux/Windows/macOS downloads, and the 2026 stable 1.6.1 release; active repository and recent release meet maintenance criteria. Engine default is 16 player slots, configurable. No image or video was added because reuse rights for project artwork/video were not clear from inspected official sources."
     },
     {
       "title": "Blutfest",
