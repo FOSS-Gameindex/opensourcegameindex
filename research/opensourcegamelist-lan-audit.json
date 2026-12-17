@@ -10962,10 +10962,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-same-device-only",
+      "lan_evidence_url": "https://apps.kde.org/bovo/",
+      "decision": "excluded-local-only",
+      "notes": "KDE describes Bovo as a two-player Gomoku game in which opponents alternate placing marks on the same board. The official gameplay instructions describe one shared board and alternating turns; no network or LAN mode is documented. The KDE application is actively maintained, but its multiplayer is local on one device."
     },
     {
       "title": "Boxcars",
