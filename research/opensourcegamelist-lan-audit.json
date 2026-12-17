@@ -43763,10 +43763,10 @@
           "url": "../developers/G.html#gnome"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Human-versus-human play is local on one device; current versions have no network/LAN mode",
+      "lan_evidence_url": "https://help.gnome.org/gnome-chess/; https://gitlab.gnome.org/GNOME/gnome-chess",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "Current GNOME Chess documentation describes play against the computer or another person on the same board, with no network play. GNOME removed old help text suggesting online play because the feature was not implemented; historical references to GGZ Gaming Zone do not establish a current LAN mode. Excluded because it supports local two-player chess but not LAN multiplayer."
     },
     {
       "title": "Gnome Hearts",
