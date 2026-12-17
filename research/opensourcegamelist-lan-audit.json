@@ -89634,10 +89634,10 @@
           "url": "../developers/W.html#wombbat"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-proprietary-remake",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/R.html#radakan",
+      "decision": "exclude-no-multiplayer",
+      "notes": "The catalog identifies Radakan as a single-player RPG; its code license is marked custom and its project is inactive, so it is unsuitable for OSGI’s open-source LAN catalog."
     },
     {
       "title": "Rails: an 18xx game system",
