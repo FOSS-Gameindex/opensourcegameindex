@@ -92685,10 +92685,10 @@
           "url": "../developers/S.html#scarabol"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/rystills/rock-raiders-remake",
+      "decision": "excluded-maintenance-stale",
+      "notes": "This early browser remake is inactive (last community update years ago) and its project description does not document multiplayer or LAN."
     },
     {
       "title": "Rockbot",
