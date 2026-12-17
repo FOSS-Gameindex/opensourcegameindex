@@ -78158,10 +78158,10 @@
           "url": "../developers/M.html#matthewharvey"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/fabianschuiki/OpenSkyscraper",
+      "decision": "excluded-no-multiplayer",
+      "notes": "OpenSkyscraper ist ein einzelspielerorientiertes Tower-Simulationsspiel nach dem Vorbild von SimTower. Die offizielle Quelle dokumentiert keinen Mehrspieler- oder LAN-Modus."
     },
     {
       "title": "OpenSoccer",
