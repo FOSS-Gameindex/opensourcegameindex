@@ -68437,10 +68437,10 @@
           "url": "../developers/R.html#ryanismean"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://sourceforge.net/projects/nxtank/",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "nXtank is an unfinished Xtank-inspired tank game. Its SourceForge project is marked beta, with the last update on 2013-04-22; OSGL lists it inactive since 2010. The official project description and available project listing do not document a LAN mode. Excluded."
     },
     {
       "title": "OceanPop",
