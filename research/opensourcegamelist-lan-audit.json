@@ -19037,10 +19037,10 @@
           "url": "../developers/S.html#suve"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-shooter-no-multiplayer",
+      "lan_evidence_url": "https://suve.itch.io/colorful",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The creator describes Colorful as a single-player game and tags it Singleplayer. It is an active, freely licensed shooter, but no network or LAN mode is documented. Exclude from the LAN catalog."
     },
     {
       "title": "Coloris",
