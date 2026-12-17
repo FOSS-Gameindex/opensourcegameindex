@@ -44013,10 +44013,10 @@
           "url": "http://cvs.savannah.gnu.org:/web/gnushogi"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Shogi engine for play against a human or itself; no LAN mode documented",
+      "lan_evidence_url": "https://sources.debian.org/src/gnushogi/1.4.2-7/doc/gnushogi.texi; https://manpages.debian.org/trixie/gnushogi/gnushogi.6.en.html",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The GNU Shogi manual describes the program as a shogi-playing engine against a human or computer opponent; its manual page says it plays against the user or itself. No network or LAN multiplayer feature is documented. OSGL marks the project inactive since 2018. Excluded because LAN multiplayer is not supported or evidenced."
     },
     {
       "title": "Go Ollie!",
