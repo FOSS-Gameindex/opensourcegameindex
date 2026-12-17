@@ -92444,10 +92444,10 @@
           "url": "http://svn.icculus.org/rott/trunk/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://ww.openal.org/rott/",
+      "decision": "excluded-no-lan",
+      "notes": "The project page describes network play as a planned future feature and says work had not begun; no LAN mode implemented."
     },
     {
       "title": "rlvm",
