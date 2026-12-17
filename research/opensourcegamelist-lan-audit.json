@@ -81602,10 +81602,10 @@
           "url": "../developers/R.html#rachel"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://metasepia.icecavern.net/OurPersonalSpace/index.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Our Personal Space ist ein narratives Einzelspieler-Spiel über eine Kolonistin und ihre Beziehung. Die offiziellen Projektseiten dokumentieren keinen Mehrspieler."
     },
     {
       "title": "Outer Space",
