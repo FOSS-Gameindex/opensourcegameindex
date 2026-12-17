@@ -96888,10 +96888,10 @@
           "url": "../developers/T.html#that1"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-modes-no-network",
+      "lan_evidence_url": "https://github.com/shiromino/shiromino",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official README and implemented-modes documentation describe puzzle modes and local play, with no network or LAN multiplayer mode documented."
     },
     {
       "title": "Shockolate",
