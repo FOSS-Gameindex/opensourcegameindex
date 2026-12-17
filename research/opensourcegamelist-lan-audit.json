@@ -36823,10 +36823,10 @@
           "url": "../developers/A.html#arikande"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "The official SourceForge project description lists Free Mars as single-player only; no LAN or network multiplayer is documented.",
+      "lan_evidence_url": "https://sourceforge.net/projects/freemars/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The project is GPL-3.0 and runs on Linux, macOS, and Windows, but its latest files are from 2019 and project page last updated in 2020. The official page identifies it as single-player."
     },
     {
       "title": "Free Space Colonization",
