@@ -22372,10 +22372,10 @@
           "url": "https://codeberg.org/osgames/cytadela.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-fps-no-network-multiplayer",
+      "lan_evidence_url": "https://packages.debian.org/sid/games/cytadela",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The current Debian package description and the older Linux Game Tome entry both identify Cytadela as single-player and state that it has no network play. The latest official SourceForge release is 1.1.0 from 2013-01-17; exclude as non-LAN and inactive."
     },
     {
       "title": "Cytopia",
