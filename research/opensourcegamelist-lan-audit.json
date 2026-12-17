@@ -125017,10 +125017,10 @@
           "url": "https://en.wikipedia.org/wiki/Microsoft_Visual_Studio"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/GaijinEntertainment/DagorEngine",
+      "decision": "excluded-not-open-source",
+      "notes": "Der Dagor-Engine-Quellcode ist offen, aber War Thunder selbst samt Spieldaten und Onlinedienst ist proprietär; kein LAN-Spielmodus für das katalogisierte Spiel vorhanden."
     },
     {
       "title": "War1",
