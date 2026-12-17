@@ -24577,10 +24577,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "two-player alternating local arcade play; no network/LAN multiplayer",
+      "lan_evidence_url": "https://newbreedsoftware.com/defendguin/",
+      "decision": "excluded-no-lan",
+      "notes": "Defendguin is a GPL Defender-style arcade shooter. Reports describe its two-player option as alternating turns; the game has no network play. The latest game release is 0.0.13 from 2023 (despite New Breed Software site activity in 2026), so it is not eligible for the requested LAN catalog."
     },
     {
       "title": "Defendo",
