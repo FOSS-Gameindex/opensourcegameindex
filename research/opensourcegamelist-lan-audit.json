@@ -116128,10 +116128,10 @@
           "url": "../developers/E.html#evil_mr_henry"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "http://www.asahi-net.or.jp/~cs8k-cyu/windows/tf_e.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Tumiki Fighters is a single-player shoot-’em-up; its official page describes no multiplayer or LAN mode. The project has been inactive since 2005."
     },
     {
       "title": "Turious",
