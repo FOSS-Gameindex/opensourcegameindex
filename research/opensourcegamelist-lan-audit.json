@@ -111737,10 +111737,10 @@
           "url": "../developers/L.html#litmusdragon"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-dungeon-crawl-inactive",
+      "lan_evidence_url": "https://sourceforge.net/projects/endlessdungeons/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The Endless Dungeons is an inactive single-player roguelike; no LAN or multiplayer mode is documented."
     },
     {
       "title": "The Epic of Heroes",
