@@ -75619,10 +75619,10 @@
           "url": "../developers/I.html#ii9t5"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/pjotrligthart/openmoo2-hg-mirror",
+      "decision": "excluded-unplayable-stale",
+      "notes": "Die aufgefundene OpenMOO2-Quelle ist ein inaktiver Mirror; die gelistete Implementierung ist nicht spielbar. Es gibt keinen belegten LAN-Modus."
     },
     {
       "title": "OpenMortal",
