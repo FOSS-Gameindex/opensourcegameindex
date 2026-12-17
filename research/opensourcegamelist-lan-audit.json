@@ -36767,10 +36767,10 @@
           "url": "../developers/Z.html#zenseii"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "The maintained ihhub/fheroes2 implementation currently has hot-seat multiplayer only. Its project roadmap lists local-network and online multiplayer as a future 1.4–1.x milestone (TBA); the network-support issue remains open. LAN play is not an implemented feature.",
+      "lan_evidence_url": "https://github.com/ihhub/fheroes2/wiki/Project-roadmap",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The OSGL status refers to an inactive early listing, but its linked fheroes2 successor is actively maintained. The successor does not currently implement LAN multiplayer; official roadmap treats network support as future work. Hot-seat does not qualify as LAN."
     },
     {
       "title": "Free Mars",
