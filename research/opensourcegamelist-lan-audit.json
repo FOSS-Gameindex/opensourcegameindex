@@ -54892,10 +54892,10 @@
           "url": "../developers/K.html#krys"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://sourceforge.net/projects/krystaldrop/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "Krystal Drop is a Magical Drop clone. The SourceForge description says a multiplayer network version was only planned; it was not implemented in the abandoned project. Last update: 2019-12-20."
     },
     {
       "title": "KShisen",
