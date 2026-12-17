@@ -128243,10 +128243,10 @@
           "url": "https://en.wikipedia.org/wiki/Autoconf"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-rpg-remake-stale-original-data",
+      "lan_evidence_url": "https://sourceforge.net/p/xbak/news/",
+      "decision": "excluded-no-lan",
+      "notes": "Official project describes an incomplete remake of the single-player Betrayal at Krondor RPG, requiring original data; no multiplayer mode is documented and releases stopped in 2010."
     },
     {
       "title": "XBill",
