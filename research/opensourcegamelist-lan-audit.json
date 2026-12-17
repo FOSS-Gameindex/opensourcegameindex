@@ -64780,10 +64780,10 @@
           "url": "../developers/Z.html#zeke_sikelianos"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://soapbubble.itch.io/morpheus",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project listing marks Morpheus as single-player. Its current browser port and archived MIT source provide no LAN or network multiplayer mode. The game is currently playable on the author’s site, but that does not change its solo design."
     },
     {
       "title": "Moubootaur Legends",
