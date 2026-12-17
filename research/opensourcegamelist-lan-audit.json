@@ -55228,10 +55228,10 @@
           "url": "../developers/M.html#mick_kappenburg"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/ksudoku/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "KSudoku is a Sudoku puzzle generator and solver played by filling a single grid; no multiplayer mode is offered. KDE maintains the current application, though the old SourceForge site is stale and lists a 2007 release."
     },
     {
       "title": "KTuberling",
