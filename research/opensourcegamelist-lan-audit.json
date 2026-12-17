@@ -43125,10 +43125,10 @@
           "url": "../developers/M.html#me"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "No playable game build yet; LAN multiplayer not available or documented",
+      "lan_evidence_url": "https://github.com/codenamecpp/GLKeeper",
+      "decision": "excluded-unplayable-no-lan-mode",
+      "notes": "The project README identifies GLKeeper as a Dungeon Keeper 2 reimplementation and states that it is not playable yet. No multiplayer or networking mode is documented in the project materials. Since there is not yet a playable game, it cannot be included as an OSGI LAN title."
     },
     {
       "title": "Globulation 2",
