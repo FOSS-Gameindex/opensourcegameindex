@@ -104675,10 +104675,10 @@
           "url": "https://github.com/Luomu/starshatter-open.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-mentioned-but-maintenance-stale",
+      "lan_evidence_url": "https://nthirtyone.itch.io/starshatter-open/devlog/702813/starshatter-nightly-418-38332f77",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Starshatter Open Source had multiplayer sessions advertised in a 2024 project devlog, but the OSGL entry is an inactive source project last active years ago and there is no evidence of current maintenance; excluded on maintenance grounds."
     },
     {
       "title": "Starship Olympics",
