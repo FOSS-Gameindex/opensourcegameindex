@@ -11601,10 +11601,10 @@
           "url": "../developers/G.html#glezmen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://sourceforge.net/projects/brikx/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "SourceForge describes Brikx as a puzzle game where the player removes tiles from a board; no multiplayer or network play is documented. The last SourceForge update was in 2015, and OSGL marks the project inactive since 2009."
     },
     {
       "title": "Briquolo",
