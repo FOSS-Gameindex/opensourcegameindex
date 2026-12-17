@@ -16175,10 +16175,10 @@
           "url": "https://github.com/PQCraft/CaveCube.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "unfinished-no-playable-network-multiplayer",
+      "lan_evidence_url": "https://github.com/PQCraft/CaveCube/blob/master/TODO.md",
+      "decision": "excluded-maintenance-stale",
+      "notes": "CaveCube includes an unfinished server target, but its own TODO says the server executable needs repair, server-side player/gameplay events and gameplay remain to be implemented. The repository is archived and read-only since 2025-08-24. No working LAN multiplayer mode is available; exclude."
     },
     {
       "title": "CaveExpress",
