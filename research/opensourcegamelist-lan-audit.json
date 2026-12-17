@@ -65078,10 +65078,10 @@
           "url": "../developers/T.html#tangram"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://tangramgames.dk/games/mrrescue/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official game page describes a solo arcade action game: rescue civilians and fight fires, with no multiplayer mode stated. Its source is available under zlib with CC BY-SA 3.0 assets, but OSGL records the project as inactive since 2022."
     },
     {
       "title": "Mr.Boom",
