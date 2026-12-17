@@ -50070,10 +50070,10 @@
           "url": "../developers/Z.html#zturtleman"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-official-LAN-browser-and-dedicated-server; up-to-32-players",
+      "lan_evidence_url": "https://rtcw.hu/dl/RtCW-Manual/Readme/readme.htm",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The open-source iortcw source port includes a multiplayer client and dedicated server; its README explicitly provides an iowolfmp executable and BUILD_SERVER option. Original Return to Castle Wolfenstein documentation describes local server-browser sources, listen/dedicated multiplayer servers and map support for up to 32 players; these network features carry over to iortcw. GPL-3.0 source port, but original RTCW game data is required and not included. GitHub’s latest commit is 2024-05-26 and the latest release is 1.51c from 2019-03-16. Excluded because current active maintenance could not be verified."
     },
     {
       "title": "Iris2",
