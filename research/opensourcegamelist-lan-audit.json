@@ -97548,10 +97548,10 @@
           "url": "../developers/X.html#xin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-mini-games-no-network",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/S.html#simple_brick_games",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The listed project is a collection of simple brick games with no LAN mode documented."
     },
     {
       "title": "Simple Platformer",
