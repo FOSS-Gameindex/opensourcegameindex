@@ -69583,10 +69583,10 @@
           "url": "../developers/A.html#atroel"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://troel.net/opengreedy/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "Open Greedy is an open-source Pac-Man-style game. The official page gives single-player controls and version 0.4, released in 2015; OSGL marks the project inactive since 2017. No multiplayer or LAN mode is documented. Excluded."
     },
     {
       "title": "Open Hexagon",
