@@ -1,0 +1,71 @@
+{
+  "game_id": "open-saucer",
+  "title": "Open Saucer",
+  "description": {
+    "de": "Quelloffenes Vehikel-Fußballspiel für Linux mit lokalem und Ad-hoc-Netzwerk-Mehrspieler für bis zu 32 Spieler.",
+    "en": "Open-source vehicular soccer for Linux with local and ad hoc network multiplayer for up to 32 players.",
+    "fr": "Jeu de football véhiculaire open source pour Linux, avec multijoueur local et réseau ad hoc jusqu'à 32 joueurs."
+  },
+  "publisher": "LucKey Productions",
+  "release_year": 2022,
+  "genre": "Sports",
+  "lan_supported": true,
+  "max_players": "1–32 (local and networked multiplayer)",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://luckey.games/",
+  "download_url": "https://luckeyproductions.itch.io/opensaucer",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/O.html#open_saucer",
+  "media": {
+    "image_url": "https://img.itch.zone/aW1nLzEwNzQ3NTYzLnBuZw==/original/53F5m1.png",
+    "image_source_url": "https://luckeyproductions.itch.io/opensaucer"
+  },
+  "links": [
+    {
+      "label": "Project page and downloads",
+      "url": "https://luckeyproductions.itch.io/opensaucer"
+    },
+    {
+      "label": "Source code",
+      "url": "https://gitlab.com/luckeyproductions/games/OpenSaucer"
+    },
+    {
+      "label": "Developer homepage",
+      "url": "https://luckey.games/"
+    },
+    {
+      "label": "Network support announcement",
+      "url": "https://luckeyproductions.itch.io/opensaucer/devlog/657337/open-encounters"
+    }
+  ],
+  "category": "Sports",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

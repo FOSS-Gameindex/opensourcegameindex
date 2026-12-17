@@ -70547,10 +70547,10 @@
           "url": "../developers/L.html#luckey_productions"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://luckeyproductions.itch.io/opensaucer",
+      "decision": "added",
+      "notes": "The developer’s itch.io listing explicitly advertises local and ad hoc networked multiplayer for 1–32 players, and identifies Linux, GPL-2.0 code, and CC BY-SA 4.0 assets. The developer announced network support in January 2024 and cautioned that it was available but unfinished and sensitive to lag. The official GitLab project was recently active when checked (latest source change four weeks ago)."
     },
     {
       "title": "Open Simulator",
