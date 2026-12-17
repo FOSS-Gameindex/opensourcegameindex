@@ -39730,10 +39730,10 @@
           "url": "../developers/0.html#c61e93ea"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-server-browser",
+      "lan_evidence_url": "https://freeminer.org/index/",
+      "decision": "added",
+      "notes": "The official project site lists a LAN server browser and identifies Freeminer as a multiplayer game. The official download page offers Windows, Linux, and Android builds. F-Droid lists a GPL-3.0-only build added 2026-09-26; the project source is currently active. Maximum player count is not specified."
     },
     {
       "title": "Freenukum",
