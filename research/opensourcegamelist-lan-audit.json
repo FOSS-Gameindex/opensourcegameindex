@@ -63494,10 +63494,10 @@
           "url": "../developers/R.html#reed_jones"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Browser-based JavaScript Minesweeper recreation; official repository contains game code and high-score examples, but no multiplayer, lobby, or LAN networking mode",
+      "lan_evidence_url": "https://github.com/reed-jones/minesweeper_js",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The website is an online-accessible single-player Minesweeper game; hosting it locally would not add multiplayer functionality."
     },
     {
       "title": "Minetest Game",
