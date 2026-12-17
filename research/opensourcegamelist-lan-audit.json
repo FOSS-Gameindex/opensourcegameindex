@@ -36300,10 +36300,10 @@
           "url": "../developers/E.html#eugene_loza"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "explicit-singleplayer-top-down-score-attack; no-multiplayer",
+      "lan_evidence_url": "https://decoherence.itch.io/foxy-misfortunes",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The developer's itch.io page explicitly tags the game Singleplayer and describes a solo top-down shooter/score-attack with individual high scores; no network or multiplayer mode is listed. It is GPL-3.0 code for Windows, Linux, and Android. The latest listed development log entry is version 2.1.854 from 2023-03-31."
     },
     {
       "title": "FPC Atomic",
