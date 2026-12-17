@@ -93014,10 +93014,10 @@
           "url": "../developers/L.html#lee_reilly"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/antionio/game-off-2013",
+      "decision": "excluded-no-lan",
+      "notes": "Room for Change is a randomly generated single-player action RPG. Official project description documents no multiplayer/network mode and is an old game jam project."
     },
     {
       "title": "Rot Magus",
