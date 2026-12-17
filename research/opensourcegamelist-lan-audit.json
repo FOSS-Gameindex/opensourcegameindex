@@ -55495,10 +55495,10 @@
           "url": "../developers/M.html#manuel_alfayate_corchete"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://locomalito.com/games/abbaye-des-morts",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The developer explicitly lists the game mode as single player. The game was last updated in 2012 and OSGL marks it inactive since 2018; the GPL source repository is a platform port."
     },
     {
       "title": "l-echo",
