@@ -99247,10 +99247,10 @@
           "url": "../developers/G.html#guillaume"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-up-to-8-same-device",
+      "lan_evidence_url": "https://github.com/guillaume-gouchon/smash.js",
+      "decision": "excluded-local-only",
+      "notes": "The project README explicitly describes local multiplayer for up to eight players using shared keyboard, gamepads, or phones. It documents no LAN mode."
     },
     {
       "title": "Smash Battle",
