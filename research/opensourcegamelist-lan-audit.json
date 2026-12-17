@@ -40834,10 +40834,10 @@
           "url": "../developers/V.html#vambola_kotkas"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-model-not-demonstrated-no-lan-evidence",
+      "lan_evidence_url": "https://freestars.sourceforge.net/",
+      "decision": "excluded-incomplete",
+      "notes": "The official FreeStars site describes a client/server turn-based design using XML files for player orders, but the project has no demo and SourceForge classifies it as pre-alpha with its last update in 2013. No usable LAN mode or instructions were found. Excluded because it is not a playable, maintained LAN candidate."
     },
     {
       "title": "FreeSynd",
