@@ -112375,10 +112375,10 @@
           "url": "../developers/Z.html#zc00gii"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://powdertoy.co.uk/",
+      "decision": "excluded-no-lan",
+      "notes": "The Powder Toy is a single-player particle sandbox with online save sharing and comments, not a synchronized multiplayer game."
     },
     {
       "title": "The Rush",
