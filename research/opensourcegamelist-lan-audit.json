@@ -108402,10 +108402,10 @@
           "url": "../developers/S.html#samuel_p"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-shoot-em-up-no-network-mode",
+      "lan_evidence_url": "https://taisei-project.org/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Taisei is a single-player Touhou-inspired bullet-hell shooter; official materials describe no multiplayer or LAN mode."
     },
     {
       "title": "Tales of Maj'Eyal",
