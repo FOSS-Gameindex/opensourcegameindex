@@ -125900,10 +125900,10 @@
           "url": "../developers/W.html#wzdev-ci"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan",
+      "lan_evidence_url": "https://github.com/Warzone2100/warzone2100/blob/master/README.md",
+      "decision": "already-in-osgi",
+      "notes": "Das offizielle README bestätigt direkte IP-Verbindungen für Mehrspieler. Lokale Host-IP kann ohne Internet genutzt werden; Warzone 2100 ist bereits unter games/warzone2100 im OSGI-Katalog."
     },
     {
       "title": "Waste's Edge",
