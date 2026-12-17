@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T04:53:45Z",
+  "generated_at_utc": "2026-12-17T04:54:17Z",
   "urls": [
     "http://a-nikolaev.github.io/curseofwar/",
     "http://abagames.sakura.ne.jp/16/consomaton/",
@@ -837,6 +837,7 @@
     "https://flathub.org/apps/org.gnome.Aisleriot",
     "https://flathub.org/apps/org.kde.knavalbattle",
     "https://flathub.org/apps/pl.suve.colorful",
+    "https://flathub.org/en/apps/io.github.jotd666.gods-deluxe",
     "https://flathub.org/en/apps/io.github.smcameron.space-nerds-in-space",
     "https://flathub.org/en/apps/org.kde.atlantik",
     "https://flathub.org/en/apps/org.kde.ksirk",
@@ -1963,6 +1964,8 @@
     "https://github.com/jorio/CroMagRally/blob/master/README.md",
     "https://github.com/jorio/CroMagRally/releases",
     "https://github.com/jorio/Nanosaur2",
+    "https://github.com/jotd666/gods-deluxe",
+    "https://github.com/jotd666/gods-deluxe/releases",
     "https://github.com/jpmalkiewicz/decker",
     "https://github.com/jsettlers/settlers-remake",
     "https://github.com/jsettlers/settlers-remake/releases",
@@ -3032,6 +3035,7 @@
     "https://smcameron.github.io/space-nerds-in-space/history.html",
     "https://smetisteher.cz/manualy/descent2_manual.pdf#page=54",
     "https://snapcraft.io/",
+    "https://snapcraft.io/gods-deluxe",
     "https://snapcraft.io/install/pinball/raspbian",
     "https://snauts.itch.io/",
     "https://solaris.games/",

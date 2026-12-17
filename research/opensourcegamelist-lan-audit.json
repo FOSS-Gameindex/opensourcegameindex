@@ -44367,10 +44367,10 @@
           "url": "../developers/M.html#massi_aka_ergosum"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player platform game; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://github.com/jotd666/gods-deluxe; https://github.com/jotd666/gods-deluxe/releases",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The official repository describes Gods Deluxe as a faithful platform-game remake, lists controls for one player, and explicitly says the game is not under active development. The latest tagged release shown is 0.10.0 from 2025, but this does not establish active maintenance; no multiplayer or LAN mode is documented. Excluded because it lacks LAN multiplayer and is inactive."
     },
     {
       "title": "GoldenEye: Source",
