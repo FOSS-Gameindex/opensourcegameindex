@@ -35770,10 +35770,10 @@
           "url": "../developers/R.html#rbrandl"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-category-and-local-players-only; no-LAN-evidence; inactive",
+      "lan_evidence_url": "https://foobillardplus.sourceforge.net/",
+      "decision": "excluded-inactive-lan-unconfirmed",
+      "notes": "The project page describes FooBillard++ as an enhanced billiards game and its SourceForge category includes Multiplayer, but neither the feature list nor download page documents network or LAN play. The latest dated project announcement is version 3.42beta from 2012-01-04; SourceForge reports its last update as 2013-11-14 and latest source archive as 2012-01-04. The project is inactive and no LAN mode could be verified."
     },
     {
       "title": "Forge",
