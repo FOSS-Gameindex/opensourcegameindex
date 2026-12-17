@@ -11245,10 +11245,10 @@
           "url": "https://github.com/sabetts/bratwurst.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/sabetts/bratwurst/blob/master/tcp.lisp",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The source implements TCP multiplayer: the menu allows starting a server or connecting by host, and clients connect over a configurable port (default 10005). The networking code assigns controls for up to four players. The latest upstream commit is from 2010 (OSGL marks the project inactive since 2009), so it is excluded under the active-maintenance criterion."
     },
     {
       "title": "Breakout 71",
