@@ -89734,10 +89734,10 @@
           "url": "../developers/S.html#stefan_frey"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "shared-file-turn-taking-only",
+      "lan_evidence_url": "https://github-wiki-see.page/m/Rails-18xx/Rails/wiki/PlayingModes",
+      "decision": "exclude-no-lan-mode",
+      "notes": "Rails supports hotseat play and an experimental near-real-time mode by saving the game in a shared directory and polling the file between turns. It has no direct LAN network game or host/client mode, so shared-folder access alone does not qualify as LAN support."
     },
     {
       "title": "Raincat",
