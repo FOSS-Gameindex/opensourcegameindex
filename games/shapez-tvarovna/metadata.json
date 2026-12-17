@@ -1,0 +1,70 @@
+{
+  "game_id": "shapez-tvarovna",
+  "title": "shapez Community Edition (Tvarovna Co-op)",
+  "description": {
+    "de": "Community-Fork von shapez mit gemeinsamem Koop-Spiel für bis zu zehn Personen. Der Webserver lässt sich selbst hosten. Für LAN-Partien muss der Docker-Port an die LAN-Adresse des Hosts gebunden werden; standardmäßig ist er nur an localhost gebunden.",
+    "en": "A community fork of shapez with a shared-world co-op mode for up to ten players. The web server can be self-hosted. For LAN games, bind the Docker port to the host's LAN address; the default binding is localhost only.",
+    "fr": "Fork communautaire de shapez avec un mode coopératif dans un monde partagé pouvant accueillir jusqu'à dix personnes. Le serveur web peut être auto-hébergé. Pour jouer sur un réseau local, liez le port Docker à l'adresse LAN de l'hôte ; par défaut, il est lié uniquement à localhost."
+  },
+  "publisher": "shapez Community Edition contributors (Tvarovna fork)",
+  "genre": "Factory simulation",
+  "lan_supported": true,
+  "max_players": "10",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/pesektomas/shapez-community-edition",
+  "download_url": "https://github.com/pesektomas/shapez-community-edition",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/S.html#shapez",
+  "links": [
+    {
+      "label": "Tvarovna source and project guide",
+      "url": "https://github.com/pesektomas/shapez-community-edition"
+    },
+    {
+      "label": "Co-op mode and self-hosting guide",
+      "url": "https://github.com/pesektomas/shapez-community-edition/blob/master/docs/COOP.md"
+    },
+    {
+      "label": "Docker LAN binding configuration",
+      "url": "https://github.com/pesektomas/shapez-community-edition/blob/master/docker-compose.yml"
+    },
+    {
+      "label": "Upstream shapez Community Edition (GPL-3.0)",
+      "url": "https://github.com/tobspr-games/shapez-community-edition"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/S.html#shapez"
+    }
+  ],
+  "category": "Simulation",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
