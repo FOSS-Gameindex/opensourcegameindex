@@ -57612,10 +57612,10 @@
           "url": "../developers/W.html#wolfgang_becker"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-multiplayer-in-current-upstream",
+      "lan_evidence_url": "https://github.com/lincity-ng/lincity-ng",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "This is the separate, actively maintained LinCity-NG project (release 2.15.0 dated 2026-05-08). The official README and current source describe a single-player city simulation; source inspection found no network multiplayer implementation. Active and open source, but not LAN-capable."
     },
     {
       "title": "Linley's Dungeon Crawl",
