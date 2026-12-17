@@ -79244,10 +79244,10 @@
           "url": "https://github.com/OpenVicProject/OpenVic.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-planned",
+      "lan_evidence_url": "https://github.com/OpenVicProject/OpenVic",
+      "decision": "excluded-no-current-multiplayer",
+      "notes": "OpenVic ist eine aktive, noch unspielbare Neuimplementierung von Victoria II. Projektziele nennen späteren Mehrspieler, aber es gibt derzeit keine bestätigte spielbare LAN-Funktion."
     },
     {
       "title": "OpenVice",
