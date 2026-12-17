@@ -57539,10 +57539,10 @@
           "url": "../developers/T.html#taj_morton"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-network-mode;classic-project-inactive",
+      "lan_evidence_url": "https://lincity.sourceforge.net/",
+      "decision": "excluded-no-multiplayer-and-inactive",
+      "notes": "This entry is the classic Lincity, not the distinct LinCity-NG project. The official Lincity page describes a city simulation and lists its stable release as 1.12.1 from 2004; it documents no multiplayer or LAN mode. The classic project is inactive and not eligible for addition."
     },
     {
       "title": "LinCity-NG",
