@@ -105861,10 +105861,10 @@
           "url": "https://gitlab.com/stone-kingdoms/stone-kingdoms.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-stronghold-remake",
+      "lan_evidence_url": "https://stonekingdoms.itch.io/stone-kingdoms-rts",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official game page describes a single-player Stronghold-inspired RTS. No LAN multiplayer is documented; game assets also depend on proprietary Stronghold content."
     },
     {
       "title": "Story of a Lost Sky",
