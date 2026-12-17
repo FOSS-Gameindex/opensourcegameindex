@@ -72196,10 +72196,10 @@
           "url": "../developers/W.html#wouter_wijsman"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "battle-mode-listed-but-no-network-or-lan-support-documented",
+      "lan_evidence_url": "https://github.com/mmatyas/openblok",
+      "decision": "exclude-lan-unconfirmed",
+      "notes": "The project is a playable GPL-3 falling-block game and lists a Battle mode, but its official README does not say that Battle mode is networked and has no LAN/server instructions or networking dependencies. Multiplayer cannot be confirmed for LAN catalog inclusion."
     },
     {
       "title": "OpenBound",
