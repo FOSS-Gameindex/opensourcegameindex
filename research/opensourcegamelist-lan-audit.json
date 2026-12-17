@@ -96472,10 +96472,10 @@
           "url": "https://github.com/tobspr-games/shapez.io.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "add-shapez-tvarovna",
+      "decision": "forked-self-hosted-lan-coop-up-to-10",
+      "notes": "The upstream shapez title is single-player, but the currently maintained Tvarovna fork of shapez Community Edition adds deterministic shared-world co-op for up to 10 players using a self-hosted web server and WebSockets. The Docker default binds only to localhost; setting BIND to the host LAN address makes it reachable to LAN clients. Added as a distinct fork entry, not as the upstream edition."
     },
     {
       "title": "SharpKonquest",
