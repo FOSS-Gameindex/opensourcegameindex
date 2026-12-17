@@ -48909,10 +48909,10 @@
           "url": "../developers/L.html#leagsaidh_gordon"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "networked-server-play-lan-not-explicitly-verified",
+      "lan_evidence_url": "https://github.com/iamgreaser/iceball/wiki/How-to-Play",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official wiki documents server-based multiplayer and team modes, and the source requires ENet networking. The inspected official documentation does not explicitly confirm LAN discovery or a LAN-specific mode, so LAN support remains unverified. The upstream repository’s latest commit is dated 2017-02-06, and OSGL lists the project inactive since 2017; it does not meet the active-maintenance criterion."
     },
     {
       "title": "iiChantra",
