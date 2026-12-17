@@ -95499,10 +95499,10 @@
           "url": "../developers/D.html#daniel"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/DanJP2016/Sea-Wolf",
+      "decision": "excluded-no-lan",
+      "notes": "OSGL entry links to an arcade remake of the 1976 submarine shooter; no multiplayer or LAN mode is documented."
     },
     {
       "title": "Seafood Berserker!",
