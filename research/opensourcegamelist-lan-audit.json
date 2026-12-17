@@ -90158,10 +90158,10 @@
           "url": "../developers/S.html#sirlemonhead"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-stack-game-dependent",
+      "lan_evidence_url": "https://github.com/ZDoom/Raze",
+      "decision": "add-raze",
+      "notes": "Raze includes an active IP network-game stack (peer-to-peer and packet-server modes) and is actively maintained. The Build game modules have distinct networking implementations, so LAN availability varies by original game and requires its commercial data. The code and project materials establish networking support; a gameplay verification of every supported game module remains outstanding."
     },
     {
       "title": "re-private-eye",
