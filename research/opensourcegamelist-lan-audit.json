@@ -61348,10 +61348,10 @@
           "url": "../developers/U.html#urgru"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-persistent-campaign-server; no-LAN-mode-or-local-network-hosting-documented",
+      "lan_evidence_url": "https://www.mekwars.org/",
+      "decision": "excluded-no-lan-mode",
+      "notes": "The official site describes MekWars as an online persistent campaign in which players join the MegaMekNET server to arrange battles. SourceForge describes the project as a chat and campaign engine whose players join MekWars servers to find opponents. The sources do not document a LAN mode or local-network hosting path; its normal play depends on a hosted campaign server. Excluded from the LAN catalog."
     },
     {
       "title": "Memory Game",
