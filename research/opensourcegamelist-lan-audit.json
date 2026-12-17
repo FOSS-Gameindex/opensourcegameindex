@@ -86818,10 +86818,10 @@
           "url": "../developers/S.html#soulweaver"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-current-build-stale",
+      "lan_evidence_url": "https://github.com/soulweaver91/project-carrot",
+      "decision": "exclude",
+      "notes": "Official project page says current playable features are basic single-player only; multiplayer features of Jazz Jackrabbit 2 are not implemented here. Project inactive since 2017."
     },
     {
       "title": "Project Dollhouse",
