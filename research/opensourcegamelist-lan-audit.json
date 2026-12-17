@@ -124546,10 +124546,10 @@
           "url": "https://en.wikipedia.org/wiki/Make_(software)"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://vorton.sourceforge.net/",
+      "decision": "excluded-stale",
+      "notes": "Vorton ist seit 2004 inaktiv und kein LAN-Mehrspielermodus ist dokumentiert."
     },
     {
       "title": "Voxelands",
