@@ -52312,10 +52312,10 @@
           "url": "https://codeberg.org/shirakumo/kandria.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://store.steampowered.com/app/1261430/Kandria/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The OSGL entry tags the game single-player; the official Steam listing categorizes it as single-player. It is an action RPG/platformer with no documented multiplayer mode, so it cannot support LAN play."
     },
     {
       "title": "Kapman",
