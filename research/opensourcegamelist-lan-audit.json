@@ -70795,10 +70795,10 @@
           "url": "../developers/0.html#cinder"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/opensim/opensim",
+      "decision": "excluded-not-a-game-platform",
+      "notes": "The official documentation describes OpenSimulator as virtual-world server software with private-grid support; the GitHub mirror explicitly documents running a local server and connecting with a client via the host’s LAN IP. It therefore supports private multi-user worlds over LAN, but is a server platform rather than a standalone game and is excluded from OSGI’s game catalog."
     },
     {
       "title": "Open Soccer Star",
