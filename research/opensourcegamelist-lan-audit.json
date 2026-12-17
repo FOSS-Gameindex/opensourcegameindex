@@ -57086,10 +57086,10 @@
           "url": "../developers/S.html#suve"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-asynchronous-multiplayer-up-to-4;live-networking-planned-only",
+      "lan_evidence_url": "https://github.com/linleyh/liberation-circuit/blob/master/bin/Manual.html",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The official manual explicitly says asynchronous multiplayer for up to four players is supported: players exchange multi-binary files, enter the same map code, run identical matches locally, and compare the outcome. It states simultaneous networked command-mode multiplayer may be implemented in the future, so there is no LAN session or live network multiplayer. Excluded because the existing asynchronous mode is not LAN multiplayer."
     },
     {
       "title": "Liblast",
