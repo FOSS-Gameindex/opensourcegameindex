@@ -129983,10 +129983,10 @@
           "url": "http://xpilot.cvs.sourceforge.net/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-current-successor-source-already-crawled",
+      "lan_evidence_url": "https://www.xpilot.org/gameplay/",
+      "decision": "excluded-source-already-crawled",
+      "notes": "XPilot NG is a client for the shared XPilot server protocol and can connect to self-hosted game servers; the official 2026 TNG/Infinity continuation supports LAN server discovery. The official XPilot site was already in crawled_urls.json, so no additional entry is added."
     },
     {
       "title": "XScavenger",
