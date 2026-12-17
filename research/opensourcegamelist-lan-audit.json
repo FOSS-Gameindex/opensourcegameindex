@@ -47588,10 +47588,10 @@
           "url": "../developers/T.html#the_diligent_circle"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player Metroid-inspired platform adventure; the project README and gameplay description document no multiplayer/network mode.",
+      "lan_evidence_url": "https://github.com/hexoshi/hexoshi; https://hexoshi.github.io/",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The project is a GPL-3.0 platform adventure with source and download pages; no multiplayer or LAN mode is documented in its repository or official site. OSGL marks development inactive since 2016. Excluded."
     },
     {
       "title": "Hextris",
