@@ -108127,10 +108127,10 @@
           "url": "../developers/S.html#sebastien_leix"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-LAN-evidence-in-inactive-project",
+      "lan_evidence_url": "https://sourceforge.net/projects/tbots/",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The old T-Bots robot battle simulator is inactive, and its SourceForge page/releases do not document network or LAN multiplayer. No LAN feature could be confirmed."
     },
     {
       "title": "T^3",
