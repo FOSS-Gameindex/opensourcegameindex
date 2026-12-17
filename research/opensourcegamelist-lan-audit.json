@@ -34577,10 +34577,10 @@
           "url": "../developers/E.html#eugene_loza"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-only-2-players; no-network-mode",
+      "lan_evidence_url": "https://decoherence.itch.io/fire-maddness",
+      "decision": "excluded-local-only-inactive",
+      "notes": "The itch.io project page explicitly lists local multiplayer for 1–2 players and contains no network mode. Available Windows/Linux package filenames date from 2016, matching the catalog’s inactive status. The code is GPL-3 and assets CC BY 4.0, but it is not LAN-capable."
     },
     {
       "title": "Fire Strike Retro",
