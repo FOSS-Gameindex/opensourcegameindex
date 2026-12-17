@@ -12567,10 +12567,10 @@
           "url": "../developers/V.html#vasili_novikov"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-same-device-only",
+      "lan_evidence_url": "https://c-evo.org/faq.html",
+      "decision": "excluded-local-only",
+      "notes": "C-evo supports hotseat play on one computer, but its official FAQ says a multiplayer network module was only planned and had not been implemented. The game has no LAN mode. The listed GitHub port is archived (owner archived it in 2024), and OSGL marks C-evo inactive since 2013."
     },
     {
       "title": "c64-nuclearreaction",
