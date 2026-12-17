@@ -113834,10 +113834,10 @@
           "url": "../developers/N.html#nathaniel_case"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.chroniclogic.com/tworld/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Tile World is a single-player Chip’s Challenge emulator/puzzle game; no multiplayer or LAN mode is documented."
     },
     {
       "title": "TinTin++",
