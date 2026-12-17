@@ -74408,10 +74408,10 @@
           "url": "../developers/O.html#oleksiy_slyshyk"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-game-no-network-mode",
+      "lan_evidence_url": "https://github.com/Mandarancio/OpenGOO",
+      "decision": "exclude-no-lan-mode",
+      "notes": "OpenGoo is an inactive, single-player puzzle platformer inspired by World of Goo. Its official project materials do not describe multiplayer or LAN play."
     },
     {
       "title": "OpenGTA",
