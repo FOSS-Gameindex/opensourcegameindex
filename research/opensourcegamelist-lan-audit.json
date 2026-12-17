@@ -17821,10 +17821,10 @@
           "url": "../developers/D.html#daniele_cangi"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-rpg-no-network-mode",
+      "lan_evidence_url": "https://github.com/Daniele-Cangi/civic-nightmare",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project identifies itself as a story-driven RPG and documents a local save dossier and single-player gameplay. No multiplayer or LAN support is listed. Exclude."
     },
     {
       "title": "Civil",
