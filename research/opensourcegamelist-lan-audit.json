@@ -59874,10 +59874,10 @@
           "url": "../developers/W.html#william_unsworth"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-time-trial; no-multiplayer-or-network-mode-in-original-or-community-edition",
+      "lan_evidence_url": "https://github.com/WAUthethird/Marble-Marcher-Community-Edition",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The original itch.io page describes a time-trial game: get the marble to the flag as fast as possible. The Community Edition README likewise describes completing single-player levels and lists its additions (custom levels, replay, settings, graphics) without multiplayer or networking. No LAN mode is documented in either the original or community edition. Excluded."
     },
     {
       "title": "Marblez",
