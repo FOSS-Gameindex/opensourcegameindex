@@ -117134,10 +117134,10 @@
           "url": "../developers/L.html#luckey_productions"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://luckeyproductions.itch.io/tux",
+      "decision": "excluded-local-only",
+      "notes": "The current Tux! project offers local Battle Mode for up to four people on one device; no LAN/network mode is documented. It is actively developed but does not qualify as LAN."
     },
     {
       "title": "Tuxemon",
