@@ -48957,10 +48957,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-same-device-only",
+      "lan_evidence_url": "https://happypenguin.yeold.org/games/iichantra.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The Linux Game Tome says the game supports up to two players sharing the same computer and explicitly marks network play unavailable. The official site and source entry show no newer game development after 2012; a later PortMaster update is a packaging port, not evidence that upstream game development resumed. OSGL lists the game inactive since 2012."
     },
     {
       "title": "Ikemen GO",
