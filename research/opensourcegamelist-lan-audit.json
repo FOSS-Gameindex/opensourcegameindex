@@ -88661,10 +88661,10 @@
           "url": "https://mesonbuild.com/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-tetris",
+      "lan_evidence_url": "https://gitlab.gnome.org/GNOME/quadrapassel",
+      "decision": "exclude",
+      "notes": "Quadrapassel is the GNOME single-player Tetris variant; no multiplayer mode is documented."
     },
     {
       "title": "Quake 2",
