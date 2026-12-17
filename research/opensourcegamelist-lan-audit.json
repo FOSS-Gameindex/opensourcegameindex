@@ -55054,10 +55054,10 @@
           "url": "../developers/S.html#stas_verberkt"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://docs.kde.org/stable_kf6/en/ksnakeduel/ksnakeduel/index.html",
+      "decision": "excluded-local-only",
+      "notes": "KSnakeDuel supports two human players, with separate keyboard shortcuts for Player 1 and Player 2 on one installation. KDE documents no network or LAN mode. The game is actively maintained."
     },
     {
       "title": "KSpaceDuel",
