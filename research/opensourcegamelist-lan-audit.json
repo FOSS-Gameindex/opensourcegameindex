@@ -125063,10 +125063,10 @@
           "url": "../developers/K.html#kurikai"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/acoto87/war1",
+      "decision": "excluded-no-lan",
+      "notes": "War1 ist ein laufender Warcraft: Orcs & Humans-Engine-Remake-Prototyp; die offizielle Projektseite beschreibt keinen Netzwerk- oder LAN-Spielmodus."
     },
     {
       "title": "War1gus",
