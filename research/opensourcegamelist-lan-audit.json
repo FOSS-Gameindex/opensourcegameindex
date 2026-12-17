@@ -30692,10 +30692,10 @@
           "url": "../developers/P.html#penguinflyer5234"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "up-to-4-hotseat-local-only; no-lan-networking",
+      "lan_evidence_url": "https://egoboo.sourceforge.net/about.html",
+      "decision": "excluded-local-only",
+      "notes": "The official project page describes play for up to four people using hotseat, which is local same-device play. Its 2008 development news says network functionality was still being worked on, and current project documentation does not describe LAN play. The latest stable release page lists 2.8.1; the source repository had activity through 2025, but this title does not provide a documented LAN mode."
     },
     {
       "title": "Einstein Puzzle",
