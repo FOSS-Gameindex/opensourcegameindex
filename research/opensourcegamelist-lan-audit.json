@@ -40379,10 +40379,10 @@
           "url": "../developers/R.html#robertflavia"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-local-discovery-and-ip-join",
+      "lan_evidence_url": "https://github.com/Pyrdacor/freeserf.net",
+      "decision": "excluded-source-already-crawled",
+      "notes": "Freeserf.net, the separate C# remake/extension, has a confirmed experimental LAN mode: local servers are discovered automatically or players can join by IP/hostname; the project documents TCP/UDP port 5067 and cross-platform play. Version 2.2.11 was released 2026-10-20. The official source repository https://github.com/Pyrdacor/freeserf.net was already listed in crawled_urls.json during the preceding Freeserf audit, so the repository rule excludes adding this title."
     },
     {
       "title": "FreeSiege",
