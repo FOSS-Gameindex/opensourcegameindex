@@ -15889,10 +15889,10 @@
           "url": "../developers/A.html#arnoansems"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-network-mode-documented",
+      "lan_evidence_url": "https://github.com/ArnoAnsems/CatacombGL",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The actively maintained CatacombGL source port improves rendering and supports the Catacomb 3D games, but its official README documents only single-player controls and no multiplayer/network support. Excluded from the LAN catalog."
     },
     {
       "title": "CatacombSDL",
