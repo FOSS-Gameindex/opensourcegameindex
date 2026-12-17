@@ -96409,10 +96409,10 @@
           "url": "../developers/V.html#vasiliy_yeremeyev"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/vayerx/shadowgrounds",
+      "decision": "excluded-maintenance-stale",
+      "notes": "This inactive reverse-engineering project is incomplete and requires the original commercial Shadowgrounds assets. No working LAN/multiplayer mode is documented."
     },
     {
       "title": "shapez",
