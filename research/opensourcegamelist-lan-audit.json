@@ -118291,10 +118291,10 @@
           "url": "../developers/T.html#thomas_huth"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "http://www.ularn.org/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Ularn is a single-player roguelike dungeon crawler and provides no network or LAN multiplayer. It has been inactive since 2018."
     },
     {
       "title": "UlDunAd",
