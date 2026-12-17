@@ -107644,10 +107644,10 @@
           "url": "../developers/W.html#ward_muylaert"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified-LAN-supported-entry-already-present",
+      "lan_evidence_url": "https://github.com/supertuxkart/stk-code/blob/master/NETWORKING.md",
+      "decision": "already-in-osgi",
+      "notes": "SuperTuxKart has official instructions for hosting a LAN server without an online account; the OSGI entry already exists."
     },
     {
       "title": "SuperTuxParty",
