@@ -124695,10 +124695,10 @@
           "url": "../developers/E.html#eduard_strehlau"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://www.darkarts.co.za/vulture-for-nethack",
+      "decision": "excluded-stale",
+      "notes": "Vulture’s Eye ist ein seit 2015 inaktiver grafischer NetHack-Client; kein LAN-Mehrspielermodus belegt."
     },
     {
       "title": "VVVVVV",
