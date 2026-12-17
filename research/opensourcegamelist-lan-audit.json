@@ -47256,10 +47256,10 @@
           "url": "../developers/C.html#clint_bellanger"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player browser dungeon crawl; the project README documents solo keyboard, mouse, and touch controls and no multiplayer/network mode.",
+      "lan_evidence_url": "https://github.com/clintbellanger/heroine-dusk; https://heroinedusk.com/",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The README describes a basic dungeon crawl controlled by one player and documents no multiplayer or LAN mode. OSGL marks the project inactive since 2017. Excluded."
     },
     {
       "title": "Hex Game",
