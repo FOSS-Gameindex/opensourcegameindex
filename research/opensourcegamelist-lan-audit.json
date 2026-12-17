@@ -47850,10 +47850,10 @@
           "url": "../developers/R.html#rene_mohring"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Board-game project whose description only says internet play was planned; the project remained in planning and no implemented multiplayer or LAN mode is evidenced.",
+      "lan_evidence_url": "https://sourceforge.net/projects/hnefatafl/; https://gitlab.com/soderlund/hnefatafl",
+      "decision": "excluded-lan-unconfirmed-inactive",
+      "notes": "The SourceForge project description says the first version would support play over the internet, while its status remains Planning and its last update was 2014-05-12. This is not evidence of an implemented LAN mode. Excluded as inactive with LAN capability unconfirmed."
     },
     {
       "title": "Hocoslamfy",
