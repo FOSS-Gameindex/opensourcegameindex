@@ -108621,10 +108621,10 @@
           "url": "../developers/T.html#the_diligent_circle"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-educational-rpg-no-LAN-evidence",
+      "lan_evidence_url": "https://tangomon-game.github.io/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Tangomon is an inactive educational monster-battling RPG; I found no documentation of network or LAN multiplayer."
     },
     {
       "title": "Tank: Zone of Death",
