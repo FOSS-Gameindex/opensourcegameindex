@@ -106597,10 +106597,10 @@
           "url": "https://github.com/smbx/smbx-legacy-source.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-only-multiplayer-commercial-content",
+      "lan_evidence_url": "https://www.smbxgame.com/",
+      "decision": "excluded-local-only",
+      "notes": "The OSGL entry is an inactive SMBX source release with same-device local/split-screen multiplayer, no LAN mode, and proprietary Mario game content; unsuitable for OSGI inclusion."
     },
     {
       "title": "Super Methane Brothers",
