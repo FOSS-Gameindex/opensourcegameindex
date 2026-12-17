@@ -86719,10 +86719,10 @@
           "url": "../developers/S.html#sixth_floor_labs"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-not-confirmed-stale",
+      "lan_evidence_url": "http://www.sixthfloorlabs.com/projects/alexandria/",
+      "decision": "exclude",
+      "notes": "The legacy Project Alexandria entry has no accessible, reliable documentation confirming a LAN mode; project is inactive since 2007."
     },
     {
       "title": "Project Alice",
