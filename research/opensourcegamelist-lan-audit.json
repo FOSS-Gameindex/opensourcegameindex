@@ -63441,10 +63441,10 @@
           "url": "../developers/R.html#robert_mikhayelyan"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Windows-only Rust port of a classic single-player Minesweeper game; repository README and app entry point expose no multiplayer or networking mode",
+      "lan_evidence_url": "https://github.com/robmikh/minesweeper-rs",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is actively maintained and MIT-licensed, but it is a single-player puzzle rather than a LAN game."
     },
     {
       "title": "Minesweeper.Zone",
