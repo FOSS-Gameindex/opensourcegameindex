@@ -112984,10 +112984,10 @@
           "url": "../developers/H.html#harsh_vakharia"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Threes-C is a single-player 2048-style puzzle and is inactive; no multiplayer mode is documented."
     },
     {
       "title": "Threes.el",
