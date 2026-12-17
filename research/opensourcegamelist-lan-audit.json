@@ -117952,10 +117952,10 @@
           "url": "../developers/Z.html#zod"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://duion.com/games/uebergame/main",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Uebergame supports LAN discovery and direct-IP joins, and the host can run a local dedicated server. Its last release was 1.1.2.0 in December 2018 and no current release/maintenance activity is evident, so it does not meet the active-maintenance requirement."
     },
     {
       "title": "UFO2000",
