@@ -85404,10 +85404,10 @@
           "url": "../developers/T.html#teemu_j_takanen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-multiplayer-lan-unconfirmed",
+      "lan_evidence_url": "https://sourceforge.net/projects/planets/",
+      "decision": "exclude",
+      "notes": "Project describes TCP/IP multiplayer for up to 70 players, but available documentation does not establish a LAN mode or local-server setup; project inactive since 2003. Excluded because LAN support is unconfirmed and maintenance is stale."
     },
     {
       "title": "Plee the Bear",
