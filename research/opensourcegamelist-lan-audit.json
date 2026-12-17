@@ -56450,10 +56450,10 @@
           "url": "../developers/T.html#thomas_zeugner"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-solo-puzzle-remake-no-network-mode",
+      "lan_evidence_url": "https://github.com/tomsoftware/Lemmings.ts",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official site and source README describe Lemmings.ts as a browser remake supporting variants of the original Lemmings game, with original game data files required. Its documented features are solo puzzle gameplay; no multiplayer or LAN mode is listed. Excluded because LAN multiplayer is not evidenced."
     },
     {
       "title": "Lemmini",
