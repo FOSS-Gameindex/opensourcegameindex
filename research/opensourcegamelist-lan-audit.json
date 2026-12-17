@@ -33499,10 +33499,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-two-ship-shooter; no-multiplayer-mode; inactive",
+      "lan_evidence_url": "https://gamelog.gg/games/excellent-bifurcation",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Excellent Bifurcation is a single-player shooter in which one person controls two ships simultaneously. The official/archived game description and Debian package synopsis document no multiplayer or networking. The original release dates to 2007 and the game is inactive. It is not LAN-capable and is excluded."
     },
     {
       "title": "Executive Man",
