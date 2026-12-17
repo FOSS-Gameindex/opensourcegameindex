@@ -133697,10 +133697,10 @@
           "url": "../developers/B.html#bill_kendrick"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-network-excluded-stale",
+      "lan_evidence_url": "http://www.newbreedsoftware.com/3dpong/",
+      "decision": "The original New Breed Software 3D Pong supports two-player network play via X11 displays, but the project has been inactive since 2004 and the mode relies on remote X display rather than a standalone LAN client/server setup.",
+      "notes": "https://happypenguin.yeold.org/games/3d-pong.html"
     },
     {
       "title": "3d.city",
