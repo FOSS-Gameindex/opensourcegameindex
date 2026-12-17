@@ -41888,10 +41888,10 @@
           "url": "../developers/R.html#robert_ramsay"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Experimental LAN networking discussed in 2010; no verified released/playable LAN mode",
+      "lan_evidence_url": "https://groups.google.com/g/galaxymage-redux-dev/c/VV6XAw5rrYM; https://sourceforge.net/projects/galaxymageredux/",
+      "decision": "excluded-inactive-incomplete",
+      "notes": "A 2010 developer thread reports one successful LAN connection but also reports clients failing to connect to another computer, and the discussion describes a basic chat client while networking still needed implementation. SourceForge still lists the project as Pre-Alpha and records its last update as 2015-06-03; the GitHub repository is explicitly a backup export. No maintained release with a verified playable LAN mode was found, so it is excluded from OSGI."
     },
     {
       "title": "GalaxyNG",
