@@ -99149,10 +99149,10 @@
           "url": "../developers/Z.html#zillode"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-same-device-only",
+      "lan_evidence_url": "https://github.com/Zillode/Slot-Racers",
+      "decision": "excluded-local-only",
+      "notes": "The 2008 GPL remake is a two-player game, but the available project descriptions document only same-computer play; no LAN/network mode is evidenced."
     },
     {
       "title": "Slune",
