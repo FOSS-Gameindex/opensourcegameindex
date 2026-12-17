@@ -89827,10 +89827,10 @@
           "url": "../developers/M.html#markus_hackspacher"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-roguelike-stale",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/R.html#ransack",
+      "decision": "exclude-maintenance-stale",
+      "notes": "Ransack is an inactive since 2016 Python roguelike. The project description and repository information document no multiplayer or networking."
     },
     {
       "title": "Rapid Dominance",
