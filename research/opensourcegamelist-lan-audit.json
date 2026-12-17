@@ -49706,10 +49706,10 @@
           "url": "https://maven.apache.org/index.html"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://creatorcsie.github.io/NotchGame/Applet%26JNLP/Mario/",
+      "decision": "excluded-no-LAN",
+      "notes": "The original Java game’s published controls describe one keyboard-controlled Mario and no multiplayer mode. The listed GitHub repository is an old compatibility port with no active development or network-play documentation. No LAN support was verified. The current HTML5 port is cataloged separately as “Infinite Mario in HTML5”."
     },
     {
       "title": "Infinite Mario in HTML5",
