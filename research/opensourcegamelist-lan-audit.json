@@ -34841,10 +34841,10 @@
           "url": "../developers/T.html#todor_balabanov"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle; no-multiplayer-mode-documented",
+      "lan_evidence_url": "https://github.com/VelbazhdSoftwareLLC/Fish-Rings-for-Android",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository and F-Droid describe Fish Rings as a simple Rubik’s Cube-like puzzle game; neither documents multiplayer or network play. Current F-Droid builds show the Android app remains buildable, but it does not qualify as a LAN title."
     },
     {
       "title": "Fitzquake",

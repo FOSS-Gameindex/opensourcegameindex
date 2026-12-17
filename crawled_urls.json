@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T03:31:13Z",
+  "generated_at_utc": "2026-12-17T03:31:36Z",
   "urls": [
     "http://a-nikolaev.github.io/curseofwar/",
     "http://abagames.sakura.ne.jp/16/consomaton/",
@@ -726,6 +726,7 @@
     "https://ezquake.com/info/getting-started.html",
     "https://f-droid.org//packages/com.serwylo.beatgame/",
     "https://f-droid.org/de/packages/de.mwvb.blockpuzzle/index.html",
+    "https://f-droid.org/de/packages/eu.veldsoft.fish.rings/",
     "https://f-droid.org/de/packages/se.tube42.kidsmem.android/",
     "https://f-droid.org/en/packages/ch.logixisland.anuto/",
     "https://f-droid.org/en/packages/com.dozingcatsoftware.dodge/",
@@ -1218,6 +1219,9 @@
     "https://github.com/Vakarias/farcolony.git",
     "https://github.com/ValHaris/asc-hq",
     "https://github.com/ValHaris/asc-hq.git",
+    "https://github.com/VelbazhdSoftwareLLC/Fish-Rings-for-Android",
+    "https://github.com/VelbazhdSoftwareLLC/FishRingsForAndroid",
+    "https://github.com/VelbazhdSoftwareLLC/FishRingsForAndroid.git",
     "https://github.com/VenKamikaze/",
     "https://github.com/VenKamikaze/BitRiot",
     "https://github.com/VenKamikaze/BitRiot.git",
@@ -3277,6 +3281,7 @@
     "https://trilarion.github.io/opensourcegames/games/F.html#fire_strike_retro",
     "https://trilarion.github.io/opensourcegames/games/F.html#first_strike",
     "https://trilarion.github.io/opensourcegames/games/F.html#fish_fillets-next_generation",
+    "https://trilarion.github.io/opensourcegames/games/F.html#fish_rings_for_android",
     "https://trilarion.github.io/opensourcegames/games/G.html",
     "https://trilarion.github.io/opensourcegames/games/G.html#gang_garrison_2",
     "https://trilarion.github.io/opensourcegames/games/H.html",
