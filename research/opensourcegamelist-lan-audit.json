@@ -133385,10 +133385,10 @@
           "url": "../developers/W.html#woahscam"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-self-hosted-lan-server",
+      "lan_evidence_url": "The active AGPL server can be built and started locally; a self-hosting reference documents changing the client target to the local server IP. Project documentation says self-hosting is unsupported and original game client/cache data is required, so setup is for experienced users.",
+      "decision": "added-2009scape",
+      "notes": "https://gitlab.com/2009scape/2009scape"
     },
     {
       "title": "2048",
