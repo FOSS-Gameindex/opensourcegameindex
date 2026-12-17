@@ -48735,10 +48735,10 @@
           "url": "../developers/P.html#paul_wise"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-coop-same-device-only",
+      "lan_evidence_url": "https://sourceforge.net/p/tomatoes/news/",
+      "decision": "excluded-local-only",
+      "notes": "The official 1.5 release announcement describes a two-player cooperative mode but does not document networking. The 2026 browser port likewise labels multiplayer as local, 1–2 players. The original game is listed as inactive since 2004 and the SourceForge project last updated in 2013, so it is not actively maintained. No LAN mode verified."
     },
     {
       "title": "ICBM3D",
