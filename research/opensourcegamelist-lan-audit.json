@@ -13369,10 +13369,10 @@
           "url": "../developers/X.html#xavier_antoviaque"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-web-multiplayer-self-hostable-server; lan-mode-not-documented",
+      "lan_evidence_url": "https://github.com/farsides/cardstories",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The open-source card game supports online multiplayer through a web application and server. Its README documents deploying a web server/service, but no LAN mode or LAN-supported play configuration; accounts/invitations are part of the service. Last source commit was in 2012, so it is not actively maintained."
     },
     {
       "title": "Carnage3D",
