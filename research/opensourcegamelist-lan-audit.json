@@ -9883,10 +9883,10 @@
           "url": "https://en.wikipedia.org/wiki/Microsoft_Visual_Studio"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-survival-shooter; no-multiplayer-or-network-mode",
+      "lan_evidence_url": "https://taytay.itch.io/bloodworks",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The developer describes a solo survival game with one player fighting waves of monsters; the Steam listing explicitly marks it Single-player. No LAN or network multiplayer is documented in the official itch.io page or source repository. OSGL marks the project inactive since 2018."
     },
     {
       "title": "Blue Nebula",
