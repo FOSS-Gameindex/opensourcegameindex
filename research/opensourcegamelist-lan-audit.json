@@ -88143,10 +88143,10 @@
           "url": "../developers/O.html#oliver_faircliff"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-tcp-self-host",
+      "lan_evidence_url": "https://github.com/itsapi/pycraft/blob/master/network.py",
+      "decision": "add",
+      "notes": "The current Pycraft release has a built-in multiplayer server and remote client. The server binds to 0.0.0.0 over TCP, and clients connect using a server IP and port, so it supports LAN play. GitHub lists a 2026 v2.2 release, despite the stale inactive label in OSGL. GPL-2.0; terminal-based 2D Minecraft-inspired game."
     },
     {
       "title": "Pygame---Alien-Invasion",

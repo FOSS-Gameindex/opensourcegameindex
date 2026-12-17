@@ -1,0 +1,67 @@
+{
+  "game_id": "pycraft",
+  "title": "Pycraft",
+  "description": {
+    "de": "Terminalbasiertes 2D-Spiel im Minecraft-Stil mit gemeinsamem Servermodus. Der Host startet einen Server, Clients verbinden sich über IP und TCP-Port.",
+    "en": "Terminal-based 2D Minecraft-inspired game with a shared server mode. The host starts a server and clients connect using its IP address and TCP port.",
+    "fr": "Jeu 2D en terminal inspiré de Minecraft, avec mode serveur partagé. L’hôte démarre un serveur et les clients s’y connectent par adresse IP et port TCP."
+  },
+  "publisher": "Pycraft contributors",
+  "genre": "Sandbox",
+  "lan_supported": true,
+  "max_players": "Not specified",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/itsapi/pycraft",
+  "community_url": "https://github.com/itsapi/pycraft/issues",
+  "download_url": "https://github.com/itsapi/pycraft/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/P.html#pycraft",
+  "links": [
+    {
+      "label": "Source code (GPL-2.0)",
+      "url": "https://github.com/itsapi/pycraft"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/itsapi/pycraft/releases"
+    },
+    {
+      "label": "Network and server implementation",
+      "url": "https://github.com/itsapi/pycraft/blob/master/network.py"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/P.html#pycraft"
+    }
+  ],
+  "category": "Sandbox",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
