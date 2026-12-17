@@ -47805,10 +47805,10 @@
           "url": "../developers/S.html#steven"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Hexen source-code modification with multiplayer absent: the repository TODO explicitly says networking/multiplayer support still needs to be added.",
+      "lan_evidence_url": "https://github.com/sezero/hhexen; https://hhexen.sourceforge.net/hhexen.html",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "Although the source contains inherited network-game code, its project TODO states “Add networking (multiplayer) support,” and WADFILES warns that multiplayer code cannot currently be tested. No usable LAN mode is documented. Excluded; the repository has recent commits despite OSGL’s older inactive status."
     },
     {
       "title": "Hnefatafl",
