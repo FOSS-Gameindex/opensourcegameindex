@@ -30735,10 +30735,10 @@
           "url": "../developers/A.html#alex_karabanov"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-logic-puzzle; no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/lksj/einstein-puzzle",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes a logic puzzle in which one player arranges cards from positional clues; it documents no multiplayer or networking. The old project website is archived and OSGL marks the game inactive since 2005. It is not LAN-capable."
     },
     {
       "title": "Elevator Saga",
