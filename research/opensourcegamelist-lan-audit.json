@@ -132590,10 +132590,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "unverified-engine",
+      "lan_evidence_url": "ZGloom reimplements Gloom, whose original release had network multiplayer, but the current reimplementation does not document networking. Its project license is unclear and depends on original game data.",
+      "decision": "excluded-unverified",
+      "notes": "https://github.com/Swizpig/ZGloom"
     },
     {
       "title": "Znax",
