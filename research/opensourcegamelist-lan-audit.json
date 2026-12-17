@@ -71443,10 +71443,10 @@
           "url": "../developers/R.html#r1sc"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/r1sc/Open76",
+      "decision": "excluded-no-multiplayer-incomplete-original-required",
+      "notes": "The linked Open76 repository is an incomplete Unity engine reimplementation: its README says the vehicle simulation does not work yet and running it requires an installed copy of Interstate '76. It documents no multiplayer or LAN mode. The original commercial Interstate '76 does support LAN, but that capability is not implemented by Open76; the original game data is proprietary."
     },
     {
       "title": "openage",
