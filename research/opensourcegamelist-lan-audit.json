@@ -28669,10 +28669,10 @@
           "url": "../developers/Y.html#yellow"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified-lan-and-direct-ip; up-to-8-players; 2-player-campaign-coop",
+      "lan_evidence_url": "https://dunelegacy.com/coop.html",
+      "decision": "already-in-osgi",
+      "notes": "The listed legacy project is represented in OSGI as Dune City / Dune Legacy. The official current project documentation confirms desktop LAN and direct-IP multiplayer; campaign co-op uses two commanders sharing one house, and custom games also support LAN. The official release history records continuing releases, including 1.0.876 on 2026-11-22. The official SourceForge download page links current builds and code repository. Updated the existing OSGI entry with current source, downloads, release history, and LAN/co-op guide. Eight-player capacity is demonstrated in the official metaserver listing for a multiplayer game; campaign co-op is two players."
     },
     {
       "title": "Dungeon",
