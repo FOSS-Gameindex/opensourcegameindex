@@ -125931,10 +125931,10 @@
           "url": "https://git.savannah.gnu.org/git/adonthell/adonthell-wastesedge.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "http://adonthell.nongnu.org/download/index.html",
+      "decision": "excluded-no-lan",
+      "notes": "Waste’s Edge ist ein Einzelspieler-Adventure für die Adonthell-Engine; kein LAN-Mehrspielermodus dokumentiert."
     },
     {
       "title": "Waterkube",
