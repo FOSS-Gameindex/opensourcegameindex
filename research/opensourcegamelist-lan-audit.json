@@ -27414,10 +27414,10 @@
           "url": "https://github.com/skynettx/dosraptor.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player DOS vertical shooter; no multiplayer or LAN mode",
+      "lan_evidence_url": "https://github.com/skynettx/dosraptor",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The listed GPL source project is the original Raptor: Call of the Shadows DOS game v1.2. The game is single-player, and neither its source README nor the original game references network or LAN play. Excluded from the LAN catalog."
     },
     {
       "title": "Double Damnation",
