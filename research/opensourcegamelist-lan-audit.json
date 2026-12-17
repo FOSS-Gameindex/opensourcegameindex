@@ -68931,10 +68931,10 @@
           "url": "../developers/O.html#olli_etuaho"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://packages.debian.org/trixie/m68k/oneisenough",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "One is enough is a single-player 2D platform/arcade game about converting computer-controlled balls. The Debian manual lists only single-player keyboard controls; no multiplayer or LAN mode is documented. The latest release was in 2007 and OSGL marks it inactive since 2008. Excluded."
     },
     {
       "title": "One Way To Go",
