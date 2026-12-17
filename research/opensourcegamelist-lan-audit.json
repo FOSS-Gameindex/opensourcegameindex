@@ -9560,10 +9560,10 @@
           "url": "../developers/P.html#poul_sander"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "current-local-two-player-only-network-play-removed-in-2-0",
+      "lan_evidence_url": "https://blockattack.net/",
+      "decision": "excluded-local-only",
+      "notes": "The current version (2.10) has a local two-player VS mode but no LAN. The maintainer states network play was removed in version 2.0 because the old implementation worked poorly; a multiplayer lobby remains a future plan, not an implemented feature. Earlier releases did support network play, but not the current release."
     },
     {
       "title": "Block Puzzle Stone Wars",
