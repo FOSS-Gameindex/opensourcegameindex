@@ -53226,10 +53226,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://docs.kde.org/stable_kf6/en/kigo/kigo/kigo.pdf",
+      "decision": "excluded-local-only",
+      "notes": "The current Kigo handbook supports two players on one game board, with optional computer opponents and Go engines. It describes setting both player names and taking turns in the same game instance; no network or LAN connection is documented."
     },
     {
       "title": "kiki the nano bot",
