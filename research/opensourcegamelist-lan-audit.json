@@ -59170,10 +59170,10 @@
           "url": "../developers/R.html#richard_schneider"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-supported-host-or-join-up-to-3-players; actively-maintained-official-port",
+      "lan_evidence_url": "https://github.com/libsdl-org/Maelstrom",
+      "decision": "added-as-maelstrom",
+      "notes": "The OSGL entry points to the older richardjs fork; current development is in the official libsdl-org/Maelstrom project. The upstream README documents host/join multiplayer with up to three players, including players on the local network; Steam lists LAN PvP and LAN co-op. The source is licensed under Zlib, latest release is 4.0.2 (2026-06-27), and the latest commit is 2026-12-08. Added as games/maelstrom."
     },
     {
       "title": "MafiaUnity",
