@@ -114791,10 +114791,10 @@
           "url": "../developers/M.html#miloslav_nenadal"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/nenadalm/Train",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Train is a single-player implementation of a DOS puzzle game; no multiplayer or network play is documented."
     },
     {
       "title": "Transcend",
