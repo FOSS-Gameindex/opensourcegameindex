@@ -85253,10 +85253,10 @@
           "url": "../developers/D.html#david_fernandez"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-device-multiplayer-up-to-9; no-network-code",
+      "lan_evidence_url": "https://github.com/dftec-es/planetcon",
+      "decision": "excluded-local-only",
+      "notes": "PlanetCon supports 1–9 players against AI or other people on the same device; its upstream README documents no network/LAN mode."
     },
     {
       "title": "Planet Lander",
