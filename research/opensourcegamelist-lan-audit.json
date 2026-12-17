@@ -127462,10 +127462,10 @@
           "url": "../developers/Z.html#zeke_walker"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "hosted-browser-MMO-no-LAN-server",
+      "lan_evidence_url": "https://sourceforge.net/projects/phaosrpg/",
+      "decision": "excluded-online-service",
+      "notes": "OSGL describes this as a browser-based online RPG. The old project is inactive; no supported self-hosted LAN server is documented, and listed assets have restricted licenses."
     },
     {
       "title": "WorldForge",
