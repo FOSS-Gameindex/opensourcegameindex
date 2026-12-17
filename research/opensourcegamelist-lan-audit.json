@@ -67446,10 +67446,10 @@
           "url": "../developers/S.html#stephane_denis"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://happypenguin.yeold.org/games/no-gravity.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "No Gravity Classic is an open-source single-player space combat campaign. The Linux Game Tome explicitly marks both multiplayer and network play as unsupported. It is an inactive legacy title according to OSGL; recent SourceForge file activity does not establish multiplayer or ongoing game development. Excluded."
     },
     {
       "title": "Nodes-of-Yesod",
