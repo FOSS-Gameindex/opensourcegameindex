@@ -46013,10 +46013,10 @@
           "url": "../developers/J.html#jay_fenlason"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player roguelike; historical release and current archival sources document no multiplayer or LAN mode",
+      "lan_evidence_url": "https://homepages.cwi.nl/~aeb/games/hack/hack.html; https://nethackwiki.com/wiki/Hack_1.0.3",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The official historical page identifies Hack 1.0.3 as the last distributed version, sent in July 1985; RogueBasin describes the game as a single-character roguelike and lists its 1985 update. No multiplayer or network play is documented. Excluded because it is not LAN-capable and the original project is inactive."
     },
     {
       "title": "Hale",
