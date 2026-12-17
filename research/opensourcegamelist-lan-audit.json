@@ -29641,10 +29641,10 @@
           "url": "../developers/J.html#joseph_hewitt"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-turn-based-rpg; no-network-multiplayer-or-lan-mode-documented",
+      "lan_evidence_url": "https://sourceforge.net/projects/dmonkey/",
+      "decision": "excluded-inactive-no-lan",
+      "notes": "The official SourceForge project describes a turn-based combat tactics RPG and records its last update as 2014; the only listed release files date to 2010. The game is a single-player party RPG and no LAN or network multiplayer mode is documented. It is inactive and not eligible for the LAN catalog."
     },
     {
       "title": "Dungeon of Quake",
