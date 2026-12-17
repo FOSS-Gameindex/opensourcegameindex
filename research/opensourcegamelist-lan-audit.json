@@ -74026,10 +74026,10 @@
           "url": "../developers/Y.html#yossi_mozgerashvily"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "historical-multiplayer-FPS-inactive",
+      "lan_evidence_url": "https://sourceforge.net/projects/openfrag/",
+      "decision": "exclude-inactive",
+      "notes": "The original OpenFrag was described as a multiplayer FPS, but the project is inactive (public development ended by 2013, and the catalog lists it inactive since 2008). No current maintained release is suitable for OSGI additions."
     },
     {
       "title": "OpenFront.io",
