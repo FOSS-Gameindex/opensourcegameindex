@@ -9,9 +9,11 @@
   "publisher": "OpenMoHAA Community",
   "genre": "First-person shooter",
   "lan_supported": true,
-  "runtime_support": ["native"],
+  "runtime_support": [
+    "native"
+  ],
   "website_url": "https://www.openmohaa.org/",
-  "community_url": "https://discord.gg/openmohaa",
+  "community_url": "https://discord.gg/NYtH58R",
   "download_url": "https://github.com/openmoh/openmohaa/releases",
   "page_url": "https://trilarion.github.io/opensourcegames/games/O.html#openmohaa",
   "links": [
@@ -64,5 +66,6 @@
   "game_start": {
     "file": "",
     "args": []
-  }
+  },
+  "discord_url": "https://discord.gg/NYtH58R"
 }
