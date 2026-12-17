@@ -110489,10 +110489,10 @@
           "url": "../developers/G.html#graeme_gott"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-jigsaw-puzzle",
+      "lan_evidence_url": "https://gottcode.org/tetzle/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Tetzle is a single-player jigsaw puzzle using tetromino-shaped pieces; no network or LAN mode is documented."
     },
     {
       "title": "The Battle for Wesnoth",
