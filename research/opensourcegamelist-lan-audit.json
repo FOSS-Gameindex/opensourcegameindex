@@ -72860,10 +72860,10 @@
           "url": "../developers/V.html#volca02"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "engine-only-inactive-no-game-LAN-mode",
+      "lan_evidence_url": "https://github.com/volca02/openDarkEngine",
+      "decision": "exclude-engine-only-inactive",
+      "notes": "openDarkEngine is an inactive engine project for the commercial Thief games, not a standalone playable game entry. The repository and listed project materials do not document an independent LAN mode."
     },
     {
       "title": "opendf",
