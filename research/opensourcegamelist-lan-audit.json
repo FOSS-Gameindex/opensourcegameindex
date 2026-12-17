@@ -32343,10 +32343,10 @@
           "url": "../developers/I.html#indiana_kernick"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-pacman-tutorial; no-network-multiplayer; upstream-stale",
+      "lan_evidence_url": "https://github.com/indianakernick/EnTT-Pacman",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes EnTT Pacman as a tutorial/example game and documents only local single-player play; it contains no network or LAN multiplayer feature. The repository has no stable release and its latest push was 2024-01-24, so it is also not actively maintained. Excluded."
     },
     {
       "title": "Eos, Dawn of Light: A Space Opera",
