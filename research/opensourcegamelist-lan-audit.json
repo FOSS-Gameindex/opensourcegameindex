@@ -60152,10 +60152,10 @@
           "url": "../developers/V.html#voller"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "pre-alpha turn-based strategy; no-multiplayer-or-network-mode-found; abandoned",
+      "lan_evidence_url": "https://sourceforge.net/projects/mars/",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "SourceForge describes the game as a pre-alpha turn-based strategy project, last updated in 2013; its source tree has no commits after 2008. No multiplayer or LAN mode is documented in its project description or source project pages. Excluded."
     },
     {
       "title": "Matchimals.fun",
