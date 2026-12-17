@@ -93536,10 +93536,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/S.html#rufasswap",
+      "decision": "excluded-no-lan",
+      "notes": "RufasSwap is an open-source puzzle game with no documented multiplayer/network mode."
     },
     {
       "title": "RuneLite",
