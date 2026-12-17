@@ -106185,10 +106185,10 @@
           "url": "../developers/T.html#tapio_vierros"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-direct-connect-local-network",
+      "lan_evidence_url": "https://stuntrally3.gitlab.io/stuntrally3/docs/multiplayer/",
+      "decision": "added",
+      "notes": "Stunt Rally 3 supports direct-connect play over a local network (up to 6 players). Its master server is unavailable, but direct IP connection works. Development resumed in November 2026; GPL-3.0."
     },
     {
       "title": "Sudokuki",
