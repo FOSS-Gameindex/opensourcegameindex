@@ -118695,10 +118695,10 @@
           "url": "../developers/W.html#whiteshark"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://usdx.eu/",
+      "decision": "excluded-local-only",
+      "notes": "UltraStar Deluxe supports several singers and microphones on one computer, but its official project documentation does not describe LAN multiplayer."
     },
     {
       "title": "UltraStar Play",
