@@ -85576,10 +85576,10 @@
           "url": "../developers/M.html#marien_raat"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-documented",
+      "lan_evidence_url": "https://github.com/raatmarien/Point-and-Hit",
+      "decision": "exclude",
+      "notes": "The official Android project describes a single-player action game; no multiplayer or LAN mode is documented."
     },
     {
       "title": "PokeMMO Online Realtime Multiplayer Game",
