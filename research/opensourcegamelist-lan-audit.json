@@ -44857,10 +44857,10 @@
           "url": "../developers/T.html#tommaso_schiavinotto"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-LAN/network multiplayer; host-server plus remote clients, up to 4 players",
+      "lan_evidence_url": "https://github.com/ctrl-z-bg/gav; https://downloads.tuxfamily.org/sdtraces/BottinHTML/Bottin_D-J_files/GPL_Arcade_Volleyball-11321.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "GAV supports a host server and remote clients; the project README describes several player/client arrangements, and the Linux game catalog explicitly identifies hot-seat and LAN play. It supports up to four players (two per side). The official SourceForge project page lists its last update as 2013-03-07; OSGL marks development inactive since 2006. It is not actively maintained, so it is excluded despite confirmed LAN support."
     },
     {
       "title": "Granatier",
