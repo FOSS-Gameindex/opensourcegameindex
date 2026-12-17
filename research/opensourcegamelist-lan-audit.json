@@ -114521,10 +114521,10 @@
           "url": "../developers/I.html#iamkun"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/iamkun/tower_game",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Tower Building Game is a single-player browser arcade game; its source and live demo document no multiplayer or LAN mode."
     },
     {
       "title": "Tower Defense",
