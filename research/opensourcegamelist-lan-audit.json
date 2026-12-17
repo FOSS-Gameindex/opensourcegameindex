@@ -46085,10 +46085,10 @@
           "url": "../developers/W.html#weedfreak"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player turn-based RPG; official project description and manual document no network multiplayer",
+      "lan_evidence_url": "https://sourceforge.net/projects/hale/; https://sourceforge.net/p/hale/wiki/Home/",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The official project summary and wiki describe a campaign RPG with tactical turn-based combat, without multiplayer or network play. SourceForge marks the project inactive and lists the final 0.7.0 release from 2017; OSGL dates inactivity to 2014. Excluded because it has no LAN mode and is inactive."
     },
     {
       "title": "Hammer of Thyrion",
