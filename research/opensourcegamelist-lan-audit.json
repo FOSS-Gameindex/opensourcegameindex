@@ -32387,10 +32387,10 @@
           "url": "../developers/E.html#eric_bieschke"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-udp-network-multiplayer-host-ip; source-stale",
+      "lan_evidence_url": "https://codeberg.org/osgames/eos-game",
+      "decision": "excluded-inactive-lan-supported",
+      "notes": "The Codeberg source includes UDP server and client networking: the host binds a configurable IP address and port (default 252525), and clients connect to the configured host address, so it can play over a LAN. The installation guide lists Python 2.5, pygame, pyode and python-memcached. The latest Codeberg commit is 2018-08-30, and SourceForge lists its last update as 2013-04-18; it is not actively maintained and is excluded from OSGI."
     },
     {
       "title": "Epiar",
