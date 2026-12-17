@@ -62000,10 +62000,10 @@
           "url": "../developers/R.html#ricardo_cruz"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "four-human-local-keyboard-racing-only; no-network-mode; inactive",
+      "lan_evidence_url": "https://github.com/rpmcruz/microracers",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "Microracers supports up to six racers, including four human players sharing one keyboard. The official README explicitly describes this local setup; no network mode is documented. The latest stable version dates to November 2005 and the unfinished 0.3 version was never completed. Excluded."
     },
     {
       "title": "MicroWar 2.0",
