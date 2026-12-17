@@ -26105,10 +26105,10 @@
           "url": "https://codeberg.org/osgames/digger_remastered.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "No LAN or multiplayer support found in the listed Codeberg source; separate Unix fork has SIP peer-to-peer multiplayer",
+      "lan_evidence_url": "https://codeberg.org/osgames/digger_remastered",
+      "decision": "excluded-no-lan-in-listed-project",
+      "notes": "The listed Codeberg repository mirrors Digger Remastered sources and has no network or multiplayer code/documentation. The official download page describes ports but no LAN mode. A separate Unix fork (sobomax/digger) does document two-player SIP networking, including direct peer-to-peer UDP, but that is not the listed Codeberg project/official Remastered distribution and its activity/licensing differs. Excluded this listed title from OSGI."
     },
     {
       "title": "Digital: A Love Story",
