@@ -47376,10 +47376,10 @@
           "url": "../developers/T.html#tom_beaumont"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player hexagonal tile puzzle; the official site describes the puzzle gameplay and no multiplayer/network mode.",
+      "lan_evidence_url": "https://hexahop.sourceforge.net/; https://trilarion.github.io/opensourcegames/games/H.html#hex-a-hop",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The official site describes a classic puzzle game with the same single-player gameplay across versions, and documents no multiplayer or LAN mode. OSGL marks the project inactive since 2013. Excluded."
     },
     {
       "title": "Hexalate",
