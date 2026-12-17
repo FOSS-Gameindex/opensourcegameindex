@@ -128147,10 +128147,10 @@
           "url": "https://codeberg.org/osgames/xarchon.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-evidence-inactive",
+      "lan_evidence_url": "https://xarchon.seul.org/",
+      "decision": "excluded-no-lan",
+      "notes": "Archived project describes an Archon-style strategy game, with no network/LAN play documented; development has been inactive since 2003."
     },
     {
       "title": "Xargon",
