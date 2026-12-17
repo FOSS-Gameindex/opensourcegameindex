@@ -86170,10 +86170,10 @@
           "url": "../developers/T.html#thefatninja"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-idle-simulation",
+      "lan_evidence_url": "https://github.com/nbollom/pq2",
+      "decision": "exclude",
+      "notes": "The official project is a Progress Quest remake/idle simulation. No multiplayer or networking is documented."
     },
     {
       "title": "PrBoom+",
