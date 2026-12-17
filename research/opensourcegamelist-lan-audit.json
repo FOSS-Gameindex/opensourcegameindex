@@ -61833,10 +61833,10 @@
           "url": "../developers/D.html#david_conway"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-remake; no-multiplayer-or-network-mode; archived",
+      "lan_evidence_url": "https://github.com/synkarius/micemen",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "The upstream project describes Mice Men: Remix as a remake of a DOS puzzle game and lists save-game features, but no multiplayer or networking. The repository has been archived since March 2026. Excluded."
     },
     {
       "title": "Micropolis",
