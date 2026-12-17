@@ -103023,10 +103023,10 @@
           "url": "https://gradle.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-single-player-arcade-shooter",
+      "lan_evidence_url": "https://gitlab.com/fgerbig/SpacePeng",
+      "decision": "excluded-maintenance-stale",
+      "notes": "SpacePeng! is an inactive since 2017 single-player arcade shooter; its project documentation provides no LAN mode."
     },
     {
       "title": "SpaceTrader for Java",
