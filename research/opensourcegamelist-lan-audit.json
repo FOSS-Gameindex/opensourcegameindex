@@ -23617,10 +23617,10 @@
           "url": "../developers/H.html#haroldo_de_oliveira_pinheiro"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Sega Master System arcade shooter; no multiplayer mode documented",
+      "lan_evidence_url": "https://github.com/haroldo-ok/datastorm",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes Data Storm as a Sega Master System clone of the single-screen Atari 2600 shooter Turmoil. The author’s instructions and project description show a solo arcade game; no multiplayer or LAN mode is documented. The OSGL entry reports the project inactive since 2017."
     },
     {
       "title": "Dave Gnukem",
