@@ -10873,10 +10873,10 @@
           "url": "../developers/V.html#valerian_saliou"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-java-remake; no-multiplayer-or-network-mode-documented",
+      "lan_evidence_url": "https://github.com/valeriansaliou/boulder-dash",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The developer describes a Java Boulder Dash remake using the MVC pattern; no multiplayer or LAN mode is documented. GitHub archived the repository on 2025-11-14, and OSGL marks it inactive since 2015."
     },
     {
       "title": "Bouncy the Hungry Rabbit",
