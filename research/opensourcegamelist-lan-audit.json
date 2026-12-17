@@ -60508,10 +60508,10 @@
           "url": "../developers/W.html#weblate_bot"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-platformer; no-multiplayer-or-network-mode; fork-archived",
+      "lan_evidence_url": "https://sourceforge.net/projects/meandmyshadow/",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "The official SourceForge project describes a puzzle platform game where the player controls a shadow that repeats their moves; listed features include levels, editor and addons, not multiplayer. The listed GitHub fork was archived in March 2025. No LAN multiplayer is documented. Excluded."
     },
     {
       "title": "Mechanized Assault & eXploration Reloaded",
