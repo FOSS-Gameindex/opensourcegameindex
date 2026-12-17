@@ -107967,10 +107967,10 @@
           "url": "../developers/M.html#martin_howe"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "LAN-capable-source-port-requires-commercial-game-data",
+      "lan_evidence_url": "https://www.pcgamingwiki.com/wiki/Shadow_Warrior",
+      "decision": "excluded-commercial-game-data",
+      "notes": "SWP is a Shadow Warrior source port whose game supports LAN multiplayer, but the port requires the commercial Shadow Warrior game data. The open-source port alone is not suitable as a self-contained OSGI game entry."
     },
     {
       "title": "Syndicate Wars Port",
