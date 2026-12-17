@@ -42697,10 +42697,10 @@
           "url": "../developers/M.html#mark"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "No LAN mode in the playable release; official FAQ identifies game as single-player only",
+      "lan_evidence_url": "https://gigalomania.sourceforge.net/; https://fredygames.com/games/gigalomania/",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The official game guide documents Tutorial, Single Island, and All Islands modes and no multiplayer/network option. The current playable build FAQ explicitly says Gigalomania is single-player only. A source header contains multiplayer enum values, but the official release documentation and shipped mode description do not expose a playable multiplayer mode. Excluded from OSGI LAN additions."
     },
     {
       "title": "Gilbert and the doors",
