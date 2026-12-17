@@ -89787,10 +89787,10 @@
           "url": "../developers/S.html#sergei_trofimovich"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-stale",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/R.html#raincat",
+      "decision": "exclude-maintenance-stale",
+      "notes": "Raincat is a single-player puzzle game and the catalog records it inactive since 2018; no multiplayer or LAN mode is documented."
     },
     {
       "title": "ransack",
