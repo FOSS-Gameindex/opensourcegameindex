@@ -107267,10 +107267,10 @@
           "url": "https://github.com/Alzter/SuperTux-Classic.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-remake-no-lan-mode",
+      "lan_evidence_url": "https://alzter-s.itch.io/supertux-classic",
+      "decision": "excluded-no-multiplayer",
+      "notes": "SuperTux Classic is a separate Godot reimplementation of the single-player platform game; no multiplayer or LAN mode is documented."
     },
     {
       "title": "SuperTuxKart",
