@@ -34474,10 +34474,10 @@
           "url": "../developers/A.html#alxm-5a4a59df"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "game-framework-not-a-game; no-multiplayer-mode",
+      "lan_evidence_url": "https://github.com/alxm/faur",
+      "decision": "excluded-not-a-game",
+      "notes": "The official repository describes Faur as a personal C game framework/library used to build the author’s hobby games, not as a playable game. Its README documents 2D graphics, input, sound and ECS components but no multiplayer networking feature. Not suitable as a game catalog entry."
     },
     {
       "title": "Fictional Air Combat",
