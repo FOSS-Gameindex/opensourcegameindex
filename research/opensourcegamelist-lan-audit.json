@@ -77935,10 +77935,10 @@
           "url": "../developers/D.html#daniel_church"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/anprogrammer/OpenRoads",
+      "decision": "excluded-no-multiplayer",
+      "notes": "OpenRoads ist eine TypeScript-Neuimplementierung des Rennspiels SkyRoads. Im offiziellen Repository wird keine Netzwerk- oder LAN-Funktion beschrieben; der letzte Projektstand stammt aus 2014."
     },
     {
       "title": "OpenRTS",
