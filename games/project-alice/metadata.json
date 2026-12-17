@@ -1,0 +1,69 @@
+{
+  "game_id": "project-alice",
+  "title": "Project Alice",
+  "description": {
+    "de": "Open-Source-Fortsetzung und Neufassung von Victoria II mit direktem Multiplayer über IP im LAN. Die Spieldateien von Victoria II werden benötigt.",
+    "en": "Open-source continuation and rewrite of Victoria II with direct IP multiplayer over LAN. Victoria II game files are required.",
+    "fr": "Continuation et réécriture open source de Victoria II avec multijoueur direct par IP sur réseau local. Les fichiers du jeu Victoria II sont requis."
+  },
+  "publisher": "Project Alice contributors",
+  "genre": "Grand strategy",
+  "lan_supported": true,
+  "max_players": "Not specified",
+  "runtime_support": [
+    "native",
+    "wine",
+    "proton"
+  ],
+  "website_url": "https://github.com/schombert/Project-Alice",
+  "community_url": "https://github.com/schombert/Project-Alice",
+  "download_url": "https://github.com/schombert/Project-Alice/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/P.html#project_alice",
+  "links": [
+    {
+      "label": "Official project and source code (GPL-3.0)",
+      "url": "https://github.com/schombert/Project-Alice"
+    },
+    {
+      "label": "User and multiplayer guide",
+      "url": "https://github.com/schombert/Project-Alice/blob/main/docs/user_guide.md"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/schombert/Project-Alice/releases"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/P.html#project_alice"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

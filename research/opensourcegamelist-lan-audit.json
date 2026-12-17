@@ -86772,10 +86772,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-direct-ip",
+      "lan_evidence_url": "https://github.com/schombert/Project-Alice/blob/main/docs/user_guide.md",
+      "decision": "add",
+      "notes": "The current official multiplayer guide documents hosting and joining directly by host IP, with default TCP port 1984; this supports LAN play without an internet relay. Official repository describes Project Alice as an open-source Victoria II continuation/rewrite, provides Windows and Linux AppImage builds, and requires Victoria II assets. Active project (current commits/release information in official repository)."
     },
     {
       "title": "Project Carrot",
