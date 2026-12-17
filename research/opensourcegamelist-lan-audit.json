@@ -9298,10 +9298,10 @@
           "url": "../developers/S.html#stephen_sweeney"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-campaign-no-network-mode-documented",
+      "lan_evidence_url": "https://www.parallelrealities.co.uk/games/blobAndConquer/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official game page describes a mission-based 3D action campaign, AI blob allies, and single-player features; it documents no network or LAN mode. The creator marks the game no longer actively maintained. The source code is GPL, while required game data assets are distributed separately and are not clearly open."
     },
     {
       "title": "Blobby Volley 2",
