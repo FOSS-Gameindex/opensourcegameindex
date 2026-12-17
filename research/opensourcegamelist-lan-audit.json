@@ -95458,10 +95458,10 @@
           "url": "../developers/S.html#sergio_martin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/NagyD/SDLPoP",
+      "decision": "excluded-no-lan",
+      "notes": "SDLPoP is a Prince of Persia source port/remake, and its official project documentation lists no multiplayer mode."
     },
     {
       "title": "Sea-Wolf",
