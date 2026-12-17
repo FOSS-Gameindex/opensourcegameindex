@@ -25883,10 +25883,10 @@
           "url": "../developers/Y.html#yamagi"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "LAN multiplayer documented; dedicated server supported; official warning limits use to trusted participants",
+      "lan_evidence_url": "https://dhewm3.org/",
+      "decision": "added",
+      "notes": "The official site explicitly says LAN/VPN multiplayer with trusted participants is acceptable despite a serious security flaw in the network code; public multiplayer is unsafe. dhewm3 is a GPL Doom 3 source port and is actively maintained (official site announced version 1.5.5 on 2026-06-08). The original Doom 3 game data must be legally obtained separately. Added with a prominent LAN-only warning and data requirement."
     },
     {
       "title": "Diablerie",

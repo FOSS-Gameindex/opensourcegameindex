@@ -1,0 +1,71 @@
+{
+  "game_id": "dhewm3",
+  "title": "dhewm3",
+  "description": {
+    "de": "GPL-lizenzierter Quellport von Doom 3 mit LAN-Mehrspieler. Doom-3-Spieldaten aus einer eigenen offiziellen Kopie sind erforderlich. Die Projektseite warnt vor unsicherem Netzwerkcode: nur mit vertrauenswürdigen Teilnehmenden im LAN oder VPN spielen.",
+    "en": "GPL-licensed source port of Doom 3 with LAN multiplayer. Original Doom 3 game data from an official copy are required. The project warns that the network code is insecure: play only with trusted participants on a LAN or VPN.",
+    "fr": "Portage source de Doom 3 sous licence GPL avec multijoueur en réseau local. Les données originales de Doom 3 d’une copie officielle sont nécessaires. Le projet signale une vulnérabilité du code réseau : jouer uniquement avec des personnes de confiance sur un réseau local ou VPN."
+  },
+  "publisher": "dhewm3 contributors",
+  "release_year": 2004,
+  "genre": "First-person shooter",
+  "lan_supported": true,
+  "runtime_support": [
+    "native",
+    "wine"
+  ],
+  "website_url": "https://dhewm3.org/",
+  "download_url": "https://github.com/dhewm/dhewm3/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/D.html#dhewm3",
+  "links": [
+    {
+      "label": "Project and GPL source code",
+      "url": "https://github.com/dhewm/dhewm3"
+    },
+    {
+      "label": "Official site, game data and security notice",
+      "url": "https://dhewm3.org/"
+    },
+    {
+      "label": "Downloads and releases",
+      "url": "https://github.com/dhewm/dhewm3/releases"
+    },
+    {
+      "label": "Changelog",
+      "url": "https://github.com/dhewm/dhewm3/blob/master/Changelog.md"
+    },
+    {
+      "label": "LAN multiplayer security guidance",
+      "url": "https://github.com/dhewm/dhewm3#-attention-do-not-play-doom3-online-"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
