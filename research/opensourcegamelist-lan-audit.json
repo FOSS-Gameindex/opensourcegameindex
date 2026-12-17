@@ -24904,10 +24904,10 @@
           "url": "../developers/V.html#vasco_alexandre_da_silva_costa"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player burglary simulation remake; no multiplayer mode documented",
+      "lan_evidence_url": "https://github.com/vcosta/derclou",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The SDL port is a burglary simulation remake of The Clue!/Der Clou!. The source repository and SourceForge project files provide no multiplayer or LAN mode evidence. Available releases/source updates are from 2019, and OSGL marks the project inactive since 2017."
     },
     {
       "title": "Descent 3",
