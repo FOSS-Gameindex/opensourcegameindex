@@ -20923,10 +20923,10 @@
           "url": "https://en.wikipedia.org/wiki/Autoconf"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://crimson.seul.org/",
+      "decision": "exclude",
+      "notes": "The official site explicitly supports network play, and a setup guide documents a network server/client mode for LAN; this is a turn-based two-player tactical game. However, the official site’s latest listed release is 0.5.3 from 2009, with last news in 2010, and OSGL marks it inactive since 2010. It meets LAN suitability but is excluded under the active-maintenance criterion."
     },
     {
       "title": "Critical Velocity",
