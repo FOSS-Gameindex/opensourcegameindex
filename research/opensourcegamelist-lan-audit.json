@@ -31508,10 +31508,10 @@
           "url": "../developers/X.html#xenega"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-ai-simulation; no-multiplayer-mode-documented",
+      "lan_evidence_url": "https://github.com/singularity/singularity",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official site describes a simulation in which one player controls a newly sentient AI, and the current repository documents no multiplayer or network game mode. The project is actively maintained (official v1.1 release in 2025; recent commits in 2026), but its network-related mechanics refer to in-game computer networks, not player networking. It is not LAN-capable."
     },
     {
       "title": "Endless Sky",
