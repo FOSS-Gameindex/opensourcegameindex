@@ -72909,10 +72909,10 @@
           "url": "../developers/K.html#kcat"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-engine-reimplementation-no-LAN",
+      "lan_evidence_url": "https://github.com/kcat/opendf",
+      "decision": "exclude-no-lan-original-game-context",
+      "notes": "opendf is a Daggerfall engine reimplementation. The project is aimed at the single-player RPG and has no documented multiplayer or LAN functionality; it is not an OSGI LAN candidate."
     },
     {
       "title": "OpenDiablo2",
