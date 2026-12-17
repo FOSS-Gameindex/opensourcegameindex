@@ -12107,10 +12107,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "http://gvlsywt.cluster051.hosting.ovh.net/dev/burgerspace.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "BurgerSpace is a BurgerTime-inspired arcade game. Its official website is no longer accessible, and OSGL lists no multiplayer tags or features; the project is marked inactive since 2013. No LAN or network multiplayer mode is documented."
     },
     {
       "title": "Bygfoot",
