@@ -9611,10 +9611,10 @@
           "url": "../developers/S.html#soltaufintel"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "offline-asynchronous-score-and-save-exchange; no-network-play",
+      "lan_evidence_url": "https://f-droid.org/de/packages/de.mwvb.blockpuzzle/index.html",
+      "decision": "excluded-local-only",
+      "notes": "Stone Wars calls itself multiplayer, but its official description says the game runs entirely offline and players exchange the saved quadrant data through another app (for example WhatsApp); no LAN or live network mode. The F-Droid listing shows version 7.0 from 2021 and no permissions; not a current LAN candidate."
     },
     {
       "title": "BlockOut II",
