@@ -56306,10 +56306,10 @@
           "url": "../developers/M.html#michael_speck"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-server-client;default-port-2002;up-to-30-clients",
+      "lan_evidence_url": "https://lgames.sourceforge.io/LBreakout2/manual/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official manual confirms network play against another human through a server. It gives default server port 2002, default capacity 30 users, and explicitly instructs LAN players to use the host machine's eth0 IP address. The official game page states LBreakout2 is no longer maintained and recommends LBreakoutHD, so it does not meet OSGI's current-maintenance requirement despite confirmed LAN support."
     },
     {
       "title": "LBreakoutHD",
