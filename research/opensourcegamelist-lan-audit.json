@@ -129848,10 +129848,10 @@
           "url": "https://en.wikipedia.org/wiki/Make_(software)"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-game-inactive",
+      "lan_evidence_url": "https://github.com/jwm-art-net/XorCurses",
+      "decision": "excluded-single-player",
+      "notes": "Archived ncurses remake of XOR is a single-player puzzle game; no network or LAN play documented and development stopped in 2012."
     },
     {
       "title": "XPilot",
