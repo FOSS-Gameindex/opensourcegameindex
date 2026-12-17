@@ -87811,10 +87811,10 @@
           "url": "../developers/L.html#lars_pontoppidan"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle",
+      "lan_evidence_url": "https://blackgrain.dk/games/puzzlevibes/",
+      "decision": "exclude",
+      "notes": "Puzzle Vibes is a single-player puzzle game according to its project page; no multiplayer mode is documented."
     },
     {
       "title": "PyBreak360",
