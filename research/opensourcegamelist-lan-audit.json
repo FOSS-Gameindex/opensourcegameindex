@@ -84496,10 +84496,10 @@
           "url": "../developers/Z.html#zugz"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-multiplayer-mode",
+      "lan_evidence_url": "https://github.com/Luomu/pioneer/wiki/FAQ",
+      "decision": "excluded-single-player",
+      "notes": "Pioneer is explicitly a single-player space adventure. Its official FAQ says there will be no multiplayer; current development activity does not change that."
     },
     {
       "title": "Pioneers",
