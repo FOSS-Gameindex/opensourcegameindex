@@ -53724,10 +53724,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/klines/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The current KDE application page explicitly describes Kolor Lines as a one-player high-score puzzle; no multiplayer mode is available."
     },
     {
       "title": "Klooni 1010!",
