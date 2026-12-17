@@ -96010,10 +96010,10 @@
           "url": "../developers/Z.html#zi"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/aarcangeli/Serious-Sam-Android",
+      "decision": "confirmed-inherited-lan-but-stale",
+      "notes": "This Android port is based on Serious Engine and inherits its network multiplayer, including LAN; OSGL marks it inactive since 2020, and original commercial game data is required. Exclude under current maintenance policy."
     },
     {
       "title": "Settlers III remake",
