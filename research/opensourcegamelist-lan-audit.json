@@ -64447,10 +64447,10 @@
           "url": "../developers/D.html#don_e_llopis"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player Millipede arcade remake; official project README lists one player control set and no network/multiplayer mode",
+      "lan_evidence_url": "https://github.com/llopisdon/monsters_and_mushrooms",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The project is inactive (OSGL reports since 2010) and has no multiplayer or LAN support."
     },
     {
       "title": "Monsterz",
