@@ -45193,10 +45193,10 @@
           "url": "../developers/O.html#oleksii_makodzeba"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player action remake; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://github.com/BrooklynKing/Grimsonland; https://grimsonland.vercel.app/",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The linked Grimsonland is an independent browser remake inspired by Crimsonland, not the original commercial game or the newer banteg/crimson port. Its repository describes a solo project and no multiplayer/network mode is documented. OSGL marks development inactive since 2017. Excluded because LAN multiplayer is not evidenced and the project is inactive."
     },
     {
       "title": "Grobots",
