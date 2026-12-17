@@ -36245,10 +36245,10 @@
           "url": "../developers/A.html#andy_balaam"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-two-player-board-game; development-server-is-only-localhost; no-network-play",
+      "lan_evidence_url": "https://github.com/andybalaam/foursies",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The project README describes Foursies as a two-player board game and says `make run` starts a server so it can be played on localhost; it documents no network game mode or shared multiplayer service. The repository is a small static Elm/JavaScript game and the OSGL entry marks it inactive since 2016. The localhost development server alone does not establish LAN multiplayer."
     },
     {
       "title": "Foxy Misfortunes",
