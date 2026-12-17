@@ -125982,10 +125982,10 @@
           "url": "../developers/P.html#peter_takacs"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://waterkube.github.io/",
+      "decision": "excluded-no-lan",
+      "notes": "Waterkube ist ein DevOps-/Kubernetes-Underwater-Archaeology-Spiel, bei dem der Spieleraufbau und Befehle beschrieben sind, nicht aber LAN-Mehrspielerpartien."
     },
     {
       "title": "WAtomic",
