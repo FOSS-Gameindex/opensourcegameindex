@@ -46405,10 +46405,10 @@
           "url": "../developers/S.html#sound_and_fury"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player command strategy game: the player commands RAF Bomber Command against simulated German defenses; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://github.com/ec429/harris; https://github.com/ec429/harris/wiki",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The project README and manual describe a single player commanding RAF Bomber Command; enemy air defenses are simulated by the game. The source and project wiki document no multiplayer or network play. Excluded because it is not LAN-capable."
     },
     {
       "title": "Harvest Moon 2.0",
