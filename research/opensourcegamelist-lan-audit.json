@@ -53900,10 +53900,10 @@
           "url": "../developers/P.html#philip_rodrigues"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/kmines/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The KDE application page describes the classic Minesweeper objective and single-board mouse controls; no multiplayer mode is offered. KDE continues releasing updates, including version 4.0.26120 on 2026-12-10."
     },
     {
       "title": "KNetWalk",
