@@ -90838,10 +90838,10 @@
           "url": "../developers/M.html#mark_ludwig"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-no-network",
+      "lan_evidence_url": "https://github.com/OpenDriver2/REDRIVER2",
+      "decision": "exclude-no-lan-mode",
+      "notes": "REDRIVER2 is a reverse-engineered Driver 2 port. Its source contains local two-player state and multiplayer levels, but the project does not document network synchronization or LAN hosting; local play does not qualify as LAN support."
     },
     {
       "title": "RedShift",
