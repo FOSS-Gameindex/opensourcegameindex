@@ -79289,10 +79289,10 @@
           "url": "../developers/M.html#mikhail_popov"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/clashbyte/openvice",
+      "decision": "excluded-no-multiplayer",
+      "notes": "OpenVice ist eine unvollständige Neuimplementierung von Grand Theft Auto: Vice City. Die offizielle Quelle dokumentiert keinen Netzwerk- oder LAN-Mehrspieler."
     },
     {
       "title": "OpenWar",
