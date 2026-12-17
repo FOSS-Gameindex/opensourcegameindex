@@ -64350,10 +64350,10 @@
           "url": "../developers/V.html#velktron"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Mocha Doom has no multiplayer network code: the current source repository README explicitly says network code for multiplayer is missing",
+      "lan_evidence_url": "https://github.com/AXDOOMER/mochadoom",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a Java Doom source port and requires external Doom IWAD data; its official README identifies missing multiplayer network code."
     },
     {
       "title": "Mojotron: Robot Wars",
