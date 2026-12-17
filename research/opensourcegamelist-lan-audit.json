@@ -82443,10 +82443,10 @@
           "url": "../developers/U.html#upi"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-same-device-only",
+      "lan_evidence_url": "https://carta.tech/man/pangzero",
+      "decision": "excluded-local-only",
+      "notes": "Multiplayer is documented for 1–6 players, but only local controls are documented; no network/LAN mode found. OSGL marks the project inactive since 2007."
     },
     {
       "title": "Paper Isaac",
