@@ -20472,10 +20472,10 @@
           "url": "../developers/S.html#scott_smitelli"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://github.com/smitelli/cosmore",
+      "decision": "exclude",
+      "notes": "Cosmore reconstructs the original single-player Cosmo’s Cosmic Adventure in C and assembly. Its official README describes running the original game in DOS and requiring the episode data files; no multiplayer or LAN mode is documented."
     },
     {
       "title": "Cosmosmash",
