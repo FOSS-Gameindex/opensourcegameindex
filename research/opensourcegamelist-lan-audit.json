@@ -67261,10 +67261,10 @@
           "url": "https://en.wikipedia.org/wiki/Make_(software)"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://packages.debian.org/stable/games/nikwi",
+      "decision": "excluded-no-multiplayer-and-inactive",
+      "notes": "Nikwi is a single-player platform game about collecting candies across 30 levels; no network or LAN mode is documented. The game has not been developed since 2012. Current Debian packages simply preserve the old release. Excluded."
     },
     {
       "title": "Nitrosharp",
