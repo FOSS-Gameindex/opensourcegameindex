@@ -59914,10 +59914,10 @@
           "url": "../developers/M.html#mpgossage"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-network-mode-documented; inactive",
+      "lan_evidence_url": "https://github.com/mpgossage/Marblez",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "The official repository describes Marblez as a Unity port of the single-player Amiga puzzle game Toobz and documents its Kongregate/WebGL build, with no multiplayer or networking mode. The upstream project has only 13 commits and is marked inactive in the OSGL listing (2017); it does not meet the active-maintenance criterion. Excluded."
     },
     {
       "title": "Mari0",
