@@ -1,0 +1,62 @@
+{
+  "game_id": "vitetris",
+  "title": "vitetris",
+  "description": {
+    "de": "Ein quelloffenes Terminal-Tetris mit Netzwerkduell für zwei Spieler. Der zweite Spieler verbindet sich direkt mit IP-Adresse und Port des Hosts, daher ist Spielen im LAN möglich.",
+    "en": "An open-source terminal Tetris game with network play for two players. The second player connects directly to the host IP address and port, so LAN play is possible.",
+    "fr": "Un jeu de Tetris open source en terminal avec des parties réseau pour deux joueurs. Le second joueur se connecte directement à l'adresse IP et au port de l'hôte, ce qui permet de jouer en réseau local."
+  },
+  "publisher": "vitetris contributors",
+  "genre": "Puzzle",
+  "lan_supported": true,
+  "max_players": "2",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/vicgeralds/vitetris",
+  "download_url": "https://github.com/vicgeralds/vitetris/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/V.html#vitetris",
+  "links": [
+    {
+      "label": "Source code and network play instructions (BSD-2-Clause)",
+      "url": "https://github.com/vicgeralds/vitetris"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/vicgeralds/vitetris/releases"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/V.html#vitetris"
+    }
+  ],
+  "category": "Puzzle",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": false,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
