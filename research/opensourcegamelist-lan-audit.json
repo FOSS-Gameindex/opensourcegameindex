@@ -53820,10 +53820,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/kmahjongg/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The KDE application page describes the goal as removing matching tile pairs from a single board and gives no multiplayer mode; this is a single-player Mahjong solitaire game. KDE continues publishing releases, including 0.9.26120 on 2026-12-10."
     },
     {
       "title": "KMines",
