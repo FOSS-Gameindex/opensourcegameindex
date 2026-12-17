@@ -126639,10 +126639,10 @@
           "url": "../developers/S.html#sebastien"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-same-device-2-player-mode-no-network-code",
+      "lan_evidence_url": "https://github.com/Cirrus-Minor/witchblast",
+      "decision": "excluded-local-only",
+      "notes": "Official v0.7.5 notes add a 2-player mode, but no network or LAN play is documented; the project is inactive."
     },
     {
       "title": "WitchavenGDX",
