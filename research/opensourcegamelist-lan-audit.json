@@ -56538,10 +56538,10 @@
           "url": "../developers/J.html#julian_oliver"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-single-player-spatial-memory-game-no-network-mode",
+      "lan_evidence_url": "https://julianoliver.com/projects/levelhead/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The original creator describes levelHead as an augmented-reality spatial-memory game using a handheld cube, where a player guides one character through rooms. No multiplayer or network mode is documented. The OSGL-listed site archives and Codeberg mirror were inaccessible during review, and OSGL marks development inactive since 2009. Excluded because LAN multiplayer is not evidenced and the project is inactive."
     },
     {
       "title": "Lexica",
