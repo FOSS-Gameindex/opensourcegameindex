@@ -51597,10 +51597,10 @@
           "url": "../developers/A.html#anthony"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-inactive-incomplete",
+      "lan_evidence_url": "https://github.com/ajxs/jsFO",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The official repository describes jsFO as a pre-alpha technical demo with limited playability, states development has ceased and labels the project inactive. Its README and demo/help page document no multiplayer or LAN mode. Excluded as both incomplete/inactive and without multiplayer."
     },
     {
       "title": "JSkat",
