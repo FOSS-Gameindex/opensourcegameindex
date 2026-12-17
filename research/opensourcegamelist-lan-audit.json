@@ -40733,10 +40733,10 @@
           "url": "../developers/Z.html#zacam"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-direct-hosting-up-to-12-players",
+      "lan_evidence_url": "https://wiki.hard-light.net/index.php/Portal:Multiplayer",
+      "decision": "added",
+      "notes": "The FreeSpace Open engine has LAN multiplayer. The project wiki documents switching the launcher to LAN and creating a hosted game; it supports up to 12 human players. The official SCP site lists active releases, including 26.0.1 dated 2026-09-15. Requires FreeSpace 2 game data; engine license is Unlicense."
     },
     {
       "title": "Freestars",
