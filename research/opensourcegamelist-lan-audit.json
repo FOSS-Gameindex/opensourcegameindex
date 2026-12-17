@@ -63778,10 +63778,10 @@
           "url": "https://gradle.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "No verified LAN mode for the currently usable release: official Minicraft+ documentation says multiplayer was removed in 2.0.7; repository main currently advertises multiplayer only via an external account-backed implementation and warns that main is an unstable infdev branch",
+      "lan_evidence_url": "https://minicraft.wiki.gg/wiki/Multiplayer",
+      "decision": "excluded-no-verified-lan",
+      "notes": "The old multiplayer flow used a registered account at playminicraft.com and an IP-addressed server; public documentation does not establish self-hosted LAN play in a stable release. Reassess if a stable release restores multiplayer with documented local hosting."
     },
     {
       "title": "Minilens",
