@@ -27972,10 +27972,10 @@
           "url": "https://codeberg.org/osgames/dstroy.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-same-device-only",
+      "lan_evidence_url": "https://fully-bugged.itch.io/dstroy",
+      "decision": "excluded-local-only",
+      "notes": "The developer's itch.io page classifies Dstroy as local multiplayer, and the original DOS game supports up to four players on one computer. No LAN/network mode is documented. The OSGL entry marks the source as inactive since 2009, so it is not eligible for the actively maintained LAN catalog."
     },
     {
       "title": "Duck Hunt JS",
