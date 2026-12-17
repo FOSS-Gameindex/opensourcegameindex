@@ -55536,10 +55536,10 @@
           "url": "https://gitlab.com/video-game-preservation/l-echo.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://gitlab.com/video-game-preservation/l-echo",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "L-Echo is an archived puzzle clone of Echochrome; neither the archived project nor its source mirror documents multiplayer or LAN play. OSGL marks the project inactive since 2009, so it is ineligible for OSGI."
     },
     {
       "title": "LAB3D/SDL",
