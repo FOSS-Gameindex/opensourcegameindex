@@ -1,0 +1,79 @@
+{
+  "game_id": "megaglest",
+  "title": "MegaGlest",
+  "description": {
+    "de": "Ein quelloffenes, plattformübergreifendes 3D-Echtzeitstrategiespiel mit sieben Fraktionen. Spiele plattformübergreifend im LAN mit bis zu acht Personen; KI-Gegner sind ebenfalls verfügbar.",
+    "en": "A free, open-source, cross-platform 3D real-time strategy game with seven factions. Play cross-platform LAN matches with up to eight players; AI opponents are also available."
+  },
+  "publisher": "MegaGlest Team",
+  "release_year": 2010,
+  "genre": "Real-time strategy",
+  "lan_supported": true,
+  "max_players": "8",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://megaglest.org/",
+  "community_url": "https://forum.megaglest.org/",
+  "download_url": "https://megaglest.org/download",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/M.html#megaglest",
+  "links": [
+    {
+      "label": "Official project site",
+      "url": "https://megaglest.org/"
+    },
+    {
+      "label": "Source code (GPL-3.0-or-later)",
+      "url": "https://github.com/MegaGlest/megaglest-source"
+    },
+    {
+      "label": "Game downloads",
+      "url": "https://megaglest.org/download"
+    },
+    {
+      "label": "LAN multiplayer information",
+      "url": "https://megaglest.org/"
+    },
+    {
+      "label": "Code and data licenses",
+      "url": "https://megaglest.org/license"
+    },
+    {
+      "label": "Community forum",
+      "url": "https://forum.megaglest.org/"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/M.html#megaglest"
+    }
+  ],
+  "category": "Strategy",
+  "version": "3.13.0",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

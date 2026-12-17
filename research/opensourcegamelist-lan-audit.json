@@ -60786,10 +60786,10 @@
           "url": "../developers/W.html#william_edwards"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "officially-supported-cross-platform-LAN-multiplayer-up-to-8-players",
+      "lan_evidence_url": "https://megaglest.org/",
+      "decision": "added-as-megaglest",
+      "notes": "The official site explicitly states that cross-platform multiplayer works over Internet or LAN and supports up to eight players, with AI players also available. The project is open source: the engine is GPL-3.0-or-later and game data is CC-BY-SA. The official download page offers stable version 3.13.0; repository activity and pull requests continued through 2026. Added as MegaGlest."
     },
     {
       "title": "MegaMek",
