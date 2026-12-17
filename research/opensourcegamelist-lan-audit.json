@@ -29739,10 +29739,10 @@
           "url": "../developers/G.html#guillaume"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-multiplayer-or-lan-mode-documented",
+      "lan_evidence_url": "https://github.com/guillaume-gouchon/dungeonquest",
+      "decision": "excluded-no-lan",
+      "notes": "The official repository describes Dungeon Quest as an Android RPG and documents no multiplayer, network, or LAN mode. The code is MIT-licensed, but the available project information does not support inclusion in the LAN catalog."
     },
     {
       "title": "DungeonRush",
