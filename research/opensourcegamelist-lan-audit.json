@@ -43453,10 +43453,10 @@
           "url": "../developers/X.html#xantares"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player teleportation puzzle-platformer; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://github.com/GlPortal/glPortal; https://glportal.de/; https://glportal.itch.io/glportal",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The project README and official website describe a first-person puzzle-platformer and document only single-player movement controls; neither lists multiplayer or networking. The game is still presented as an open development project, but it does not qualify for the LAN-focused catalog because no LAN mode is available or documented."
     },
     {
       "title": "GLSMAC",
