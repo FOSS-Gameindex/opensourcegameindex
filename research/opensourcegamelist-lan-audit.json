@@ -116211,10 +116211,10 @@
           "url": "../developers/M.html#mateusz_kowalczyk"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/trananh1992/Turn-of-War",
+      "decision": "excluded-multiplayer-planned-only",
+      "notes": "Turn of War’s issue list and project description mark multiplayer as a todo item; no implemented LAN/network mode is evidenced. The project is inactive since 2014."
     },
     {
       "title": "Turo",
