@@ -50320,10 +50320,10 @@
           "url": "../developers/V.html#valery_febvre"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-same-device-only; no-network-permission-or-LAN-mode-documented",
+      "lan_evidence_url": "https://speedysoda.gitlab.io/fdroid-website/en/packages/org.valos.isolmoa/",
+      "decision": "excluded-local-only",
+      "notes": "F-Droid describes Isolmoa as a two-player abstract strategy board game. Its listed permissions are none, and the available game description/source references document no network connection or LAN mode; it is a local, turn-taking board game. F-Droid lists version 1.1 from 2014-04-28 and no later release. Excluded because it has no LAN multiplayer and is inactive."
     },
     {
       "title": "Isometric Turn-Based Strategy",
