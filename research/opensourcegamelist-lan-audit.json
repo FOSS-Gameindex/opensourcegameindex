@@ -11165,10 +11165,10 @@
           "url": "../developers/X.html#xantares"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://brainworkshop.sourceforge.net/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official project describes Brain Workshop as a dual n-back brain-training exercise for improving one player’s own working memory, with personal statistics and graphs. No multiplayer or LAN mode is described in the official site or current repository README."
     },
     {
       "title": "brainblast",
