@@ -48156,10 +48156,10 @@
           "url": "../developers/V.html#victor_lopez"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Unfinished farming RPG engine/prototype; its README lists partial single-player features and no LAN or multiplayer mode.",
+      "lan_evidence_url": "https://github.com/Greentwip/HoneyTown",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The README identifies Honey Town as a farming RPG engine, lists partial farming/town features, and says major game content remains to be built. It documents no multiplayer or LAN mode, and OSGL marks the project inactive since 2020. Excluded."
     },
     {
       "title": "Hopson-Arcade",
