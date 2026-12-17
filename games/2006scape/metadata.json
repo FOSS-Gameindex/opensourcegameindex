@@ -1,0 +1,71 @@
+{
+  "game_id": "2006scape",
+  "title": "2006Scape",
+  "description": {
+    "de": "Aktiv gepflegter RuneScape-Emulationsserver mit Java-Client. Ein lokaler Server kann von mehreren LAN-Clients über seine IP-Adresse angesprochen werden. Benötigt Java 8 und einen Spielcache; das Spiel bildet kommerzielle RuneScape-Inhalte nach.",
+    "en": "Actively developed RuneScape emulation server with a Java client. Multiple LAN clients can connect to a locally hosted server by IP address. Requires Java 8 and a game cache; it recreates commercial RuneScape content.",
+    "fr": "Serveur d'émulation RuneScape activement développé avec client Java. Plusieurs clients du réseau local peuvent rejoindre un serveur hébergé localement à son adresse IP. Java 8 et un cache de jeu sont requis ; le jeu recrée des contenus commerciaux de RuneScape."
+  },
+  "publisher": "2006Scape contributors",
+  "genre": "MMORPG",
+  "lan_supported": true,
+  "max_players": "Unspecified; server capacity dependent",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://2006scape.org/",
+  "community_url": "https://discord.gg/hZ6VfWG",
+  "download_url": "https://2006scape.org/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/0.html#2006scape",
+  "links": [
+    {
+      "label": "Project, server and client source (GPL-2.0)",
+      "url": "https://github.com/2006-Scape/2006Scape"
+    },
+    {
+      "label": "Client and launcher download",
+      "url": "https://2006scape.org/"
+    },
+    {
+      "label": "Client server IP and local launch options",
+      "url": "https://wiki.2006scape.org/index.php?title=Command_line_arguments"
+    },
+    {
+      "label": "Recent project activity",
+      "url": "https://github.com/2006-Scape/2006Scape/commits/master/"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/0.html#2006scape"
+    }
+  ],
+  "category": "Role-playing",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
