@@ -48592,10 +48592,10 @@
           "url": "../developers/Z.html#zeno_rogue"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Offers a two-player shoot-em-up variant described as playing together, but the official site and source repository document no networking or LAN mode.",
+      "lan_evidence_url": "https://www.roguetemple.com/z/hyper/index.php; https://github.com/zenorogue/hyperrogue",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "HyperRogue is actively maintained. Its official website says friends can play together in shoot-em-up mode, which is local play in one game instance; no LAN or network multiplayer is documented in the official website or source listing. Excluded from the LAN catalog."
     },
     {
       "title": "Hypersomnia",
