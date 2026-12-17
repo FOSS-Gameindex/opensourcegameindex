@@ -44219,10 +44219,10 @@
           "url": "../developers/R.html#roger_koot"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player roguelike; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://sourceforge.net/projects/goblinhack/; https://github.com/goblinhack/goblinhack-game",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The project describes Goblin Hack as an OpenGL ASCII roguelike; no multiplayer or network play is documented in its project page or code repository. SourceForge reports its last project update as 2013, consistent with OSGL marking it inactive since 2009. Excluded because it has no evidenced LAN multiplayer and is inactive."
     },
     {
       "title": "Godot 2D Space Game",

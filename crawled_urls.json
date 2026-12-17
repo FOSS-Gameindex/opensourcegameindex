@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T04:52:35Z",
+  "generated_at_utc": "2026-12-17T04:53:03Z",
   "urls": [
     "http://a-nikolaev.github.io/curseofwar/",
     "http://abagames.sakura.ne.jp/16/consomaton/",
@@ -1858,6 +1858,7 @@
     "https://github.com/gerstrong/Commander-Genius.git",
     "https://github.com/gitGNU/gnu_freedink",
     "https://github.com/gnu-lorien/crack-attack",
+    "https://github.com/goblinhack/goblinhack-game",
     "https://github.com/godrin/antargis",
     "https://github.com/godrin/antargis.git",
     "https://github.com/gondur/cartlife_src",
@@ -2537,6 +2538,7 @@
     "https://happypenguin.yeold.org/games/gem-drop-x.html",
     "https://happypenguin.yeold.org/games/gl-117.html",
     "https://happypenguin.yeold.org/games/gltron.html",
+    "https://happypenguin.yeold.org/games/goblin-hack.html",
     "https://hedgewars.org/wiki/Network_Game_Guide",
     "https://hedgewars.org/wiki/Server%20administration",
     "https://help.gnome.org/gnome-chess/",
@@ -3303,6 +3305,8 @@
     "https://sourceforge.net/projects/gltron/",
     "https://sourceforge.net/projects/gnukem/",
     "https://sourceforge.net/projects/gnukem/files/gnukem/",
+    "https://sourceforge.net/projects/goblinhack/",
+    "https://sourceforge.net/projects/goblinhack/files/",
     "https://sourceforge.net/projects/holtz/",
     "https://sourceforge.net/projects/holtz/files/",
     "https://sourceforge.net/projects/marathon/",
