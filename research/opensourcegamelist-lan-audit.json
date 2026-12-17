@@ -86404,10 +86404,10 @@
           "url": "../developers/P.html#philip_dorrell"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-game",
+      "lan_evidence_url": "https://www.thinkinghard.com/math/integers/PrimeShooter",
+      "decision": "exclude",
+      "notes": "The official instructions describe a solo arcade game with an individual score and no multiplayer mode."
     },
     {
       "title": "Primrose",
