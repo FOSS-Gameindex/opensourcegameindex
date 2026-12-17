@@ -114988,10 +114988,10 @@
           "url": "https://svn.zdechov.net/translines/trunk"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://app.zdechov.net/translines",
+      "decision": "excluded-no-multiplayer",
+      "notes": "TransLines is a single-player Mini Metro-inspired transit-building game; the project documents no network or LAN mode."
     },
     {
       "title": "Tremfusion",
