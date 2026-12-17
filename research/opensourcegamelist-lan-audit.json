@@ -64093,10 +64093,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player arcade puzzle game; official features list has local save/high-score support (including a high-score server), but no multiplayer game mode or LAN matches",
+      "lan_evidence_url": "https://devel.artsoft.org/mirrormagic/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is maintained and GPL-licensed, with release 3.3.1, but the listed network high-score server is not multiplayer."
     },
     {
       "title": "mk.js",
