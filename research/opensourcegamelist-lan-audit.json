@@ -117699,10 +117699,10 @@
           "url": "../developers/V.html#vladimir_serbinenko"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/libretro/tyrquake",
+      "decision": "excluded-commercial-game-data-and-duplicate-port",
+      "notes": "TyrQuake is a current Quake source port with LAN server search and direct connect, but it requires Quake data and OSGI already covers Quake through QuakeSpasm; it is a second engine port rather than a distinct new game."
     },
     {
       "title": "UA_source",
