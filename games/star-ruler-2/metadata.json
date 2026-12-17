@@ -1,0 +1,73 @@
+{
+  "game_id": "star-ruler-2",
+  "title": "Star Ruler 2",
+  "description": {
+    "de": "Ein groß angelegtes Weltraum-4X-/Echtzeitstrategiespiel mit Mehrspielerpartien für bis zu 28 Personen. OpenSR pflegt die quelloffene Ausgabe; große Partien lassen sich im LAN spielen. Der Spielcode steht unter MIT, die Grafiken unter CC BY-NC 2.0; der originale Soundtrack ist nicht enthalten.",
+    "en": "A large-scale space 4X/RTS with multiplayer for up to 28 players. OpenSR maintains the open-source distribution; large matches can be played on a LAN. The game code is MIT licensed, its art uses CC BY-NC 2.0, and the original soundtrack is not included.",
+    "fr": "Un jeu de stratégie 4X/RTS spatial à grande échelle, avec des parties multijoueurs jusqu'à 28 personnes. OpenSR maintient la distribution open source ; les grandes parties peuvent se jouer en réseau local. Le code est sous licence MIT, les graphismes sous CC BY-NC 2.0 et la bande originale n'est pas incluse."
+  },
+  "publisher": "Blind Mind Studios / OpenSR Project",
+  "release_year": 2015,
+  "genre": "Strategy",
+  "lan_supported": true,
+  "max_players": "28",
+  "runtime_support": [
+    "native",
+    "wine"
+  ],
+  "website_url": "https://github.com/OpenSRProject/OpenStarRuler",
+  "community_url": "https://discord.gg/sUJKJDc",
+  "download_url": "https://github.com/OpenSRProject/OpenStarRuler-Launchpad/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/S.html#star_ruler_2",
+  "links": [
+    {
+      "label": "OpenSR source (MIT code; CC BY-NC 2.0 art)",
+      "url": "https://github.com/OpenSRProject/OpenStarRuler"
+    },
+    {
+      "label": "Game data",
+      "url": "https://github.com/OpenSRProject/OpenStarRuler-Data"
+    },
+    {
+      "label": "Installer and downloads",
+      "url": "https://github.com/OpenSRProject/OpenStarRuler-Launchpad/releases"
+    },
+    {
+      "label": "LAN and multiplayer details",
+      "url": "https://www.pcgamingwiki.com/wiki/Star_Ruler_2"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/S.html#star_ruler_2"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
