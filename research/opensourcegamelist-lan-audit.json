@@ -100776,10 +100776,10 @@
           "url": "../developers/S.html#steaker"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-space-strategy",
+      "lan_evidence_url": "https://sourceforge.net/projects/space-faring/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project explicitly describes Space-Faring as a single-player turn-based strategy game."
     },
     {
       "title": "Space Harrier Clone",
