@@ -43709,10 +43709,10 @@
           "url": "../developers/C.html#chsm"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-user Android gravity simulator; no multiplayer or LAN mode",
+      "lan_evidence_url": "https://github.com/KaeruCT/GLXY",
+      "decision": "excluded-not-multiplayer-game",
+      "notes": "The project README describes GLXY as a simplified Android gravity simulator and documents touch controls for manipulating particles, with no multiplayer or networking feature. It is not a LAN multiplayer game and is not suitable for an OSGI multiplayer entry."
     },
     {
       "title": "Gnome Chess",
