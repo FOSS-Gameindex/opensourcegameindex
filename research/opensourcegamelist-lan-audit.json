@@ -83711,10 +83711,10 @@
           "url": "../developers/P.html#paul"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-rpg-no-network-mode-documented; maintenance-inactive-since-2013",
+      "lan_evidence_url": "https://sourceforge.net/projects/phantasy/",
+      "decision": "excluded-single-player",
+      "notes": "Phantasy Star Rebirth is an inactive, old-school RPG reimplementation. Official project material contains no multiplayer or LAN mode."
     },
     {
       "title": "Physics Platformer",
