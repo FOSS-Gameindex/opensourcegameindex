@@ -114038,10 +114038,10 @@
           "url": "https://gitlab.com/team-potato/titan_tactics.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://gitlab.com/team-potato/titan_tactics",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Titan Tactics is a turn-based tactics game jam project; its project page/source does not document network or LAN multiplayer."
     },
     {
       "title": "TOMB5",
