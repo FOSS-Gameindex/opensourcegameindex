@@ -116430,10 +116430,10 @@
           "url": "../developers/T.html#tobias_markus"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/Alzter/TuxBuilder",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Tux Builder is an actively developed single-player platform game; its source and releases document no network or LAN mode."
     },
     {
       "title": "Tux Football",
