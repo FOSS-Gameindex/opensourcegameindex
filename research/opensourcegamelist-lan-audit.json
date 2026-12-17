@@ -30172,10 +30172,10 @@
           "url": "../developers/P.html#phrohdoh"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-and-online-multiplayer-current-release; maps-up-to-8-players",
+      "lan_evidence_url": "https://opene2140.net/faq/",
+      "decision": "added",
+      "notes": "The listed personal repository is a fork of the current official OpenE2140 organization repository. Official FAQ confirms fully functional online and LAN multiplayer; official site lists Windows, macOS and Linux and current release release-20261122, with active 2026 releases. GitHub release notes list multiplayer alpha on LAN and maps up to 8 players. Requires a licensed full copy of Earth 2140; the demo is insufficient and original assets are not distributed. Added as OpenE2140, the current official project name."
     },
     {
       "title": "Eat The Whistle",
