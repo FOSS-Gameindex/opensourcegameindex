@@ -126842,10 +126842,10 @@
           "url": "../developers/J.html#jimmy"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-game-no-network-mode",
+      "lan_evidence_url": "https://wizznic.org/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Official project describes a tile-matching puzzle game and editor; no multiplayer or LAN mode is documented."
     },
     {
       "title": "wkbre",
