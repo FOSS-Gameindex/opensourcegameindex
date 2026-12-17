@@ -15938,10 +15938,10 @@
           "url": "../developers/B.html#braden_obrzut"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-network-mode-documented",
+      "lan_evidence_url": "https://github.com/Blzut3/CatacombSDL",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The project is an SDL 2 source port for the single-player Catacomb II and documents compatibility with DOS saves and demos; it has no multiplayer/network mode. The listed source port has not been actively maintained since 2014."
     },
     {
       "title": "Catan Dice Game",
