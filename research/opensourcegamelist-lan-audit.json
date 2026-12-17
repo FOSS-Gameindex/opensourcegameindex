@@ -46450,10 +46450,10 @@
           "url": "../developers/K.html#kendall_haworth"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player farming and exploration game; project README documents solo play only and no LAN/network mode",
+      "lan_evidence_url": "https://github.com/Kenny-Haworth/Harvest-Moon-2.0; https://github.com/Kenny-Haworth/Harvest-Moon-2.0/releases",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The project README describes one player farming, exploring, shopping, and progressing time; it documents no multiplayer or network play. The latest tagged release shown is 1.01, and OSGL marks development inactive since 2020. Excluded because it is not LAN-capable and is inactive."
     },
     {
       "title": "Hase",
