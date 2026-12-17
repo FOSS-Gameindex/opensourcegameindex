@@ -75564,10 +75564,10 @@
           "url": "../developers/J.html#jacopo_santoni"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/Jakz/openmom",
+      "decision": "excluded-no-lan",
+      "notes": "OpenMoM ist ein unfertiger Port von Master of Magic und erfordert die Originaldaten. Die offizielle Projektbeschreibung dokumentiert keinen Netzwerk- oder LAN-Mehrspieler; ein LAN-Modus ist nicht bestätigt."
     },
     {
       "title": "OpenMOO2",
