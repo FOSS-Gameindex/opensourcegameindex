@@ -122492,10 +122492,10 @@
           "url": "https://en.wikipedia.org/wiki/Make_(software)"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://newbreedsoftware.com/vectoroids/",
+      "decision": "excluded-no-lan",
+      "notes": "Vectoroids ist ein Asteroids-Klon für Einzelspieler; die offizielle Beschreibung bietet keinen Netzwerk- oder LAN-Mehrspielermodus."
     },
     {
       "title": "Vega Strike",
