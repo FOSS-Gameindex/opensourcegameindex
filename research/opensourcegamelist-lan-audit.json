@@ -61235,10 +61235,10 @@
           "url": "../developers/Z.html#zachary_kline"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "official-client-server-network-play; LAN local-IP connection; default-port-TCP-2346",
+      "lan_evidence_url": "https://github.com/MegaMek/megamek.github.io/blob/main/play.md",
+      "decision": "added-as-megamek",
+      "notes": "Official MegaMek documentation describes networked play for 2+ players and says LAN players connect using the host’s local IP. The default game port is 2346. The official launcher currently recommends Core 0.51.01.16 (Dec 2026); an experimental build was released Dec 16, 2026. Added as MegaMek."
     },
     {
       "title": "MekWars",

@@ -1,0 +1,78 @@
+{
+  "game_id": "megamek",
+  "title": "MegaMek",
+  "description": {
+    "de": "Ein netzwerkfähiges, rundenbasiertes BattleTech-Tabletop-Strategiespiel für mindestens zwei Personen. Starte eine Partie und lass Mitspieler im LAN über die lokale IP-Adresse des Hosts verbinden; der Standardport ist TCP 2346.",
+    "en": "A networked, turn-based BattleTech tabletop strategy game for two or more players. Host a game and let players connect over LAN using the host's local IP address; the default port is TCP 2346."
+  },
+  "publisher": "MegaMek Team",
+  "release_year": 2002,
+  "genre": "Turn-based strategy",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://megamek.org/",
+  "community_url": "https://github.com/MegaMek/megamek/discussions",
+  "download_url": "https://megamek.org/installing_and_updating.html",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/M.html#megamek",
+  "links": [
+    {
+      "label": "Official project site",
+      "url": "https://megamek.org/"
+    },
+    {
+      "label": "Source code (GitHub)",
+      "url": "https://github.com/MegaMek/megamek"
+    },
+    {
+      "label": "Downloads and launcher installation guide",
+      "url": "https://megamek.org/installing_and_updating.html"
+    },
+    {
+      "label": "LAN play guide",
+      "url": "https://github.com/MegaMek/megamek.github.io/blob/main/play.md"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/MegaMek/megamek/releases"
+    },
+    {
+      "label": "Community discussions",
+      "url": "https://github.com/MegaMek/megamek/discussions"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/M.html#megamek"
+    }
+  ],
+  "category": "Strategy",
+  "version": "0.51.01.16",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
