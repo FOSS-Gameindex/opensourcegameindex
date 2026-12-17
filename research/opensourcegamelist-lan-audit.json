@@ -36200,10 +36200,10 @@
           "url": "../developers/R.html#richard_preen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-direct-host-local-ip-peer-to-peer",
+      "lan_evidence_url": "https://github.com/ForsakenX/forsaken/wiki/Networking-faq",
+      "decision": "included",
+      "notes": "The project FAQ explicitly documents LAN games and says clients can join by entering the host's LAN IP. The networking documentation describes peer-to-peer connections (there is no dedicated game server). The ForsakenX repository is actively maintained, with latest commit 2026-12-04. The project is a community port of the 1998 shooter; Linux and Windows downloads are documented, macOS is marked beta, and Wine is documented. Licensing caveat: the repository's GPL-2.0 license file warns that some original source sections are considered abandonware and their GPL coverage should be checked by commit; the original game's data assets are separate from engine source."
     },
     {
       "title": "Foursies",
