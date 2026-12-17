@@ -70190,10 +70190,10 @@
           "url": "../developers/T.html#toddd"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://openquartz.sourceforge.net/documentation/user.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official user documentation describes multiplayer matches hosted through Multiplayer > New Game, with a public-server toggle used to list a host through the Internet master server. A private game can therefore be hosted for local network play. However, development is stale: the official site’s last news is from 2005 and the SourceForge project lists its last update as 2013. It does not meet the current-maintenance requirement for new OSGI entries."
     },
     {
       "title": "Open Rails",
