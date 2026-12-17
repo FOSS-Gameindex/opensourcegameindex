@@ -66934,10 +66934,10 @@
           "url": "../developers/R.html#robert_kooima"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://neverball.org/",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The official site describes Neverball as a single-player skill and puzzle game. Its included companion Neverputt supports hot-seat play, which is local same-device multiplayer; no network or LAN mode is documented. Current project activity is confirmed by the official site and GitHub, including development builds in December 2026."
     },
     {
       "title": "Nexuiz",
