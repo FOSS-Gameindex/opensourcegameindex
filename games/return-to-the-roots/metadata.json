@@ -1,0 +1,70 @@
+{
+  "game_id": "return-to-the-roots",
+  "title": "Return to the Roots",
+  "description": {
+    "de": "Aktiv gepflegtes Open-Source-Remake von Die Siedler II mit eigenem Server und LAN-Modus ohne Internet oder Konto. Standardmäßig wird TCP-Port 3665 verwendet; die Daten der originalen Siedler II Gold Edition werden benötigt.",
+    "en": "An actively maintained open-source remake of The Settlers II with a built-in server and LAN mode that works without internet or an account. The default is TCP port 3665; original Settlers II Gold Edition data is required.",
+    "fr": "Remake open source maintenu de The Settlers II, avec serveur intégré et mode LAN sans Internet ni compte. Le port TCP par défaut est 3665 ; les données originales de Settlers II Gold Edition sont nécessaires."
+  },
+  "publisher": "Return to the Roots project",
+  "genre": "Real-time strategy",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.rttr.info/",
+  "community_url": "https://github.com/Return-To-The-Roots/s25client",
+  "download_url": "https://www.siedler25.org/index.php?com=dynamic&mod=2",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/R.html#return_to_the_roots",
+  "links": [
+    {
+      "label": "Project website and downloads",
+      "url": "https://www.rttr.info/"
+    },
+    {
+      "label": "LAN hosting guide",
+      "url": "https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game"
+    },
+    {
+      "label": "Source code (GPL-2.0)",
+      "url": "https://github.com/Return-To-The-Roots/s25client"
+    },
+    {
+      "label": "Official downloads",
+      "url": "https://www.siedler25.org/index.php?com=dynamic&mod=2"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/R.html#return_to_the_roots"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
