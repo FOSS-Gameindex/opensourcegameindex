@@ -91263,10 +91263,10 @@
           "url": "https://github.com/chermenin/REminiscence.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-source-port",
+      "lan_evidence_url": "https://github.com/chermenin/REminiscence",
+      "decision": "exclude-no-multiplayer",
+      "notes": "REminiscence is a source port for the single-player Flashback platform adventure. Project documentation provides no network multiplayer mode."
     },
     {
       "title": "Remixed Dungeon",
