@@ -9494,10 +9494,10 @@
           "url": "../developers/S.html#stephen_sweeney"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-campaign-online-achievements-not-multiplayer",
+      "lan_evidence_url": "https://parallelrealities.co.uk/games/metalBlobSolid/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official game page describes a single-player mission campaign and documents no LAN or multiplayer gameplay. The separate online Medals/Achievements feature records player progress but is not a multiplayer game mode. The creator marks the game no longer actively maintained; required full game data is also commercial."
     },
     {
       "title": "Block Attack - Rise of the Blocks",
