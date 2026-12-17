@@ -114005,10 +114005,10 @@
           "url": "../developers/S.html#sergey_tikhonov"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/haqu/tiny-wings",
+      "decision": "excluded-local-only",
+      "notes": "The open-source Tiny Wings remake is a single-player game. Its multiplayer feature in the original iPad title was local split-screen, not LAN, and this remake does not document multiplayer."
     },
     {
       "title": "Titan Tactics",
