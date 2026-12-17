@@ -54408,10 +54408,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/konquest/",
+      "decision": "excluded-local-only",
+      "notes": "Konquest supports multiple named players who take turns through a shared game board on one installation. KDE documents no network or LAN multiplayer. It remains actively maintained."
     },
     {
       "title": "KPat",
