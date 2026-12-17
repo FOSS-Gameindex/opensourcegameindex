@@ -104630,10 +104630,10 @@
           "url": "../developers/T.html#timd"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "playable-single-player-only",
+      "lan_evidence_url": "https://sourceforge.net/p/stars-nova/news/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Project news describes the playable 0.5.1 release as single-player; no LAN multiplayer is documented."
     },
     {
       "title": "starshatter-open",
