@@ -75936,10 +75936,10 @@
           "url": "../developers/X.html#xyzz"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-documented",
+      "lan_evidence_url": "https://github.com/xyzz/openmw-android",
+      "decision": "excluded-no-lan",
+      "notes": "OpenMW for Android ist ein Android-Port des OpenMW-Einzelspieler-Engines. Die offizielle OpenMW-Dokumentation erklärt, dass OpenMW derzeit keinen Mehrspieler unterstützt; TES3MP ist ein separates Projekt. Der gelistete Android-Quellcode ist archiviert."
     },
     {
       "title": "OpenNefia",
