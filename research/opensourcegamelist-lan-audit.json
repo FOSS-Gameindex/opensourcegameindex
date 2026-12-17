@@ -53628,10 +53628,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://docs.kde.org/stable_kf6/en/kjumpingcube/kjumpingcube/kjumpingcube.pdf",
+      "decision": "excluded-local-only",
+      "notes": "The current KDE handbook supports two human players or one human against a computer in a single game instance. It documents no network connection or LAN mode."
     },
     {
       "title": "Klickety",
