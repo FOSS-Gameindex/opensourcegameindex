@@ -68631,10 +68631,10 @@
           "url": "../developers/X.html#xmorph"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://opengamestudio.org/en/game/ogs-mahjong-1.html",
+      "decision": "excluded-no-multiplayer-and-inactive",
+      "notes": "The developer describes OGS Mahjong 1 as Mahjong Solitaire and Shisen-sho, with an online leaderboard but no multiplayer game mode. The project is listed inactive since 2016 by OSGL. The official feature list contains no LAN support. Excluded."
     },
     {
       "title": "OldSkool Gravity Game",
