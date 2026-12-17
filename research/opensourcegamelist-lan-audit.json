@@ -118784,10 +118784,10 @@
           "url": "../developers/S.html#sven_kubisch"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://ultrastar-play.com/en",
+      "decision": "excluded-local-only",
+      "notes": "UltraStar Play is an actively developed karaoke game for multiple performers sharing one machine; its official site does not document LAN network play."
     },
     {
       "title": "uMario",
