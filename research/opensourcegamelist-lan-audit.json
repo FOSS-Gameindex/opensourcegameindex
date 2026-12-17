@@ -20380,10 +20380,10 @@
           "url": "../developers/M.html#maximdude"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2302213847",
+      "decision": "include",
+      "notes": "The current AGPL-3.0 community continuation is actively maintained and distributes playable Windows/Linux releases. Its LAN multiplayer workflow is documented: host a dedicated server and join by host IP; independent community reports also describe successful LAN sessions. Added with LAN support; max player count is not published in the sources reviewed."
     },
     {
       "title": "Cosmo-Engine",
