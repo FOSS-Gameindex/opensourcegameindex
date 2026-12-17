@@ -123189,10 +123189,10 @@
           "url": "https://github.com/PlayNowKnux/VibRibbonMinusRelease.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://play-now.itch.io/vib-ribbon-minus",
+      "decision": "excluded-no-lan",
+      "notes": "Vib-Ribbon Minus ist ein Rhythmus-Fangame; die Projektseite und verfügbaren Releasehinweise enthalten keinen Netzwerkmodus. Der Titel ist für LAN-Katalogisierung nicht geeignet."
     },
     {
       "title": "Violetland",
