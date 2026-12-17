@@ -128888,10 +128888,10 @@
           "url": "../developers/K.html#kcat"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "incomplete-engine-recreation-no-lan",
+      "lan_evidence_url": "https://github.com/Mindwerks/XLEngine",
+      "decision": "excluded-incomplete",
+      "notes": "XL Engine is an inactive, incomplete engine/source recreation for several commercial games, not a standalone multiplayer game; no current LAN mode documented."
     },
     {
       "title": "XMage",
