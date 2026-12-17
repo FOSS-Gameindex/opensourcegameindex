@@ -37163,10 +37163,10 @@
           "url": "../developers/J.html#justin_jacobs"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "No. The project is a single-player puzzle game similar to Tetris Attack; no multiplayer or LAN mode is documented.",
+      "lan_evidence_url": "https://dorkster.itch.io/freeblocks",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is also inactive; no GitHub commits since 2015 were found."
     },
     {
       "title": "Freebloks 3D for Android",
