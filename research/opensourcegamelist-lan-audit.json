@@ -103496,10 +103496,10 @@
           "url": "../developers/S.html#sade_kahra"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-trading-game-no-lan-evidence",
+      "lan_evidence_url": "https://sourceforge.net/projects/spicetrade/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The OSGL-listed Spice Trade project is inactive since 2005 and its project materials document no LAN multiplayer."
     },
     {
       "title": "splexhd",
