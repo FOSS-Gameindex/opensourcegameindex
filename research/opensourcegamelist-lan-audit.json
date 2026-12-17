@@ -49607,10 +49607,10 @@
           "url": "../developers/Y.html#yeetari"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-a-playable-game-no-LAN-mode-verified",
+      "lan_evidence_url": "https://inexor.org/",
+      "decision": "excluded-not-a-game",
+      "notes": "The OSGL-listed Cube-engine-era Inexor is inactive since 2018. The current upstream is a Vulkan game-engine project, not a released playable game: its official site says the game engine is still being written and that a playable release date is unknown. The repository has recent activity, but no current game or LAN mode to catalog. Do not confuse it with Cube 2: Sauerbraten, a separate game."
     },
     {
       "title": "Infiniminer",
