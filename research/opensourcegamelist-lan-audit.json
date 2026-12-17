@@ -63060,10 +63060,10 @@
           "url": "../developers/0.html#5f83ca32"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "built-in-cross-platform-LAN-hosting; local-server-discovery-or-local-IP; default-port-TCP-and-UDP-6567",
+      "lan_evidence_url": "https://github.com/MindustryGame/wiki/blob/master/docs/faq.md",
+      "decision": "already-in-catalog-confirmed-lan",
+      "notes": "The official FAQ confirms players on the same Wi-Fi or hotspot can host from the pause menu and join via local server discovery or the host’s internal IP. The official server guide describes the built-in LAN host for small sessions and gives the default port as 6567 TCP/UDP. The project is actively maintained and its official wiki lists game version 160.7. The game was already present in OSGI; its metadata now records the current version and official LAN setup details."
     },
     {
       "title": "Mineclonia",
