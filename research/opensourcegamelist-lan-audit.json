@@ -61785,10 +61785,10 @@
           "url": "../developers/E.html#eugene_loza"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-minesweeper; on-hold; no-network-mode",
+      "lan_evidence_url": "https://decoherence.itch.io/metar-sweeper",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "The developer’s itch.io page describes a simple Minesweeper game and marks development On hold. It lists mouse input and no multiplayer/networking feature; its last devlog entry is from 2017. Excluded."
     },
     {
       "title": "Mice Men: Remix",
