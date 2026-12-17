@@ -19159,10 +19159,10 @@
           "url": "../developers/W.html#william_crowther"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-text-adventure-no-multiplayer",
+      "lan_evidence_url": "https://github.com/brandon-rhodes/python-adventure",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a text parser version of the original Colossal Cave Adventure. The game is controlled by one player entering commands; no network or LAN multiplayer feature is documented. Exclude."
     },
     {
       "title": "Columns",
