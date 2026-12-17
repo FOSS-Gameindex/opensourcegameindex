@@ -64061,10 +64061,10 @@
           "url": "https://gradle.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player Android maze game; official F-Droid description says the player drags one character to the destination and exposes no multiplayer/networking features",
+      "lan_evidence_url": "https://f-droid.org/packages/de.tcrass.minos/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The available upstream release is version 1.0.4 from August 2020; no LAN mode."
     },
     {
       "title": "Mirror Magic",
