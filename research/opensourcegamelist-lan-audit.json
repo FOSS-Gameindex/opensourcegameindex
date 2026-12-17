@@ -20277,10 +20277,10 @@
           "url": "../developers/Z.html#zbynek_schwarz"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://github.com/CorsixTH/CorsixTH/issues/386",
+      "decision": "exclude",
+      "notes": "The official repository still treats LAN multiplayer as an unimplemented open enhancement, while the README says the game requires original Theme Hospital or demo data. The project is actively maintained, but it does not currently qualify as LAN-playable; the upstream issue confirms multiplayer remains future work."
     },
     {
       "title": "Cortex Command - open source",
