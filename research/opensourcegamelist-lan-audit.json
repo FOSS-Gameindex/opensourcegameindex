@@ -98073,10 +98073,10 @@
           "url": "../developers/S.html#slx7r4gdzm"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-game-no-network-mode",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/S.html#sine",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The listed project is a single-player game and provides no LAN multiplayer evidence."
     },
     {
       "title": "Sintel The Game",
