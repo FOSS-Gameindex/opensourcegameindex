@@ -10598,10 +10598,10 @@
           "url": "https://en.wikipedia.org/wiki/Creative_Commons_license"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "same-device-local-multiplayer-up-to-4-players; no-network-code-or-mode",
+      "lan_evidence_url": "https://gitlab.com/drummyfish/Bombman",
+      "decision": "excluded-local-only",
+      "notes": "The Atomic Bomberman clone supports four locally controlled players on one computer (the source defines four controlled-player slots and per-player keyboard/mouse mappings). No network/LAN play is documented or implemented; independent description also identifies it as local multiplayer. CC0 licensing is clear, but LAN is absent."
     },
     {
       "title": "Boohu",
