@@ -54320,10 +54320,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/kollision/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The KDE application page describes one mouse-controlled blue ball avoiding randomly moving red balls and documents no multiplayer mode. KDE continues releasing updates, including version 0.3.26120 on 2026-12-10."
     },
     {
       "title": "Kolorfill",
