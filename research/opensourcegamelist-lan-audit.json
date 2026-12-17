@@ -119504,10 +119504,10 @@
           "url": "../developers/W.html#willem_jan_palenstijn"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://vividos.github.io/UnderworldAdventures/",
+      "decision": "excluded-commercial-game-data",
+      "notes": "Underworld Adventures is a source reimplementation of Ultima Underworld that requires the original commercial game files; no LAN multiplayer mode is documented."
     },
     {
       "title": "UnderworldExporter",
