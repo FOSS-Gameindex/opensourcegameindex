@@ -67967,10 +67967,10 @@
           "url": "../developers/W.html#william_leiserson"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/Kinniken/NoxImperii",
+      "decision": "excluded-no-multiplayer-and-inactive",
+      "notes": "Nox Imperii is a single-player space exploration and trading game, forked from Naev. Its README documents solo exploration, trading, missions and piracy but no multiplayer or LAN mode. The official repository’s latest commit is from 2016, matching the OSGL inactive status. Excluded."
     },
     {
       "title": "NStars!",
