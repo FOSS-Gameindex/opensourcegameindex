@@ -34030,10 +34030,10 @@
           "url": "../developers/S.html#santi_popolon_ontanon"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-split-screen-only-up-to-4; no-network-multiplayer",
+      "lan_evidence_url": "https://f1spirit.jorito.net/",
+      "decision": "excluded-local-only-inactive",
+      "notes": "The official project page describes multiplayer for up to four people on one computer with split screen; its own About section says network play might be added in the future, indicating no network mode was implemented. The latest news is dated 2008 and the project is inactive. Not suitable for the LAN catalog."
     },
     {
       "title": "Fairy-Max",
