@@ -104786,10 +104786,10 @@
           "url": "https://gradle.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-arcade-game-inactive",
+      "lan_evidence_url": "https://gitlab.com/atorresm/Starun",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Starun is an Android arcade game about avoiding asteroids; its project description and F-Droid metadata show no multiplayer or LAN mode. The project is inactive."
     },
     {
       "title": "Steamer Duck",
