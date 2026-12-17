@@ -68369,10 +68369,10 @@
           "url": "../developers/Y.html#yukita_mayako"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/nxengine/nxengine-evo",
+      "decision": "excluded-no-multiplayer",
+      "notes": "NXEngine-evo is an actively maintained, open-source Cave Story engine rewrite. Its official README lists engine improvements and platform ports but no multiplayer or LAN support. A separate fan fork, NetXEngine, adds online multiplayer; that feature is not part of this catalogued project. Excluded."
     },
     {
       "title": "nXtank",
