@@ -13590,10 +13590,10 @@
           "url": "../developers/J.html#joseph_ni"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-web-rpg-remake-no-network-mode",
+      "lan_evidence_url": "https://github.com/mordrax/cotwelm",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a web remake of the single-player Castle of the Winds RPG. The official Castle of the Winds project shrine marks cotwelm as halted; its README describes playing the RPG locally in a browser and documents no multiplayer or LAN mode."
     },
     {
       "title": "Castle-Combat",
