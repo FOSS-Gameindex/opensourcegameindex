@@ -88484,10 +88484,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle",
+      "lan_evidence_url": "https://games.moria.org.uk/kye/",
+      "decision": "exclude",
+      "notes": "Python Kye is a single-player puzzle game remake; no multiplayer mode is documented and the project is inactive since 2010."
     },
     {
       "title": "Q",
