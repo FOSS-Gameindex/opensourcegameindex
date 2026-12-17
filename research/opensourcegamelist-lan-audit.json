@@ -72244,10 +72244,10 @@
           "url": "../developers/C.html#carlos_h_m_s"
         }
       ],
-      "lan_audit": "verified",
+      "lan_audit": "online client-server play, but stale and requires proprietary game textures",
       "lan_evidence_url": "https://github.com/WickedPeanuts/OpenBound",
-      "decision": "excluded-incomplete",
-      "notes": "The project has local/public IP configuration and a self-hosted login/lobby/game server stack, so private-network matches are technically feasible. However, the game cannot be built or played from the repository alone: its required Gunbound textures belong to their owners and are not included; users must separately obtain a proprietary texture pack."
+      "decision": "exclude-inactive-proprietary-assets-required",
+      "notes": "The official repository describes a multiplayer client with locally configurable login, lobby and game servers, but requires a proprietary Gunbound texture pack. It has only 46 commits and is not actively maintained; exclude from current OSGI additions."
     },
     {
       "title": "OpenBVE",
