@@ -12907,10 +12907,10 @@
           "url": "../developers/A.html#andrei_kvapil"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "browser-single-player; no-network-multiplayer-code-found",
+      "lan_evidence_url": "https://github.com/candybox2/candybox2.github.io",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official browser game and its source repository show a single-player game; a source-tree search found no networking or multiplayer implementation. OSGL labels it inactive since 2013, but the official repository has commits through June 2026."
     },
     {
       "title": "Candy Memory",
