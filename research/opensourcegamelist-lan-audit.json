@@ -13538,10 +13538,10 @@
           "url": "../developers/J.html#joseph_ni"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-rpg-remake-no-network-mode",
+      "lan_evidence_url": "https://github.com/mordrax/cotwmtor",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The listed project is the earlier React/Redux web remake of the single-player Castle of the Winds RPG. The official project pages mark it halted and no multiplayer or LAN mode is documented. OSGL lists a separate Elm remake as another entry."
     },
     {
       "title": "Castle of the Winds in Elm",
