@@ -65384,10 +65384,10 @@
           "url": "../developers/R.html#ross_landgreen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://landgreen.github.io/n-gon/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The author describes n-gon as a single-player hobby game about self-locating uncertainty. The game has solo start/continue and community level features, but no network or LAN mode is documented. The source remains maintained and GPL-3.0 licensed."
     },
     {
       "title": "n2048",
