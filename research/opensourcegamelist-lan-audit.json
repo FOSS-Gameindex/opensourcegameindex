@@ -86354,10 +86354,10 @@
           "url": "../developers/T.html#timsookram"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "self-hostable-network-game-stale",
+      "lan_evidence_url": "https://github.com/ajanata/PretendYoureXyzzy",
+      "decision": "exclude",
+      "notes": "A self-hosted web server lets players join a shared online card game, making LAN hosting technically possible; the upstream repository was archived in October 2026 and OSGL marks it inactive since 2020, so it fails the active-maintenance criterion."
     },
     {
       "title": "PrimeShooter",
