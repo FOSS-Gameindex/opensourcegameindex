@@ -115961,10 +115961,10 @@
           "url": "../developers/W.html#william_moorehouse"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/ddevault/TrueCraft",
+      "decision": "excluded-maintenance-stale",
+      "notes": "TrueCraft includes a self-hostable server compatible with Minecraft beta 1.7.3 clients and can be run on LAN, but the project has been inactive since 2018 and does not meet the active-maintenance requirement."
     },
     {
       "title": "Tttris",
