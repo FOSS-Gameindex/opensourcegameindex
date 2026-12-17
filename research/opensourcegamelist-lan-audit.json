@@ -26065,10 +26065,10 @@
           "url": "../developers/E.html#evan_mezeske"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Experimental voxel game; no multiplayer or LAN mode documented; inactive since 2011",
+      "lan_evidence_url": "https://github.com/emezeske/digbuild",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official README describes Digbuild as an experimental voxel game and contains build instructions, but documents no networking or multiplayer mode. The repository has no recent maintenance (OSGL marks it inactive since 2011). Excluded from the LAN catalog."
     },
     {
       "title": "Digger Remastered",
