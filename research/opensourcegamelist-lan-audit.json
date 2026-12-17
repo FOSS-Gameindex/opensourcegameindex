@@ -27056,10 +27056,10 @@
           "url": "../developers/R.html#ryan-sg"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Official project wiki explicitly says there is no multiplayer",
+      "lan_evidence_url": "https://github.com/bradharding/doomretro/wiki",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official DOOM Retro wiki explicitly states that the port has no multiplayer. It is an actively maintained, GPL-3.0 single-player Doom source port, so it does not fit the LAN catalog scope."
     },
     {
       "title": "DOOM-iOS",
