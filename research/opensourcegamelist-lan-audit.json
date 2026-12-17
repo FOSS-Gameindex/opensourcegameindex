@@ -98965,10 +98965,10 @@
           "url": "../developers/C.html#cricri-pingouin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-peg-solitaire-puzzle",
+      "lan_evidence_url": "https://github.com/cricri-pingouin/SliPeg",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The linked Peg Solitaire clone is a single-player puzzle with no network multiplayer mode documented."
     },
     {
       "title": "SliSame",
