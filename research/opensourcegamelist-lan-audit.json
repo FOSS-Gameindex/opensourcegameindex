@@ -25973,10 +25973,10 @@
           "url": "../developers/A.html#alexey_korchevsky"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player browser game; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://github.com/mitallast/diablo-js",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes an isometric HTML5 canvas game and documents no multiplayer, networking, or LAN mode. It is an incomplete Diablo II-inspired browser project, not the original multiplayer game. Excluded from the LAN catalog."
     },
     {
       "title": "Diabolika",
