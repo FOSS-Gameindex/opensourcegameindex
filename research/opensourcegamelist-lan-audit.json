@@ -72333,10 +72333,10 @@
           "url": "../developers/S.html#s520"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no multiplayer in official simulator; third-party mod does not establish LAN mode",
+      "lan_evidence_url": "https://openbve-project.net/",
+      "decision": "exclude-no-official-lan-mode",
+      "notes": "The official OpenBVE project describes a single-driver train simulator and does not document multiplayer. A separate community multiplayer mod advertises internet multiplayer, but the inspected material does not verify a LAN mode for the listed OpenBVE project."
     },
     {
       "title": "OpenCity",
