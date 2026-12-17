@@ -104327,10 +104327,10 @@
           "url": "../developers/I.html#ivan_vucica"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "hotseat-only",
+      "lan_evidence_url": "https://github.com/subchannel13/Stareater",
+      "decision": "excluded-local-only",
+      "notes": "Stareater supports hot-seat turn-based multiplayer on one device, but no network or LAN multiplayer; it is a pre-alpha 4X game."
     },
     {
       "title": "Stargus",
