@@ -92734,10 +92734,10 @@
           "url": "../developers/I.html#iuri_fiedoruk"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://rockbot.upperland.net/files/docs/manual.pdf",
+      "decision": "excluded-local-only",
+      "notes": "Official manual offers a one- or two-player mode on one system; no network mode is described. The project remains active, but its multiplayer is local-only."
     },
     {
       "title": "Rocks'n'Diamonds",
