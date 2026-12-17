@@ -88269,10 +88269,10 @@
           "url": "../developers/W.html#william_w_ferrell"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-a-multiplayer-game",
+      "lan_evidence_url": "https://sourceforge.net/projects/pykaraoke/",
+      "decision": "exclude",
+      "notes": "PyKaraoke is karaoke playback software, not a game with multiplayer networking. Project inactive since 2011."
     },
     {
       "title": "Pyskool",
