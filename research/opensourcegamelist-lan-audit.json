@@ -128193,10 +128193,10 @@
           "url": "../developers/A.html#adam_nielsen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-source-port-stale-commercial-data",
+      "lan_evidence_url": "https://github.com/Malvineous/xargon",
+      "decision": "excluded-stale",
+      "notes": "The SDL source port is inactive since 2015 and requires commercial Xargon game data; no multiplayer or LAN mode is documented."
     },
     {
       "title": "xBaK",
