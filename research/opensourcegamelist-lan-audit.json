@@ -113788,10 +113788,10 @@
           "url": "../developers/X.html#xezon"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/TheAssemblyArmada/Thyme",
+      "decision": "excluded-commercial-game-data",
+      "notes": "Thyme is an active open-source engine reimplementation of Command & Conquer: Generals, whose LAN mode is inherited from the original; it requires original proprietary game data and is an engine project rather than a self-contained game, so exclude from OSGI."
     },
     {
       "title": "Tile World",
