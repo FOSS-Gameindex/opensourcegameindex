@@ -95608,10 +95608,10 @@
           "url": "../developers/T.html#the_olde_battleaxe"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/dulsi/seahorse-adventures",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Seahorse Adventures is a single-player side-scrolling platformer. No multiplayer/network mode is documented; OSGL marks it inactive since 2022."
     },
     {
       "title": "Search for the Red Herring",
