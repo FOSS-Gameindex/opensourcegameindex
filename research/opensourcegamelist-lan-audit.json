@@ -115246,10 +115246,10 @@
           "url": "../developers/L.html#luz_de_gan"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://invido.it/progetti/tressette_progetto.html",
+      "decision": "excluded-online-only-lan-unconfirmed",
+      "notes": "The listed Tressette project is an old card game; the author’s current site describes online play for related Cuperativa titles, but no LAN/private server mode for this project is documented. The code is inactive since 2017."
     },
     {
       "title": "Trigger Rally",
