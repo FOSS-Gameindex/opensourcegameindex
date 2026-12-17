@@ -36929,10 +36929,10 @@
           "url": "../developers/M.html#maurizio_colucci"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Yes. The official manual documents a two-computer human-vs-human network mode: one PC runs the server and the other connects by IP and TCP port. It explicitly supports LAN or Internet.",
+      "lan_evidence_url": "https://freetennis.sourceforge.net/manual.html",
+      "decision": "excluded-inactive-despite-lan",
+      "notes": "LAN capability is verified, for 2 players. Excluded from OSGI because the official site dates its latest release to November 2005 and SourceForge last update to 2013, so current maintenance cannot be verified."
     },
     {
       "title": "freeablo",
