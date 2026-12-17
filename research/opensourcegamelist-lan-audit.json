@@ -132783,10 +132783,10 @@
           "url": "../developers/F.html#frederik_kammel"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network",
+      "lan_evidence_url": "zorkClone is an incomplete Zork reimplementation; its README says the project has just started and nothing works yet. No multiplayer is documented.",
+      "decision": "excluded-incomplete-project",
+      "notes": "https://github.com/vatbub/zorkClone"
     },
     {
       "title": "Zugspiel",
