@@ -89970,10 +89970,10 @@
           "url": "../developers/A.html#a_roldan"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-shooter",
+      "lan_evidence_url": "https://github.com/aroldanju/raptor-call-of-the-shadows",
+      "decision": "exclude-no-multiplayer",
+      "notes": "This is a GPL-3.0 SDL2 remake of the commercial Raptor scrolling shooter; project materials document no network multiplayer mode."
     },
     {
       "title": "RaumBaller",
