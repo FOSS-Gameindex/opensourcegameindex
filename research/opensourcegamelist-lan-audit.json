@@ -98544,10 +98544,10 @@
           "url": "https://github.com/cricri-pingouin/SliJewel.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-match-3-puzzle",
+      "lan_evidence_url": "https://github.com/cricri-pingouin/SliJewel",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The linked project is a standalone Bejeweled-style puzzle game; its documentation provides no network multiplayer mode."
     },
     {
       "title": "SliLights",
