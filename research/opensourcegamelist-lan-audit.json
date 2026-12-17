@@ -132738,10 +132738,10 @@
           "url": "../developers/A.html#andrey_lesnikov-90fa0a47"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "same-device-only",
+      "lan_evidence_url": "Zone of Control offers local two-player turn-based multiplayer, but the development page says work has been on hold since 2017; no LAN/network mode is documented.",
+      "decision": "excluded-inactive-local-multiplayer",
+      "notes": "https://ozkriff.itch.io/zoc"
     },
     {
       "title": "zorkClone",
