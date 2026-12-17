@@ -9227,10 +9227,10 @@
           "url": "../developers/S.html#stephen_j_sweeney"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://parallelrealities.itch.io/blob-wars-attrition",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official project describes a 2D mission-based platform game; its release page tags it Singleplayer and documents no network or LAN mode. The game data (maps, sprites and other definitions) is sold separately and is absent from the GPL source repository, so it would also not be suitable for an OSGI entry with clear open assets."
     },
     {
       "title": "Blob Wars Episode 2 : Blob And Conquer",
