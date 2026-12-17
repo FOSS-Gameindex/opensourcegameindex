@@ -114286,10 +114286,10 @@
           "url": "../developers/A.html#andwj"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/andwj/torrega",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Torrega Race is a single-player Omega Race remake; the project has no documented multiplayer mode and has been inactive since 2015."
     },
     {
       "title": "Torso Ninja",
