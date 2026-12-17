@@ -71714,10 +71714,10 @@
           "url": "../developers/Z.html#zoli111"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-multiplayer-but-current-gameplay-nonfunctional",
+      "lan_evidence_url": "https://github.com/SFTtech/openage",
+      "decision": "exclude-currently-unplayable-original-assets-required",
+      "notes": "The project documents multiplayer and says its masterserver is unnecessary for private LAN/VPN matches, but the official repository states current gameplay is basically non-functional and the simulation is being rebuilt. Playing also requires proprietary Age of Empires/Age of Empires II assets. It is not currently a playable OSGI catalog candidate."
     },
     {
       "title": "OpenAlchemist",
