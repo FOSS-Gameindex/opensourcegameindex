@@ -13715,10 +13715,10 @@
           "url": "../developers/T.html#toni_aittoniemi"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-prototype-no-network-mode-documented",
+      "lan_evidence_url": "https://catmother.sourceforge.net/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The archived project describes Dead Justice as a playable third-person action/adventure prototype released in 2003; no multiplayer or network mode is documented. The developer studio closed and the source release was archival, so this is not actively maintained. No LAN catalog entry."
     },
     {
       "title": "Cataclysm",
