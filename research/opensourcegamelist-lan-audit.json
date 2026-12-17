@@ -32178,10 +32178,10 @@
           "url": "../developers/S.html#scemino"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-adventure-engine; no-lan-mode; upstream-archived",
+      "lan_evidence_url": "https://github.com/scemino/engge",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official repository describes engge as an engine to run the single-player Thimbleweed Park adventure and documents no multiplayer or LAN mode. Its README says the project is unsupported and points to engge2; GitHub archived this repository on 2022-11-07. It is not eligible as an actively maintained LAN game."
     },
     {
       "title": "Enigma",
