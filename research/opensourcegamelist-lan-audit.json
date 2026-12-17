@@ -67090,10 +67090,10 @@
           "url": "../developers/B.html#blazej_szczygiel"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/zaps166/NFSIISE",
+      "decision": "excluded-commercial-game-data",
+      "notes": "The NFSIISE wrapper supports TCP/UDP networking, and the newer NFS II SE Web project supports two-player races via virtual IPX LAN. However, the wrapper license covers only its source code and its installation instructions require original Need for Speed II SE game data; the browser remake also requires the proprietary 1997 game executable/data. The title itself is not a freely redistributable open-source game, so it is excluded from OSGI."
     },
     {
       "title": "Nighthawk",
