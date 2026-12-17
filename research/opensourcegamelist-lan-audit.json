@@ -95817,10 +95817,10 @@
           "url": "../developers/A.html#alexander_schenkel"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/bylexus/sensitive-js",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Sensitive-js is an inactive web remake of Sensitive with custom/unclear asset licensing; project docs do not describe network play."
     },
     {
       "title": "Sentient Storage",
