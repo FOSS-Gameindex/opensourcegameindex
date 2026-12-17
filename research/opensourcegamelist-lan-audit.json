@@ -54687,10 +54687,10 @@
           "url": "../developers/K.html#kronoman"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://sourceforge.net/projects/kraptor/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The project is described as a classic shoot-em-up; neither SourceForge nor the release files list a multiplayer mode. Although SourceForge shows a 2022 project-page update, its latest downloadable game and source files date to 2004 and OSGL marks development inactive since 2004."
     },
     {
       "title": "KReversi",
