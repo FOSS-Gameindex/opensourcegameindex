@@ -92408,10 +92408,10 @@
           "url": "https://doc.qt.io/qt-5/qmake-manual.html"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/alfredbaudisch/RiseOfEnigmas",
+      "decision": "excluded-no-lan",
+      "notes": "Puzzle arcade project has no documented multiplayer or LAN mode; upstream activity appears stopped."
     },
     {
       "title": "Rise of the Triad for Linux",
