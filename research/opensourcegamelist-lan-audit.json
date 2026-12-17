@@ -52764,10 +52764,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/kdiamond/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The current KDE application page explicitly describes KDiamond as a single-player puzzle game. No multiplayer mode is available."
     },
     {
       "title": "KDominate",
