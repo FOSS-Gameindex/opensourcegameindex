@@ -107863,10 +107863,10 @@
           "url": "../developers/S.html#scott_schiller"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-multiplayer-documented",
+      "lan_evidence_url": "https://www.schillmania.com/survivor/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Survivor is a small single-player arcade game/remake; the project page documents no multiplayer or LAN mode."
     },
     {
       "title": "Swappy Jigsaw",
