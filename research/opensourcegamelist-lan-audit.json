@@ -75703,10 +75703,10 @@
           "url": "../developers/U.html#upi"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-documented",
+      "lan_evidence_url": "https://openmortal.sourceforge.net/",
+      "decision": "excluded-no-lan",
+      "notes": "OpenMortal ist ein Mortal-Kombat-Parodie-Kampfspiel. Die offiziellen Projekt- und Downloadseiten nennen keine LAN- oder Netzwerkfunktion; ein LAN-Modus konnte nicht bestätigt werden. Das Projekt ist seit der Version 0.7 inaktiv."
     },
     {
       "title": "openMSX",
