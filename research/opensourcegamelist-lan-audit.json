@@ -36540,10 +36540,10 @@
           "url": "../developers/T.html#tim_joiner"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-LAN-hosting; AllSrvUI-server; current-source-repo-active",
+      "lan_evidence_url": "https://store.steampowered.com/oldnews/?appgroupname=Microsoft+Allegiance&appids=700480&enddate=1577865600&feed=steam_community_announcements",
+      "decision": "included",
+      "notes": "The community's Steam patch announcement explicitly says the server LAN capability was re-enabled and AllSrvUI could again host LAN games, including IPv6 compatibility. The source repository contains the client, dedicated game server, and lobby and is MIT-licensed. Its latest commit is 2026-10-30. Steam distributes the free client. The project's official website link is currently inaccessible, so the active source repository and current Steam listing were used as primary references."
     },
     {
       "title": "Free Heroes 2",
