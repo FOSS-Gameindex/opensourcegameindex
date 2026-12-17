@@ -121778,10 +121778,10 @@
           "url": "../developers/T.html#tore29"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan",
+      "lan_evidence_url": "https://github.com/TheAssemblyArmada/Vanilla-Conquer",
+      "decision": "added",
+      "notes": "Aktiv gepflegter C&C-Engine-Port. Der aktuelle Code behält den UDP-basierten LAN-Netzwerkmodus; offizielle Freeware-Spieldaten für Tiberian Dawn und Red Alert werden laut Projekt unterstützt."
     },
     {
       "title": "Vault13",
