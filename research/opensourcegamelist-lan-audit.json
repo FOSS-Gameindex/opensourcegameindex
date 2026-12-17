@@ -121058,10 +121058,10 @@
           "url": "../developers/X.html#xororand"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/UnNetHack/UnNetHack",
+      "decision": "excluded-no-lan",
+      "notes": "UnNetHack ist ein NetHack-Roguelike für einen einzelnen Spieler; in der offiziellen Projektpräsenz wird kein Netzwerk- oder LAN-Mehrspielermodus dokumentiert."
     },
     {
       "title": "Unvanquished",
