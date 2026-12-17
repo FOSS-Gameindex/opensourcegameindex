@@ -74682,10 +74682,10 @@
           "url": "../developers/Z.html#zimmermann_gyula"
         }
       ],
-      "lan_audit": "verified",
-      "lan_evidence_url": "https://openhv.itch.io/openhv",
-      "decision": "already-in-osgi",
-      "notes": "OSGL tags the title as LAN-capable; an entry for this game already exists in OSGI."
+      "lan_audit": "confirmed-LAN-and-internet-multiplayer-active-open-content-game",
+      "lan_evidence_url": "https://github.com/OpenHV/OpenHV",
+      "decision": "add-to-OSGI",
+      "notes": "The official README explicitly confirms LAN and Internet multiplayer, skirmish bots, and an integrated map editor. The project is an open-content standalone OpenRA-based RTS; code is GPL-3.0 and art/audio/game data use documented Creative Commons licenses. Official releases and development are active, with a release dated 2026-11-08. Added to OSGI as games/openhv/."
     },
     {
       "title": "OpenITG",

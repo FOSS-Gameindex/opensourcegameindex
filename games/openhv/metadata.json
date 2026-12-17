@@ -1,38 +1,53 @@
 {
   "game_id": "openhv",
   "title": "OpenHV",
-  "description":   {
-    "de": "Ein quelloffenes Strategiespiel mit LAN- und Online-Mehrspieler.",
-    "en": "An open-source strategy game with LAN and online multiplayer support.",
-    "fr": "Un jeu de stratégie open source avec multijoueur en réseau local et en ligne."
+  "description": {
+    "de": "Ein quelloffenes Science-Fiction-Echtzeitstrategiespiel mit LAN- und Internet-Mehrspieler, Skirmish-KI und Karteneditor.",
+    "en": "An open-source science-fiction real-time strategy game with LAN and Internet multiplayer, skirmish AI, and a map editor.",
+    "fr": "Un jeu de stratégie en temps réel de science-fiction open source avec multijoueur en réseau local et en ligne, IA escarmouche et éditeur de cartes."
   },
-  "publisher": "OpenHV Project",
-  "genre": "Strategy",
+  "publisher": "OpenHV",
+  "genre": "Real-time strategy",
   "lan_supported": true,
-  "runtime_support": [
-    "native"
-  ],
-  "website_url": "https://openhv.net",
-  "community_url": "https://github.com/OpenHV/OpenHV",
-  "download_url": "https://github.com/OpenHV/OpenHV",
+  "runtime_support": ["native"],
+  "website_url": "https://www.openhv.net/",
+  "community_url": "https://matrix.to/#/+openhv:matrix.org",
+  "discord_url": "https://discord.gg/X3VUtPtBTu",
+  "download_url": "https://github.com/OpenHV/OpenHV/releases",
+  "page_url": "https://openhv.itch.io/openhv",
   "media": {
-    "image_url": "https://www.openhv.net/images/osgameclones/wayland.png",
-    "image_source_url": "https://openhv.net",
-    "video_url": "https://www.youtube.com/watch?v=JPlglQtK1gY",
-    "video_title": "OpenHV gameplay video"
+    "image_url": "https://www.openhv.net/images/social.png",
+    "image_source_url": "https://www.openhv.net/",
+    "video_url": "https://www.youtube.com/watch?v=aZ1ODfHyq38",
+    "video_title": "OpenHV"
   },
   "links": [
     {
       "label": "Website",
-      "url": "https://openhv.net"
+      "url": "https://www.openhv.net/"
     },
     {
-      "label": "Repository",
+      "label": "Download",
+      "url": "https://github.com/OpenHV/OpenHV/releases"
+    },
+    {
+      "label": "Source",
       "url": "https://github.com/OpenHV/OpenHV"
+    },
+    {
+      "label": "Community",
+      "url": "https://matrix.to/#/+openhv:matrix.org"
+    },
+    {
+      "label": "Discord",
+      "url": "https://discord.gg/X3VUtPtBTu"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/O.html#openhv"
     }
   ],
   "category": "Strategy",
-
   "version": "",
   "game_provider_type": "",
   "runner": "",
@@ -57,5 +72,8 @@
   },
   "size_gb": null,
   "master_required": null,
-  "game_start": {"file": "","args": []}
+  "game_start": {
+    "file": "",
+    "args": []
+  }
 }
