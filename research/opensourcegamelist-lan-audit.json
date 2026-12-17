@@ -41676,10 +41676,10 @@
           "url": "https://packaging.python.org/tutorials/packaging-projects/#configuring-metadata"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-lan-mode-documented",
+      "lan_evidence_url": "https://www.pygame.org/project/2872; https://fredygames.com/games/fujo/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Fujo is described as a single-player roguelike dungeon crawler. Neither the original project nor its later browser port documents multiplayer or a network mode. The original source listing is inactive since 2014. Excluded because it has no LAN multiplayer mode."
     },
     {
       "title": "FunLabyrinthe",
