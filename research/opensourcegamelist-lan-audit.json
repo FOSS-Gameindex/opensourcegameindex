@@ -42559,10 +42559,10 @@
           "url": "../developers/B.html#bill_kendrick"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player puzzle game; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://newbreedsoftware.com/gemdropx/; https://happypenguin.yeold.org/games/gem-drop-x.html",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The developer describes Gem Drop X as a single-player puzzle game. The Linux Game Tome explicitly marks multiplayer and network play as unsupported. OSGL marks the project inactive since 2002. Excluded because it has no LAN multiplayer mode."
     },
     {
       "title": "Ghostly",
