@@ -124332,10 +124332,10 @@
           "url": "../developers/V.html#vincent_sonnier"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan",
+      "lan_evidence_url": "https://github.com/Novum/vkQuake",
+      "decision": "excluded-duplicate-engine",
+      "notes": "vkQuake ist ein aktiv gepflegter Quake-Source-Port mit klassischem netplay/LAN; OSGI enthält QuakeSpasm bereits als LAN-fähigen Quake-Source-Port, daher wird derselbe Spieltitel nicht doppelt aufgenommen."
     },
     {
       "title": "VMS Empire",
