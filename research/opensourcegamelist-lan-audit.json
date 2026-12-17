@@ -82815,10 +82815,10 @@
           "url": "../developers/N.html#nor_jaidi_tuah"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-multiplayer-self-hosted-server-lan-suitable; maintenance-stale",
+      "lan_evidence_url": "https://pasang-emas.blogspot.com/2010/07/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The author explicitly documents network play using a locally run pasang-emas-server; two players on separate lab computers were tested. It is LAN-suitable, but upstream development has been stagnant since 2015 and current packaged release is 6.3.0 without recent game development."
     },
     {
       "title": "Passage",
