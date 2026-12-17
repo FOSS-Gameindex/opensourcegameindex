@@ -33405,10 +33405,10 @@
           "url": "../developers/Z.html#zipfile"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-server-based-online-multiplayer; lan-mode-unconfirmed",
+      "lan_evidence_url": "https://community.etternaonline.com/t/how-to-play-multiplayer/1589",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "Etterna is actively maintained and has online multiplayer through a configurable multiplayer server address (default multi.etternaonline.com). The official instructions describe connecting to that server or a third-party endpoint, but do not document LAN play or running a current compatible server locally. The public NodeMultiEtt server repository is explicitly for client versions 0.64–0.72, while Etterna is now at 0.75.1. LAN capability for current releases is therefore unconfirmed; excluded pending a supported LAN setup."
     },
     {
       "title": "Evil Cult",
