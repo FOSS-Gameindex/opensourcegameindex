@@ -98593,10 +98593,10 @@
           "url": "../developers/C.html#cricri-pingouin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-game",
+      "lan_evidence_url": "https://github.com/cricri-pingouin/SliLights",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The linked Lights Out clone is a standalone puzzle; no network or LAN multiplayer is documented."
     },
     {
       "title": "SliLumns",
