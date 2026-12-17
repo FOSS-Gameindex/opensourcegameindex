@@ -133942,10 +133942,10 @@
           "url": "../developers/P.html#patrick_fleckenstein"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network",
+      "lan_evidence_url": "54321 is a single-player collection of five multidimensional puzzle games.",
+      "decision": "excluded-single-player",
+      "notes": "http://old.nklein.com/products/54321/"
     }
   ]
 }
