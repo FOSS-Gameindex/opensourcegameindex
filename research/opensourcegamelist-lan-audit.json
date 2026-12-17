@@ -47476,10 +47476,10 @@
           "url": "../developers/T.html#thibaut_despoulain"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player futuristic browser racing game; the online Hall of Fame is a leaderboard, not multiplayer, and no LAN mode is documented.",
+      "lan_evidence_url": "https://hexgl.bkcore.com/; https://github.com/BKcore/HexGL",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The official page describes the HTML5 racing game and an online leaderboard whose ladder has since been closed; it documents no network races or LAN play. OSGL marks the project inactive since 2016. Excluded."
     },
     {
       "title": "heXon",
