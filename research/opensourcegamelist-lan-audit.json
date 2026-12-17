@@ -119554,10 +119554,10 @@
           "url": "../developers/H.html#hankmorgan"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/hankmorgan/UnderworldExporter",
+      "decision": "excluded-not-a-game",
+      "notes": "UnderworldExporter is a data/export utility for Underworld Adventures, not a standalone playable game; multiplayer is not applicable."
     },
     {
       "title": "uninvited",
