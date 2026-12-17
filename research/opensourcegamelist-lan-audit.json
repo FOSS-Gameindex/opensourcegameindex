@@ -68498,10 +68498,10 @@
           "url": "../developers/W.html#wouter_wijsman"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/sharkwouter/oceanpop",
+      "decision": "excluded-no-multiplayer",
+      "notes": "OceanPop is an actively maintained MIT-licensed match-3 puzzle. Its official README documents three solo modes (regular, challenge and relaxed); no multiplayer or networking mode is documented. Excluded from the LAN catalog."
     },
     {
       "title": "Ogrian Carpet",
