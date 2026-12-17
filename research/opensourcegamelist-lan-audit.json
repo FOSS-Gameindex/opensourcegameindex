@@ -69635,10 +69635,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/vittorioromeo/SSVOpenHexagon",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes a reflex arcade challenge with one goal: survive, plus leaderboards; its README and project description do not document multiplayer or LAN play. Thus it does not qualify as a LAN game."
     },
     {
       "title": "Open Horizon",
