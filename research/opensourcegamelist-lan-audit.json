@@ -85299,10 +85299,10 @@
           "url": "../developers/S.html#simon_sassi"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented; maintenance-inactive-since-2020",
+      "lan_evidence_url": "https://github.com/PeiP-2018-Work-Nantes-DUT-INFO/Planet-Lander-Lunar-Lander-with-Pygame",
+      "decision": "excluded-single-player",
+      "notes": "Planet Lander is a single-player Lunar Lander remake; source project describes no multiplayer or network mode and is inactive since 2020."
     },
     {
       "title": "Planet Rider",
