@@ -49461,10 +49461,10 @@
           "url": "languages.html#?"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-multiuser-server-no-lan-mode-documented",
+      "lan_evidence_url": "https://empiredirectory.net/index.php",
+      "decision": "excluded-no-LAN",
+      "notes": "The official site identifies Imperium as a multi-user strategy game, and its listing points players to the shared Empire Directory service (TCP port 3458) or its web app. The sources inspected document online play through that service but no LAN mode or private LAN server setup. No LAN support was verified, so it is outside this LAN catalog."
     },
     {
       "title": "Inertia Blast",
