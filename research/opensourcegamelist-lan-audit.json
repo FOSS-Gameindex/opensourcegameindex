@@ -103277,10 +103277,10 @@
           "url": "../developers/X.html#xdraconian"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "experimental-lan-network-code; not-enabled-in-standard-release",
+      "lan_evidence_url": "https://www.speed-dreams.net/en/downloads",
+      "decision": "already-in-osgi",
+      "notes": "Speed Dreams 2.4.2 is the current official release. Project discussion and source history describe the network multiplayer implementation as experimental and not enabled in standard releases; existing OSGI entry already represents the title, so no duplicate is needed."
     },
     {
       "title": "Spelling Bee",
