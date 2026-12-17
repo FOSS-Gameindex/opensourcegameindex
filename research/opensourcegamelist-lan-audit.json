@@ -19385,10 +19385,10 @@
           "url": "../developers/P.html#pwiecz"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "incomplete-emulator-engine-no-network-mode",
+      "lan_evidence_url": "https://github.com/pwiecz/command_series",
+      "decision": "excluded-no-lan",
+      "notes": "The project is an engine for playing three Atari Command Series games and requires original disk images. Its README lists missing features and documents no multiplayer or LAN mode. Exclude."
     },
     {
       "title": "Commander Genius",
