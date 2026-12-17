@@ -82581,10 +82581,10 @@
           "url": "https://github.com/denix666/paratrooper.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/denix666/paratrooper",
+      "decision": "excluded-single-player",
+      "notes": "The repository describes a clone of the old PC game and lists no multiplayer/network mode; source has no such feature documented."
     },
     {
       "title": "PARPG",
