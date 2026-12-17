@@ -58631,10 +58631,10 @@
           "url": "../developers/M.html#michael_speck"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-same-device-only-no-network-mode-documented",
+      "lan_evidence_url": "https://lgames.sourceforge.io/LTris/",
+      "decision": "excluded-local-only",
+      "notes": "The official LTris2 page describes multiplayer as competition against another human or up to two CPU players on the same computer. No network or LAN mode is documented. The available human multiplayer is local keyboard play and does not qualify for LAN filtering."
     },
     {
       "title": "lttp-phaser",
