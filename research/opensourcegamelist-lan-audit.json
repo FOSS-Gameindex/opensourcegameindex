@@ -45297,10 +45297,10 @@
           "url": "https://en.wikipedia.org/wiki/Microsoft_Visual_Studio"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "GTA2 reimplementation prototype; multiplayer server scaffolding and map assets exist, but no playable LAN mode is documented or evidenced",
+      "lan_evidence_url": "https://github.com/peon501/GTA2.NET",
+      "decision": "excluded-no-playable-lan-inactive",
+      "notes": "The listed repository is a MonoGame port/reimplementation and includes a project named GTA2.NET Server plus multiplayer map asset handling, but its README and source contain no documented network protocol or playable multiplayer flow. The repository has only three commits and was last updated in 2017. Excluded because LAN multiplayer is not shown to be playable and the project is inactive."
     },
     {
       "title": "GUSANOS",
