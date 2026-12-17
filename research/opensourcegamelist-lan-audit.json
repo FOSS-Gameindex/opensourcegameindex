@@ -19205,10 +19205,10 @@
           "url": "../developers/D.html#dgcor"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-two-player-shared-device-no-network",
+      "lan_evidence_url": "https://github.com/dgcor/Columns",
+      "decision": "excluded-no-lan",
+      "notes": "The project has controls for Player 1 and Player 2 on the same machine, indicating local shared-device multiplayer. It documents no network or LAN mode. Exclude from the LAN catalog."
     },
     {
       "title": "Combat Simulator Project",
