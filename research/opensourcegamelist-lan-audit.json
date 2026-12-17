@@ -13183,10 +13183,10 @@
           "url": "../developers/D.html#dionysis_zindros"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "simple-single-player-tetris-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/dionyziz/canvas-tetris",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project README describes a simple educational HTML5 Canvas implementation of Tetris, with no multiplayer or LAN mode. OSGL lists the project inactive since 2018."
     },
     {
       "title": "Caph",
