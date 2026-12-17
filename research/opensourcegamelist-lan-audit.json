@@ -17225,10 +17225,10 @@
           "url": "../developers/Z.html#zvonimir_buzanic"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-multiplayer-up-to-4",
+      "lan_evidence_url": "https://www.chocolate-doom.org/Multiplayer.html",
+      "decision": "included",
+      "notes": "The actively maintained GPL-2.0 source port supports network play for Doom-engine games. Official documentation gives LAN hosting (`-server`) and automatic joining (`-autojoin`), and the join dialog can broadcast-search for LAN servers. The original game data/WADs are not included with the source port and must be obtained separately (or use compatible free game data). Up to four players for the classic Doom game modes."
     },
     {
       "title": "Chocolate Duke3D",
