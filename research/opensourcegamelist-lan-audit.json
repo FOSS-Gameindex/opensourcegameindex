@@ -73076,10 +73076,10 @@
           "url": "../developers/Z.html#ziemas"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "historical-LAN-networking-but-project-incomplete-stale-original-assets-required",
+      "lan_evidence_url": "https://github.com/OpenDiablo2/OpenDiablo2",
+      "decision": "exclude-incomplete-inactive-original-assets",
+      "notes": "OpenDiablo2 previously implemented LAN networking in an engine reimplementation, but current project documentation says the work is being split into Abyss Engine plus an OpenDiablo2 game project. It is not a current, complete playable release and requires the original commercial Diablo II assets. Exclude despite historical LAN support."
     },
     {
       "title": "OpenDominion",
