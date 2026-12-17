@@ -114633,10 +114633,10 @@
           "url": "../developers/P.html#pasi_kallinen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://gitlab.com/roever/toppler",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Tower Toppler is a single-player platform/puzzle game; the current source and release notes document no multiplayer mode."
     },
     {
       "title": "TowerJumper",
