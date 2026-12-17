@@ -41981,10 +41981,10 @@
           "url": "../developers/T.html#thomas_odaker"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Multiplayer is play-by-email through a remote game server; no real-time LAN mode",
+      "lan_evidence_url": "https://galaxyng.sourceforge.net/manual.php.html; https://galaxyng.sourceforge.net/start.php.html; https://github.com/scumola/GalaxyNG",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The official players manual says players submit orders and receive reports by email from a game server; the getting-started guide likewise instructs players to email the server. This is asynchronous play-by-email rather than a local-network game mode. OSGL marks the project inactive since 2005, so it is not an OSGI LAN candidate."
     },
     {
       "title": "GameLV",
