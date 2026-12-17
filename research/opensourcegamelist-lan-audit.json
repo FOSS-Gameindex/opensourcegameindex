@@ -40321,10 +40321,10 @@
           "url": "../developers/Y.html#yury_klushin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "same-device-player-switch-only-no-lan",
+      "lan_evidence_url": "https://github.com/freeserf/freeserf",
+      "decision": "excluded-no-lan",
+      "notes": "This entry is the original C++ Freeserf project. Its controls document switching the controlled player during a game, but no network or LAN mode; the first release notes describe this as limited multiplayer by changing the player on the same game instance. Freeserf.net is a separate later port with LAN multiplayer and is audited separately."
     },
     {
       "title": "Freeserf.net",
