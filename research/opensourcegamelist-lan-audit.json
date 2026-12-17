@@ -40259,10 +40259,10 @@
           "url": "../developers/W.html#weblate_bot"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://freerct.net/manual",
+      "decision": "excluded-no-multiplayer",
+      "notes": "FreeRCT is a theme-park management remake. The current manual documents local new/load game play but no multiplayer or network mode; no official LAN evidence was found. The active project does have a download page and forum, but without a multiplayer mode it is not LAN-catalog material."
     },
     {
       "title": "Freeserf",
