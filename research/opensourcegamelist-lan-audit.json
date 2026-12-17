@@ -127060,10 +127060,10 @@
           "url": "../developers/F.html#franco_franks"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-engine-reimplementation-no-network-mode",
+      "lan_evidence_url": "https://github.com/francot514/Wolf3dX",
+      "decision": "excluded-no-lan",
+      "notes": "Official repository describes an open-source Wolfenstein 3D implementation requiring original/shareware game data; no multiplayer or networking mode is documented."
     },
     {
       "title": "Wolf4SDL",
