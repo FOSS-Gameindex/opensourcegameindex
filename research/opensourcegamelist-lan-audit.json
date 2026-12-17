@@ -114320,10 +114320,10 @@
           "url": "https://github.com/ErikLetson/torso-ninja.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/ErikLetson/torso-ninja",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Torso Ninja is a single-player arcade action game; the source repository documents no multiplayer and has been inactive since 2017."
     },
     {
       "title": "Torso Ninja 2",
