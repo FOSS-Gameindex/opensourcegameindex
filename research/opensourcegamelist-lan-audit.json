@@ -55151,10 +55151,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/ksquares/",
+      "decision": "excluded-local-only",
+      "notes": "KSquares supports multiple players taking turns to draw lines on one shared board, configured in a single local game. The KDE documentation offers no network or LAN mode. The game is actively maintained."
     },
     {
       "title": "Ksudoku",
