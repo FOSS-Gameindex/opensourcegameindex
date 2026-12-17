@@ -17636,10 +17636,10 @@
           "url": "https://github.com/ICTylor/circuslinux.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-hotseat-multiplayer-no-network",
+      "lan_evidence_url": "https://newbreedsoftware.com/circus-linux/",
+      "decision": "excluded-no-lan",
+      "notes": "The official instructions show two-player competitive and cooperative modes, but both players take turns on the same game session/device. No network or LAN mode is documented. Exclude from the LAN catalog."
     },
     {
       "title": "Citybound",
