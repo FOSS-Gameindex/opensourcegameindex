@@ -26350,10 +26350,10 @@
           "url": "https://gitlab.com/decent-username/dmomd.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Turn-based roguelike RPG; no multiplayer or LAN mode found in source",
+      "lan_evidence_url": "https://gitlab.com/decent-username/dmomd",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official GitLab project describes Dmomd as a roguelike RPG with turn-based movement and combat. Source inspection found no networking or multiplayer implementation; the latest repository commit is from 2020. Excluded from the LAN catalog."
     },
     {
       "title": "DNT",
