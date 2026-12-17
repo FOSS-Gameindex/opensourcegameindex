@@ -69019,10 +69019,10 @@
           "url": "../developers/M.html#michael_speck"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://lgames.sourceforge.io/OCC/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Online Chess Club is a two-player, asynchronous PHP chess game intended for friends. The official page says users can set up their own chess server on a PHP-ready web server, so a locally hosted instance supports play over a LAN. OCC 1.4 was last updated on SourceForge in 2019; the broader LGames repository is still active, but no recent OCC-specific maintenance was found. Excluded from new OSGI entries as stale."
     },
     {
       "title": "Oolite",
