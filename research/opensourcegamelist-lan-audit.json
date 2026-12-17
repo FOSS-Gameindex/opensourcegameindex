@@ -100956,10 +100956,10 @@
           "url": "../developers/L.html#lorenz_beyeler"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-strategy-game-lan-unconfirmed",
+      "lan_evidence_url": "https://sourceforge.net/projects/spaceopera/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The OSGL-listed Space Opera is an older inactive project (since 2008); no LAN multiplayer is documented in its project materials. This is separate from later unrelated games with the same title."
     },
     {
       "title": "Space Shooter C",
