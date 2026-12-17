@@ -93130,10 +93130,10 @@
           "url": "../developers/T.html#tony_konzel"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/R.html#roton",
+      "decision": "excluded-no-lan",
+      "notes": "Roton is an emulator/front end for ZZT and Super ZZT game worlds; no network multiplayer mode is documented."
     },
     {
       "title": "Rott94",
