@@ -122218,10 +122218,10 @@
           "url": "../developers/Z.html#zyx-2000"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan",
+      "lan_evidence_url": "https://github.com/vcmi/VCMI.eu/blob/master/additional/docs/faq.md",
+      "decision": "added",
+      "notes": "Die offizielle FAQ bestätigt lokales Netzwerkspiel auf unterstützten Geräten; VCMI ist aktiv und die Multiplayer-Funktion gilt seit Version 1.5 als stabil. Zum Spielen sind Original-Spieldateien von Heroes III erforderlich."
     },
     {
       "title": "VDrift",
