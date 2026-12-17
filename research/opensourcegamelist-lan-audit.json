@@ -60676,10 +60676,10 @@
           "url": "../developers/J.html#joker_van_haeln"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-platformer; no-multiplayer-or-network-mode; inactive",
+      "lan_evidence_url": "https://mmario.sourceforge.net/",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "The official homepage describes Mega Mario as a Super Mario Bros. clone with a level editor, gamepad support and a single-player story; it documents no multiplayer or networking. SourceForge lists the last update as 2017, and the homepage’s version history ends in 2012. Excluded."
     },
     {
       "title": "MegaGlest",
