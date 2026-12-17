@@ -13759,10 +13759,10 @@
           "url": "../developers/W.html#whales"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-network-mode-documented",
+      "lan_evidence_url": "https://github.com/Whales/Cataclysm",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The original Whales Cataclysm repository describes a post-apocalyptic roguelike and its shared SSH server for play, but documents no multiplayer game mode or LAN support. The original developer went on hiatus and development continued in the separate Cataclysm: Dark Days Ahead fork; the listed original project is not actively maintained."
     },
     {
       "title": "Cataclysm: Dark Days Ahead",
