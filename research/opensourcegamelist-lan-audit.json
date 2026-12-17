@@ -47423,10 +47423,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player color-matching puzzle; official description covers rotating and positioning tiles and documents no multiplayer/network mode.",
+      "lan_evidence_url": "https://gottcode.org/hexalate/; https://github.com/gottcode/hexalate",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The developer describes Hexalate as a color matching puzzle for arranging circles; no multiplayer or LAN mode is listed. It remains actively maintained (version 1.2.6 released 2026-02-10), but is not LAN-capable. Excluded."
     },
     {
       "title": "HexGL",
