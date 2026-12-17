@@ -124926,10 +124926,10 @@
           "url": "../developers/T.html#trevor_jay"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/plainsightcollection/plainsightcollection.github.io",
+      "decision": "excluded-no-lan",
+      "notes": "Das unter diesem Namen gelistete WallBall ist ein Einzelspieler-HTML5-Spiel. Die Projekt-/Spieleinträge nennen keine Netzwerkfunktion."
     },
     {
       "title": "War Of Kingdom",
