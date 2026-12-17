@@ -34798,10 +34798,10 @@
           "url": "../developers/S.html#syonax"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-controls-both-fish; no-network-multiplayer",
+      "lan_evidence_url": "https://fillets.sourceforge.net/manual.php",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official manual explains one player switching between both fish, or directly controlling both with separate key sets. It offers no multiplayer or networking mode. The official site notes that it is a puzzle game; the open-source port/data are GPL-2, but it does not qualify for the LAN catalog."
     },
     {
       "title": "Fish Rings for Android",
