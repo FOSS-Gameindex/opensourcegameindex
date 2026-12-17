@@ -87754,10 +87754,10 @@
           "url": "../developers/S.html#sergio_lopes"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle",
+      "lan_evidence_url": "https://github.com/karjonas/puzzle-moppet",
+      "decision": "exclude",
+      "notes": "Official source project describes a puzzle game for one player; no multiplayer or LAN mode is documented."
     },
     {
       "title": "Puzzle Vibes",
