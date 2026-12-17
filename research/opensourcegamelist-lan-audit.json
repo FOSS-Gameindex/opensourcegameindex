@@ -108011,10 +108011,10 @@
           "url": "https://github.com/videogamepreservation/swars.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-original-required-inactive-project",
+      "lan_evidence_url": "https://web.archive.org/web/20230517195455/http://swars.vexillium.org/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Syndicate Wars Port is an inactive reconstruction of the commercial Syndicate Wars game. The original game is single-player, and the port documents no LAN mode; it also requires proprietary game data."
     },
     {
       "title": "System Syzygy",
