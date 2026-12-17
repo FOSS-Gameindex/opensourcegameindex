@@ -58725,10 +58725,10 @@
           "url": "../developers/L.html#luckey_productions"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-theme-park-builder-no-network-mode-documented",
+      "lan_evidence_url": "https://gitlab.com/luckeyproductions/games/park",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official project describes LucKey Park as a theme-park building game and the current repository README documents construction controls, with no multiplayer or networking mode. GitLab shows upstream commits within the last few months, so it remains actively developed, but it does not fit the LAN catalog scope."
     },
     {
       "title": "Lugaru HD",
