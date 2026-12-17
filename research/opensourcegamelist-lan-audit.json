@@ -52121,10 +52121,10 @@
           "url": "https://github.com/Walkator/kailius.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-inactive",
+      "lan_evidence_url": "https://github.com/Walkator/kailius",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The official README describes Kailius as a 2D platform adventure with levels, obstacles, and puzzles, and documents no multiplayer or LAN mode. OSGL marks the project inactive since 2024. Excluded from the LAN catalog."
     },
     {
       "title": "Kajongg",
