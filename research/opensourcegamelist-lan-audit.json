@@ -24470,10 +24470,10 @@
           "url": "../developers/Z.html#zyphrus"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player cyberspace hacking RPG; no multiplayer mode documented",
+      "lan_evidence_url": "https://sourceforge.net/projects/decker/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Decker is a cyberspace hacking RPG in which a player performs missions by hacking corporate systems. The SourceForge project description and source repository do not document network or LAN multiplayer. The OSGL entry marks the project inactive since 2013."
     },
     {
       "title": "Deer Portal",
