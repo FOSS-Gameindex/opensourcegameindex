@@ -27922,10 +27922,10 @@
           "url": "https://gradle.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "same-device-human-vs-human; remote-play-todo",
+      "lan_evidence_url": "https://github.com/alkom/droidzebra",
+      "decision": "excluded-local-only",
+      "notes": "The official GitHub README lists human-vs-human play, but its TODO explicitly says remote player-vs-player support remains to be done. This is local same-device Reversi, not LAN. The latest version listed is 1.5.3 and the OSGL entry marks the project inactive since 2015. Excluded from the LAN catalog."
     },
     {
       "title": "Dstroy",
