@@ -57660,10 +57660,10 @@
           "url": "https://codeberg.org/osgames/dungeoncrawl.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-single-player-no-multiplayer",
+      "lan_evidence_url": "https://nethackwiki.com/wiki/Linley%27s_Dungeon_Crawl",
+      "decision": "excluded-no-multiplayer-and-inactive",
+      "notes": "Linley’s Dungeon Crawl is the original roguelike, not its later active fork Dungeon Crawl Stone Soup. The game is single-player, has no multiplayer/network mode, and development stalled in the mid-2000s; it is not actively maintained."
     },
     {
       "title": "Linwarrior 3D",
