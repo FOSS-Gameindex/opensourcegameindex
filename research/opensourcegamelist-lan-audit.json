@@ -130161,10 +130161,10 @@
           "url": "../developers/R.html#rnauber"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "internet-only-networked-card-game",
+      "lan_evidence_url": "https://github.com/rnauber/xskat-android",
+      "decision": "excluded-no-lan",
+      "notes": "XSkat network play connects to the International Skat Server or uses IRC/X display forwarding; these are not a supported LAN game server. The Android fork has a custom license."
     },
     {
       "title": "xsoldier",
