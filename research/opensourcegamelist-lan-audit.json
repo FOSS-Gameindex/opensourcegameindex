@@ -86033,10 +86033,10 @@
           "url": "../developers/S.html#samuel_villarreal_nightdive_studios"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-third-party-mod-unverified",
+      "lan_evidence_url": "https://www.moddb.com/mods/powerslave-ex-co-op-edition",
+      "decision": "exclude",
+      "notes": "The base Powerslave EX source port has no current LAN mode confirmed. A separate fan Co-op Edition mod claims IP/virtual-LAN play, but its code and asset licensing/provenance are not sufficiently established for an OSGI catalog entry. Base project is inactive since 2017."
     },
     {
       "title": "PowerslaveGDX",
