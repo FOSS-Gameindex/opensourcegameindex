@@ -121326,10 +121326,10 @@
           "url": "../developers/Z.html#zturtleman"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan",
+      "lan_evidence_url": "https://wiki.unvanquished.net/wiki/LocalGames",
+      "decision": "excluded-source-already-crawled",
+      "notes": "Offizielle Dokumentation nennt LAN-Spiel ausdrücklich; ein lokaler Server kann im Spiel erstellt und offline von weiteren Rechnern genutzt werden. Die offizielle Projekt-Homepage war schon vor dieser Prüfung in crawled_urls.json, deshalb keine Neuaufnahme nach Repo-Regel."
     },
     {
       "title": "Valyria Tear",
