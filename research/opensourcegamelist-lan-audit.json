@@ -125298,10 +125298,10 @@
           "url": "../developers/V.html#vladimir_anisimov"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://web.archive.org/web/20240620083020/https://wargamer.sourceforge.net/",
+      "decision": "excluded-stale",
+      "notes": "Wargamer ist seit 2003 inaktiv; keine zeitgemäße LAN-Funktion für einen aktuellen, gepflegten Titel."
     },
     {
       "title": "Wargus",
