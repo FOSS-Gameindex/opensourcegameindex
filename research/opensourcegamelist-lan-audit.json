@@ -58975,10 +58975,10 @@
           "url": "../developers/S.html#simon_schneegans"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-and-LAN-explicitly-planned-but-not-implemented",
+      "lan_evidence_url": "https://github.com/jwrdegoede/M.A.R.S./blob/master/data/locales/English.txt",
+      "decision": "excluded-no-playable-lan-mode",
+      "notes": "The source has Start/Join Network Game menu placeholders, but the English locale text explicitly states that internet/LAN play is planned and not implemented; the join screen is a TODO. M.A.R.S. is described as a two-player local shooter, not a playable network game. The original SourceForge project has had no release since 2013; a GitHub packaging fork received fixes in 2025, but that does not add networking. Excluded."
     },
     {
       "title": "M.E.W.L.",
