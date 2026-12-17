@@ -51267,10 +51267,10 @@
           "url": "https://en.wikipedia.org/wiki/Microsoft_Visual_Studio"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/ian-wigley/JetPac",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The linked repository describes an XNA remake of the original ZX Spectrum JetPac; its README documents a playable conversion but no multiplayer or LAN mode. OSGL marks this repository inactive since 2015. The separate Ultimate Play the Game disassemblies entry on OSGC is a different project and is not the OSGL-linked title."
     },
     {
       "title": "jewelthief",
