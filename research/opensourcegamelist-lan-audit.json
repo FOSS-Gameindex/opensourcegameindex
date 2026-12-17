@@ -59468,10 +59468,10 @@
           "url": "../developers/J.html#joan_karadimov"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-mode-confirmed-for-magnetar; cooperative-multiplayer-campaigns-still-an-idea; maintenance-stale-since-2024",
+      "lan_evidence_url": "https://github.com/joankaradimov/Magnetar/blob/main/IDEAS",
+      "decision": "excluded-no-confirmed-lan-and-stale-maintenance",
+      "notes": "The project is a StarCraft: Brood War mod/reimplementation and requires the original StarCraft 1.16.1 installation and commercial assets. Its README and releases focus on single-player campaigns and custom scenarios; the IDEAS file lists cooperative multiplayer campaigns as a future idea, not an implemented feature. Original StarCraft LAN support is not sufficient evidence that Magnetar itself provides LAN play. Latest Magnetar release is v0.3.0 (2024-04-01) and latest commit is 2024-05-23. Excluded because LAN support is unconfirmed and maintenance is stale."
     },
     {
       "title": "Mah-Jong",
