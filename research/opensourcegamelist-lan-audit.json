@@ -16649,10 +16649,10 @@
           "url": "../developers/S.html#stephan_windmuller"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "two-player-turn-based-no-network-mode-documented",
+      "lan_evidence_url": "https://hope.scce.info/chainreaction/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The project is a two-player turn-based chain reaction board game; rules describe alternating moves, and an academic gameplay example shows a standard AI opponent. No LAN or network multiplayer mode is documented in the project README or game rules. The project is experimental and inactive since 2017; exclude."
     },
     {
       "title": "Chaos Esque Anthology",
