@@ -19086,10 +19086,10 @@
           "url": "../developers/T.html#thunderforge"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-game-no-network-mode",
+      "lan_evidence_url": "https://github.com/DanijelAskov/coloris",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project explicitly describes its inspiration as a single-player puzzle game. Gameplay is a solo falling-block puzzle; no network or LAN mode is documented. Exclude."
     },
     {
       "title": "Colossal Cave Adventure",
