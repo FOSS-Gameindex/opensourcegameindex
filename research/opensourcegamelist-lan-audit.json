@@ -57312,10 +57312,10 @@
           "url": "../developers/Z.html#zungryware"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-deathmatch-same-network-fteqw",
+      "lan_evidence_url": "https://github.com/lavenderdotpet/LibreQuake/blob/main/docs/deathmatch-setup-guide.txt",
+      "decision": "added",
+      "notes": "Official guide gives LAN deathmatch instructions: each player installs LibreQuake with FTEQW on the same network; host starts a game and others join through the server browser. Project README describes LibreQuake as free game content requiring an engine; project identifies the art/content as BSD-licensed. Active upstream with recent releases. No verified player cap."
     },
     {
       "title": "Librerama",
