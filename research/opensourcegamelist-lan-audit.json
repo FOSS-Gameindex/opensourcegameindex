@@ -106498,10 +106498,10 @@
           "url": "../developers/E.html#eguneys"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-browser-games-no-network-mode",
+      "lan_evidence_url": "https://eguneys.github.io/jsgames/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Supaxl is a collection of small browser games; the listed project does not document multiplayer or LAN support."
     },
     {
       "title": "Super Bombinhas",
