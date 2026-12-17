@@ -59019,10 +59019,10 @@
           "url": "../developers/P.html#philip_boulain"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-mode-documented; incomplete-and-inactive-since-2015",
+      "lan_evidence_url": "https://github.com/LionsPhil/mewl",
+      "decision": "excluded-no-confirmed-lan-and-inactive",
+      "notes": "The GitHub repository labels M.E.W.L. incomplete and describes it as work from 2009–2010 with no promise of resumption. Its README calls the source game M.U.L.E. multiplayer but does not document multiplayer or network play in this remake; do not infer LAN support from the original. GitHub API reports the latest commit on 2015-09-09. Excluded as inactive and without confirmed network multiplayer."
     },
     {
       "title": "Machinations",
