@@ -87670,10 +87670,10 @@
           "url": "../developers/W.html#wojtek_dabrowski"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle",
+      "lan_evidence_url": "https://domino-chain.gitlab.io/",
+      "decision": "exclude",
+      "notes": "The maintained Domino-Chain reincarnation of Pushover is a single-player domino-chain puzzle; no network mode is described."
     },
     {
       "title": "Puzzle Moppet",
