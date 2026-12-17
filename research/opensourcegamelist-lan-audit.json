@@ -116312,10 +116312,10 @@
           "url": "../developers/S.html#samuel_villarreal_nightdive_studios"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/svkaiser/TurokEX",
+      "decision": "excluded-commercial-game-data",
+      "notes": "TurokEX is an engine/source port for Turok: Dinosaur Hunter and requires proprietary original game assets; the source entry does not document a LAN mode."
     },
     {
       "title": "TUSSLE",
