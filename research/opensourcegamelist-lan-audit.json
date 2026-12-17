@@ -55428,10 +55428,10 @@
           "url": "../developers/T.html#thomas_hauth"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/poseidn/KungFoo",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The project is a mobile and desktop arcade game; its README documents build and launch steps but no multiplayer mode. OSGL marks development inactive since 2016, so it does not meet OSGI’s maintenance requirement."
     },
     {
       "title": "L'Abbaye des Morts",
