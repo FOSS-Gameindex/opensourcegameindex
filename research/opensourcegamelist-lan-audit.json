@@ -97604,10 +97604,10 @@
           "url": "../developers/S.html#steve_smith"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-platformer-no-network",
+      "lan_evidence_url": "https://github.com/SteveSmith16384/SimplePlatformer",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a basic single-player platformer; no network or LAN mode is documented."
     },
     {
       "title": "Simple Sokoban",
