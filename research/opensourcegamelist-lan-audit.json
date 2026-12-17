@@ -68550,10 +68550,10 @@
           "url": "../developers/W.html#wh"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://ogrian.sourceforge.net/about.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official manual confirms a Host LAN game and Join LAN game mode, with a host plus up to three other players (four total). The project roadmap records the multiplayer release at v0.7 in 2005, and OSGL lists the project inactive since 2018. It has LAN support but is not actively maintained, so it is excluded from new OSGI entries."
     },
     {
       "title": "OGS Mahjong",
