@@ -64191,10 +64191,10 @@
           "url": "../developers/K.html#kai_hertel"
         }
       ],
-      "lan_audit": "confirmed-self-hosted-multiplayer-server",
-      "lan_evidence_url": "https://manpages.debian.org/unstable/mmpong-caca/mmpong-caca.6.en.html",
+      "lan_audit": "Multiplayer Pong with a dedicated mmpongd server; contemporaneous project listing explicitly describes it as LAN multiplayer for more than two simultaneous players",
+      "lan_evidence_url": "https://download.tuxfamily.org/sdtraces/BottinHTML/Bottin_K-O_files/MMPong-11962.html",
       "decision": "excluded-maintenance-stale",
-      "notes": "The mmpongd server supports hundreds of clients; clients connect to a supplied hostname/IP and port, so it is LAN-capable. The official project’s latest known release is 0.9.1 (2009), the upstream site is archived, and Debian packaging ended by 2013; it is inactive."
+      "notes": "The project is inactive (OSGL reports inactive since 2009; Debian has only historical 0.9.1 packages from old releases). LAN play is confirmed, but it does not meet the active-maintenance criterion for a new OSGI entry."
     },
     {
       "title": "Moagg2",
