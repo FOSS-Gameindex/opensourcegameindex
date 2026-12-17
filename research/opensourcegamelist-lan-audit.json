@@ -66806,10 +66806,10 @@
           "url": "../developers/M.html#marshall_lake"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://sourceforge.net/projects/nsbb/",
+      "decision": "added",
+      "notes": "SourceForge project description identifies NetStats Baseball as an open-source GPL-2.0 client/server simulation and explicitly supports network play. A local instance of its server can serve LAN clients; no LAN discovery feature is claimed. SourceForge shows an active update on 2026-03-20 and version 0.9.9.9 files dated 2026-03-18. Linux is listed as supported. No maximum player count or suitable project media was verified."
     },
     {
       "title": "Neverball",
