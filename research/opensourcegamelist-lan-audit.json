@@ -57482,10 +57482,10 @@
           "url": "../developers/S.html#stian_ellingsen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-networking-found;inactive-early-alpha",
+      "lan_evidence_url": "https://github.com/plaimi/limbs-off",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "The upstream repository describes Limbs Off as a free physics fighting game, but provides only single-process build/run instructions and no network or LAN mode; the OSGL entry marks it inactive since 2013. The last release was 2012-05-23 and the project is an early alpha, so it is not actively maintained. GPL-3.0-or-later."
     },
     {
       "title": "Lincity",
