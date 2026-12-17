@@ -112789,10 +112789,10 @@
           "url": "../developers/T.html#thecook"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/T.html",
+      "decision": "excluded-not-a-game",
+      "notes": "Theme Park Builder 3D CAD is a discontinued 3D design tool rather than a playable game; no multiplayer mode applies."
     },
     {
       "title": "TheXTech",
