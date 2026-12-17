@@ -95730,10 +95730,10 @@
           "url": "../developers/T.html#tristan_heaven"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/FluXy/SMC",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Secret Maryo Chronicles is an inactive single-player platformer; official/historical descriptions show no multiplayer or LAN mode."
     },
     {
       "title": "Sengoku: Warring States of Japan",
