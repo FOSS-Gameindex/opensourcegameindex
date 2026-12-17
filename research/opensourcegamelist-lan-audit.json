@@ -92588,10 +92588,10 @@
           "url": "https://github.com/retrozombie/RobotRedemption.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/RobotRedemption/RobotRedemption",
+      "decision": "excluded-no-lan",
+      "notes": "Inactive single-player shooter project; no multiplayer or LAN mode documented."
     },
     {
       "title": "Robot War Engine",
