@@ -15787,10 +15787,10 @@
           "url": "https://github.com/CatacombGames/Catacomb.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/CatacombGames/Catacomb",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The open-sourced Catacomb repository describes the original DOS game source and a demo recording feature; no multiplayer or LAN mode is documented. This is a historical release from 1989 and is not actively maintained."
     },
     {
       "title": "Catacomb 3-D",
