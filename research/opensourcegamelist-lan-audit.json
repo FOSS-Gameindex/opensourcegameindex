@@ -83203,10 +83203,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://gottcode.org/peg-e/",
+      "decision": "excluded-single-player",
+      "notes": "Peg-E is peg solitaire: official description is one-player, with no multiplayer/network mode."
     },
     {
       "title": "Penguin Command",
