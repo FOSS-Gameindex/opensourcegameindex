@@ -32083,10 +32083,10 @@
           "url": "../developers/J.html#jeferson_belmiro"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-horde-survival; leaderboard-only-network-features",
+      "lan_evidence_url": "https://github.com/jefersonbelmiro/endless-waves-survival-ce",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official store page marks the game single-player, and the Community Edition README describes surviving enemy waves alone. It includes local and online leaderboards, but no multiplayer game sessions or LAN play. The creator says they lost motivation to continue the original game; leaderboard connectivity does not make it LAN-capable."
     },
     {
       "title": "Enduro tribute",
