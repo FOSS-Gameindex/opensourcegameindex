@@ -42790,10 +42790,10 @@
           "url": "https://codeberg.org/osgames/gish.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Local shared-screen PvP/co-op only; no LAN or network multiplayer",
+      "lan_evidence_url": "https://store.steampowered.com/app/9500/; https://mooses.nl/freegish/",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The Steam listing documents shared/split-screen PvP and co-op, plus Remote Play Together, while historical reviews and multiplayer references state that the game does not support network play. FreeGish documentation likewise describes multiplayer levels on the same machine and says development is on hiatus. It has local multiplayer, but no LAN mode; excluded from LAN-focused OSGI additions."
     },
     {
       "title": "GJID",
