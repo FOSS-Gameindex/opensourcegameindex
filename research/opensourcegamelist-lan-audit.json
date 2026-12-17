@@ -124494,10 +124494,10 @@
           "url": "../developers/S.html#stephan_sundermann"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://www.vocaluxe.org/",
+      "decision": "excluded-no-lan",
+      "notes": "Vocaluxe ist ein Karaoke-Spiel mit lokalen Party-/Sängerprofilen; offizielle Projektquellen dokumentieren keinen Netzwerk- oder LAN-Spielmodus."
     },
     {
       "title": "Vorton",
