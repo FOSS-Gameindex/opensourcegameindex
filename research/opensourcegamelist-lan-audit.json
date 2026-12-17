@@ -56404,10 +56404,10 @@
           "url": "../developers/B.html#bsoja"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-multiplayer-documented;remake-incomplete",
+      "lan_evidence_url": "https://github.com/bsoja/LegionGame",
+      "decision": "excluded-incomplete",
+      "notes": "The source README describes LegionGame as an in-progress remake of the Amiga game, with major features still listed as unfinished and more work explicitly planned. It documents no multiplayer or LAN mode. Excluded because the remake is incomplete and has no evidenced LAN support."
     },
     {
       "title": "Lemmings.ts",
