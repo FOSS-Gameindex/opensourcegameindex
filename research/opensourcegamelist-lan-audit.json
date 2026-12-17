@@ -58423,10 +58423,10 @@
           "url": "../developers/E.html#eguneys"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "remake-has-no-documented-multiplayer; original-commercial-game-had-LAN",
+      "lan_evidence_url": "https://github.com/eguneys/lose-your-marbles",
+      "decision": "excluded-inactive-and-no-lan",
+      "notes": "The OSGL entry points to eguneys/lose-your-marbles, a MIT-licensed HTML5 remake. Its README describes a marble-matching game and the repository source tree has no network or multiplayer implementation; its last commit is dated 2019-05-12. Reviews describe LAN play in the separate 1997 SegaSoft commercial game, but that mode is not present in this open-source remake. Excluded."
     },
     {
       "title": "LOZ",
