@@ -106657,10 +106657,10 @@
           "url": "https://github.com/sezero/mikmod.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-two-player-only-no-network-mode",
+      "lan_evidence_url": "https://methane.sourceforge.net/",
+      "decision": "excluded-local-only",
+      "notes": "Super Methane Brothers provides one- or two-player local play; no LAN mode is documented. The upstream site shows a 2026 release, but that does not change the local-only multiplayer support."
     },
     {
       "title": "Super Methane Brothers for Wii and GameCube",
