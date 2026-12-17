@@ -47208,10 +47208,10 @@
           "url": "../developers/C.html#christos_stamoultas"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Turn-based strategy game; the project description and source listing document no multiplayer or LAN mode.",
+      "lan_evidence_url": "https://sourceforge.net/projects/howc/; https://github.com/osgames/howc",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The project is described as a fan strategy game based on Wing Commander; its SourceForge listing shows the last update in 2015, and OSGL marks it inactive since 2014. No multiplayer or LAN capability is documented. Excluded."
     },
     {
       "title": "Heroine Dusk",
