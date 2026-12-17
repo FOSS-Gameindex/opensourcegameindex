@@ -108191,10 +108191,10 @@
           "url": "../developers/S.html#slightlytwisted"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-no-LAN-or-multiplayer-evidence",
+      "lan_evidence_url": "https://t-3.sourceforge.net/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "T^3 is an old inactive game project; I found no documentation of a LAN or multiplayer mode."
     },
     {
       "title": "Tactics Squad",
