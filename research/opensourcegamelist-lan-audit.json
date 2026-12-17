@@ -88192,10 +88192,10 @@
           "url": "../developers/A.html#anthony_perez"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-shooter",
+      "lan_evidence_url": "https://github.com/Anthonymcqueen21/Pygame---Alien-Invasion",
+      "decision": "exclude",
+      "notes": "The source project describes a solo space shooter; no multiplayer or network support is documented. It is also inactive since 2018."
     },
     {
       "title": "PyKaraoke",
