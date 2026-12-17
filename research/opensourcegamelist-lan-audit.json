@@ -70231,9 +70231,9 @@
         }
       ],
       "lan_audit": "verified",
-      "lan_evidence_url": "https://github.com/openrails/openrails/blob/master/Source/Documentation/Manual/start.rst",
-      "decision": "added",
-      "notes": "The official manual explicitly supports multiple computers on a local network and documents LAN host addressing. Official stable and testing builds are published; the testing build was updated 27 November 2026. GPL-3.0; Windows only. The simulator can use free routes/content, while some third-party rolling stock and routes may have separate requirements."
+      "lan_evidence_url": "https://open-rails.readthedocs.io/en/latest/multiplayer.html",
+      "decision": "already-added",
+      "notes": "The current official manual explicitly documents LAN multiplayer, private host addresses, direct client connections, and dedicated server setup. The project is actively maintained: the official site lists stable v1.6.1 and a testing build dated 2026-11-27. The simulator is GPL-3.0 and Windows-only. Microsoft Train Simulator is not required by the simulator itself; the official content browser offers standalone routes, while some older third-party content may rely on licensed MSTS files. Official site lists a Release 1.5.1 feature video; no screenshot with a clear reuse license was found."
     },
     {
       "title": "Open Rodent's Revenge",

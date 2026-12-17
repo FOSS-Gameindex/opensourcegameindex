@@ -9,9 +9,9 @@
   "publisher": "Open Rails Team",
   "genre": "Train simulator",
   "lan_supported": true,
-  "max_players": "At least 10",
+  "max_players": "10+ (no built-in cap; server-dependent)",
   "runtime_support": [
-    "windows"
+    "native"
   ],
   "website_url": "https://www.openrails.org/",
   "community_url": "https://discord.gg/kCAB2CMswd",
@@ -27,12 +27,12 @@
       "url": "https://www.openrails.org/download/program/"
     },
     {
-      "label": "LAN multiplayer manual",
-      "url": "https://github.com/openrails/openrails/blob/master/Source/Documentation/Manual/start.rst"
+      "label": "LAN multiplayer guide",
+      "url": "https://open-rails.readthedocs.io/en/latest/multiplayer.html"
     },
     {
-      "label": "Official manual: LAN server setup",
-      "url": "https://openrails.org/files/Manual.pdf#page=189"
+      "label": "Free routes and content",
+      "url": "https://www.openrails.org/download/content/"
     },
     {
       "label": "Source and GPL-3.0 license",
@@ -68,5 +68,9 @@
     "file": "",
     "args": []
   },
-  "release_year": 2009
+  "release_year": 2009,
+  "media": {
+    "video_url": "https://www.youtube.com/watch?v=ZY2_UYvacXg",
+    "video_title": "New features in Release 1.5.1"
+  }
 }
