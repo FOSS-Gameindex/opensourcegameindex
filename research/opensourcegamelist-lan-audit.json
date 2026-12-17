@@ -124178,10 +124178,10 @@
           "url": "../developers/W.html#wizards_hat"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/vpinball/vpinball",
+      "decision": "excluded-not-a-game",
+      "notes": "Visual Pinball ist ein quelloffener Pinball-Tabelleneditor und Simulator, aber kein eigenständiges Spiel mit LAN-Mehrspielermodus."
     },
     {
       "title": "vitetris",
