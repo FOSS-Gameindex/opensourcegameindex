@@ -89005,10 +89005,10 @@
           "url": "../developers/S.html#svdijk"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-supported",
+      "lan_evidence_url": "https://quakespasm.sourceforge.net/Quakespasm.html",
+      "decision": "add-quakespasm",
+      "notes": "Current official project page documents the modern Quake engine and recent maintenance; its source and command-line networking support retain Quake TCP/IP play, so players can connect over LAN when using compatible original game data."
     },
     {
       "title": "Quatter",
