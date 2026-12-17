@@ -99496,10 +99496,10 @@
           "url": "../developers/S.html#shawn_anderson"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-rts-no-lan-evidence",
+      "lan_evidence_url": "https://code.google.com/archive/p/snelps/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Snelps is an inactive real-time strategy game; the archived project description and README provide no LAN multiplayer evidence."
     },
     {
       "title": "Snowballz",
