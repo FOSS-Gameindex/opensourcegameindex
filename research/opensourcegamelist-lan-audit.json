@@ -128741,10 +128741,10 @@
           "url": "../developers/J.html#jval1972"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-evidence-custom-license-original-game-source-port",
+      "lan_evidence_url": "https://github.com/jval1972/xGreed",
+      "decision": "excluded-no-lan",
+      "notes": "The active source port is based on the DOS/Windows source release of In Pursuit of Greed. No LAN multiplayer implementation is documented; project license is custom and original commercial game content is required."
     },
     {
       "title": "XInvaders 3D",
