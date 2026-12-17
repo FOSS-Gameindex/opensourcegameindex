@@ -44720,10 +44720,10 @@
           "url": "../developers/N.html#nodef0"
         }
       ],
-      "lan_audit": "verified",
-      "lan_evidence_url": "https://github.com/nodef0/gorillas-rs/blob/master/src/game.rs",
-      "decision": "excluded-local-only",
-      "notes": "The two gorillas are controlled as left/right sides in the same game state and turns; the source has no network client/server implementation. This is local same-device play. The repository was archived in 2023."
+      "lan_audit": "Two-player hot-seat on one device; no LAN multiplayer",
+      "lan_evidence_url": "https://github.com/nodef0/gorillas-rs; https://nodef0.github.io/gorillas-rs/",
+      "decision": "excluded-local-only-inactive",
+      "notes": "The OSGL entry correctly identifies this as a two-player hot-seat artillery game. Its GitHub repository is archived by the owner (April 18, 2023) and describes only a browser-play link; no network or LAN mode is documented. Excluded because it supports same-device play only and is inactive."
     },
     {
       "title": "Gottet",
