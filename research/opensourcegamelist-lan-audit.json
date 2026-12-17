@@ -42651,10 +42651,10 @@
           "url": "../developers/C.html#chris_evans"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player browser puzzle; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://ceva24.github.io/gift-grabber/; https://github.com/ceva24/gift-grabber",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official gameplay page describes a solo tile-finding puzzle with limited moves and no opponent, co-op, networking, or multiplayer mode. The game is playable in a browser and has a public source repository, but it is not LAN-capable and is excluded from LAN-focused OSGI additions."
     },
     {
       "title": "Gigalomania",
