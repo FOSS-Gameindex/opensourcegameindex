@@ -133750,10 +133750,10 @@
           "url": "../developers/L.html#lo-th"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network",
+      "lan_evidence_url": "3d.city is a single-player city-building simulation and has been inactive since 2016.",
+      "decision": "excluded-inactive-single-player",
+      "notes": "https://lo-th.github.io/3d.city/index.html"
     },
     {
       "title": "3Dc",
