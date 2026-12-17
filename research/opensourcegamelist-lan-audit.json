@@ -98916,10 +98916,10 @@
           "url": "../developers/S.html#speckfleck"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-turn-based-game-lan-unconfirmed",
+      "lan_evidence_url": "https://sourceforge.net/projects/slingshot-game/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The project is inactive (last SourceForge update 2013; OSGL status since 2007). Its official project description documents turn-based strategy but no network/LAN play."
     },
     {
       "title": "SliPeg",
