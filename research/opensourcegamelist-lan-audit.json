@@ -22071,10 +22071,10 @@
           "url": "../developers/J.html#jason_rohrer"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-ai-gardeners-no-network-multiplayer",
+      "lan_evidence_url": "https://cultivation.sourceforge.net/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official page describes a garden community, but the gardeners are computer-controlled rather than human network players. A current browser port explicitly confirms there is no multiplayer. Official version 8 dates to 2007; exclude from the LAN catalog."
     },
     {
       "title": "Curse of War",
