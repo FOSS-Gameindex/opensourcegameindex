@@ -111533,10 +111533,10 @@
           "url": "../developers/R.html#robert_crossfield"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "two-player-same-device-no-LAN",
+      "lan_evidence_url": "https://creep.sourceforge.net/",
+      "decision": "excluded-local-only",
+      "notes": "The open-source rewrite recreates the single-screen Creep adventure and supports two players on one computer; no LAN or network multiplayer is documented."
     },
     {
       "title": "The Catacomb",
