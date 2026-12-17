@@ -67376,10 +67376,10 @@
           "url": "../developers/J.html#jpeg"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://nlarn.github.io/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "NLarn is an actively maintained single-player roguelike rewrite of Larn; the official site published version 0.8 in September 2026. Project descriptions and release notes contain no multiplayer or LAN mode. Excluded from the LAN catalog."
     },
     {
       "title": "No Gravity",
