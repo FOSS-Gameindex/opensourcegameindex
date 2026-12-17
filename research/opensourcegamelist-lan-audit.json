@@ -26205,10 +26205,10 @@
           "url": "../developers/S.html#seth_robinson"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Official FAQ explicitly says single-player only; no multiplayer or LAN mode",
+      "lan_evidence_url": "https://dink.games/faq",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official Dink Smallwood HD FAQ explicitly answers that there is no multiplayer or co-op and the game is single-player only. The project is otherwise maintained, but does not fit the LAN catalog scope."
     },
     {
       "title": "Dino Run DX",
