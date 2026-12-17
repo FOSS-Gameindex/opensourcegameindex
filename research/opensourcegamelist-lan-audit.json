@@ -92926,10 +92926,10 @@
           "url": "../developers/T.html#themightyglider"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/themightyglider/RogueBox-Adventures",
+      "decision": "excluded-no-lan",
+      "notes": "RogueBox Adventures is a sandbox roguelike, and its project descriptions document single-player play only; no LAN mode found."
     },
     {
       "title": "Roguish",
