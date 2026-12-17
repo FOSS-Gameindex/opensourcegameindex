@@ -60578,10 +60578,10 @@
           "url": "../developers/J.html#joris_dauphin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "officially-supported-TCP-IP-network-multiplayer; LAN-compatible",
+      "lan_evidence_url": "https://www.maxr.org/docs.php?id=2",
+      "decision": "added-as-maxr",
+      "notes": "The official project describes network games over TCP/IP and states that network play is stable. This includes LAN play. The game supports turn-based and simultaneous modes. Project activity includes release 0.2.17 in May 2025 and forum activity in 2026. Added as M.A.X.R.; no maximum player count is specified because the available current sources did not establish a reliable limit. The current open-source game can run with free graphics; original assets are not included and may be imported from a legally owned copy."
     },
     {
       "title": "MechCommander 2 Omnitech",

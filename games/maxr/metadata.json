@@ -1,0 +1,74 @@
+{
+  "game_id": "maxr",
+  "title": "M.A.X.R. (Mechanized Assault & eXploration Reloaded)",
+  "description": {
+    "de": "Ein quelloffenes, plattformübergreifendes Remake des rundenbasierten Strategiespiels M.A.X. Spiele im rundenbasierten oder simultanen Modus über TCP/IP, auch im lokalen Netzwerk. Originalgrafiken und -sounds sind nicht enthalten; ein Importwerkzeug kann sie aus einer rechtmäßig erworbenen Ausgabe übernehmen.",
+    "en": "An open-source, cross-platform remake of the turn-based strategy game M.A.X. Play turn-based or simultaneous matches over TCP/IP, including on a local network. Original graphics and sounds are not included; an import tool can extract them from a legally owned copy."
+  },
+  "publisher": "MAXR community",
+  "release_year": 2007,
+  "genre": "Turn-based strategy",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.maxr.org/",
+  "community_url": "https://www.maxr.org/forum.php",
+  "download_url": "https://github.com/maxr-dot-org/maxr/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/M.html#mechanized_assault_exploration_reloaded",
+  "links": [
+    {
+      "label": "Official project site",
+      "url": "https://www.maxr.org/"
+    },
+    {
+      "label": "Source code (GPL-2.0)",
+      "url": "https://github.com/maxr-dot-org/maxr"
+    },
+    {
+      "label": "Network multiplayer and TCP/IP information",
+      "url": "https://www.maxr.org/docs.php?id=2"
+    },
+    {
+      "label": "Downloads and releases",
+      "url": "https://github.com/maxr-dot-org/maxr/releases"
+    },
+    {
+      "label": "Community forum",
+      "url": "https://www.maxr.org/forum.php"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/M.html#mechanized_assault_exploration_reloaded"
+    }
+  ],
+  "category": "Strategy",
+  "version": "0.2.17",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
