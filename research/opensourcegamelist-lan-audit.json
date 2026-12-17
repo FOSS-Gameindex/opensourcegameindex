@@ -77988,10 +77988,10 @@
           "url": "../developers/R.html#rtsfan"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://sourceforge.net/projects/arrakis/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "OpenRTS/Arrakis ist ein altes, nicht mehr gepflegtes RTS-Projekt. Die gelisteten offiziellen Projektseiten sind archiviert und belegen keinen unterstützten LAN-Modus für eine aktuelle, spielbare Version."
     },
     {
       "title": "OpenSA",
