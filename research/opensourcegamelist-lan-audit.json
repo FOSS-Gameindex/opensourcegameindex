@@ -24667,10 +24667,10 @@
           "url": "../developers/I.html#ignacio_perez_gil"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player laser-reflection puzzle remake; no multiplayer evidence",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/D.html#deflektor_x4",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Deflektor X4 is a remake of the 1987 single-player laser-reflection puzzle game. Available game descriptions describe its level-based solo puzzle play; no multiplayer or LAN mode is documented. The OSGL project is inactive since 2008 and the listed homepage is archived."
     },
     {
       "title": "Delaford",
