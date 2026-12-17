@@ -45964,10 +45964,10 @@
           "url": "../developers/M.html#michael_zeilfelder"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Rivals supports sequential hotseat play for up to four on one device; no network/LAN play",
+      "lan_evidence_url": "https://www.linuxlinks.com/H-Craft/; https://play.google.com/store/apps/details?id=com.irrgheist.hcraft_championship",
+      "decision": "excluded-local-only",
+      "notes": "The developer’s Android listing describes Rivals as hotseat play; the game summary confirms successive races against prior ghost runs on one PC and explicitly says there is no network gameplay. The source code is under zlib, but the official announcement says media files are restricted to private use. Excluded because it has no LAN mode."
     },
     {
       "title": "Hack",
