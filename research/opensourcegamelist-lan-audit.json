@@ -88536,10 +88536,10 @@
           "url": "../developers/S.html#stian_ellingsen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "irc-network-game-stale",
+      "lan_evidence_url": "https://github.com/plaimi/q",
+      "decision": "exclude",
+      "notes": "Q is an IRC quiz bot that runs on a network service, not a documented LAN game mode; project is inactive since 2013."
     },
     {
       "title": "Qonk",
