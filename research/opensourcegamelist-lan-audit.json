@@ -121816,10 +121816,10 @@
           "url": "https://github.com/pingw33n/vault13.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/pingw33n/vault13",
+      "decision": "excluded-stale",
+      "notes": "Vault13 ist eine unvollständige Fallout-2-Engine-Neuimplementierung; keine LAN-Funktion dokumentiert und OSGL führt das Projekt seit 2020 als inaktiv."
     },
     {
       "title": "VCMI",
