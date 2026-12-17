@@ -56749,10 +56749,10 @@
           "url": "https://svn.code.sf.net/p/lgames/code"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "game-collection-not-an-individual-game",
+      "lan_evidence_url": "https://sourceforge.net/projects/lgames/",
+      "decision": "excluded-not-a-game",
+      "notes": "SourceForge describes LGames as a collection of separate open-source games (including LBreakoutHD, LBreakout2, LTris, LPairs, LMarbles and LGeneral), rather than one game with its own multiplayer mode. The individual titles are listed separately in OSGL and are audited individually. Excluded as a collection/project umbrella, not a single game entry."
     },
     {
       "title": "LGeneral",
