@@ -21641,10 +21641,10 @@
           "url": "../developers/H.html#haley_thurston"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://github.com/haleymt/CrystalQuest",
+      "decision": "exclude",
+      "notes": "The JavaScript remake is a single-player action game: collect crystals, avoid aliens and asteroids, and escape through the gate. The repository documents keyboard controls and local high scores; no multiplayer or LAN mode is present. The OSGL entry marks it inactive since 2017."
     },
     {
       "title": "Cube",
