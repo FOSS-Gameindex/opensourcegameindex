@@ -98794,10 +98794,10 @@
           "url": "https://github.com/cricri-pingouin/SliMind.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-mastermind-puzzle",
+      "lan_evidence_url": "https://github.com/cricri-pingouin/SliMind",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The linked Mastermind clone is a standalone puzzle; its project documentation gives no LAN mode."
     },
     {
       "title": "SliMine",
