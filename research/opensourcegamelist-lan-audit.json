@@ -133149,10 +133149,10 @@
           "url": "https://github.com/2004scape/Server.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-self-hosted-lan-server",
+      "lan_evidence_url": "The current Lost City project provides an actively maintained MIT setup repository, an embedded web client, and a one-command self-hosting workflow. LAN players can access the host local web address. This is a recreation of commercial RuneScape content.",
+      "decision": "added-2004scape",
+      "notes": "https://github.com/LostCityRS/Server"
     },
     {
       "title": "2006scape",
