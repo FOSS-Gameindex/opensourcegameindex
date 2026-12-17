@@ -60369,10 +60369,10 @@
           "url": "../developers/S.html#sergii"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "networking-not-implemented; current engine supports no multiplayer",
+      "lan_evidence_url": "https://github.com/alariq/mc2",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The upstream README says the open-source engine port has all functionality except networking, and lists implementing network support as a question-mark TODO. Multiplayer, including LAN, is not implemented. Excluded."
     },
     {
       "title": "Me and My Shadow",
