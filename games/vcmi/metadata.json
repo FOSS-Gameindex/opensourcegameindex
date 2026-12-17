@@ -1,0 +1,69 @@
+{
+  "game_id": "vcmi",
+  "title": "VCMI",
+  "description": {
+    "de": "Freie Neuimplementierung von Heroes of Might and Magic III mit rundenbasierten Strategiepartien. Mehrspielerpartien sind online und im lokalen Netzwerk möglich. Zum Spielen werden die Original-Spieldateien von Heroes III benötigt.",
+    "en": "A free reimplementation of Heroes of Might and Magic III with turn-based strategy gameplay. Multiplayer works online and over a local network. The original Heroes III game data is required.",
+    "fr": "Une réimplémentation libre de Heroes of Might and Magic III, un jeu de stratégie au tour par tour. Le multijoueur fonctionne en ligne et sur un réseau local. Les fichiers originaux de Heroes III sont nécessaires."
+  },
+  "publisher": "VCMI Project",
+  "genre": "Turn-based strategy",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://vcmi.eu/",
+  "download_url": "https://vcmi.eu/download/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/V.html#vcmi",
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://vcmi.eu/"
+    },
+    {
+      "label": "Source code (GPL-2.0)",
+      "url": "https://github.com/vcmi/vcmi"
+    },
+    {
+      "label": "Multiplayer FAQ (LAN play)",
+      "url": "https://github.com/vcmi/VCMI.eu/blob/master/additional/docs/faq.md"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://vcmi.eu/download/"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/V.html#vcmi"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": false,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
