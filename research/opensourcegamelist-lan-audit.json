@@ -90199,10 +90199,10 @@
           "url": "https://github.com/neuromancer/re-private-eye.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-remake-stale",
+      "lan_evidence_url": "https://github.com/neuromancer/re-private-eye",
+      "decision": "exclude-no-multiplayer",
+      "notes": "This is a partly playable single-player adventure reimplementation; its Python repository is archived and the work moved to ScummVM. Project documentation describes only story/adventure play, with no multiplayer or LAN mode."
     },
     {
       "title": "Reconstruction of Super ZZT",
