@@ -43271,10 +43271,10 @@
           "url": "https://gradle.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player Android shooter; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://mobile.zame-dev.org/gloomy-ii/; https://github.com/restorer/gloomy-dungeons-2",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The developer page describes a solo retro shooter, save/load, achievements and leaderboards; it does not document multiplayer or LAN. The developer marks the game discontinued on 2020-04-20, and the repository README says the product is finished with no new features planned. Excluded because it has no LAN multiplayer and is inactive."
     },
     {
       "title": "glParchis",
