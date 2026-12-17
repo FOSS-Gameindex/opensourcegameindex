@@ -116000,10 +116000,10 @@
           "url": "https://archive.softwareheritage.org/browse/origin/http://tttris.googlecode.com/svn//directory/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://code.google.com/archive/p/tttris/",
+      "decision": "excluded-no-lan",
+      "notes": "Tttris is an Android Tetris clone with no documented LAN or network multiplayer mode; the project is inactive since 2012."
     },
     {
       "title": "Tumbly Towers",
