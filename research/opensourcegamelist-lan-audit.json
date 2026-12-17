@@ -74115,10 +74115,10 @@
           "url": "../developers/R.html#roman_hogg"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-platformer-inactive",
+      "lan_evidence_url": "https://sourceforge.net/projects/openggs/",
+      "decision": "exclude-no-lan-and-inactive",
+      "notes": "OpenGGS is an inactive remake of the single-player Great Giana Sisters platform game. Project materials provide no network multiplayer or LAN mode."
     },
     {
       "title": "OpenGL Test Drive Remake",
