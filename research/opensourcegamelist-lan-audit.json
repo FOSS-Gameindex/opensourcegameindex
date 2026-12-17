@@ -51226,10 +51226,10 @@
           "url": "../developers/E.html#evgeny_adamenkov"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-remake-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/adamenkov/jet-story",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Jet-Story is an MIT-licensed remake of the single-player ZX Spectrum game. Its official README describes the remake and its AI behaviors but documents no multiplayer or networking. World of Spectrum lists the original as a one-player game; the 2018 release is also listed as single-player. No LAN feature is documented or evidenced."
     },
     {
       "title": "JetPac",
