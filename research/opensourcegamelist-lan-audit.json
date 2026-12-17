@@ -10557,10 +10557,10 @@
           "url": "../developers/K.html#karel_fiser"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "same-computer-local-coop-and-deathmatch-only; up-to-4-players",
+      "lan_evidence_url": "https://bombic2.sourceforge.net/",
+      "decision": "excluded-local-only",
+      "notes": "The official site explicitly limits co-op (1–4 players) and deathmatch (2–4 players) to one computer, including split-screen. SourceForge last updated in 2016 and OSGL marks the project inactive. No LAN mode."
     },
     {
       "title": "Bombman",
