@@ -108991,10 +108991,10 @@
           "url": "../developers/R.html#regis_parret"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-arcade-only-no-network-mode",
+      "lan_evidence_url": "https://linux.tlk.fr/games/TecnoballZ/",
+      "decision": "excluded-local-only",
+      "notes": "TecnoballZ supports multiple players taking turns or sharing controls on one machine, but no network or LAN mode is documented."
     },
     {
       "title": "Teeworlds",
