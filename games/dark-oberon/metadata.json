@@ -1,0 +1,66 @@
+{
+  "game_id": "dark-oberon",
+  "title": "Dark Oberon",
+  "description": {
+    "de": "Quelloffenes Echtzeit-Strategiespiel im Stil von Warcraft II. Der gepflegte Fork ergänzt Computergegner und ermöglicht LAN-Mehrspieler über einen selbst gehosteten Spielserver und eine Lobby im lokalen Netz.",
+    "en": "Open-source real-time strategy game in the spirit of Warcraft II. The maintained fork adds computer opponents and supports LAN multiplayer through a self-hosted game server and lobby on the local network.",
+    "fr": "Jeu de stratégie en temps réel libre dans l’esprit de Warcraft II. Le fork maintenu ajoute des adversaires contrôlés par l’ordinateur et permet le multijoueur en réseau local via un serveur et un lobby hébergés sur le réseau local."
+  },
+  "publisher": "Jakub Frieb",
+  "release_year": 2005,
+  "genre": "Real-time strategy",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://dark-oberon.sourceforge.io/",
+  "download_url": "https://github.com/jakubfrieb/dark-oberon/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/D.html#dark_oberon",
+  "links": [
+    {
+      "label": "Original project website",
+      "url": "https://dark-oberon.sourceforge.io/"
+    },
+    {
+      "label": "Current maintained fork and source code (GPL-2.0-or-later)",
+      "url": "https://github.com/jakubfrieb/dark-oberon"
+    },
+    {
+      "label": "Downloads and releases",
+      "url": "https://github.com/jakubfrieb/dark-oberon/releases"
+    },
+    {
+      "label": "Self-hosted LAN server instructions",
+      "url": "https://github.com/jakubfrieb/dark-oberon#run-your-own-server"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

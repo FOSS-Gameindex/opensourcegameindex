@@ -23340,10 +23340,10 @@
           "url": "../developers/P.html#philippe_lhardy"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan; self-hosted lobby and game server on local IP",
+      "lan_evidence_url": "https://github.com/jakubfrieb/dark-oberon#run-your-own-server",
+      "decision": "added",
+      "notes": "The legacy Dark Oberon project was inactive, but its official project website now links to Jakub Frieb’s maintained GPL-2.0-or-later fork, announced 2026-10-28. The fork explicitly documents LAN use: self-host the Docker lobby/game servers, set GAME_PUBLIC_HOST to the host machine’s local IP (example 192.168.1.50), then players join through that LAN address. Supports native Linux, Windows, and Haiku builds. Catalog entry describes the maintained fork and calls out the self-hosted LAN setup."
     },
     {
       "title": "DarkCity",
