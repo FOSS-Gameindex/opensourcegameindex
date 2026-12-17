@@ -72812,10 +72812,10 @@
           "url": "../developers/N.html#nick"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-LAN-mode-documented-original-game-required",
+      "lan_evidence_url": "https://opend2.com/",
+      "decision": "exclude-no-lan-and-proprietary-assets",
+      "notes": "OpenD2 is an actively developed port of the Diablo II engine, but its official site describes the current modes as its online realm or single-player. It requires the user to supply proprietary Diablo II and Lord of Destruction data; no LAN mode is documented."
     },
     {
       "title": "openDarkEngine",
