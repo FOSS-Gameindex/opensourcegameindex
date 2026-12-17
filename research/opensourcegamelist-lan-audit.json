@@ -98462,10 +98462,10 @@
           "url": "../developers/P.html#phill"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-open-source-remake-no-lan-evidence",
+      "lan_evidence_url": "https://codeberg.org/osgames/slaygame",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The OSGL-listed GPL clone is inactive since 2010. No LAN feature is documented in its linked source. LAN claims for the distinct proprietary 1995 Slay game do not establish multiplayer for this source project."
     },
     {
       "title": "Sleep Is Death",
