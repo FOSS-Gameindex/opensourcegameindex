@@ -11791,10 +11791,10 @@
           "url": "https://en.wikipedia.org/wiki/Make_(software)"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/BrogueCE/BrogueCE",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official README explicitly describes Brogue CE as a single-player strategy game. The current maintained community edition therefore has no LAN multiplayer mode."
     },
     {
       "title": "BrowserQuest",
