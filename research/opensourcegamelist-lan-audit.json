@@ -74217,10 +74217,10 @@
           "url": "../developers/Z.html#zardus"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-game-inactive",
+      "lan_evidence_url": "https://sourceforge.net/projects/snowstorm/",
+      "decision": "exclude-no-lan-and-inactive",
+      "notes": "Openglad is an inactive remake of the single-player Gladiator game. The archived official project and source page provide no LAN or network multiplayer mode."
     },
     {
       "title": "OpenGOAL",
