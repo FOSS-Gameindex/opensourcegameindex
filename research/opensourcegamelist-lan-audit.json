@@ -51754,10 +51754,10 @@
           "url": "../developers/M.html#matthias_meger"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://sourceforge.net/projects/jsokoapplet/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official project describes JSoko as a Java implementation of Sokoban with path finding, auto-solving, undo/redo, and skins; it documents no multiplayer or LAN mode. SourceForge lists a recent update on 2026-11-03, so the project is active, but it does not fit the LAN multiplayer catalog."
     },
     {
       "title": "Julius",
