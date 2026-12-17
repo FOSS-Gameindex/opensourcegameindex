@@ -10910,10 +10910,10 @@
           "url": "../developers/R.html#richard_t_jones"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://pyweek.org/e/bouncy/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The PyWeek entry describes a single-character garden platform game and documents only downloadable builds/source; the Debian package likewise characterizes it as a game where the player controls Bouncy. No LAN, network, or local multiplayer mode is documented. The available release dates to 2007 and OSGL marks it inactive since 2007; excluded because it has no multiplayer mode."
     },
     {
       "title": "Bovo",
