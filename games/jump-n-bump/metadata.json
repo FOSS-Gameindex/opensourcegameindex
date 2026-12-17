@@ -1,0 +1,72 @@
+{
+  "game_id": "jump-n-bump",
+  "title": "Jump'n'Bump",
+  "description": {
+    "de": "Ein schnelles Mehrspieler-Partyspiel mit hüpfenden Hasen. Der aktive SDL2-Fork bietet lokale Partien und Netzwerkspiel über TCP; bis zu vier Spieler können teilnehmen.",
+    "en": "A fast multiplayer party game starring bouncing bunnies. The actively maintained SDL2 fork supports local play and network multiplayer over TCP for up to four players.",
+    "fr": "Un jeu de fête multijoueur rapide mettant en scène des lapins bondissants. Le fork SDL2 maintenu activement propose des parties locales et en réseau TCP jusqu’à quatre joueurs."
+  },
+  "publisher": "Brainchild Design; maintained SDL2 fork by LibreGames",
+  "release_year": 1998,
+  "genre": "Party platformer",
+  "lan_supported": true,
+  "max_players": "4",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://gitlab.com/LibreGames/jumpnbump",
+  "community_url": "https://gitlab.com/LibreGames/jumpnbump/-/issues",
+  "download_url": "https://flathub.org/en/apps/io.gitlab.LibreGames.jumpnbump",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/J.html#jumpnbump",
+  "links": [
+    {
+      "label": "Active LibreGames project",
+      "url": "https://gitlab.com/LibreGames/jumpnbump"
+    },
+    {
+      "label": "LAN and network setup, controls, build requirements, and license",
+      "url": "https://gitlab.com/LibreGames/jumpnbump/-/raw/master/README.md"
+    },
+    {
+      "label": "Linux Flatpak download",
+      "url": "https://flathub.org/en/apps/io.gitlab.LibreGames.jumpnbump"
+    },
+    {
+      "label": "Original SDL port page",
+      "url": "https://www.icculus.org/jumpnbump/"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/J.html#jumpnbump"
+    }
+  ],
+  "category": "Arcade",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

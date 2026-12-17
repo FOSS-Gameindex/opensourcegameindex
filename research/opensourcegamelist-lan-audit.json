@@ -51949,10 +51949,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-multiplayer-lan-supported",
+      "lan_evidence_url": "https://gitlab.com/LibreGames/jumpnbump/-/raw/master/README.md",
+      "decision": "added",
+      "notes": "The OSGL-linked original port page documents client/server networking. The linked project is old, but the listed LibreGames modernization fork is an actively maintained successor and should be treated as the same game: its README documents up to 4 network players, host/client commands, and TCP port 11111; GPL-2.0-or-later. GitLab reports latest activity 2026-11-04. Added using the active fork as the source and download target."
     },
     {
       "title": "Just another Tetris™ clone",
