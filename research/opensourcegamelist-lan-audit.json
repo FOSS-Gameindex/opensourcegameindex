@@ -20969,10 +20969,10 @@
           "url": "https://gradle.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://gitlab.com/alaskalinuxuser/app_critical_velocity",
+      "decision": "exclude",
+      "notes": "Critical Velocity is a single-player Android side-scrolling arcade game about navigating a collapsing tunnel. The official F-Droid metadata describes solo play and the source repository is archived; no LAN or multiplayer mode is documented."
     },
     {
       "title": "Critterding",
