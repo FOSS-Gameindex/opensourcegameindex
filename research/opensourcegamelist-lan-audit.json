@@ -16085,10 +16085,10 @@
           "url": "../developers/G.html#ganlv"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-no-multiplayer",
+      "lan_evidence_url": "https://github.com/ganlvtech/phaser-catch-the-cat",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a browser implementation of the single-player Chat Noir/Catch the Cat puzzle: the player clicks cells to trap the cat, which takes a move after each click. No multiplayer or LAN mode is documented."
     },
     {
       "title": "Cattle Bity",
