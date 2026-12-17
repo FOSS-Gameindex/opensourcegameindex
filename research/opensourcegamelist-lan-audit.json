@@ -57385,10 +57385,10 @@
           "url": "https://en.wikipedia.org/wiki/Creative_Commons_license"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-score-based-arcade-no-network-multiplayer",
+      "lan_evidence_url": "https://librerama.codeberg.page/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official description defines the game as a single-score arcade compilation: players try to win nanogames and maximize their own run. Inspection of the current upstream source and README found no multiplayer or networking implementation. GPL-3.0-or-later code and compatible free culture assets; upstream source received a commit on 2026-09-12, so maintenance is active, but there is no LAN mode."
     },
     {
       "title": "LieroLibre",
