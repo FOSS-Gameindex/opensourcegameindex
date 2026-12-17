@@ -55566,10 +55566,10 @@
           "url": "languages.html#c"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://icculus.org/LAB3D/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "LAB3D/SDL is a port of Ken’s Labyrinth. The official page lists version 3.0.1 from 2013 and documents no multiplayer or LAN mode; OSGL marks it inactive since 2013."
     },
     {
       "title": "LAB3D/SDL (ktpanda)",
