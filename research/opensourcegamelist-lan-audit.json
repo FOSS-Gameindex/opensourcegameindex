@@ -48301,10 +48301,10 @@
           "url": "https://github.com/FlatRockSoft/Hovertank3D.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player DOS-era first-person tank game; the GPL source repository describes the original game and has no multiplayer/network implementation.",
+      "lan_evidence_url": "https://github.com/FlatRockSoft/Hovertank3D; https://trilarion.github.io/opensourcegames/games/H.html#hovertank_3d",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The listed source repository is the 1991 Hovertank 3-D game source released under GPL-2.0; it documents no multiplayer mode. Do not confuse it with the unrelated later Hover Tank 3D arena game by Reflect Games, which is not the OSGL entry. OSGL marks this source project inactive since 2014. Excluded."
     },
     {
       "title": "HTML5 Pacman",
