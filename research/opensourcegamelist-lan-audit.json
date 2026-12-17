@@ -30249,10 +30249,10 @@
           "url": "../developers/S.html#sam_hocevar"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "internet-multiplayer-option-alpha; lan-support-unconfirmed",
+      "lan_evidence_url": "https://sourceforge.net/projects/etw/",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The current SourceForge project description says an internet multiplayer option exists in alpha, but it does not document LAN play. Recent SourceForge commits show that code work resumed, though the latest binary release is from 2008. Without official evidence that multiplayer works over a local network, it is excluded from the LAN catalog."
     },
     {
       "title": "Eboard",
