@@ -117090,10 +117090,10 @@
           "url": "../developers/D.html#drodin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://drodin.com/tuxrider/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Tux Rider is a single-player Android downhill game with no documented LAN or network multiplayer; the project is inactive since 2019."
     },
     {
       "title": "Tux!",
