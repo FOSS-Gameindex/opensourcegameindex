@@ -57131,10 +57131,10 @@
           "url": "https://codeberg.org/Liblast/Liblast.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-project;current-game-repo-nonworking;playable-lan-mode-unconfirmed",
+      "lan_evidence_url": "https://libla.st/",
+      "decision": "excluded-incomplete",
+      "notes": "The official site describes Liblast as a libre multiplayer FPS, but says the pre-2024 codebase is archived and the rewrite is in progress. The current Codeberg game repository README explicitly warns that it is not in a working state and points to a separate framework. The framework code contains an ENet server/client (default port 28927), but no documented, currently playable LAN workflow for the game was verified. The site says the legacy version is more complete but slow and buggy. Excluded for now because the current game is not a working release and LAN support is not confirmed for a playable version."
     },
     {
       "title": "Libre Pinball",
