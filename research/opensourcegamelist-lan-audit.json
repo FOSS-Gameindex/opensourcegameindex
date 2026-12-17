@@ -26613,10 +26613,10 @@
           "url": "../developers/M.html#matthias_s_benkmann"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Solitaire logic/domino puzzle; no multiplayer or LAN mode",
+      "lan_evidence_url": "https://winterdrache.de/freeware/domino/index.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official page describes Domino On Acid as a solitaire variant/puzzle for demonstrating natural deduction. It documents single-player levels and no network or multiplayer functionality. Excluded from the LAN catalog."
     },
     {
       "title": "Domino-Chain",
