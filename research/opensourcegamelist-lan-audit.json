@@ -124381,10 +124381,10 @@
           "url": "../developers/E.html#eric_s_raymond"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "http://www.catb.org/~esr/vms-empire/",
+      "decision": "excluded-stale",
+      "notes": "VMS Empire ist ein historischer, seit 2014 inaktiver Strategiespiel-Port; ein aktueller LAN-Modus ist nicht belegt."
     },
     {
       "title": "Vocaluxe",
