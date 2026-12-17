@@ -126110,10 +126110,10 @@
           "url": "../developers/R.html#rodrigo_flores"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://sourceforge.net/projects/webchess/",
+      "decision": "excluded-stale",
+      "notes": "WebChess ist ein altes, seit 2010 inaktives PHP-Schach-Webprojekt, kein gepflegtes LAN-Spiel für lokale Mehrspielerpartien."
     },
     {
       "title": "WebHangman",
