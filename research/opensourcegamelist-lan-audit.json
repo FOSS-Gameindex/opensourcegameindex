@@ -74442,10 +74442,10 @@
           "url": "https://github.com/madebr/OpenGTA.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "networking-stubbed-in-inactive-remake",
+      "lan_evidence_url": "https://opengta.emdzej.pl/guide/status",
+      "decision": "exclude-no-lan-inactive-incomplete",
+      "notes": "The OpenGTA status page says its DirectPlay networking layer is stubbed and no network session can start. The catalogued project is inactive/incomplete, so it has no usable LAN mode."
     },
     {
       "title": "OpenHoMM",
