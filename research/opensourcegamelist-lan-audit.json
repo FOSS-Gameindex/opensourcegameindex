@@ -104496,10 +104496,10 @@
           "url": "../developers/J.html#jari_karjala"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-arcade-shooter-no-network-mode",
+      "lan_evidence_url": "https://jpkware.itch.io/smtng",
+      "decision": "excluded-no-multiplayer",
+      "notes": "StarMines: The Next Generation is described as a classic-style space shooter; official materials provide no multiplayer or LAN mode."
     },
     {
       "title": "Stars! Nova",
