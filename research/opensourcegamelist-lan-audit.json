@@ -103727,10 +103727,10 @@
           "url": "../developers/Y.html#yuritch"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-local-lobby-server-ip-port-8200",
+      "lan_evidence_url": "https://github-wiki-see.page/m/beyond-all-reason/springrts_engine_wiki_mirror/wiki/Spring_on_a_LAN",
+      "decision": "added",
+      "notes": "Spring: 1944 runs on SpringRTS; the LAN procedure uses a locally hosted lobby server and connects clients to the host LAN address on port 8200. Current project repository has recent commits; code GPL-2.0, game assets CC-BY-NC-3.0."
     },
     {
       "title": "Squally",
