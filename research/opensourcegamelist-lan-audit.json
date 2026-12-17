@@ -102737,10 +102737,10 @@
           "url": "https://gradle.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-single-player-space-trading-rpg",
+      "lan_evidence_url": "https://bitbucket.org/brucelet/space-trader/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The Android Space Trader port is inactive since 2016 and provides no LAN multiplayer mode."
     },
     {
       "title": "Space Trader for Windows",
