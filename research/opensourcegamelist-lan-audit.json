@@ -95104,10 +95104,10 @@
           "url": "../developers/C.html#chris_toshok"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/toshok/scsharp",
+      "decision": "excluded-maintenance-stale",
+      "notes": "SCSharp is an incomplete StarCraft engine remake requiring commercial game data, inactive since 2011; no functional LAN/multiplayer mode is documented."
     },
     {
       "title": "SDL Asylum",
