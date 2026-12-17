@@ -54272,10 +54272,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://docs.kde.org/stable_kf6/en/kolf/kolf/rules_and_tips.html",
+      "decision": "excluded-local-only",
+      "notes": "Kolf supports up to ten players, but the KDE handbook explains adding player names to a single local game. No network or LAN mode is documented. The game is actively maintained."
     },
     {
       "title": "Kollision",
