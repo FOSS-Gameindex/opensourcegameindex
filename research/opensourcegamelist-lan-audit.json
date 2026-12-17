@@ -12067,10 +12067,10 @@
           "url": "../developers/C.html#chris_hopp"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-mode-found",
+      "lan_evidence_url": "https://codeberg.org/osgames/buggygame.git",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The archived description presents buggyGame as a solo survival/exploration drive across Earth and the Moon. The available source has no multiplayer, network, or socket implementation. OSGL marks the project inactive since 2007; no LAN mode is documented."
     },
     {
       "title": "BurgerSpace",
