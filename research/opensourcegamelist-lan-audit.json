@@ -21710,10 +21710,10 @@
           "url": "../developers/W.html#wouter_van_oortmerssen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://www.freebsdsoftware.org/games/cube.html",
+      "decision": "exclude",
+      "notes": "Cube is an open-source FPS with client/server multiplayer and LAN play. However, the listed Cube 1 project has been inactive since 2005; it is superseded by later Cube-engine games, so this specific entry is excluded under the active-maintenance criterion."
     },
     {
       "title": "Cube 2: Sauerbraten",
