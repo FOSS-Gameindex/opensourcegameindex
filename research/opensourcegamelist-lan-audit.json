@@ -112432,10 +112432,10 @@
           "url": "../developers/M.html#mcmic"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The Rush is an old single-player racing game; repository/project evidence does not establish a LAN mode, and the project is inactive."
     },
     {
       "title": "The Secret Chronicles of Dr. M.",
