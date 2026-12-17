@@ -46631,10 +46631,10 @@
           "url": "../developers/G.html#gil_megidish"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player adventure engine remake; the official page describes the project as a platform port and documents no multiplayer or LAN mode.",
+      "lan_evidence_url": "https://hota.sourceforge.net/; https://github.com/osgames/hota",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The official page describes a beta engine port of the 1994 single-player adventure, requires the original game data, and lists only a 1.2.2 release. It documents no multiplayer or LAN play and OSGL marks the project inactive since 2005. Excluded."
     },
     {
       "title": "Hedgewars",
