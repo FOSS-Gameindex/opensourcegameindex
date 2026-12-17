@@ -92635,10 +92635,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/MHeasell/rwe",
+      "decision": "excluded-not-playable",
+      "notes": "Project confirms an early network test and multiplayer architecture, but current playable state only supports rudimentary commander movement and shooting; UI/gameplay remain incomplete, so it is not ready for the catalog."
     },
     {
       "title": "rock-raiders-remake",
