@@ -68700,10 +68700,10 @@
           "url": "../developers/J.html#jimmy_christensen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://sourceforge.net/projects/osgg/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "OldSkool Gravity Game is a solo lunar-lander skill game. The official SourceForge project description identifies it as a lander game and the latest official release is from 2016; the GitHub mirror has a later maintenance commit in 2021. No LAN or other multiplayer mode is documented. Excluded."
     },
     {
       "title": "Omega",
