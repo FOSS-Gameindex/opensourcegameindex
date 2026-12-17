@@ -77883,10 +77883,10 @@
           "url": "../developers/0.html#eh_matt"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://docs.openrct2.io/en/latest/playing/multiplayer/",
+      "decision": "added",
+      "notes": "The official multiplayer guide describes cooperative play and direct connection to a server by hostname or IP. Players on the same LAN can connect using the host’s local IP; the guide notes public access/port forwarding only for players outside the LAN. OpenRCT2 is actively maintained. Original RCT2 or RCT Classic game data is required."
     },
     {
       "title": "OpenRoads",
