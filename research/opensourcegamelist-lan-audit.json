@@ -56826,10 +56826,10 @@
           "url": "../developers/V.html#victor_sergienko"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-human-versus-human-turns-but-no-network-mode-documented",
+      "lan_evidence_url": "https://lgames.sourceforge.io/LGeneral/",
+      "decision": "excluded-local-only",
+      "notes": "LGeneral is a turn-based strategy game that allows human-controlled sides, but its official page and Debian manual document only local scenario/campaign play and list no network, server, or LAN mode. The latest source package is 1.4.4; the official collection continues to publish other games, but this title's current documents show no LAN multiplayer. Excluded because human-versus-human play is local only / LAN is not supported."
     },
     {
       "title": "Liberal Crime Squad",
