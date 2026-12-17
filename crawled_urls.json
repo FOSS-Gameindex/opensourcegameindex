@@ -1,6 +1,7 @@
 {
   "generated_at_utc": "2026-05-29T00:00:00Z",
   "urls": [
+    "http://abagames.sakura.ne.jp/16/consomaton/",
     "http://anirudhjoshi.github.io/fluid_table_tennis/",
     "http://barbarian.1987.free.fr/download/download.htm",
     "http://barbarian.1987.free.fr/indexEN.htm",
@@ -42,6 +43,7 @@
     "http://web.libera.chat/?channels=#themanaworld",
     "http://wograld.cvs.sourceforge.net",
     "http://www.aatraders.com/",
+    "http://www.asahi-net.or.jp/~cs8k-cyu/blog/2016/06/17/consomaton/",
     "http://www.birth-of-the-empires.de",
     "http://www.c-evo.org/",
     "http://www.c-evo.org/files/files.php",
@@ -921,6 +923,8 @@
     "https://github.com/Yottskry/Barkout/releases/download/Barkout-1.1/Barkout-1.1-installer-1.1.0.0.exe",
     "https://github.com/ZeroK-RTS/Zero-K",
     "https://github.com/Zitrax/brainblast",
+    "https://github.com/abagames/consomaton",
+    "https://github.com/abagames/consomaton.git",
     "https://github.com/aburch/simutrans",
     "https://github.com/aburch/simutrans/blob/master/simutrans/config/simuconf.tab",
     "https://github.com/aburch/simutrans/blob/master/simutrans/history.txt",
@@ -2338,6 +2342,7 @@
     "https://trilarion.github.io/opensourcegames/games/C.html#connectagram",
     "https://trilarion.github.io/opensourcegames/games/C.html#conquest",
     "https://trilarion.github.io/opensourcegames/games/C.html#conquests",
+    "https://trilarion.github.io/opensourcegames/games/C.html#consomaton",
     "https://trilarion.github.io/opensourcegames/games/C.html#craft",
     "https://trilarion.github.io/opensourcegames/games/C.html#curvytron",
     "https://trilarion.github.io/opensourcegames/games/D.html",
