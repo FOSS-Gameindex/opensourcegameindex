@@ -17279,10 +17279,10 @@
           "url": "../developers/R.html#rohit_nirmal"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-capable-engine-but-lan-mode-unconfirmed",
+      "lan_evidence_url": "https://github.com/fabiensanglard/chocolate_duke3D",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The project reimplements Duke Nukem 3D and source contains multiplayer/network code, but its README provides no LAN setup or confirmation of supported LAN play. The repository was archived in 2020 and the OSGL entry notes unresolved licensing conflicts; it is not actively maintained. Exclude from the maintained LAN catalog."
     },
     {
       "title": "Choria",
