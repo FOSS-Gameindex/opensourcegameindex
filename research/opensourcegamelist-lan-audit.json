@@ -85347,10 +85347,10 @@
           "url": "../developers/F.html#federico"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "checked-single-player",
+      "lan_evidence_url": "https://github.com/FEDE0D/Planet-Rider",
+      "decision": "exclude",
+      "notes": "Official project describes Planet Rider as an arcade skill game; no multiplayer mode is documented. OSGL marks it inactive since 2015."
     },
     {
       "title": "Planetary Hoppers",
