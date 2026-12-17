@@ -36386,10 +36386,10 @@
           "url": "../developers/W.html#will_smith"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "incomplete-Quake-III-port; multiplayer-not-established; project-abandoned",
+      "lan_evidence_url": "https://github.com/TIHan/FQuake3",
+      "decision": "excluded-inactive-incomplete-port",
+      "notes": "The repository README calls FQuake3 an attempted F# implementation of Quake III Arena and says the project has been put to rest. It supports only 32-bit Windows and requires commercial Quake III Arena data. Although based on Quake III, the repository does not establish a playable network/LAN mode for this incomplete port, and it is not actively maintained."
     },
     {
       "title": "fRaBs",
