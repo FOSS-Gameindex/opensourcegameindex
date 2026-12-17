@@ -17528,10 +17528,10 @@
           "url": "../developers/Y.html#yazgoo"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "archived-incomplete-remake-no-verified-lan",
+      "lan_evidence_url": "https://github.com/TheAssemblyArmada/Chronoshift",
+      "decision": "excluded-inactive-lan-unverified",
+      "notes": "The project repository has been archived since 2020. Its README says it is an incomplete reimplementation that depends on the original Red Alert binary, and provides no verified LAN instructions; exclude under the active-maintenance criterion."
     },
     {
       "title": "Chrzaszcz",
