@@ -93357,10 +93357,10 @@
           "url": "../developers/W.html#walter_julius_hennecke"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://gaming.trekcore.com/eliteforce/downloads/manual.pdf",
+      "decision": "confirmed-lan-inherited-but-maintenance-stale",
+      "notes": "RPG-X is a multiplayer roleplay conversion for Elite Force. The original game manual explicitly supports LAN multiplayer and RPG-X runs on its Holomatch multiplayer component; however OSGL documents this RPG-X project as inactive since 2015, so it is excluded under the active-maintenance rule."
     },
     {
       "title": "rsc-c",
