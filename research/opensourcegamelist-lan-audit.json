@@ -118227,10 +118227,10 @@
           "url": "../developers/U.html#ufoai"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://ufoai.org/wiki/News",
+      "decision": "already-in-catalog-confirmed-lan",
+      "notes": "UFO: Alien Invasion has multiplayer over LAN and internet and is already represented in OSGI. Its official source/news URL is already in crawled_urls.json, so no duplicate entry is added."
     },
     {
       "title": "Ularn",
