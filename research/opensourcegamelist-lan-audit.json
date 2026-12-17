@@ -49747,10 +49747,10 @@
           "url": "https://github.com/robertkleffner/mariohtml5.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/robertkleffner/mariohtml5",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official source repository and browser instructions describe a keyboard-controlled single-player platform game; they document no multiplayer or network mode. OSGL marks this HTML5 port inactive since 2022, and the upstream source has no current LAN or multiplayer development. No LAN support was verified."
     },
     {
       "title": "Infinite Tux",
