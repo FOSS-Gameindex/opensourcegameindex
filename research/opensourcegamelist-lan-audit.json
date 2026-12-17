@@ -82544,10 +82544,10 @@
           "url": "../developers/P.html#pierre_rudloff"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/CordProject/PaperCraft",
+      "decision": "excluded-single-player",
+      "notes": "This is the Android Wear space shooter, not the unrelated modern Papercraft game. Its README documents a single-player game and phone/watch companion services, no multiplayer."
     },
     {
       "title": "Paratrooper",
