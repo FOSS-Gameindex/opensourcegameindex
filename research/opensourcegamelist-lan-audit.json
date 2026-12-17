@@ -27371,10 +27371,10 @@
           "url": "../developers/O.html#ocelot_mantis"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Network multiplayer supported through a self-hosted server; LAN clients can connect directly; last release 2022",
+      "lan_evidence_url": "https://dopewars.sourceforge.io/docs/server.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Official documentation describes a self-hosted multiplayer server that accepts clients over a reachable network; configuring the server’s local IP and default port 7902 allows LAN play. The latest project update/release is from 2022, so the project is not actively maintained for this catalog. Excluded on maintenance grounds."
     },
     {
       "title": "DOS Raptor",
