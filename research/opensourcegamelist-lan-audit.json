@@ -66188,10 +66188,10 @@
           "url": "../developers/S.html#steven_noonan"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://fabiensanglard.net/anotherWorld_code_review/index.php",
+      "decision": "excluded-no-multiplayer-commercial-content",
+      "notes": "NEO-RAW is an Another World virtual-machine interpreter, not a game with multiplayer. The source requires the proprietary bytecode/game data. OSGL lists the project inactive since 2020; no LAN mode is documented."
     },
     {
       "title": "NeoLemmix",
