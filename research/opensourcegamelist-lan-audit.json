@@ -68195,10 +68195,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://uppgarn.com/nuncabola/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project describes Nuncabola as a rewrite of Neverball and the official game page provides version 0.201, dated 2025-04-18. The gameplay is a solo physics-based ball course; neither the official page nor the linked project descriptions document LAN or other multiplayer support. Excluded."
     },
     {
       "title": "NXEngine",
