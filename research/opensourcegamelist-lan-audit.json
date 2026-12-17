@@ -45051,10 +45051,10 @@
           "url": "../developers/S.html#steven_green"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-LAN through original DOS game IPX network multiplayer",
+      "lan_evidence_url": "https://civilwar.sourceforge.net/; https://www.scribd.com/document/945721273/The-Civil-War-Empire-1995; https://www.mobygames.com/game/279/the-civil-war/",
+      "decision": "excluded-maintenance-stale-and-source-incomplete",
+      "notes": "The open-source project releases the source for Civil War: 1861–1864. The original game supports two-player multiplayer over IPX (a local-network protocol), as confirmed by its multiplayer documentation and game specifications. However, the SourceForge page lists its last update as 2018, the project site says only that the DOS source was uploaded and portability work had begun, and OSGL marks development inactive since 2001. Original game CD files remain copyrighted and are not included. Excluded because active maintenance is not evidenced and the source release is not a self-contained game distribution."
     },
     {
       "title": "Griefly",
