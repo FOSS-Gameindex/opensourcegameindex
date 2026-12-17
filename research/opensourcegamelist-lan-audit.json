@@ -55284,10 +55284,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/ktuberling/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "KTuberling is a free-form doll/face construction activity with no winner or multiplayer modes. KDE continues releasing updates, including version 26.12.0 on 2026-12-10."
     },
     {
       "title": "Kubrick",
