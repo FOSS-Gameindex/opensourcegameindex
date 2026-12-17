@@ -48670,10 +48670,10 @@
           "url": "../developers/P.html#patryk_czachurski"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Explicit LAN support: self-hosted servers are discovered locally by default on ports 8412–8415; clients can add a LAN address manually if broadcast discovery is blocked.",
+      "lan_evidence_url": "https://github.com/TeamHypersomnia/Hypersomnia/blob/master/README_SERVER.md; https://hypersomnia.io/generator; https://hypersomnia.io/servers",
+      "decision": "added-to-osgi",
+      "notes": "The official server guide documents LAN discovery and manual joining for locally hosted servers; the official README says maps can be playtested with friends behind a router. The repository is AGPL-3.0, actively maintained (latest commit 2026-11-15), and lists Bomb Defusal and Gun Game. Official server browser currently shows servers up to 26 slots. The game is freely downloadable for Windows, Linux, and macOS, with a web build. The logo image is from the project content directory, whose README releases all game assets under CC0; the official trailer is linked from the project README. Added to OSGI."
     },
     {
       "title": "I Have No Tomatoes",

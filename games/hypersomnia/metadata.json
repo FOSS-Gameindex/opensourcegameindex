@@ -1,0 +1,83 @@
+{
+  "game_id": "hypersomnia",
+  "title": "Hypersomnia",
+  "description": {
+    "de": "Open-Source-Top-Down-Shooter mit Bomb Defusal und Gun Game. Selbst gehostete LAN-Server werden im lokalen Netz automatisch gefunden; Standardports sind 8412–8415.",
+    "en": "Open-source top-down shooter with Bomb Defusal and Gun Game. Self-hosted LAN servers are discovered on the local network by default; standard ports are 8412–8415.",
+    "fr": "Jeu de tir en vue de dessus open source avec les modes Bomb Defusal et Gun Game. Les serveurs LAN auto-hébergés sont détectés sur le réseau local; ports standard : 8412–8415."
+  },
+  "publisher": "Team Hypersomnia",
+  "release_year": 2017,
+  "genre": "Top-down shooter",
+  "lan_supported": true,
+  "max_players": "26",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://hypersomnia.io/",
+  "community_url": "https://github.com/TeamHypersomnia/Hypersomnia",
+  "discord_url": "https://discord.gg/YC49E4G",
+  "download_url": "https://hypersomnia.io/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/H.html#hypersomnia",
+  "media": {
+    "image_url": "https://raw.githubusercontent.com/TeamHypersomnia/Hypersomnia/master/hypersomnia/content/gfx/necessary/menu_game_logo.png",
+    "image_source_url": "https://github.com/TeamHypersomnia/Hypersomnia/blob/master/hypersomnia/content/README.md",
+    "video_url": "https://www.youtube.com/watch?v=L4zSA34fD_E",
+    "video_title": "Hypersomnia official trailer"
+  },
+  "links": [
+    {
+      "label": "Project website, browser game, and downloads",
+      "url": "https://hypersomnia.io/"
+    },
+    {
+      "label": "Official server list",
+      "url": "https://hypersomnia.io/servers"
+    },
+    {
+      "label": "LAN server setup and configuration",
+      "url": "https://github.com/TeamHypersomnia/Hypersomnia/blob/master/README_SERVER.md"
+    },
+    {
+      "label": "Source code and AGPL-3.0 license",
+      "url": "https://github.com/TeamHypersomnia/Hypersomnia"
+    },
+    {
+      "label": "Steam page",
+      "url": "https://store.steampowered.com/app/2660970/Hypersomnia/"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/H.html#hypersomnia"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
