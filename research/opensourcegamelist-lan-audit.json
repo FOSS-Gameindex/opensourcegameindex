@@ -25401,10 +25401,10 @@
           "url": "../developers/S.html#squidcc"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "LAN-capable local UDP/IPX multiplayer documented; custom noncommercial license",
+      "lan_evidence_url": "https://github.com/diasurgical/devilution",
+      "decision": "excluded-license-nonfree",
+      "notes": "The official README documents multiplayer over IPX (via wrapper) and local UDP if using Standard.snp from StarCraft 1.16.1. However, the repository is licensed under the Sustainable Use License and explicitly limits source and derivatives to non-commercial use; this is not an OSI open-source license. Diablo game data are also required. Excluded from OSGI additions on license grounds."
     },
     {
       "title": "DevilutionX",
