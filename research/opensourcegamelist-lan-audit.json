@@ -64526,10 +64526,10 @@
           "url": "https://codeberg.org/osgames/monstrosity.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "No LAN or multiplayer evidence found. The available description is a turn-based dungeon crawler; the archived project site and source repository did not provide accessible documentation proving network play",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/M.html#monstrosity",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The project website is archived and the source path listed by OSGL could not be retrieved. With no documented multiplayer mode, it is not eligible for the LAN catalog."
     },
     {
       "title": "Monty Mole PC remake",
