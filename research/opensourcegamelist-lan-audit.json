@@ -21939,10 +21939,10 @@
           "url": "../developers/V.html#valeri"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "two-player-mode-no-lan-documented",
+      "lan_evidence_url": "https://github.com/cubosphere/cubosphere-code",
+      "decision": "excluded-no-lan",
+      "notes": "The official repository describes a puzzle platformer and lists a two-player mode, but provides no network or LAN instructions or feature. The OSGL entry likewise classifies it as a puzzle without network multiplayer. A 2026 MorphOS port confirms a two-player mode, but not LAN play. Exclude from the LAN catalog."
     },
     {
       "title": "Cubyz",
