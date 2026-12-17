@@ -80109,10 +80109,10 @@
           "url": "../developers/M.html#michael_kriegel"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://sourceforge.net/projects/orient-ecircus/",
+      "decision": "excluded-no-lan",
+      "notes": "ORIENT ist ein pädagogischer Prototyp für interkulturelles Rollenspiel. Die archivierten offiziellen Projektseiten belegen keinen Mehrspieler über LAN; das Projekt wird seit 2009 nicht gepflegt."
     },
     {
       "title": "orona",
