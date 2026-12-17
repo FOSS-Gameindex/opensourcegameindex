@@ -59413,10 +59413,10 @@
           "url": "../developers/T.html#thomas_bye"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-and-lan-listed; dedicated-and-local-server-logic-over-tcp; inactive-since-2020",
+      "lan_evidence_url": "https://github.com/TBye101/MagicalLife",
+      "decision": "excluded-lan-capable-but-inactive",
+      "notes": "The project README lists multiplayer support, and its GitHub topics include lan-multiplayer. It documents both dedicated and local server logic and TCP networking. Ten players is a stated dedicated-server target, not a confirmed maximum. The latest game-source commit is 2020-07-13; 2022 commits were only Dependabot dependency updates, and the latest release is 0.1.2 from 2019. LAN-capable, but excluded for stale maintenance."
     },
     {
       "title": "Magnetar",
