@@ -108867,10 +108867,10 @@
           "url": "https://gradle.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-android-arcade-no-network-mode",
+      "lan_evidence_url": "https://github.com/wsdfhjxc/taponium",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Taponium is a simple Android arcade game; its official description/source shows no multiplayer or LAN mode. The project is inactive."
     },
     {
       "title": "Team Tactics",
