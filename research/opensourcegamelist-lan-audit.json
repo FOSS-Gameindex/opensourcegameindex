@@ -55700,10 +55700,10 @@
           "url": "../developers/M.html#mats_engstrom"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-documented;work-in-progress-inactive",
+      "lan_evidence_url": "https://github.com/mengstr/ladder",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The source repository describes Ladder as a work-in-progress text-based action game, a reimplementation of the 1982 single-player arcade title, and documents no multiplayer or network play. OSGL marks this Go project inactive since 2016. Excluded because there is no LAN mode and the project is inactive."
     },
     {
       "title": "Ladder",
