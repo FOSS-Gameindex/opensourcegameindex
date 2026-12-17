@@ -11473,10 +11473,10 @@
           "url": "../developers/E.html#elias_steininger"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-feature-documented",
+      "lan_evidence_url": "https://gitlab.com/Stoniye/brickbyte",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project describes a 3D survival voxel game. Its README and source tree contain no multiplayer, network, or LAN mode (searches for multiplayer/network/server/client/LAN/TCP/UDP found no game networking implementation). The project is actively developed, but no LAN play is documented or implemented."
     },
     {
       "title": "Bridge Command",
