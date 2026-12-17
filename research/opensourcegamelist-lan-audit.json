@@ -55659,10 +55659,10 @@
           "url": "../developers/W.html#willem_jan_palenstijn"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-multiplayer-documented;development-stale-pre-alpha",
+      "lan_evidence_url": "https://sourceforge.net/projects/low/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "SourceForge describes Labyrinth of Worlds as a rewrite of Ultima Underworld II, still in Pre-Alpha, and lists its last update as 2013-04-17. Neither the project summary nor its SourceForge page documents multiplayer or network play. The listed official homepage was inaccessible, and the OSGL entry marks the project inactive since 2010. Excluded because the project is stale and no LAN mode is evidenced."
     },
     {
       "title": "ladder",
