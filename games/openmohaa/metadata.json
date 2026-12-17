@@ -1,0 +1,68 @@
+{
+  "game_id": "openmohaa",
+  "title": "OpenMoHAA",
+  "description": {
+    "de": "Quelloffene Engine-Neuimplementierung für Medal of Honor: Allied Assault mit den Erweiterungen Spearhead und Breakthrough. Unterstützt Mehrspielermodi und eigene Server für LAN-Spiel; Originaldateien werden benötigt.",
+    "en": "An open-source engine reimplementation for Medal of Honor: Allied Assault and the Spearhead and Breakthrough expansions. Supports multiplayer modes and self-hosted servers for LAN play; original game files are required.",
+    "fr": "Une réimplémentation open source du moteur de Medal of Honor: Allied Assault et des extensions Spearhead et Breakthrough. Prend en charge les modes multijoueurs et les serveurs privés pour jouer en réseau local ; les fichiers originaux du jeu sont nécessaires."
+  },
+  "publisher": "OpenMoHAA Community",
+  "genre": "First-person shooter",
+  "lan_supported": true,
+  "runtime_support": ["native"],
+  "website_url": "https://www.openmohaa.org/",
+  "community_url": "https://discord.gg/openmohaa",
+  "download_url": "https://github.com/openmoh/openmohaa/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/O.html#openmohaa",
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://www.openmohaa.org/"
+    },
+    {
+      "label": "Documentation and server setup",
+      "url": "https://docs.openmohaa.org/"
+    },
+    {
+      "label": "Source",
+      "url": "https://github.com/openmoh/openmohaa"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/openmoh/openmohaa/releases"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/O.html#openmohaa"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

@@ -75514,10 +75514,10 @@
           "url": "../developers/S.html#smallmodel"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/openmoh/openmohaa/releases",
+      "decision": "added",
+      "notes": "The project documents multiplayer with the official game modes, self-hosted servers, and LAN sessions. Current project releases are available and the official project site says original game files are required. The server setup guide documents a dedicated server."
     },
     {
       "title": "OpenMoM",
