@@ -87420,10 +87420,10 @@
           "url": "../developers/S.html#surma"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle",
+      "lan_evidence_url": "https://github.com/GoogleChromeLabs/proxx",
+      "decision": "exclude",
+      "notes": "PROXX is a single-player proximity/minesweeper-style web game. No multiplayer or LAN mode is documented; upstream repository is archived."
     },
     {
       "title": "PSY PONG 3D",
