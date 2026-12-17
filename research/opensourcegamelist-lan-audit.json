@@ -82341,10 +82341,10 @@
           "url": "../developers/S.html#stefan_majewsky"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-a-multiplayer-game",
+      "lan_evidence_url": "https://apps.kde.org/palapeli/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Palapeli ist ein KDE-Puzzle zum Zusammensetzen von Puzzles; die offizielle Seite dokumentiert keinen gemeinsamen Mehrspieler- oder LAN-Modus."
     },
     {
       "title": "Panel Attack",
