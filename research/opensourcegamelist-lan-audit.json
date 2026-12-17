@@ -37222,10 +37222,10 @@
           "url": "../developers/S.html#sascha_hlusiak"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Yes. The maintainer states the Android version supports multiplayer via Internet/Wi-Fi and is network-compatible with the Windows/Linux desktop version. F-Droid lists a fix for local-network games and the Android local-network permission. Up to four players.",
+      "lan_evidence_url": "https://www.saschahlusiak.de/freebloks-3d-android/",
+      "decision": "added",
+      "notes": "Added as an Android catalog entry. GPL-2.0-or-later; source is actively maintained. No image or video was added because the inspected project pages did not provide media with clear reuse provenance."
     },
     {
       "title": "Freeciv",
