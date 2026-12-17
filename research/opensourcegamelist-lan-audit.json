@@ -35693,10 +35693,10 @@
           "url": "../developers/K.html#kein-hong_man"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-play-mentioned; no-reliable-LAN-evidence; inactive",
+      "lan_evidence_url": "https://foobillard.sourceforge.net/ports.php",
+      "decision": "excluded-inactive-lan-unconfirmed",
+      "notes": "The Windows port page mentions network-play fixes but says networking still needs work and had not been tested; it does not establish LAN play. FooBillard's SourceForge project reports its last update as 2013-04-03 and its latest source archive as 2010-08-02. The official home page links to downloads and highscores but supplies no current LAN or development information. A separate Foobillard++ derivative is distinct from this listed title and is not substituted."
     },
     {
       "title": "FooBillard++",
