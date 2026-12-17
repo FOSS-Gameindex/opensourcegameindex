@@ -57238,10 +57238,10 @@
           "url": "../developers/S.html#secularsteve"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-solo-minesweeper-no-network-mode",
+      "lan_evidence_url": "https://bollos00.github.io/LibreMines/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official site describes LibreMines as a Minesweeper clone. Its current instructions document one player opening and flagging cells on a board, and list no multiplayer or network mode. The project is actively maintained (release 3.1.0 published 2026-11-05), but it has no LAN multiplayer."
     },
     {
       "title": "LibreQuake",
