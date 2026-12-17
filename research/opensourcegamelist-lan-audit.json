@@ -91667,10 +91667,10 @@
           "url": "../developers/Y.html#yura"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-space-adventure-stale",
+      "lan_evidence_url": "https://rescue.sourceforge.io/",
+      "decision": "exclude-maintenance-stale",
+      "notes": "Rescue! Max is a Java space action-adventure derived from Rescue!, with no documented multiplayer in the official project description; the catalog lists it inactive since 2013."
     },
     {
       "title": "Retro Stack",
