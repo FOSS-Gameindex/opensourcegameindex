@@ -79975,10 +79975,10 @@
           "url": "../developers/B.html#bjorn_nilsson"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-unplayable",
+      "lan_evidence_url": "https://github.com/bni/orbium",
+      "decision": "excluded-no-current-multiplayer",
+      "notes": "Das gelistete Orbium ist der Log!cal-Klon von Björn Nilsson. Das offizielle README sagt, der Mehrspieler sei teilweise implementiert, aber nicht spielbar. Die Entwicklung ist inaktiv."
     },
     {
       "title": "Ordoor",
