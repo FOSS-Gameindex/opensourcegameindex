@@ -21131,10 +21131,10 @@
           "url": "../developers/A.html#andy_balaam"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://gitlab.com/andybalaam/cross-the-road",
+      "decision": "exclude",
+      "notes": "The project is a one-player Frogger-like score game: one creature moves forward across traffic and a river. The upstream description documents no multiplayer or LAN mode."
     },
     {
       "title": "Crossfire",
