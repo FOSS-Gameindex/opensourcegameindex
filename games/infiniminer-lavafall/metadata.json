@@ -1,0 +1,83 @@
+{
+  "game_id": "infiniminer-lavafall",
+  "title": "Infiniminer (Lavafall)",
+  "description": {
+    "de": "Aktiv gepflegte, eigenständige MIT-lizenzierte Neuimplementierung von Infiniminer. Dedizierte Server können selbst gehostet werden; Clients finden LAN-Server automatisch oder verbinden sich direkt mit der lokalen IP-Adresse. Standardport: UDP 5565. Native Clients gibt es für Desktop und Android, außerdem einen Browser-Client.",
+    "en": "Actively maintained, independent MIT-licensed rebuild of Infiniminer. Dedicated servers can be self-hosted; clients discover LAN servers or connect directly to the host's local IP address. Default port: UDP 5565. Native clients are available for desktop and Android, with a browser client also available.",
+    "fr": "Reconstruction indépendante d’Infiniminer, sous licence MIT et activement maintenue. Les serveurs dédiés peuvent être auto-hébergés ; les clients détectent les serveurs LAN ou se connectent directement à l’adresse IP locale de l’hôte. Port par défaut : UDP 5565. Des clients natifs sont disponibles pour ordinateur et Android, ainsi qu’un client navigateur."
+  },
+  "publisher": "Lavafall contributors",
+  "release_year": 2009,
+  "genre": "Competitive sandbox shooter",
+  "lan_supported": true,
+  "max_players": "16",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://lavafall.org/",
+  "download_url": "https://lavafall.org/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/I.html#infiniminer",
+  "media": {
+    "video_url": "https://www.youtube.com/watch?v=NSWsAXvswy4",
+    "video_title": "Infiniminer on Fresh Meat (Zachtronics)"
+  },
+  "links": [
+    {
+      "label": "Lavafall project and client downloads",
+      "url": "https://lavafall.org/"
+    },
+    {
+      "label": "Dedicated server downloads and setup",
+      "url": "https://lavafall.org/"
+    },
+    {
+      "label": "LAN discovery, local IP, and server documentation",
+      "url": "https://lavafall.org/downloads/Lavafall-source-6afc108f8073.tar.gz"
+    },
+    {
+      "label": "Original Infiniminer page by Zachtronics",
+      "url": "https://www.zachtronics.com/infiniminer/"
+    },
+    {
+      "label": "Source code snapshot and MIT license",
+      "url": "https://lavafall.org/downloads/Lavafall-source-6afc108f8073.tar.gz"
+    },
+    {
+      "label": "Zachtronics clip of Infiniminer LAN play",
+      "url": "https://www.youtube.com/watch?v=NSWsAXvswy4"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/I.html#infiniminer"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

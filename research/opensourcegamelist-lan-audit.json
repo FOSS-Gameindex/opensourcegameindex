@@ -49653,10 +49653,10 @@
           "url": "https://github.com/craftworkgames/infiniminer.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-discovery-and-private-ip-direct-connect",
+      "lan_evidence_url": "https://lavafall.org/downloads/Lavafall-source-6afc108f8073.tar.gz",
+      "decision": "added-infiniminer-lavafall",
+      "notes": "The current independent Lavafall rebuild of Infiniminer explicitly supports LAN discovery and direct connection to a server machine’s LAN address; its dedicated server uses UDP 5565 by default. It is MIT-licensed, self-hostable, and actively maintained: the official development update dated 2026-09-27 documents multiplayer and LAN discovery work. Added as “Infiniminer (Lavafall)” to distinguish this modern active rebuild from the archived original. The official Zachtronics video also shows the original game being played at a LAN party."
     },
     {
       "title": "Infinite Mario Bros",
