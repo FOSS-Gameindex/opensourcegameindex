@@ -16808,10 +16808,10 @@
           "url": "../developers/Y.html#yann"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-ai-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/FrenchYann/Chess3D",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The listed Chess3D project is an HTML5/WebGL chessboard with a JavaScript AI, undo, and PGN save/load. Its README and developer page document no multiplayer or LAN mode. The repository has been inactive since 2016; exclude."
     },
     {
       "title": "Children of Ur",
