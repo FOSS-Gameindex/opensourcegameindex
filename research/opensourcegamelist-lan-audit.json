@@ -48391,10 +48391,10 @@
           "url": "../developers/D.html#doug_mcinnes"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player JavaScript Asteroids arcade game; the project repository provides no multiplayer/network mode.",
+      "lan_evidence_url": "https://github.com/dmcinnes/HTML5-Asteroids; http://www.dougmcinnes.com/2010/05/12/html-5-asteroids",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The README describes a pure JavaScript Asteroids game and provides no multiplayer or LAN mode. The repository has no sustained recent development, and OSGL marks the project inactive since 2016. Excluded."
     },
     {
       "title": "Hurrican",
