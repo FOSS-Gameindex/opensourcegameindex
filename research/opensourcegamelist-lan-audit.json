@@ -113565,10 +113565,10 @@
           "url": "../developers/Z.html#zyad137"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/Revolutionary-Games/Thrive",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Thrive is actively developed, but current playable gameplay is single-player and no LAN multiplayer mode is available."
     },
     {
       "title": "Thrust",
