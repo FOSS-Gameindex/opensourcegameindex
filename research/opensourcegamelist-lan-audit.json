@@ -65182,10 +65182,10 @@
           "url": "../developers/P.html#pymike"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://pyweek.org/e/pymike7/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The archived Mr. Fuze PyWeek entry and surviving descriptions identify it as a solo platform game. Controls and objectives are for one player, with no network or local multiplayer. The last release was version 1.2 in 2008."
     },
     {
       "title": "Mtp Target",
