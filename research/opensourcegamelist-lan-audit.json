@@ -56030,10 +56030,10 @@
           "url": "../developers/W.html#wouter_wijsman"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-single-player-puzzle-no-network-mode",
+      "lan_evidence_url": "https://github.com/sharkwouter/laserkombat/releases",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official source describes Laser Kombat as a puzzle game where one player destroys tanks across 100 levels. The current release notes describe the same solo puzzle gameplay and list no multiplayer or network features. The project is actively maintained, but it does not have LAN multiplayer."
     },
     {
       "title": "LaserTank",
