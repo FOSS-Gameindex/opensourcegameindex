@@ -28555,10 +28555,10 @@
           "url": "../developers/S.html#stefan_hendriks"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-skirmish-no-multiplayer-mode-documented",
+      "lan_evidence_url": "https://github.com/stefanhendriks/Dune-II---The-Maker",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The current official C++ remake is actively maintained (version 0.8.5 released September 17, 2026) and documents skirmish play, but no network/LAN multiplayer. Secondary references note multiplayer is not currently available. The OSGL-listed Java implementation is an older branch of the project and also documents no network mode. Excluded from the LAN catalog."
     },
     {
       "title": "Dune Legacy",
