@@ -54640,10 +54640,10 @@
           "url": "../developers/T.html#thorsten_kohnhorst"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://sourceforge.net/projects/krank/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "SourceForge lists Krank as a casual puzzle game, and its user description mentions controlling eggs and nests; no multiplayer mode is documented. The last update was 2015-11-21, so the project is inactive."
     },
     {
       "title": "KRaptor",
