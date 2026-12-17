@@ -100506,10 +100506,10 @@
           "url": "../developers/A.html#andy_balaam"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-single-player-arcade-game",
+      "lan_evidence_url": "https://github.com/andybalaam/sootl",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The linked project is an inactive arcade game, with no LAN mode documented."
     },
     {
       "title": "Sopwith 3",
