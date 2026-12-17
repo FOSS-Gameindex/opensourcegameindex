@@ -97500,10 +97500,10 @@
           "url": "../developers/T.html#toco"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-collection",
+      "lan_evidence_url": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official puzzle collection describes standalone puzzles and documents no network multiplayer mode."
     },
     {
       "title": "Simple Brick Games",
