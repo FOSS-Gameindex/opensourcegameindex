@@ -34878,10 +34878,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-multiplayer-supported-via-quake-protocols; inactive-since-2009",
+      "lan_evidence_url": "https://www.celephais.net/fitzquake/files/fitzquake085.txt",
+      "decision": "excluded-inactive-lan-supported",
+      "notes": "The official v0.85 manual documents network protocol choices, multiplayer/co-op packet behavior, and server commands. This Quake engine therefore supports network play including local-server/LAN arrangements. Its latest listed version is from 2009 and the project is inactive; it also requires original Quake game data. Excluded under the active-maintenance criterion."
     },
     {
       "title": "Flappy Cow",
