@@ -52269,10 +52269,10 @@
           "url": "../developers/V.html#vqw"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/Kromster80/kam_remake/blob/master/Readme/Readme_eng.html",
+      "decision": "added",
+      "notes": "The official multiplayer instructions explain how to run a dedicated server on a LAN without publishing it to the master server: set AnnounceDedicatedServer=0, start the server listening on TCP 56789 (or chosen port), allow that port through the firewall, then connect from computers on the LAN. Up to 12 players plus 2 spectators. The original source repository is archived, but its README points to reyandme/kam_remake as the main development repository; that active project announced a downloadable Release Candidate on 2026-09-29 and is seeking bug reports before a final release. AGPL-3.0; requires legally obtained Knights and Merchants: The Peasants Rebellion assets. Windows release with Linux/macOS instructions."
     },
     {
       "title": "Kandria",
