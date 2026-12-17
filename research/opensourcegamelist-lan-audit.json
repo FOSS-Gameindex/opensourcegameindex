@@ -64017,10 +64017,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player ASCII Pac-Man; the project was archived and its maintained successor CoTerminalApps replaces it, with no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://www.moddb.com/company/fastrgv/downloads",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The archived MiniPacman release is now included in the successor CoTerminalApps; the developer describes the terminal Pac-Man game as keyboard-controlled and single-user."
     },
     {
       "title": "Minos",
