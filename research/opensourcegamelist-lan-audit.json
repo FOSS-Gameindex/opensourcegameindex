@@ -133107,10 +133107,10 @@
           "url": "../developers/K.html#kilgore_trout_mask_replicant"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network",
+      "lan_evidence_url": "1oom is a finished single-player recreation of Master of Orion 1 and requires original LBX files; no multiplayer/network mode is documented.",
+      "decision": "excluded-finished-single-player",
+      "notes": "https://kilgoretroutmaskreplicant.gitlab.io/plain-html/"
     },
     {
       "title": "2004scape",
