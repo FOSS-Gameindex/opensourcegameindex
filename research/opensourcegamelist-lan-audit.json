@@ -57439,10 +57439,10 @@
           "url": "https://en.wikipedia.org/wiki/Autoconf"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-hotseat-only-no-network-lan",
+      "lan_evidence_url": "https://www.liero.be/",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "The official Liero site explicitly says Lierolibre has no network play. Its upstream repository README describes two worms and AI opponents, i.e. local play, and GitLab shows the latest commit dated 2017-08-10 (release 0.5 from 2012). It is not LAN-capable and is no longer actively maintained."
     },
     {
       "title": "Limbs Off",
