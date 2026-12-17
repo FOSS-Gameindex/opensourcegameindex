@@ -15990,10 +15990,10 @@
           "url": "../developers/M.html#marcus"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-multiplayer-documented",
+      "lan_evidence_url": "https://github.com/Bubu/android-dice-game",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The project is an Android adaptation of the resource dice board game (similar to Catan Dice Game), not a network multiplayer game; no LAN mode is documented. F-Droid lists its latest release as version 1.15 from 2017, and the GitHub source repository was archived in November 2026. Excluded for lack of LAN mode and active maintenance."
     },
     {
       "title": "Catch Challenger",
