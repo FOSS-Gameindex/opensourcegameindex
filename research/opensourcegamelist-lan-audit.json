@@ -117551,10 +117551,10 @@
           "url": "../developers/X.html#xtrmprgrmmr"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://tvtower.org/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "TVTower is a single-player business simulation/remake of Mad TV; official project materials document no multiplayer or LAN mode."
     },
     {
       "title": "Tyrian Remake",
