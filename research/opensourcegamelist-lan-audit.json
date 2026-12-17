@@ -115348,10 +115348,10 @@
           "url": "../developers/R.html#richard_langridge"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://trigger-rally.sourceforge.io/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Trigger Rally is a time-trial racing game with solo races; official project materials describe no network multiplayer or LAN mode."
     },
     {
       "title": "Trinity Reign",
