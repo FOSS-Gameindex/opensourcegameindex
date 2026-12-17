@@ -26657,10 +26657,10 @@
           "url": "https://en.wikipedia.org/wiki/Make_(software)"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player Pushover-style domino puzzle; no network or LAN mode",
+      "lan_evidence_url": "https://domino-chain.gitlab.io/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official page describes Domino-Chain as a puzzle game in which one player arranges dominoes to trigger a chain reaction. No multiplayer or network mode is documented. Excluded from the LAN catalog."
     },
     {
       "title": "donut",
