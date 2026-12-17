@@ -46307,10 +46307,10 @@
           "url": "../developers/A.html#anaseto"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player stealth roguelike; current feature list documents solo runs and no multiplayer/network mode",
+      "lan_evidence_url": "https://anaseto.codeberg.page/games/harmonist/; https://codeberg.org/anaseto/harmonist",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The current official site describes short turn-based solo dungeon runs and lists features and play options without multiplayer or network play. It points to an active Codeberg repository and current release 1.0.3 (2026-08-06), so maintenance is current, but the game is not LAN-capable."
     },
     {
       "title": "Harmony Blocks",
