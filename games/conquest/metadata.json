@@ -1,0 +1,71 @@
+{
+  "game_id": "conquest",
+  "title": "Conquest",
+  "description": {
+    "de": "Echtzeit-Weltraumkampf als Client/Server-Spiel. Mit dem offiziellen conquestd-Server im lokalen Netzwerk spielbar.",
+    "en": "A real-time space warfare game with client/server multiplayer. Playable over a local network with the official conquestd server.",
+    "fr": "Un jeu de combat spatial en temps réel avec multijoueur client/serveur. Jouable en réseau local avec le serveur officiel conquestd."
+  },
+  "publisher": "Conquest Project",
+  "release_year": 1983,
+  "genre": "Real-time strategy",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/jontrulson/conquest",
+  "community_url": "https://github.com/jontrulson/conquest/discussions",
+  "download_url": "https://github.com/jontrulson/conquest",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/C.html#conquest",
+  "links": [
+    {
+      "label": "Project and source",
+      "url": "https://github.com/jontrulson/conquest"
+    },
+    {
+      "label": "LAN server guide",
+      "url": "https://github.com/jontrulson/conquest/blob/master/docs/server-guide.md"
+    },
+    {
+      "label": "Player guide",
+      "url": "https://github.com/jontrulson/conquest/blob/master/docs/conquest-guide.md"
+    },
+    {
+      "label": "Community discussions",
+      "url": "https://github.com/jontrulson/conquest/discussions"
+    },
+    {
+      "label": "Project license (MIT)",
+      "url": "https://github.com/jontrulson/conquest/blob/master/LICENSE.txt"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

@@ -19785,10 +19785,10 @@
           "url": "../developers/J.html#jon_trulson"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "client-server-multiplayer-local-lan-explicitly-supported",
+      "lan_evidence_url": "https://github.com/jontrulson/conquest/blob/master/docs/server-guide.md",
+      "decision": "included-conquest",
+      "notes": "The project is a real-time multiplayer space warfare game. Its official server guide explicitly says it supports local LAN play, explains how to run conquestd, and gives the default TCP/UDP game port 1701. The repository head was updated 2026-03-21. Maximum player capacity is configurable in the server configuration; no fixed maximum is published. Added as games/conquest."
     },
     {
       "title": "Conquests",
