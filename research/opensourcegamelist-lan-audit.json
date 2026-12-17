@@ -93081,10 +93081,10 @@
           "url": "../developers/K.html#kosina_zoltan"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://roguebasin.com/index.php/Rot_Magus",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Rot Magus is a pre-alpha single-player roguelike with no network play documented; latest listed release was 2019."
     },
     {
       "title": "Roton",
