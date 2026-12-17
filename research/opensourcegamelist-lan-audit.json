@@ -85886,10 +85886,10 @@
           "url": "../developers/V.html#vitaliy_kuviman_kudasov"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-single-player",
+      "lan_evidence_url": "https://libregamewiki.org/Potato_Killer",
+      "decision": "exclude",
+      "notes": "Potato Killer is explicitly described as a single-player swarm-based first-person shooter; no multiplayer support. Project inactive since 2011."
     },
     {
       "title": "Powermanga",
