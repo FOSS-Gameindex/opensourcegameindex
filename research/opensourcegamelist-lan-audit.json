@@ -19652,10 +19652,10 @@
           "url": "https://github.com/commandojs/CommandoJS.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "incomplete-single-player-browser-remake",
+      "lan_evidence_url": "https://github.com/commandojs/CommandoJS",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The archived HTML5 project is a rough single-player remake with only level 1 partly implemented; its repository contains one commit and no multiplayer feature. Exclude."
     },
     {
       "title": "CommonDrops",
