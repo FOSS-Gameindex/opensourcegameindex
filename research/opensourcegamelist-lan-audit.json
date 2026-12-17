@@ -40420,10 +40420,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "same-device-two-player-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/LibreGames/freesiege",
+      "decision": "excluded-no-lan",
+      "notes": "FreeSiege supports two players using two sets of controls on the same game instance; its official page and source README document no network or LAN mode. The source lists no LAN multiplayer, so it does not qualify for the LAN catalog."
     },
     {
       "title": "FreeSims",
