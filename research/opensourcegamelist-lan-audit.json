@@ -128820,10 +128820,10 @@
           "url": "../developers/H.html#helmut_hoenig"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-jigsaw-puzzle",
+      "lan_evidence_url": "https://repology.org/project/xjig/versions",
+      "decision": "excluded-single-player",
+      "notes": "Xjig is a single-player jigsaw puzzle game; no multiplayer or LAN mode documented."
     },
     {
       "title": "XL Engine",
