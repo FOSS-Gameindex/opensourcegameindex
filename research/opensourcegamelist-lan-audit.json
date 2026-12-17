@@ -35636,10 +35636,10 @@
           "url": "../developers/M.html#markus"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-engine-with-self-hostable-server; LAN_possible_in_derivative_projects",
+      "lan_evidence_url": "https://www.fonline-reloaded.net/wiki/A_Development_Tutorial%3A_Chapter_00",
+      "decision": "excluded-listed-implementation-inactive-not-a-game-engine-successor",
+      "notes": "The listed sir-wabbit/fonline implementation is GPL-3 and contains client/server code, but its latest commit is 2018-09-25; the linked play-fonline-data repository's latest commit is 2014-04-18. The FOnline: Reloaded developer guide confirms that a private server can be run locally and the client pointed at localhost, so LAN play is technically possible in that derivative. However, that guide concerns Reloaded, not the listed implementation. The actively maintained cvet/fonline repository is a current MIT game engine for developers and does not provide a complete game; it is not the listed playable title. Excluded because the exact listed implementation is no longer actively maintained and current engine project is only an engine."
     },
     {
       "title": "FooBillard",
