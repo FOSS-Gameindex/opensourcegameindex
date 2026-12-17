@@ -108492,10 +108492,10 @@
           "url": "https://github.com/jschm42/taleweaver.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-mode-evidence-found",
+      "lan_evidence_url": "https://github.com/jschm42/taleweaver",
+      "decision": "excluded-no-multiplayer",
+      "notes": "TaleWeaver is a procedural story/world generation project; no multiplayer or LAN mode is documented."
     },
     {
       "title": "Tanglet",
