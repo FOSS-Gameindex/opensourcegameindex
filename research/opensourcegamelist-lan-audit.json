@@ -17391,10 +17391,10 @@
           "url": "../developers/A.html#amf"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-two-controlled-pieces-no-multiplayer",
+      "lan_evidence_url": "https://level7.org.uk/chroma/chroma.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official page describes Chroma as an abstract single-player puzzle game. Its two in-game pieces are both controlled by the same player; this is not multiplayer. No network or LAN mode is documented. The listed release is inactive since 2021; exclude."
     },
     {
       "title": "Chromium B.S.U.",
