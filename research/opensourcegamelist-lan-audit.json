@@ -64495,10 +64495,10 @@
           "url": "../developers/S.html#sam_hocevar"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player match-three puzzle game; official project describes Classic, Puzzle and Training modes, with no multiplayer or networking",
+      "lan_evidence_url": "https://sam.zoy.org/monsterz/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The upstream release dates to 2007 and OSGL marks it inactive since 2007. A newer packaging/port repository preserves the same solo modes and does not add multiplayer."
     },
     {
       "title": "Monstrosity",
