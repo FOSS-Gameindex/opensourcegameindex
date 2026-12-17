@@ -69473,9 +69473,9 @@
         }
       ],
       "lan_audit": "verified",
-      "lan_evidence_url": "https://openfortress.fun/download/",
-      "decision": "excluded-license-nonfree",
-      "notes": "The project is a Team Fortress 2 / Source SDK 2013 Multiplayer mod, and the official download page says both are required. The OSGL license listing is CC-BY-NC-SA-4.0 plus Custom; the non-commercial restriction means it is not an open-source title suitable for this catalog."
+      "lan_evidence_url": "https://store.steampowered.com/app/3561320",
+      "decision": "excluded-commercial-game-data",
+      "notes": "Open Fortress is an actively developed multiplayer mod and is explicitly tagged for LAN PvP. However, the official download page requires Team Fortress 2 and Source SDK 2013 Multiplayer; the planned Steam release also requires owning TF2. The project is based on proprietary game assets, so it does not meet OSGI’s content requirements. LAN-capable, but excluded."
     },
     {
       "title": "Open Golf",
