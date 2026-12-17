@@ -111951,10 +111951,10 @@
           "url": "../developers/D.html#daniel_monteiro"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/TheFakeMontyOnTheRun/knightsofalentejo",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project README and game description present a single-player Android/Java RPG; no multiplayer or LAN mode is documented."
     },
     {
       "title": "The Legend of Edgar",
