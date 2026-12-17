@@ -114738,10 +114738,10 @@
           "url": "../developers/M.html#mstoeckl"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://trackballs.github.io/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Trackballs is a single-player 3D marble platform game; its official site and source do not document network play."
     },
     {
       "title": "Train",
