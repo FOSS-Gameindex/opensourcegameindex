@@ -48444,10 +48444,10 @@
           "url": "../developers/S.html#stefan_schmidt"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Supports a two-player local co-op mode, but the official source contains no network/LAN implementation.",
+      "lan_evidence_url": "https://github.com/HurricanGame/Hurrican; https://trilarion.github.io/opensourcegames/games/H.html#hurrican",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The current source includes a TWO PLAYER option and code/configuration for a second local player using an additional input device; README and source show no networking implementation. The repo remains active (latest commit 2026-04-05), but its multiplayer is same-device local co-op, not LAN. Excluded from the LAN catalog."
     },
     {
       "title": "Hypercube",
