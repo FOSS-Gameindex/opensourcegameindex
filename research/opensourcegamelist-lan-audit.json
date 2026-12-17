@@ -105905,10 +105905,10 @@
           "url": "https://codeberg.org/osgames/lost-sky.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-tactics-rpg-inactive",
+      "lan_evidence_url": "https://www.pygame.org/project-Story+of+a+Lost+Sky-1106-.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Story of a Lost Sky is a single-player turn-based RPG inspired by Fire Emblem; the project is inactive and no network play is documented."
     },
     {
       "title": "StressFreeZone",
