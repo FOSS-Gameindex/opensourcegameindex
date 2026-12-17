@@ -12514,10 +12514,10 @@
           "url": "../developers/W.html#william"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/cxong/cdogs-sdl/blob/master/src/mainmenu.c",
+      "decision": "added",
+      "notes": "The official README confirms co-op and deathmatch for up to four players; the main menu source implements LAN server discovery and a Join LAN Game flow. Current release 2.5.0 was published on 2026-10-16. The project supports Windows, Linux and macOS and states that code and game data use GPLv2/BSD and CC0/CC-BY/CC-BY-SA licenses. An official gameplay video is embedded on the itch.io page; no image was added."
     },
     {
       "title": "C-evo",
