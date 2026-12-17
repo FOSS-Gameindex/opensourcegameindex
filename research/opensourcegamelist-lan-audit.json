@@ -92868,10 +92868,10 @@
           "url": "../developers/N.html#nick_straguzzi"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/R.html#rogue_clone_iv",
+      "decision": "excluded-no-lan",
+      "notes": "The OSGL-listed Rogue Clone IV is a single-player traditional roguelike; no multiplayer or network play is documented."
     },
     {
       "title": "RogueBox Adventures",
