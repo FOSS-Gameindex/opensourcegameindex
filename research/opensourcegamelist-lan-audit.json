@@ -78562,10 +78562,10 @@
           "url": "../developers/S.html#sergio_padrino"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/sergiou87/open-supaplex",
+      "decision": "excluded-no-multiplayer",
+      "notes": "open-supaplex ist ein Reverse-Engineering-Projekt für Supaplex. Die offizielle Projektquelle dokumentiert keinen Mehrspieler- oder LAN-Modus."
     },
     {
       "title": "OpenSWE1R",
