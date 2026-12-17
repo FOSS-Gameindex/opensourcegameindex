@@ -59348,10 +59348,10 @@
           "url": "../developers/H.html#holeintheheadstudios"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-multiplayer-considered-then-abandoned; no-network-mode-in-final-game; inactive-since-2007",
+      "lan_evidence_url": "https://pyweek.org/e/TLP-2/",
+      "decision": "excluded-no-multiplayer-and-inactive",
+      "notes": "The PyWeek development diary clarifies the network multiplayer proposal was abandoned before the game was built: the team decided against it and described a single-player game. The final entry documents no network mode, and its final builds were uploaded in April 2007. Excluded."
     },
     {
       "title": "Magical Life",
