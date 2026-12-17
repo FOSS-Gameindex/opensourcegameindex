@@ -23160,10 +23160,10 @@
           "url": "../developers/H.html#harch"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-network-prototype-incomplete",
+      "lan_evidence_url": "https://github.com/Harchvertelol/Dangerous-Dave-2-Modification-Edition/releases",
+      "decision": "excluded-incomplete-lan-mode",
+      "notes": "The project has a working server/client prototype configurable by address and port, which can connect over LAN. Release 0.9 pre-beta synchronizes player movement, but its notes say monsters do not respond to players; the README still lists the actual network game modes as planned. The latest binary release is from 2022-07-09, although repository commits continued into 2026. Treat it as experimental network code, not a complete LAN multiplayer mode; exclude from OSGI for now."
     },
     {
       "title": "Dao 2048",
