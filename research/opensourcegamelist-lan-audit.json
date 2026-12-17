@@ -50917,10 +50917,10 @@
           "url": "../developers/F.html#franciscog"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-LAN-mode-documented",
+      "lan_evidence_url": "https://github.com/FranciscoG/javascript-E.T.",
+      "decision": "excluded-no-multiplayer",
+      "notes": "javascript-E.T. is an HTML5 remake of the single-player Atari 2600 game. Its official repository calls it a work in progress and documents no multiplayer, networking or LAN mode. OSGL lists the project as an inactive beta (repository dating from 2013). Excluded for no multiplayer; current maintenance is also lacking. MIT code license."
     },
     {
       "title": "Javelin",
