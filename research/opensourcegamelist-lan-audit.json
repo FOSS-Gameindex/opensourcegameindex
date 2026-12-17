@@ -83927,10 +83927,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://apps.kde.org/picmi/",
+      "decision": "excluded-single-player",
+      "notes": "KDE’s official page explicitly describes Picmi as a single-player nonogram game. It remains actively maintained, but has no multiplayer/LAN mode."
     },
     {
       "title": "Pillows",
