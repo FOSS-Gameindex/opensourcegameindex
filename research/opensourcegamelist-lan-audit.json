@@ -10825,10 +10825,10 @@
           "url": "../developers/T.html#timo_huebel"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-network-multiplayer; LAN-capable-through-KGame",
+      "lan_evidence_url": "https://sourceforge.net/p/boson/news/2002/06/boson-06-released/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official 0.6 release announcement says the game has full network capability through KDE KGame, and Boson requires at least two players because AI was absent. The 0.13 release page says the latest stable version was released 2006-10-01; SourceForge last updated in 2013, and OSGL marks the project inactive since 2006. Confirmed network play, but not actively maintained."
     },
     {
       "title": "Boulder Dash",
