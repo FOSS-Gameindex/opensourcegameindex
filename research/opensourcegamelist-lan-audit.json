@@ -20870,10 +20870,10 @@
           "url": "../developers/C.html#chf"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://github.com/Diavolezza/CreepSmashIOS",
+      "decision": "include",
+      "notes": "The original Java project is inactive, but the original project supervisor has produced a maintained Swift remake for iPhone, iPad and Mac. The public source documents Bonjour local-network play, peer-to-peer, network lockstep and 1–4 players; code, graphics and sound are MIT-licensed. App Store version 1.1.14 was updated 2026-12-17. Cataloged specifically as this remake; Apple devices are required."
     },
     {
       "title": "Crimson Fields",

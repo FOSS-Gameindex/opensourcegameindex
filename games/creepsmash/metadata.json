@@ -1,0 +1,71 @@
+{
+  "game_id": "creepsmash",
+  "title": "CreepSmash (Swift Remake)",
+  "description": {
+    "de": "Aktuelle Swift-Neufassung des Tower-Defense-Spiels CreepSmash. Bis zu vier Spielende verteidigen ihre Wege und schicken Creeps gegeneinander; lokaler Mehrspieler funktioniert direkt im selben WLAN oder per Peer-to-Peer, ohne Server oder Internet.",
+    "en": "A current Swift remake of the CreepSmash tower defense game. Up to four players defend their paths and send creeps against one another; nearby multiplayer works over the same Wi-Fi or peer-to-peer without a server or internet.",
+    "fr": "Une nouvelle version Swift du jeu de tower defense CreepSmash. Jusqu’à quatre personnes défendent leurs chemins et envoient des creeps les unes contre les autres ; le multijoueur de proximité fonctionne sur le même Wi-Fi ou en pair à pair, sans serveur ni Internet."
+  },
+  "publisher": "Gerhard Wanner",
+  "release_year": 2026,
+  "genre": "Tower defense",
+  "lan_supported": true,
+  "max_players": "4",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/Diavolezza/CreepSmashIOS",
+  "download_url": "https://apps.apple.com/us/app/creepsmash/id6825708987",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/C.html#creep_smash",
+  "links": [
+    {
+      "label": "Source code and project details (MIT)",
+      "url": "https://github.com/Diavolezza/CreepSmashIOS"
+    },
+    {
+      "label": "App Store download",
+      "url": "https://apps.apple.com/us/app/creepsmash/id6825708987"
+    },
+    {
+      "label": "Local network multiplayer details",
+      "url": "https://github.com/Diavolezza/CreepSmashIOS#technical-notes"
+    },
+    {
+      "label": "Original CreepSmash history",
+      "url": "https://www.creeptd.com/en/creepsmash"
+    },
+    {
+      "label": "Original Java project (SourceForge)",
+      "url": "https://sourceforge.net/projects/creepsmash/"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
