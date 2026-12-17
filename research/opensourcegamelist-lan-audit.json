@@ -106084,10 +106084,10 @@
           "url": "../developers/R.html#reduz"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-platformer-inactive",
+      "lan_evidence_url": "https://pyweek.org/e/Rambo/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Stringrolled is an inactive PyWeek platformer; no multiplayer or LAN mode is documented."
     },
     {
       "title": "Stunt Rally",
