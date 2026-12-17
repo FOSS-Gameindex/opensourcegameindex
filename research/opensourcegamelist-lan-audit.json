@@ -85613,10 +85613,10 @@
           "url": "https://github.com/aaron5670/PokeMMO-Online-Realtime-Multiplayer-Game.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "self-hostable-network-game-lan-unconfirmed",
+      "lan_evidence_url": "https://github.com/aaron5670/PokeMMO-Online-Realtime-Multiplayer-Game",
+      "decision": "exclude",
+      "notes": "This is a distinct browser Pokémon-inspired multiplayer project with a separately run server, but its docs do not explicitly confirm LAN deployment or local-IP client configuration. Excluded under the LAN evidence requirement; not the unrelated commercial PokeMMO service."
     },
     {
       "title": "PokerTH",
