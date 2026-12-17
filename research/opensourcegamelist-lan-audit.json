@@ -17008,10 +17008,10 @@
           "url": "../developers/S.html#stas_zytkiewicz"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "educational-minigames-no-multiplayer-mode-documented",
+      "lan_evidence_url": "https://sourceforge.net/projects/childsplay/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Childsplay is an educational activity suite for young children (memory games, puzzles, Pong, Pac-Man and billiards). No multiplayer or LAN mode is documented. SourceForge reports its last update as 2018-12-06, so it is not actively maintained; exclude."
     },
     {
       "title": "Chocolate Doom",
