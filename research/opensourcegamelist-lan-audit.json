@@ -102966,10 +102966,10 @@
           "url": "../developers/M.html#muzychenko_andrey"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-pinball",
+      "lan_evidence_url": "https://github.com/k4zmu2a/SpaceCadetPinball",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Space Cadet Pinball is a single-player recreation of the Windows 3D Pinball game; no network mode is documented."
     },
     {
       "title": "SpacePeng!",
