@@ -54363,10 +54363,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/kolorfill/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "KDE describes Kolorfill as a color-filling game, with no multiplayer mode documented. The KDE application page says the app is still in development and has not been released."
     },
     {
       "title": "Konquest",
