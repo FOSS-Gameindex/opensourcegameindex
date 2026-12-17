@@ -68088,10 +68088,10 @@
           "url": "../developers/T.html#tstnb"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/nullpomino/nullpomino",
+      "decision": "already-in-osgi",
+      "notes": "The project README explicitly describes netplay over Internet or LAN. The published stable version is 7.5.0; the latest repository commit is dated 2021-08-02, so current active maintenance is not established by code history. The title is already present in OSGI as games/nullpomino and its lan_supported flag is true; no duplicate entry was added."
     },
     {
       "title": "Numpty Physics",
