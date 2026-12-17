@@ -117799,10 +117799,10 @@
           "url": "../developers/C.html#cam_sinclair"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/csinkers/ualbion",
+      "decision": "excluded-commercial-game-data",
+      "notes": "UAlbion is an active source port that requires original Albion game data; the original game is a single-player RPG and no LAN mode is documented."
     },
     {
       "title": "UchuServer",
