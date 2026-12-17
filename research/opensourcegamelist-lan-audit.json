@@ -95057,10 +95057,10 @@
           "url": "../developers/T.html#thijs_van_ommen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.roguebasin.com/index.php/Scrap",
+      "decision": "excluded-no-lan",
+      "notes": "Scrap is a single-player robot roguelike. The game places the player against hostile AI robots; no network or multi-user gameplay is documented, and it is inactive."
     },
     {
       "title": "SCSharp",
