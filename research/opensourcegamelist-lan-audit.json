@@ -12029,10 +12029,10 @@
           "url": "../developers/X.html#xxmiltenxx"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-mode-found",
+      "lan_evidence_url": "https://github.com/bibendovsky/bstone",
+      "decision": "excluded-no-multiplayer",
+      "notes": "BStone is an actively maintained source port of Blake Stone. Its official feature list contains rendering/audio improvements but no multiplayer feature; the source has no network/socket implementation. It therefore has no LAN mode to include."
     },
     {
       "title": "buggyGame",
