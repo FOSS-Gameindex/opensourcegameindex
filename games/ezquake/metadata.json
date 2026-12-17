@@ -1,0 +1,80 @@
+{
+  "game_id": "ezquake",
+  "title": "ezQuake (QuakeWorld)",
+  "description": {
+    "de": "Ein GPL-2-QuakeWorld-Client mit dediziertem Server. Clients können sich per IP verbinden; auf einem lokalen Server sind LAN-Partien möglich. Benötigt eigene Spieldateien von Quake, die nicht enthalten sind.",
+    "en": "A GPL-2 QuakeWorld client with a dedicated server. Clients can connect by IP, enabling LAN matches through a locally hosted server. Requires Quake game data, which is not included.",
+    "fr": "Un client QuakeWorld sous GPL-2 avec serveur dédié. Les clients peuvent se connecter par IP, ce qui permet des parties en LAN via un serveur hébergé localement. Les fichiers de Quake ne sont pas inclus."
+  },
+  "publisher": "QW-Group",
+  "release_year": 2025,
+  "genre": "First-person shooter",
+  "lan_supported": true,
+  "max_players": "Server-configurable",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://ezquake.com/",
+  "community_url": "https://discord.quake.world/",
+  "download_url": "https://ezquake.com/info/downloads.html",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/E.html#ezquake",
+  "links": [
+    {
+      "label": "Official project site",
+      "url": "https://ezquake.com/"
+    },
+    {
+      "label": "Getting started",
+      "url": "https://ezquake.com/info/getting-started.html"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://ezquake.com/info/downloads.html"
+    },
+    {
+      "label": "Dedicated server build guide",
+      "url": "https://github.com/QW-Group/ezquake-source/blob/master/BUILD.md"
+    },
+    {
+      "label": "Source code (GPL-2)",
+      "url": "https://github.com/QW-Group/ezquake-source"
+    },
+    {
+      "label": "Community Discord",
+      "url": "https://discord.quake.world/"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/E.html#ezquake"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

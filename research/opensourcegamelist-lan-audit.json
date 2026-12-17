@@ -33973,10 +33973,10 @@
           "url": "../developers/U.html#uzhosnah"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-client-connects-by-ip; dedicated-server-build-supported",
+      "lan_evidence_url": "https://github.com/QW-Group/ezquake-source/blob/master/BUILD.md",
+      "decision": "added-original-game-data-required",
+      "notes": "The active GPL-2 QuakeWorld client supports connecting to a server by IP; the official build guide documents a standalone dedicated server. Together these support LAN play by connecting clients to a server on the local network. ezQuake is a client/engine, not a standalone content-complete game: users need their own Quake data files. Latest official release listed is 3.6.8 (2025-11-06), and the project publishes nightly builds."
     },
     {
       "title": "F-1 Spirit",
