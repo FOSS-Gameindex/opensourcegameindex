@@ -53480,10 +53480,10 @@
           "url": "../developers/A.html#anttisalonen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/anttisalonen/kingdoms",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The project describes a turn-based empire-building strategy game and its README provides source/build instructions only; neither the official page nor repository documents any multiplayer mode. OSGL marks the beta inactive since 2014."
     },
     {
       "title": "Kiriki",
