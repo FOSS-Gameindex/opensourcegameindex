@@ -108447,10 +108447,10 @@
           "url": "https://git.net-core.org/tome/t-engine4.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-roguelike-no-multiplayer",
+      "lan_evidence_url": "https://steamcommunity.com/app/259680/discussions/1/343786195658603506/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Tales of Maj’Eyal is a single-player roguelike. The game’s community FAQ explicitly says there is no co-op or multiplayer mode."
     },
     {
       "title": "TaleWeaver",
