@@ -32298,10 +32298,10 @@
           "url": "../developers/S.html#sidney_markowitz"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-supported-in-unmerged-experimental-fork; branch-stale",
+      "lan_evidence_url": "https://github.com/NothanUmber/Enigma/tree/multiplayer",
+      "decision": "excluded-inactive-lan-supported",
+      "notes": "The official Enigma 1.20 manual says the game does not support Internet or network play; its two-player landscapes are played by one person switching between the two marbles. A separate contributor branch (NothanUmber/Enigma, multiplayer) implements LAN discovery and multiplayer, and the Enigma developer mailing list reported successful LAN tests in February 2026. The branch’s latest commit is 2026-02-10. On 2026-02-14, upstream maintainers raised licensing and review concerns and said the project was not yet ready to add multiplayer. This fork is currently stale and unmerged, so it is not eligible for OSGI as an actively maintained LAN game."
     },
     {
       "title": "EnTT Pacman",
