@@ -111465,10 +111465,10 @@
           "url": "../developers/W.html#wuzzy"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-physics-puzzle",
+      "lan_evidence_url": "https://the-butterfly-effect.org/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The Butterfly Effect is a single-player physics puzzle game; its official feature list documents no multiplayer or LAN mode."
     },
     {
       "title": "The Castles of Dr. Creep",
