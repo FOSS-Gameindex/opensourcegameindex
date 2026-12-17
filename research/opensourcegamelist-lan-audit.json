@@ -31441,10 +31441,10 @@
           "url": "../developers/X.html#xin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-castle-management; no-multiplayer-or-network-mode",
+      "lan_evidence_url": "https://github.com/subchannel13/EnchantedFortress",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes a single-player castle-management game: assign villagers to farming, construction, guarding and scholarship, then survive demon attacks. F-Droid’s version history shows the last release, 1.15, was added in August 2020; neither the official source nor F-Droid describes multiplayer or LAN play. It is not LAN-capable and is no longer actively maintained."
     },
     {
       "title": "Endgame: Singularity",
