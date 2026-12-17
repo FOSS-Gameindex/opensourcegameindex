@@ -49006,10 +49006,10 @@
           "url": "https://github.com/ikemen-engine/Ikemen-GO.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-direct-ip-netplay-and-virtual-lan",
+      "lan_evidence_url": "https://github.com/ikemen-engine/Ikemen-GO/wiki/miscellaneous-info",
+      "decision": "added-ikemen-go",
+      "notes": "The official wiki documents host/join netplay, an address field for the connecting peer, default port 7500, and a Hamachi LAN setup. Two players can play versus or co-op; both installations need identical characters, stages, and screenpack content. The project is MIT-licensed and actively maintained: the official releases page lists nightly builds generated after each develop-branch commit, with a nightly published 2026-12-16. Added as a fighting-game engine with included modes; users can add M.U.G.E.N-compatible content."
     },
     {
       "title": "Ilarion",
