@@ -50817,10 +50817,10 @@
           "url": "../developers/J.html#jake_gordon"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-demo-no-multiplayer-or-LAN",
+      "lan_evidence_url": "https://github.com/jakesgordon/javascript-racer",
+      "decision": "excluded-no-multiplayer",
+      "notes": "JavaScript Racer is an HTML5/JavaScript pseudo-3D racing tutorial and demo. The author's README says it is not intended to be polished into a finished game; competitor drivers and 1-on-1 racing are listed only as possible future ideas. The live final build exposes single-player driving controls and lap times, with no network or LAN mode. MIT code license; included music has a project-only license and the placeholder sprites are borrowed from OutRun, so media would require separate provenance review."
     },
     {
       "title": "JavaScript Snake",
