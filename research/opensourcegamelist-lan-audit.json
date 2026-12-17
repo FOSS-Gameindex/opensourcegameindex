@@ -82970,10 +82970,10 @@
           "url": "../developers/S.html#stephen_thorne"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-game-no-network-mode; maintenance-inactive-since-2003",
+      "lan_evidence_url": "https://www.pygame.org/project/34",
+      "decision": "excluded-single-player",
+      "notes": "Pathological is an enriched single-player clone of Logical. Project description and source archive do not document multiplayer or LAN support."
     },
     {
       "title": "Pax Britannica",
