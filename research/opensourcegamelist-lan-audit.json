@@ -69429,10 +69429,10 @@
           "url": "../developers/R.html#robert_crossfield"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://openfodder.com/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Open Fodder is an actively maintained open-source reimplementation of Cannon Fodder. Its current feature list describes campaigns, missions, random maps and an editor, but no multiplayer or LAN mode. It can run with included demos; full retail campaigns require the original game data. Excluded from the LAN catalog."
     },
     {
       "title": "Open Fortress",
