@@ -51073,10 +51073,10 @@
           "url": "../developers/D.html#dan_r"
         }
       ],
-      "lan_audit": "verified",
+      "lan_audit": "LAN-server-discovery-and-direct-IP; UDP-7439-discovery; UDP-7438-game-traffic",
       "lan_evidence_url": "https://de4th.dev/jazz2/docs/multiplayer.html",
-      "decision": "excluded-incomplete",
-      "notes": "The current port supports network play over LAN with local discovery and a dedicated server, but its official setup requires the original Jazz Jackrabbit 2 game data in Source. This source project does not provide those required game files, so the complete playable game is not independently available as open content."
+      "decision": "added",
+      "notes": "The actively maintained GPL-3.0 reimplementation supports multiplayer over LAN. Its official multiplayer guide documents local network server discovery (UDP 7439), direct connection by local IP and game traffic on UDP 7438; the sample server configuration allows 16 players. The official site lists a 2026-10-17 release and builds for Windows, Linux and macOS. Original Jazz Jackrabbit 2 data is required for full content, while the supported shareware demo can also be used. OSGI can list it with this requirement clearly stated."
     },
     {
       "title": "jClassicRPG",

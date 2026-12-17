@@ -1,0 +1,89 @@
+{
+  "game_id": "jazz2-resurrection",
+  "title": "Jazz² Resurrection",
+  "description": {
+    "de": "Quelloffene Neuimplementierung von Jazz Jackrabbit 2 mit LAN-Mehrspieler. Lokale Server werden über UDP 7439 angekündigt und können über UDP 7438 oder per IP erreicht werden. Die Beispielkonfiguration unterstützt 16 Spieler. Benötigt Original-Spieldaten; die Shareware-Demo wird unterstützt.",
+    "en": "Open-source reimplementation of Jazz Jackrabbit 2 with LAN multiplayer. Local servers are announced over UDP 7439 and can be joined over UDP 7438 or by IP. The example server configuration supports 16 players. Original game data is required; the shareware demo is supported.",
+    "fr": "Réimplémentation open source de Jazz Jackrabbit 2 avec multijoueur en réseau local. Les serveurs locaux sont annoncés sur UDP 7439 et accessibles sur UDP 7438 ou par IP. La configuration serveur d’exemple permet 16 joueurs. Les données originales du jeu sont nécessaires ; la démo shareware est prise en charge."
+  },
+  "publisher": "Jazz² Resurrection Project",
+  "release_year": 2017,
+  "genre": "Platform",
+  "lan_supported": true,
+  "max_players": "16 (documented example configuration)",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://de4th.dev/jazz2/",
+  "community_url": "https://discord.com/invite/Y7SBvkD",
+  "discord_url": "https://discord.com/invite/Y7SBvkD",
+  "download_url": "https://github.com/deathkiller/jazz2/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/J.html#jazz_resurrection",
+  "media": {
+    "video_url": "https://www.youtube.com/watch?v=kiZKZnbqo6I",
+    "video_title": "Jazz² Resurrection gameplay video"
+  },
+  "links": [
+    {
+      "label": "Official project site and downloads",
+      "url": "https://de4th.dev/jazz2/"
+    },
+    {
+      "label": "Multiplayer setup, LAN discovery and ports",
+      "url": "https://de4th.dev/jazz2/docs/multiplayer.html"
+    },
+    {
+      "label": "FAQ: original game data and supported versions",
+      "url": "https://de4th.dev/jazz2/help"
+    },
+    {
+      "label": "Release notes",
+      "url": "https://de4th.dev/jazz2/release-notes"
+    },
+    {
+      "label": "Source code (GPL-3.0)",
+      "url": "https://github.com/deathkiller/jazz2-native"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/deathkiller/jazz2/releases"
+    },
+    {
+      "label": "Gameplay video",
+      "url": "https://www.youtube.com/watch?v=kiZKZnbqo6I"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/J.html#jazz_resurrection"
+    }
+  ],
+  "category": "Platform",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
