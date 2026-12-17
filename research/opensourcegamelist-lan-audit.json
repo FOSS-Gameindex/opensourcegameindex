@@ -98206,10 +98206,10 @@
           "url": "../developers/D.html#daniel_hough"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-ski-free-clone",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/S.html#skifreejs",
+      "decision": "excluded-no-multiplayer",
+      "notes": "This is another SkiFree clone; its source entry documents no LAN or network multiplayer."
     },
     {
       "title": "Skladnik",
