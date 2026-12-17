@@ -54181,10 +54181,10 @@
           "url": "../developers/C.html#coffeefizzle"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://sourceforge.net/projects/koboldsquest2/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The project description only identifies it as a pseudo-3D sequel using an octree for multiprocessing game mechanics; this refers to computation, not multiplayer. SourceForge lists the last update as 2011-12-29, and no LAN or player multiplayer mode is documented."
     },
     {
       "title": "Koi Farm",
