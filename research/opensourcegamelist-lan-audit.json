@@ -48820,10 +48820,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://happypenguin.yeold.org/games/icebreaker.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The OSGL-listed game is Matthew Miller’s IceBreaker, the Jezzball-inspired penguin puzzle game. The Linux Game Tome explicitly marks multiplayer and network play as unavailable. The official page lists version 2.2.1, with its last minor update in 2021; OSGL reports it inactive since 2003. A similarly named 2026 online co-op game is a separate project and is not the OSGL title."
     },
     {
       "title": "Iceball",
