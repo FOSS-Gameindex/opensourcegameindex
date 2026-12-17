@@ -82102,10 +82102,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-documented",
+      "lan_evidence_url": "https://github.com/LittleWhite-tb/PaciWar",
+      "decision": "excluded-no-lan",
+      "notes": "PaciWar ist eine Einzelspieler-Neuinterpretation des Pacifism-Modus aus Geometry Wars 2. Die Quelle nennt keine LAN- oder Mehrspielerfunktion."
     },
     {
       "title": "Pacman",
