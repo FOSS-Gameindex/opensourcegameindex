@@ -97241,10 +97241,10 @@
           "url": "../developers/V.html#vaclav_slavik"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-turn-based-strategy-no-network",
+      "lan_evidence_url": "https://github.com/signus-game/signus",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official README describes a turn-based strategy campaign and its controls; the project documents no network or LAN multiplayer."
     },
     {
       "title": "SilverTree",
