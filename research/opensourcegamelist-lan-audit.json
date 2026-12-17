@@ -78264,10 +78264,10 @@
           "url": "../developers/M.html#michael_dodis"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/mdodis/OpenSolomonsKey",
+      "decision": "excluded-no-multiplayer",
+      "notes": "OpenSolomonsKey ist ein Windows-/Linux-Port von Solomon’s Key. In den offiziellen Projektquellen ist kein Netzwerk- oder LAN-Mehrspieler dokumentiert."
     },
     {
       "title": "OpenSpades",
