@@ -114849,10 +114849,10 @@
           "url": "../developers/J.html#jason_rohrer"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://transcend.sourceforge.net/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Transcend is a single-player experimental art game; its official project page and SourceForge listing describe no multiplayer or LAN mode."
     },
     {
       "title": "Transfusion",
