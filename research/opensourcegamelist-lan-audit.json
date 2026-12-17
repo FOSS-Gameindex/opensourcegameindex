@@ -40073,10 +40073,10 @@
           "url": "../developers/Z.html#zach_laine"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-host-client-and-discovery",
+      "lan_evidence_url": "https://www.freeorion.org/index.php/Multiplayer",
+      "decision": "excluded-source-already-crawled",
+      "notes": "Official multiplayer documentation confirms local hosting and LAN discovery (refreshing the server list, with manual IP entry as fallback). The official GitHub source repository https://github.com/freeorion/freeorion was already listed in crawled_urls.json before this audit, so the repository rule excludes adding this title."
     },
     {
       "title": "FreePrince",
