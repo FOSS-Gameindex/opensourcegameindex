@@ -70504,9 +70504,9 @@
         }
       ],
       "lan_audit": "verified",
-      "lan_evidence_url": "https://github.com/Open-RSC/Core-Framework/blob/develop/Linux%20Getting%20Started%20Guide.md",
-      "decision": "added",
-      "notes": "The project officially supports running a self-hosted game server locally, with client and server port configuration documented. A local host can be used as the server endpoint for LAN clients; this needs server/client configuration rather than automatic LAN discovery. AGPL-3.0; requires Java 8+ and includes the game framework/client/server. Active upstream (OpenRSC GitLab; GitHub mirror)."
+      "lan_evidence_url": "https://github.com/Open-RSC/Core-Framework/blob/develop/Raspberry%20Pi%20Getting%20Started%20Guide%20.md",
+      "decision": "already-added",
+      "notes": "The official Raspberry Pi guide explicitly describes a home LAN game server for Android and PC clients, instructs users to open the server ports, and has clients connect using the server’s local network IP. The same guide notes that a Pi 3B+ can serve only about 2–3 simultaneous players without slowdown; this is a device-specific performance note, not a game-wide player cap. The upstream Core Framework repository was recently active when checked and publishes its code under AGPL-3.0. Open RSC is already cataloged in OSGI."
     },
     {
       "title": "Open Saucer",
