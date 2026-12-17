@@ -32548,10 +32548,10 @@
           "url": "../developers/M.html#mark"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-rpg; no-network-code-or-mode; source-stale",
+      "lan_evidence_url": "https://erebusrpg.sourceforge.io/erebus.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official site describes a campaign or randomly generated single-player dungeon RPG; its instructions list those game types and no multiplayer mode. The official SourceForge code has no network multiplayer implementation, and its latest commit is 2019-10-27. It is not LAN-capable and is inactive, so it is excluded."
     },
     {
       "title": "Escape Towards The Unknown",
