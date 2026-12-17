@@ -81977,10 +81977,10 @@
           "url": "../developers/T.html#the_diligent_circle"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-only",
+      "lan_evidence_url": "https://diligentcircle.itch.io/pacewar",
+      "decision": "excluded-local-only",
+      "notes": "Die offizielle Spielseite kennzeichnet Pacewar als lokalen Mehrspieler für 1–2 Personen mit Split-Screen. LAN oder Netzwerkspiel wird nicht angeboten."
     },
     {
       "title": "Pachi",
