@@ -84935,10 +84935,10 @@
           "url": "../developers/V.html#victorhck"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-split-screen-multiplayer-up-to-4-no-lan",
+      "lan_evidence_url": "https://github.com/agateau/pixelwheels/blob/master/README.md",
+      "decision": "excluded-local-only",
+      "notes": "Pixel Wheels is actively maintained and supports up to four players in local split-screen on one PC, but no network or LAN mode."
     },
     {
       "title": "Pizza Business",
