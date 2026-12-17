@@ -94932,10 +94932,10 @@
           "url": "../developers/R.html#robert_hand"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.scorched3d.co.uk/",
+      "decision": "confirmed-lan-but-maintenance-stale",
+      "notes": "Official project info confirms multiplayer up to 24 participants and third-party project data documents LAN play. OSGL and source activity show the project has been inactive for years, so it is not eligible for the actively maintained OSGI catalog."
     },
     {
       "title": "Scrabble3D",
