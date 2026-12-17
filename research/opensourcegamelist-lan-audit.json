@@ -98029,10 +98029,10 @@
           "url": "../developers/F.html#fredrik_portstrom"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-game-no-network-mode",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/S.html#sinatra",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The listed project is a single-player game and provides no LAN multiplayer evidence."
     },
     {
       "title": "Sine",
