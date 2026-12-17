@@ -26247,10 +26247,10 @@
           "url": "https://github.com/pixeljam/DinoRunDX.git"
         }
       ],
-      "lan_audit": "not-confirmed",
-      "lan_evidence_url": "https://github.com/pixeljam/DinoRunDX/blob/main/src/base/MPManager.as",
-      "decision": "excluded-lan-unconfirmed",
-      "notes": "The open-source ActionScript client includes networked multiplayer code, but it connects to hard-coded XGen Studios servers (dinorun01–03.xgenstudios.com) and the external API. No local host, configurable server, or LAN mode is documented."
+      "lan_audit": "Single-player city simulation; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://github.com/Team--Rocket/divercity",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes Divercity as a Micropolis-based city simulation, with gameplay focused on one city and no networking or multiplayer functionality documented. Despite its GPL-3.0 source, it does not fit the LAN multiplayer scope."
     },
     {
       "title": "Divercity",
