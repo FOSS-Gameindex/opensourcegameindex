@@ -55600,10 +55600,10 @@
           "url": "https://gitlab.com/ktpanda/lab3d-sdl.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified-no-network-multiplayer-in-current-port",
+      "lan_evidence_url": "https://github.com/PinkPandaKatie/lab3d-sdl",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official project page describes this as an enhanced LAB3D/SDL port with high-resolution textures and links current releases maintained by Cameron Armstrong. The current source README describes the project as a port of Ken's Labyrinth and lists platform, graphics, audio and input features, with no multiplayer or network mode; the source page contains no multiplayer mention. Current releases continued through 4.2.1 (2025-02-21), so the OSGL label 'inactive since 2015' is stale for this successor fork. Excluded because LAN multiplayer is not documented or evidenced."
     },
     {
       "title": "Labyrinth of Worlds",
