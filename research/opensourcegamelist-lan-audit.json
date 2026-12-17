@@ -15749,10 +15749,10 @@
           "url": "../developers/A.html#alvaro"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-two-player-coop-in-active-fork",
+      "lan_evidence_url": "https://cddacoop.com/",
+      "decision": "included-fork",
+      "notes": "The upstream Cataclysm: Dark Days Ahead project itself has no multiplayer mode (official FAQ says multiplayer cannot be added to DDA). The actively maintained CDDA CO-OP fork adds two-player co-op: host a world, then join by the host local IP on the same Wi-Fi/LAN; default port 8080. Current releases and changelog were available during review (site release commit 907e98b, 2026-12-02). Added as a distinct fork entry, not as the upstream game."
     },
     {
       "title": "Catacomb",
