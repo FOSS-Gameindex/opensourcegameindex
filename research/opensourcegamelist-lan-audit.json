@@ -58527,10 +58527,10 @@
           "url": "../developers/M.html#michael_speck"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-memory-game-versus-CPU-no-network-mode-documented",
+      "lan_evidence_url": "https://lgames.sourceforge.io/LPairs/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official LPairs2 page describes a memory game and explicitly calls its two-player mode a CPU opponent; no human network or LAN mode is documented. SourceForge lists version 2.3.2 dated 2025-03-03, so the OSGL inactivity label appears outdated, but the game still does not meet the LAN scope."
     },
     {
       "title": "LSkat",
