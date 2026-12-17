@@ -95653,10 +95653,10 @@
           "url": "../developers/H.html#holeintheheadstudios"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/S.html#search_for_the_red_herring",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Search for the Red Herring is an inactive 2006 single-player real-time strategy game; no multiplayer/LAN play is documented."
     },
     {
       "title": "Secret Maryo Chronicles",
