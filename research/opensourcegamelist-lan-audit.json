@@ -67715,10 +67715,10 @@
           "url": "../developers/S.html#sam_hocevar"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://stabyourself.net/notpacman/",
+      "decision": "excluded-no-multiplayer-and-inactive",
+      "notes": "Not Pacman is a physics-based Pac-Man variation where one player tilts the maze to guide Pac-Man and avoid ghosts. The official page describes only individual controls and high scores, with no multiplayer or LAN mode. The OSGL entry is inactive since 2013. Excluded."
     },
     {
       "title": "NOVA PINBALL",
