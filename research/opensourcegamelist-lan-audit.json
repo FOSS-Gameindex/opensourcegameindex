@@ -26719,10 +26719,10 @@
           "url": "../developers/M.html#matt_stevens"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player engine reimplementation; no LAN or multiplayer mode documented",
+      "lan_evidence_url": "https://github.com/plowteam/donut",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes donut as an open-source reimplementation of The Simpsons: Hit & Run and documents no multiplayer or LAN mode. It also requires original game assets. Excluded from the LAN catalog."
     },
     {
       "title": "Doom 3 Source",
