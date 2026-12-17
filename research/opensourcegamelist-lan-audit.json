@@ -42838,10 +42838,10 @@
           "url": "../developers/M.html#mike_sharov"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player crate-pushing puzzle; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://gjid.sourceforge.io/; https://libregamewiki.org/GJID",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The developer page describes a puzzle game in which one character pushes crates into recycling bins across 14 levels; it is also presented as an XCB programming example. No multiplayer or networking mode is documented. OSGL marks the project inactive since 2017, so it is not an OSGI LAN candidate."
     },
     {
       "title": "GL TRON",
