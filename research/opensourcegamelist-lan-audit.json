@@ -38683,10 +38683,10 @@
           "url": "../developers/W.html#wouter_wijsman"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "No. FreeGish has added multiplayer campaign play and legacy sources document local multiplayer levels, but the available documentation specifies same-device play and provides no LAN or network mode.",
+      "lan_evidence_url": "https://github.com/freegish/freegish",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The project is actively maintained and has a free assets pack plus support for original Gish assets, but its multiplayer is local/same-device, not LAN."
     },
     {
       "title": "FreeHeroes",
