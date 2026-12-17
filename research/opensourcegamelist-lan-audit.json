@@ -93492,10 +93492,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://fastrgv.itch.io/rufassliders",
+      "decision": "excluded-no-lan",
+      "notes": "The developer describes a collection of solo block-sliding puzzles; no multiplayer or LAN mode is listed."
     },
     {
       "title": "RufasSwap",
