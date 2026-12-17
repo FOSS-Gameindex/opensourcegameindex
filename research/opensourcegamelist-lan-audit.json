@@ -44269,10 +44269,10 @@
           "url": "https://en.wikipedia.org/wiki/Creative_Commons_license"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player mining and survival loop; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://github.com/gdquest-demos/godot-2d-space-game; https://github.com/gdquest-demos/godot-2d-space-game/releases",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The official repository describes Harvester as a single-player space mining game: one player pilots a ship, gathers iron, upgrades it, and faces AI pirate miners. No multiplayer or network mode is described. The code and assets are openly licensed and the repository is maintained, but it does not meet OSGI’s LAN multiplayer scope."
     },
     {
       "title": "Godot Third Person Shooter Demo",
