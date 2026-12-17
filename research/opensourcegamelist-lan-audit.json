@@ -62068,10 +62068,10 @@
           "url": "../developers/T.html#talamon70"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-space-invaders-style-arcade-game; no-multiplayer-or-network-mode; inactive",
+      "lan_evidence_url": "https://sourceforge.net/projects/microwar/",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "SourceForge describes MicroWar as a Space Invaders-style arcade game in which a player defends a Macintosh from Wintel enemies. It documents no multiplayer/network feature and lists the last update as 2013. Excluded."
     },
     {
       "title": "Mighty Knight",
