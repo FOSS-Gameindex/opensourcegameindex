@@ -44677,10 +44677,10 @@
           "url": "../developers/M.html#maarten_billemont"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Game Center online multiplayer; no local LAN/Wi-Fi mode documented",
+      "lan_evidence_url": "https://apps.apple.com/gb/app/gorillas/id302275459; https://github.com/Lyndir/Gorillas; https://gorillas.lyndir.com/",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The OSGL links to Lyndir’s iOS port of Gorillas, not to the original QBasic sample. The App Store documents Game Center networked multiplayer (added in version 1.5), while a user review explicitly requests local Wi-Fi play, so the documented mode is online only and LAN is not supported. The last listed release is 1.6.1 from 2014; OSGL marks the project inactive since 2014. Excluded."
     },
     {
       "title": "Gorillas-rs",
