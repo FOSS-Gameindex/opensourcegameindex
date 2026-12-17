@@ -104170,10 +104170,10 @@
           "url": "../developers/J.html#julianjimenez"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "remake-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/jjimenezg93/star-control2",
+      "decision": "excluded-no-multiplayer",
+      "notes": "This OSGL entry is a separate early remake project (not The Ur-Quan Masters); its README describes a game prototype and documents no network mode."
     },
     {
       "title": "Star-Wars-III",
