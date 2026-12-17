@@ -59749,10 +59749,10 @@
           "url": "../developers/Z.html#zero_x42"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-self-hosted-server-and-direct-ip-connect;-lan-possible-but-no-lan-specific-browser-documented;-stale",
+      "lan_evidence_url": "https://github.com/manicdigger/manicdigger/blob/master/ManicDiggerLib/Client/MainMenu/Login.ci.cs",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official README documents multiplayer and a dedicated server. Client source supports connecting directly by IP, so a server hosted on a LAN is reachable; no LAN-specific server browser/mode is documented. Latest release is 2015-10-14; GitHub latest commit is 2024-09-03 and its change is localization-only. The OSGL listing marks it inactive since 2017. Excluded as no longer actively maintained."
     },
     {
       "title": "Marble Madness 3d",
