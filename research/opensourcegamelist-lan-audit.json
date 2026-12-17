@@ -13241,10 +13241,10 @@
           "url": "../developers/R.html#roman_belov"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-physics-puzzle-no-network-mode-or-code",
+      "lan_evidence_url": "https://caphgame.sourceforge.net/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official description presents Caph as a sandbox physics puzzle in which one player connects a red object to a green one. The source tree contains no multiplayer or networking implementation. OSGL marks it inactive since 2010; the SourceForge code mirror last changed in 2018."
     },
     {
       "title": "Captain Blood",
