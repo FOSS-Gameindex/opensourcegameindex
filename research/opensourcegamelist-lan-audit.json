@@ -9718,10 +9718,10 @@
           "url": "../developers/R.html#roberto_gonzalez"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-html5-tetris; autoplay-bots-only; no-network-multiplayer",
+      "lan_evidence_url": "https://aerolab.github.io/blockrain.js/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official demo describes an embeddable Tetris game and optional autoplay where bots battle each other. The repository documents one game instance, local controls and score callbacks; it has no human multiplayer or LAN/network mode. This is a JavaScript game component rather than a standalone LAN game."
     },
     {
       "title": "Blocks Beyond the Stars",
