@@ -113024,10 +113024,10 @@
           "url": "../developers/X.html#xu_chunyang"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Threes.el is a single-player Emacs puzzle game; the package provides no multiplayer or LAN mode."
     },
     {
       "title": "Thrive",
