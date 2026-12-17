@@ -56486,10 +56486,10 @@
           "url": "https://bitbucket.org/fade0ff/lemmini.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-solo-lemmings-engine-no-network-mode",
+      "lan_evidence_url": "https://lemmini.de/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The official site describes Lemmini as a Java engine for playing Lemmings and its documented controls and menus show solo level play; no multiplayer or LAN mode is listed. It requires a legally owned copy of Lemmings for Windows 95 data, and OSGL marks development inactive since 2017. Excluded because it has no evidenced LAN mode and is inactive."
     },
     {
       "title": "levelHead",
