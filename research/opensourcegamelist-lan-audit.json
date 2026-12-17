@@ -111368,10 +111368,10 @@
           "url": "../developers/P.html#pasi_kallinen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-direct-server-multiplayer-but-stale",
+      "lan_evidence_url": "https://bub-n-bros.sourceforge.net/help.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official network help documents client/server multiplayer and direct connections to a named server, making LAN play possible. The game has been inactive since 2013, so it is excluded under the active-maintenance criterion."
     },
     {
       "title": "The Butterfly Effect",
