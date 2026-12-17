@@ -52996,10 +52996,10 @@
           "url": "../developers/Y.html#yani"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://keeperfx.net/wiki/multiplayer-connectivity-help",
+      "decision": "already-in-osgi",
+      "notes": "Already present as games/keeperfx; existing catalog entry updated with verified current LAN setup and download details. Official connectivity guide describes LAN Lobby discovery by IPv4 broadcast on UDP 5557 and game traffic on UDP 5556 by default; players can direct-connect to the host local IPv4 and no internet port forwarding is required. Up to 4 players per the 1.4.0 release notes (2026-07-04). Requires original Dungeon Keeper data. Current full release is Windows-only; official download page recommends Wine for Linux/macOS, though alpha builds continue actively (latest listed 2026-12-15). GPL-2.0."
     },
     {
       "title": "Key Runner",

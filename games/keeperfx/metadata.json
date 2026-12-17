@@ -1,7 +1,7 @@
 {
   "game_id": "keeperfx",
   "title": "KeeperFX",
-  "description":   {
+  "description": {
     "de": "Ein quelloffenes Remake von Dungeon Keeper mit lokalem, Online- und LAN-Mehrspieler.",
     "en": "An open-source Dungeon Keeper remake with local, online, and LAN multiplayer.",
     "fr": "Un remake open source de Dungeon Keeper avec multijoueur local, en ligne et en réseau local."
@@ -10,11 +10,11 @@
   "genre": "Real-time strategy",
   "lan_supported": true,
   "runtime_support": [
-    "native"
+    "wine"
   ],
   "website_url": "https://keeperfx.net",
-  "community_url": "https://github.com/dkfans/keeperfx",
-  "download_url": "https://github.com/dkfans/keeperfx",
+  "community_url": "https://discord.gg/UkkYceR",
+  "download_url": "https://keeperfx.net/downloads",
   "media": {
     "image_url": "https://keeperfx.net/screenshots/keeperfx-far-zoom.jpg",
     "image_source_url": "https://keeperfx.net",
@@ -23,20 +23,35 @@
   },
   "links": [
     {
-      "label": "Website",
-      "url": "https://keeperfx.net"
+      "label": "Official website",
+      "url": "https://keeperfx.net/"
     },
     {
-      "label": "Repository",
+      "label": "Downloads (Windows; Linux via Wine)",
+      "url": "https://keeperfx.net/downloads"
+    },
+    {
+      "label": "LAN multiplayer setup (UDP 5557 discovery, UDP 5556 game)",
+      "url": "https://keeperfx.net/wiki/multiplayer-connectivity-help"
+    },
+    {
+      "label": "Multiplayer modes and connection protocols",
+      "url": "https://keeperfx.net/wiki/multiplayer"
+    },
+    {
+      "label": "Source repository",
       "url": "https://github.com/dkfans/keeperfx"
     },
     {
-      "label": "Downloads",
-      "url": "https://github.com/dkfans/keeperfx"
+      "label": "Keeper Klan Discord",
+      "url": "https://discord.gg/UkkYceR"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/K.html#keeperfx"
     }
   ],
   "category": "Strategy",
-
   "version": "",
   "game_provider_type": "",
   "runner": "",
@@ -61,5 +76,10 @@
   },
   "size_gb": null,
   "master_required": null,
-  "game_start": {"file": "","args": []}
+  "game_start": {
+    "file": "",
+    "args": []
+  },
+  "max_players": "4",
+  "discord_url": "https://discord.gg/UkkYceR"
 }
