@@ -35386,10 +35386,10 @@
           "url": "../developers/C.html#canadahonk"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-flappy-clone; no-multiplayer-documented",
+      "lan_evidence_url": "https://github.com/oojmed/floppy-birb",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The archived project is an open-source Flappy Bird-style web game. Available project materials and search results describe a single-player high-score game; no multiplayer or LAN mode is documented. The homepage is archived as of 2022 and the listed repository has very little activity."
     },
     {
       "title": "FLTK Recycling Game!",
