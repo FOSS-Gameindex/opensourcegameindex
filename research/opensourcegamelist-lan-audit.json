@@ -40908,10 +40908,10 @@
           "url": "../developers/T.html#trent_waddington"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-or-network-mode-documented",
+      "lan_evidence_url": "https://freesynd.sourceforge.io/about.php",
+      "decision": "excluded-no-lan",
+      "notes": "FreeSynd is an actively revived Syndicate engine reimplementation, but its official pages and current release notes describe engine/gameplay work without a multiplayer or LAN mode. The original commercial Syndicate’s multiplayer capabilities are not evidence that this reimplementation supports them. Excluded from the LAN catalog."
     },
     {
       "title": "FreeTrain",
