@@ -92011,10 +92011,10 @@
           "url": "https://en.wikipedia.org/wiki/Make_(software)"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://gitlab.com/DavidGriffith/rfk-inform",
+      "decision": "excluded-no-lan",
+      "notes": "Inform 6 port of robotfindskitten, a single-player interactive fiction/zen simulation; no multiplayer implementation."
     },
     {
       "title": "Ri-li",
