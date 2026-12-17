@@ -54772,10 +54772,10 @@
           "url": "https://github.com/tangentforks/kroz.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/tangentforks/kroz",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The repository is a 2009 freeware release of the original text-mode Kroz arcade-adventure series and documents no multiplayer mode. It is an archival source drop, not an actively maintained game project."
     },
     {
       "title": "Kryftolike",
