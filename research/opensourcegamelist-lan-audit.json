@@ -95217,10 +95217,10 @@
           "url": "https://github.com/HerbFargus/SDL-Bomber.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/HerbFargus/SDL-Bomber",
+      "decision": "excluded-maintenance-stale",
+      "notes": "SDL Bomber is an inactive Atomic Bomberman clone. The project README contains no network mode, and its tracked code description confirms only a basic clone; no LAN support evidence found."
     },
     {
       "title": "SDL Sopwith",
