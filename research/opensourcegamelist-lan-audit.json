@@ -95869,10 +95869,10 @@
           "url": "../developers/S.html#spearsdracona"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/blakeohare/pyweek-sentientstorage",
+      "decision": "excluded-no-lan",
+      "notes": "Sentient Storage is a single-player point-and-click adventure from PyWeek; no multiplayer/network mode is documented."
     },
     {
       "title": "Serious Engine",
