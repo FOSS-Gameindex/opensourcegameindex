@@ -130514,10 +130514,10 @@
           "url": "../developers/V.html#victor_hugo_soliz_kuncar"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle",
+      "lan_evidence_url": "https://xye.sourceforge.net/wxye.php",
+      "decision": "excluded-single-player",
+      "notes": "Official project describes a solo gem-collecting puzzle game and level editor; no multiplayer or LAN mode documented."
     },
     {
       "title": "Yamagi Quake II",
