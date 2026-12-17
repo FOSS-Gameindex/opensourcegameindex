@@ -117423,10 +117423,10 @@
           "url": "../developers/Z.html#zhongqian_tiaogong"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.tuxemon.org/",
+      "decision": "excluded-multiplayer-not-implemented",
+      "notes": "The official site promotes multiplayer, but the current release disables access to the multiplayer menu as not implemented. No playable LAN mode is available."
     },
     {
       "title": "TuxKart",
