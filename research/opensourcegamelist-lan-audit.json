@@ -95777,10 +95777,10 @@
           "url": "../developers/P.html#phansson"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://sourceforge.net/projects/sengdokuwsj/files/Official%20Releases/0.2%20%28pre-alpha%29/",
+      "decision": "excluded-inactive-lan-unconfirmed",
+      "notes": "This is a pre-alpha game project whose last release was in 2008. Search results for LAN play referred to an unrelated commercial Sengoku game; no multiplayer/LAN evidence was found for this OSGL-listed project. Exclude as inactive and unconfirmed."
     },
     {
       "title": "sensitive-js",
