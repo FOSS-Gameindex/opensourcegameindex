@@ -130675,10 +130675,10 @@
           "url": "../developers/Y.html#yamagi"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-client-dedicated-server-coop-requires-original-data",
+      "lan_evidence_url": "https://github.com/yquake2/yquake2",
+      "decision": "added-yamagi-quake-ii",
+      "notes": "Current official source builds a client and dedicated server; Quake II network play supports locally hosted servers and direct-IP joins. Yamagi focuses on co-op; up to four players in the campaign. Requires supplied Quake II game data."
     },
     {
       "title": "YARG (Yet Another Rhythm Game)",
