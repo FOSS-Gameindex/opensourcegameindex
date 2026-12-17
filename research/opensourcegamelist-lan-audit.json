@@ -31084,10 +31084,10 @@
           "url": "../developers/Z.html#zezinho"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-pinball; no-multiplayer-or-network-play",
+      "lan_evidence_url": "https://happypenguin.yeold.org/games/emilia-pinball.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The Linux Game Tome’s feature table explicitly marks both multiplayer and network play unavailable. The official SourceForge project and source repository describe a pinball simulator, with no LAN or network mode documented. Local high-score competition does not provide multiplayer gameplay."
     },
     {
       "title": "Empty Clip",
