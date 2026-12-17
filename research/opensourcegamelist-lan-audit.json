@@ -44065,10 +44065,10 @@
           "url": "../developers/T.html#tony_oakden"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player mouse-controlled platform game; no multiplayer mode documented",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/G.html; https://www.medienarbeit-nrw.de/wp-content/uploads/2018/03/Materialien_fuer_eine_inklusive_Medienpaedagogik.pdf#page=31",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The archived OSGL entry describes Go Ollie! as a mouse-controlled platform game about an earthworm. Its gameplay documentation lists two solo modes, story and action, along with per-player profiles and high scores; those profiles are not multiplayer. No network mode is documented. OSGL marks development inactive since 2011. Excluded because it has no LAN multiplayer and is inactive."
     },
     {
       "title": "Goblin Camp",
