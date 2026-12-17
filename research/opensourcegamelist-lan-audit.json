@@ -88329,10 +88329,10 @@
           "url": "../developers/R.html#richard_dymond"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-game-remake",
+      "lan_evidence_url": "https://pyskool.ca/",
+      "decision": "exclude",
+      "notes": "Pyskool recreates the single-player Skool Daze game; no multiplayer or LAN mode is documented."
     },
     {
       "title": "PySol",
