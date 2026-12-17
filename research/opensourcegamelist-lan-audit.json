@@ -64142,10 +64142,10 @@
           "url": "../developers/M.html#minko_gechev"
         }
       ],
-      "lan_audit": "verified",
+      "lan_audit": "Two-player network mode: run the included Node server on a host and connect two browsers; the server listens on port 55555, so players on the same LAN can connect to the host",
       "lan_evidence_url": "https://github.com/mgechev/mk.js",
       "decision": "excluded-maintenance-stale",
-      "notes": "The official README documents a two-player network mode, a Node server on port 55555, and joining by a shared game name, so it can work on a LAN. However, the upstream project has been inactive since 2013, so it does not meet the repository guidance to add actively maintained games."
+      "notes": "LAN capable, but not eligible for a new OSGI entry under the active-maintenance criterion: the latest source commit is from October 2019 and the project has no recent development activity. The official README provides the self-hosted server setup."
     },
     {
       "title": "Mmpong",
