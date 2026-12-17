@@ -65284,10 +65284,10 @@
           "url": "../developers/C.html#chris_ohmstede"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://murderpd.sourceforge.net/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a single-player murder mystery/visual novel. Its official page explains the story and release process; SourceForge lists the last update in 2013. No multiplayer mode or LAN support is documented."
     },
     {
       "title": "MUSoSu",
