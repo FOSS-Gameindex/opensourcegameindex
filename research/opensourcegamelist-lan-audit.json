@@ -82165,10 +82165,10 @@
           "url": "../developers/M.html#martin-7347fd3b"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/ebuc99/pacman",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Der gelistete Pac-Man-Klon ist eine Einzelspieler-Neuimplementierung. Keine LAN-Funktion ist dokumentiert."
     },
     {
       "title": "Pacman (Rust)",
