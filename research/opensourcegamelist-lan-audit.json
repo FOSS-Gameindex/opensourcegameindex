@@ -43546,10 +43546,10 @@
           "url": "../developers/J.html#jval1972"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "The original Speed Haste supports IPX network play, but GLSpeed itself does not document multiplayer or LAN",
+      "lan_evidence_url": "https://github.com/jval1972/Speed; https://sourceforge.net/projects/speed-game/files/GLSpeed_1.0/; https://www.pcgamingwiki.com/wiki/Circuit_Racer",
+      "decision": "excluded-lan-unconfirmed-inactive",
+      "notes": "The original DOS game Speed Haste has documented four-player LAN/IPX play, but the GLSpeed remake repository README and release notes list no multiplayer feature or networking mode. Its latest release is 1.0.4.745 from 2022, and repository activity appears to have stopped by 2023. It also requires the proprietary original data file speedh.jcl. Excluded because LAN support is not established for GLSpeed itself and the project is inactive."
     },
     {
       "title": "GLtron",
