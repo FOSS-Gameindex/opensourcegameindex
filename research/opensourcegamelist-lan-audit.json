@@ -92368,10 +92368,10 @@
           "url": "https://github.com/EpicOrange/riichi_advanced.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-supported-self-hosted",
+      "lan_evidence_url": "https://github.com/EpicOrange/riichi_advanced/blob/main/config/dev.exs",
+      "decision": "add-riichi-advanced",
+      "notes": "The project is an actively maintained mahjong server/client with public and private multiplayer rooms. Its self-host guide starts a Phoenix server; the development config binds HTTP to 0.0.0.0 and explicitly says this permits access from other machines. The default local HTTPS port is 4000, so clients on the LAN can use the host machine address."
     },
     {
       "title": "Rise Of Enigmas",
