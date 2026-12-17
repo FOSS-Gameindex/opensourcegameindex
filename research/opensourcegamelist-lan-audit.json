@@ -104445,10 +104445,10 @@
           "url": "../developers/T.html#tpimp"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "requires-commercial-StarCraft-data; stale",
+      "lan_evidence_url": "https://stratagus.com/stargus.html",
+      "decision": "excluded-commercial-game-data",
+      "notes": "Stargus uses the Stratagus engine, which has LAN support, but Stargus itself is an incomplete StarCraft data importer/mod that requires files from a commercial StarCraft installation. The project is marked unmaintained; not suitable as a self-contained OSGI game entry."
     },
     {
       "title": "StarMines: The Next Generation",
