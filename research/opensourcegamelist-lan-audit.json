@@ -113903,10 +113903,10 @@
           "url": "../developers/S.html#scandum-04297a8f"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://tintin.mudhalla.net/",
+      "decision": "excluded-not-a-game",
+      "notes": "TinTin++ is a MUD client, not a game; networked MUD play is not an implemented LAN mode in the client."
     },
     {
       "title": "Tiny Tris",
