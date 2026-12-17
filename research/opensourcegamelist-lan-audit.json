@@ -54138,10 +54138,10 @@
           "url": "../developers/S.html#simon_peter"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://olofson.net/kobodl/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The project describes a single-player scrolling shooter, with no multiplayer mode documented. The OSGL entry marks it inactive since 2007; the official page copyright is 2001–2012."
     },
     {
       "title": "Kobold's Quest 2",
