@@ -43344,10 +43344,10 @@
           "url": "../developers/T.html#turulomio"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Board game with human and AI seats on one device; no network or LAN mode documented",
+      "lan_evidence_url": "https://github.com/turulomio/glparchis; https://oldgamesarchive.org/games/glparchis",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The source README identifies glParchis as an OpenGL Parchís game and says the project has been archived; the OSGL entry lists the source repository archived since 2018. Available game descriptions show human or computer-controlled seats on one board, with no network or LAN mode documented. The developer points to GdParchis as the successor project. Excluded because this title has no LAN multiplayer and its repository is archived."
     },
     {
       "title": "glPortal",
