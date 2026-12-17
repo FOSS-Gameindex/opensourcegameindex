@@ -47165,10 +47165,10 @@
           "url": "../developers/J.html#jonan"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player turn-based fantasy strategy game; the project description and source repository document no multiplayer or LAN mode.",
+      "lan_evidence_url": "https://github.com/jonan/heroes-of-wesnoth; https://sourceforge.net/projects/heroesofwesnoth/",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The project description says the player guides a hero through a fantasy world, with no network or multiplayer mode documented. OSGL marks development inactive since 2010. Excluded."
     },
     {
       "title": "Heroes of Wing Commander",
