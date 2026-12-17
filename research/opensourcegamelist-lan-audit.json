@@ -44776,10 +44776,10 @@
           "url": "../developers/G.html#graeme_gott"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player falling-block puzzle game; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://github.com/gottcode/gottet; https://flathub.org/en/apps/org.gottcode.Gottet",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The official repository describes Gottet as a Tetris clone, and the project’s package descriptions identify it as a falling-block puzzle game. No multiplayer or network play is documented. The project is actively maintained, but it does not meet OSGI’s LAN multiplayer scope."
     },
     {
       "title": "GPL Arcade Volleyball",

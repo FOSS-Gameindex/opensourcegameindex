@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T04:56:55Z",
+  "generated_at_utc": "2026-12-17T04:57:13Z",
   "urls": [
     "http://a-nikolaev.github.io/curseofwar/",
     "http://abagames.sakura.ne.jp/16/consomaton/",
@@ -845,6 +845,7 @@
     "https://flathub.org/apps/pl.suve.colorful",
     "https://flathub.org/en/apps/io.github.jotd666.gods-deluxe",
     "https://flathub.org/en/apps/io.github.smcameron.space-nerds-in-space",
+    "https://flathub.org/en/apps/org.gottcode.Gottet",
     "https://flathub.org/en/apps/org.kde.atlantik",
     "https://flathub.org/en/apps/org.kde.ksirk",
     "https://flathubupdates.popey.com/app/io.github.smcameron.space-nerds-in-space",
@@ -1877,6 +1878,7 @@
     "https://github.com/gottcode/connectagram",
     "https://github.com/gottcode/connectagram.git",
     "https://github.com/gottcode/cutemaze",
+    "https://github.com/gottcode/gottet",
     "https://github.com/grannypron/uaf",
     "https://github.com/guillaume-gouchon/dungeonhero",
     "https://github.com/guillaume-gouchon/dungeonhero.git",
@@ -3330,6 +3332,7 @@
     "https://sourceforge.net/projects/goblinhack/files/",
     "https://sourceforge.net/projects/golly/",
     "https://sourceforge.net/projects/golly/files/golly/",
+    "https://sourceforge.net/projects/gottet/",
     "https://sourceforge.net/projects/holtz/",
     "https://sourceforge.net/projects/holtz/files/",
     "https://sourceforge.net/projects/marathon/",
