@@ -90890,10 +90890,10 @@
           "url": "../developers/C.html#christian_haag"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-no-lan-evidence",
+      "lan_evidence_url": "https://rsfs.sourceforge.io/",
+      "decision": "exclude-maintenance-stale",
+      "notes": "RedShift is a flight simulator cataloged inactive since 2008. Project materials provide no current evidence of LAN multiplayer."
     },
     {
       "title": "ReflectionHLE",
