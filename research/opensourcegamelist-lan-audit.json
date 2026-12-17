@@ -80053,10 +80053,10 @@
           "url": "https://github.com/fortran-gaming/oregon-trail-1975.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://cyber.dabamos.de/programming/fortran/oregon/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "OREGON 77 ist eine Einzelspieler-Neuimplementierung von The Oregon Trail in FORTRAN 77. Die offizielle Seite dokumentiert keine Netzwerkfunktion."
     },
     {
       "title": "ORIENT",
