@@ -112936,10 +112936,10 @@
           "url": "../developers/S.html#santiago_lizardo"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/T.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "thiefcatcher is a single-player quiz/educational game; no network or LAN multiplayer mode is documented."
     },
     {
       "title": "Threes-C",
