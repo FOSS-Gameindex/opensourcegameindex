@@ -51315,10 +51315,10 @@
           "url": "../developers/C.html#christian_detamble"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-evidence",
+      "lan_evidence_url": "https://www.mobygames.com/game/12951/jewel-thief/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The OSGL-listed Android remake repository is no longer available (GitHub returns 404), and the independent OSGC catalog marks the listed remake development halted. The original Jewel Thief is documented as a one-player game; no LAN or multiplayer mode is documented for the listed remake. It is not a suitable maintained LAN catalog entry."
     },
     {
       "title": "Jezzball",
