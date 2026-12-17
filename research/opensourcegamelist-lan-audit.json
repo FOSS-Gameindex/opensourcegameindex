@@ -113659,10 +113659,10 @@
           "url": "../developers/B.html#braden_walters"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/T.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Thugaim is an inactive single-player Android shooter with no documented multiplayer or LAN mode."
     },
     {
       "title": "Thunder&Lightning",
