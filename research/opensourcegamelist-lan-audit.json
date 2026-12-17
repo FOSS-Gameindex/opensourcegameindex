@@ -86634,10 +86634,10 @@
           "url": "../developers/T.html#travis_baldree"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-original-game",
+      "lan_evidence_url": "https://privateer.sourceforge.net/",
+      "decision": "exclude",
+      "notes": "Gemini Gold is a remake/engine for the single-player Wing Commander: Privateer; no multiplayer mode is documented. Project inactive since 2012."
     },
     {
       "title": "progress-quest",
