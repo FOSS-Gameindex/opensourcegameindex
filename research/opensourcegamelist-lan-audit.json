@@ -59220,10 +59220,10 @@
           "url": "../developers/D.html#david_svitana"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "framework-and-modding-tools-only; no-multiplayer-mode-documented; archived-2021",
+      "lan_evidence_url": "https://github.com/MafiaHub/MafiaUnity",
+      "decision": "excluded-not-a-playable-lan-game-and-inactive",
+      "notes": "The repository README describes MafiaUnity as open-source tools/framework to recreate the original Mafia engine and simplify modding; it requires the commercial original game and assets. It does not document a playable multiplayer or LAN mode. GitHub marks this repository archived on 2021-09-07. Current MafiaHub multiplayer mods are separate projects, not MafiaUnity. Excluded."
     },
     {
       "title": "Magarena",
