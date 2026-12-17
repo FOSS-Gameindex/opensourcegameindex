@@ -33539,10 +33539,10 @@
           "url": "../developers/C.html#cameron_henlin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-megaman-clone; no-multiplayer-mode; source-stale",
+      "lan_evidence_url": "https://github.com/CamHenlin/ExecutiveMan",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes Executive Man as a JavaScript Mega Man clone and documents only single-player controls and levels; its planned features do not include multiplayer or networking. The latest commit is 2017-07-07, so it is inactive as well. It is not LAN-capable and is excluded."
     },
     {
       "title": "Exolon",
