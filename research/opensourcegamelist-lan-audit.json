@@ -68967,10 +68967,10 @@
           "url": "../developers/O.html#omer_bahri_gordebak"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://gordebak.itch.io/onewaytogo",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The author’s itch.io page describes One Way To Go as a short action-puzzle prototype with keyboard controls; it documents no multiplayer or LAN mode. The game was made in 2017 and OSGL lists it inactive since 2017. Excluded."
     },
     {
       "title": "Online Chess Club",
