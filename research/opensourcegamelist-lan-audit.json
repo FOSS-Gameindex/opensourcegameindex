@@ -10648,10 +10648,10 @@
           "url": "../developers/A.html#anaseto"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-turn-based-roguelike; no-multiplayer-or-network-mode",
+      "lan_evidence_url": "https://github.com/anaseto/boohu",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Boohu is a single-player turn-based coffee-break roguelike. The game documentation describes replay viewing, not multiplayer; no LAN or network mode is present. The GitHub repository was archived by its owner on 2023-08-23, so it is also no longer actively maintained."
     },
     {
       "title": "BOOM: Remake",
