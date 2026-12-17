@@ -58841,10 +58841,10 @@
           "url": "../developers/C.html#calle_laakkonen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-same-device-only-original-project-abandoned",
+      "lan_evidence_url": "https://github.com/callaa/luola",
+      "decision": "excluded-local-only-and-inactive",
+      "notes": "The original project README describes a shared-screen cave-flying game with multiple players controlling ships through configured keys; it documents no network or LAN mode and explicitly says development has stopped. The successor Luola 2 is currently developed but its official page describes shared-keyboard/gamepad local multiplayer, not LAN. Neither qualifies for OSGI LAN filtering."
     },
     {
       "title": "LZWolf",
