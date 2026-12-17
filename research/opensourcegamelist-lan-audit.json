@@ -130266,10 +130266,10 @@
           "url": "../developers/T.html#tobse"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-hotseat-multiplayer-no-network",
+      "lan_evidence_url": "https://github.com/TobseF/XSwing-Plus",
+      "decision": "excluded-local-only",
+      "notes": "Official README documents a hot-seat multiplayer mode, meaning players share one device; no network or LAN play documented. Project inactive since 2010."
     },
     {
       "title": "xu4",
