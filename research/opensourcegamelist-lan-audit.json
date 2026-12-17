@@ -60627,10 +60627,10 @@
           "url": "../developers/E.html#echelon9"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-disabled-in-Omnitech-source-build; no-current-LAN-support",
+      "lan_evidence_url": "https://www.moddb.com/mods/mechcommander-omnitech/news/introduction11",
+      "decision": "excluded-no-lan",
+      "notes": "The retail MechCommander 2 supports LAN, but Omnitech is a separate standalone build from the shared-source release. Its developer states multiplayer was disabled/removed in that release and was still a TODO for Omnitech; the developer also said multiplayer was not supported in the alpha. The retail game’s LAN mode therefore cannot be attributed to Omnitech. Excluded."
     },
     {
       "title": "Mega Mario",
