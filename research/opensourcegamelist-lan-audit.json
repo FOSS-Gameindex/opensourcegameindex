@@ -98153,10 +98153,10 @@
           "url": "https://github.com/andymason/Skifree-HTML5-clone.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-ski-free-clone",
+      "lan_evidence_url": "https://github.com/andymason/Skifree-HTML5-clone",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a browser clone of the single-player SkiFree game and documents no network mode."
     },
     {
       "title": "skifree.js",
