@@ -17725,10 +17725,10 @@
           "url": "../developers/V.html#vladimir_shakhov"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "collaborative-networked-multiplayer-but-stale",
+      "lan_evidence_url": "https://aeplay.org/citybound",
+      "decision": "excluded-inactive-lan-unconfirmed",
+      "notes": "The official project documents collaborative multiplayer planning and a networked client/server architecture, so network play exists in the design. However, the upstream repository has had no commits since 2023-01-07; downloadable builds are described as highly experimental. LAN setup is not specifically documented. Exclude because current active maintenance is not verified."
     },
     {
       "title": "Civ2-clone",
