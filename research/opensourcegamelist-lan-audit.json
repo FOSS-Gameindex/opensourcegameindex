@@ -33018,10 +33018,10 @@
           "url": "../developers/S.html#sebastian_lutter"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-android-strategy; no-network-code-or-mode; upstream-stale",
+      "lan_evidence_url": "https://github.com/hinogi/eternalwinterwars",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes EternalWinterWars as an Android turn-based strategy game and contains no multiplayer or networking implementation. Its latest commit is 2014-12-04, so it is also inactive. It is not LAN-capable and is excluded."
     },
     {
       "title": "Etterna",
