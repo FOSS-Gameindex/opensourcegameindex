@@ -110438,10 +110438,10 @@
           "url": "../developers/S.html#stephen_brennan"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-terminal-tetris-clone",
+      "lan_evidence_url": "https://brennan.io/2015/06/12/tetris-reimplementation/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "This terminal Tetris reimplementation is a small single-player game with no network mode."
     },
     {
       "title": "Tetzle",
