@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T05:05:23Z",
+  "generated_at_utc": "2026-12-17T05:06:30Z",
   "urls": [
     "http://a-nikolaev.github.io/curseofwar/",
     "http://abagames.sakura.ne.jp/16/consomaton/",
@@ -1487,6 +1487,8 @@
     "https://github.com/Yottskry/Barkout.git",
     "https://github.com/Yottskry/Barkout/archive/refs/tags/Barkout-1.1.tar.gz",
     "https://github.com/Yottskry/Barkout/releases/download/Barkout-1.1/Barkout-1.1-installer-1.1.0.0.exe",
+    "https://github.com/ZDoom/gzdoom",
+    "https://github.com/ZDoom/gzdoom/blob/master/src/launcher/networkpage.cpp",
     "https://github.com/ZeroK-RTS/Zero-K",
     "https://github.com/Zitrax/brainblast",
     "https://github.com/a-nikolaev/curseofwar",
@@ -3951,6 +3953,7 @@
     "https://trilarion.github.io/opensourcegames/games/G.html#gusanos",
     "https://trilarion.github.io/opensourcegames/games/G.html#gustys_serpents",
     "https://trilarion.github.io/opensourcegames/games/G.html#gweled",
+    "https://trilarion.github.io/opensourcegames/games/G.html#gzdoom",
     "https://trilarion.github.io/opensourcegames/games/H.html",
     "https://trilarion.github.io/opensourcegames/games/H.html#hexwar",
     "https://trilarion.github.io/opensourcegames/games/I.html",
@@ -4786,6 +4789,8 @@
     "https://zandronum.com/res/Header_Nav_Trans.png",
     "https://zatacka.sourceforge.net/",
     "https://zatacka.sourceforge.net/index.php?id=download",
+    "https://zdoom.org/index",
+    "https://zdoom.org/wiki/Multiplayer",
     "https://zenway.ru/galaxy-forces",
     "https://zero-k.info/",
     "https://zero-k.info/Download",

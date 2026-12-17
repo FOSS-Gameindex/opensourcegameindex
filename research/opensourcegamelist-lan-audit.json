@@ -45915,10 +45915,10 @@
           "url": "../developers/Z.html#zzyzx"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "LAN-capable: the engine includes host/join networking for co-op and deathmatch; compatible Doom IWAD game data is required",
+      "lan_evidence_url": "https://zdoom.org/wiki/Multiplayer; https://github.com/ZDoom/gzdoom/blob/master/src/launcher/networkpage.cpp; https://github.com/ZDoom/gzdoom",
+      "decision": "excluded-lan-capable-inactive",
+      "notes": "The GZDoom launcher source implements hosting with -host and joining by address with -join, and its multiplayer documentation describes network play; it can run with free game data such as Freedoom, already listed separately in OSGI. However, the official GitHub repository was archived by its owner on 2026-12-12 and is now read-only. Excluded under the active-maintenance requirement; the fork UZDoom should be assessed under its own OSGL entry."
     },
     {
       "title": "H-Craft Championship",
