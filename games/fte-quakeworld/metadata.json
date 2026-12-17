@@ -1,0 +1,77 @@
+{
+  "game_id": "fte-quakeworld",
+  "title": "FTE QuakeWorld",
+  "description": {
+    "de": "GPL-2.0-Engine mit Quake- und QuakeWorld-Client sowie dediziertem Server. Ein lokaler Server kann gehostet und per IP verbunden werden, wodurch LAN-Partien möglich sind. Das AfterQuake-Inhaltspaket ist verfügbar; für manche Mods sind zusätzliche Spieldaten nötig.",
+    "en": "GPL-2.0 engine with Quake and QuakeWorld clients and a dedicated server. Host a local server and connect by IP for LAN matches. The AfterQuake content package is available; some mods require additional game data.",
+    "fr": "Moteur GPL-2.0 avec clients Quake et QuakeWorld et serveur dédié. Hébergez un serveur local et connectez-vous par IP pour jouer en LAN. Le paquet de contenu AfterQuake est disponible ; certains mods nécessitent des données de jeu supplémentaires."
+  },
+  "publisher": "FTE Team",
+  "release_year": 2002,
+  "genre": "First-person shooter engine",
+  "lan_supported": true,
+  "max_players": "Server-configurable; the engine supports hundreds of players per server",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.fteqw.org/",
+  "community_url": "https://github.com/fte-team/fteqw",
+  "discord_url": "https://discord.gg/p2ag7x6Ca6",
+  "download_url": "https://fte.triptohell.info/downloads",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/F.html#fte_quakeworld",
+  "links": [
+    {
+      "label": "Official project site and downloads",
+      "url": "https://www.fteqw.org/"
+    },
+    {
+      "label": "Network quick-start and server instructions",
+      "url": "https://github.com/fte-team/fteqw/blob/master/fteqw_readme.txt"
+    },
+    {
+      "label": "Official source mirror (GPL-2.0)",
+      "url": "https://github.com/fte-team/fteqw"
+    },
+    {
+      "label": "Client and server downloads",
+      "url": "https://fte.triptohell.info/downloads"
+    },
+    {
+      "label": "AfterQuake content package",
+      "url": "https://fte.triptohell.info/readme"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/F.html#fte_quakeworld"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

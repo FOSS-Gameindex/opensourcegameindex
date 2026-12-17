@@ -41553,10 +41553,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-local-server-and-IP-connect; LAN-compatible",
+      "lan_evidence_url": "https://github.com/fte-team/fteqw/blob/master/fteqw_readme.txt; https://www.fteqw.org/",
+      "decision": "added",
+      "notes": "The official FTEQW readme documents hosting a listen or dedicated server and connecting to an IP/hostname, which supports LAN play on a local network. The engine is GPL-2.0, provides client and server downloads for Windows and Linux, supports Quake/QuakeWorld and other idTech titles, and its official site served current builds in 2026. It is an alternative QuakeWorld engine to the existing ezQuake entry; external game/mod content may be required. Added as a separate engine/client option."
     },
     {
       "title": "FTEQW",
