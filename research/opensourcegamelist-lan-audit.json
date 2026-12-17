@@ -106395,10 +106395,10 @@
           "url": "http://sundog.cvs.sourceforge.net:/cvsroot/sundog"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-remake-no-network-mode",
+      "lan_evidence_url": "https://sundogresurrectionproject.com/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "SunDog Resurrection is a single-player remake of the 1980s space trading adventure; no multiplayer or LAN mode is documented."
     },
     {
       "title": "Sundog: Frozen Legacy",
