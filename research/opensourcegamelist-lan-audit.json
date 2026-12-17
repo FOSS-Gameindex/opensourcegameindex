@@ -26015,10 +26015,10 @@
           "url": "../developers/D.html#dgcor"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player puzzle clone; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://github.com/dgcor/Diabolika",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository presents Diabolika as a puzzle game clone and documents only single-player controls and save/load behavior. No network or multiplayer mode is described. Original Diabolika 2 assets are required. Excluded from the LAN catalog."
     },
     {
       "title": "Digbuild",
