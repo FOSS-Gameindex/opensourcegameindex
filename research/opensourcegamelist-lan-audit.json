@@ -88922,10 +88922,10 @@
           "url": "../developers/A.html#anthony_pesch"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-multiplayer-stale",
+      "lan_evidence_url": "https://github.com/inolen/quakejs",
+      "decision": "exclude-maintenance-stale",
+      "notes": "QuakeJS has a dedicated Quake III server with WebSocket multiplayer and can be self-hosted on a LAN, but the upstream repository has no recent releases or meaningful maintenance; existing newer community bundles still depend on that server stack."
     },
     {
       "title": "QuakeSpasm",
