@@ -86508,10 +86508,10 @@
           "url": "../developers/S.html#salvador_cabanas"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-remake",
+      "lan_evidence_url": "https://github.com/salvadorc17/Prince-Monogame",
+      "decision": "exclude",
+      "notes": "Official repository identifies this as a MonoGame implementation of Prince of Persia 2 and documents no multiplayer feature; OSGL lists the project as active but no LAN mode is present in project documentation."
     },
     {
       "title": "Privateer - Gemini Gold",
