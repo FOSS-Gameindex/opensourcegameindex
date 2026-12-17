@@ -37103,10 +37103,10 @@
           "url": "../developers/M.html#martin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "No. The project README describes an engine with substantial Age of Empires data support, but AI remains partial and multiplayer opponents are not implemented. LAN multiplayer is not available.",
+      "lan_evidence_url": "https://github.com/sandsmark/freeaoe",
+      "decision": "excluded-no-multiplayer-incomplete-engine",
+      "notes": "Freeaoe is an actively updated GPL-3.0 engine project, but it is not yet a playable multiplayer game; the OSGL entry itself says opponents (AI and/or multiplayer) are missing. It also requires proprietary Age of Empires game data."
     },
     {
       "title": "FreeBlocks",
