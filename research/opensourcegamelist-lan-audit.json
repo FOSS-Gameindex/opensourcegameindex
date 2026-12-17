@@ -51694,10 +51694,10 @@
           "url": "../developers/S.html#sascha_laurien"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-server-only-no-lan",
+      "lan_evidence_url": "https://www.jskat.org/screenshots.html",
+      "decision": "excluded-no-lan",
+      "notes": "JSkat is actively maintained (version 0.24 released 2026-10-18) and the current site describes local play against AI. Older official screenshots show a separate online mode using the International Skat Server, but no self-hosted or LAN mode is documented. Online play via the public ISS does not establish LAN support."
     },
     {
       "title": "JSoko",
