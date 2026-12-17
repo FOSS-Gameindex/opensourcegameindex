@@ -128629,10 +128629,10 @@
           "url": "https://github.com/leethomason/unflobtactical.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-tactics-game-inactive",
+      "lan_evidence_url": "https://xenowar.net/",
+      "decision": "excluded-no-lan",
+      "notes": "The official description presents a turn-based single-player tactical game, inactive since 2014; no network or LAN mode documented."
     },
     {
       "title": "XEvil",
