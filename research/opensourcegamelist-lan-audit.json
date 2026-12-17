@@ -38737,10 +38737,10 @@
           "url": "../developers/S.html#smirnov_vladimir"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "No. FreeHeroes is an engine and battle emulator for Heroes of Might and Magic III. Its current instructions launch standalone battles; the documentation provides no network, LAN, or multiplayer mode.",
+      "lan_evidence_url": "https://github.com/mapron/FreeHeroes",
+      "decision": "excluded-no-multiplayer-engine",
+      "notes": "The project is actively maintained and publishes Windows builds, but it does not currently implement a network game. The developer notes that the project may never be fully finished. Legacy game data conversion is optional for the emulator."
     },
     {
       "title": "FreeHL",
