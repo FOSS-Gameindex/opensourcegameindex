@@ -22587,10 +22587,10 @@
           "url": "../developers/S.html#sirius"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-multiplayer-confirmed-current-source-unavailable",
+      "lan_evidence_url": "https://www.descent2.de/d2x-multiplayer",
+      "decision": "excluded-current-source-unverified",
+      "notes": "The official multiplayer guide confirms direct UDP/IP network play, and the current D2X-XL 2 feature list says LAN and internet players can mix. Releases remain active through 2026-12-12. However, the official installation page points to https://github.com/DietfridMali/D2X-XL, which currently returns repository-not-found, and no matching source/license for the current 2.x binaries could be verified. Older D2X-XL source was GPL-2.0, but that does not establish the license of the current rewrite. Exclude until current source is available and verifiable."
     },
     {
       "title": "Daedalus",
