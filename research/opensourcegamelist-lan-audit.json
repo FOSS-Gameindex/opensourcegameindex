@@ -64673,10 +64673,10 @@
           "url": "../developers/S.html#steve_smith"
         }
       ],
-      "lan_audit": "confirmed-self-hosted-network-server",
+      "lan_audit": "Real-time multiplayer client/server FPS using the open-source SteveTech1 engine, which provides TCP and UDP networking; the game repository includes server build/start scripts, so hosting on a LAN is possible",
       "lan_evidence_url": "https://github.com/SteveSmith16384/MoonbaseAssault",
-      "decision": "excluded-maintenance-stale",
-      "notes": "The repository includes a dedicated Java server and client code that connects to a supplied IP address and port, so it is network/LAN-capable. The official GitHub repository was last pushed in 2021-08; no later maintenance is evident, so it misses OSGI’s active-maintenance criterion."
+      "decision": "excluded-lan-capable-inactive",
+      "notes": "Multiplayer and self-hosted server support are present, but the project is inactive (OSGL reports since 2019; no recent development). The repository does not specify a player limit or LAN-specific setup instructions."
     },
     {
       "title": "Mop(e)snake",
