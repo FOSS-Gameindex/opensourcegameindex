@@ -74867,10 +74867,10 @@
           "url": "../developers/S.html#stanb123"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-lan-unconfirmed",
+      "lan_evidence_url": "https://www.alister.eu/jazz/oj/faq.php",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "OpenJazz bietet vorläufigen Mehrspieler und die FAQ nennt Port 10052 für Online-Spiel. Eine lokale LAN-Verbindung wird in den offiziellen Quellen nicht bestätigt. Zum Spielen sind Originaldaten von Jazz Jackrabbit erforderlich."
     },
     {
       "title": "OpenJKDF2",
