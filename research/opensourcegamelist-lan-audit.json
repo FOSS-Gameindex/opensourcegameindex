@@ -71828,10 +71828,10 @@
           "url": "https://gitlab.com/Mige5/openarena.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-multiplayer-documented",
+      "lan_evidence_url": "https://gitlab.com/Mige5/openarena",
+      "decision": "exclude-no-lan-evidence",
+      "notes": "The listed source describes OpenArena as an open source gladiator management game. Its project page does not document network multiplayer or LAN support, so LAN suitability could not be confirmed."
     },
     {
       "title": "OpenArena Engine",
