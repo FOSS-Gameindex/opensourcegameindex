@@ -28498,10 +28498,10 @@
           "url": "../developers/S.html#s1w"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-direct-ip-host-binds-all-interfaces; up-to-6-players",
+      "lan_evidence_url": "https://github.com/gameflorist/dunedynasty#multiplayer",
+      "decision": "added",
+      "notes": "The active gameflorist fork continues the original abandoned SourceForge project and has current v1.6.4 releases. Official README documents multiplayer for up to six players; the host binds to 0.0.0.0 (all network interfaces) and uses UDP port 10700, so peers on the same LAN can connect using the host's local IP. Code is GPL-2.0. Original Dune II PAK data is required and is not included. Added as dune-dynasty; the current fork is linked separately from the OSGL-listed legacy project."
     },
     {
       "title": "Dune II - The Maker",
