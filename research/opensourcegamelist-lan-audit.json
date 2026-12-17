@@ -9137,10 +9137,10 @@
           "url": "../developers/Y.html#yuri_chornoivan"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-simon-memory-game-no-network-code",
+      "lan_evidence_url": "https://apps.kde.org/blinken/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official KDE description says Blinken presents sequences of lights for one player to repeat and scores a single-player high-score table. No network or multiplayer mode is documented. The project is actively maintained, but does not fit the LAN multiplayer scope."
     },
     {
       "title": "Blitzkrieg",
