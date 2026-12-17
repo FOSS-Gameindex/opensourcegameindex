@@ -102839,10 +102839,10 @@
           "url": "../developers/H.html#honza_j"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-turn-based-game-no-lan-evidence",
+      "lan_evidence_url": "https://sourceforge.net/projects/space-war-2/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "This OSGL entry is an older turn-based Java strategy game, not similarly named newer Space War projects. Its SourceForge record shows the last update in 2017 and no LAN mode."
     },
     {
       "title": "space-shooter.c",
