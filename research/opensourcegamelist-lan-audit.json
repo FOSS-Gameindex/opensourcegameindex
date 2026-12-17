@@ -51133,10 +51133,10 @@
           "url": "../developers/T.html#timong"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-LAN-mode-documented",
+      "lan_evidence_url": "https://sourceforge.net/projects/javacrpg/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "jClassicRPG is an LGPL-3.0 Java/OpenGL RPG framework with a reference game. Its official project description and SourceForge feature list document an RPG engine and turn-based combat but no multiplayer or LAN mode. OSGL marks it inactive since 2010; SourceForge lists the last project update as 2015-04-14. The 2026 web project The Spiral Grid uses the jClassicRPG world model but is a separate project and does not provide LAN multiplayer for jClassicRPG."
     },
     {
       "title": "JediAcademyLinux",
