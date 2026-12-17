@@ -18589,10 +18589,10 @@
           "url": "../developers/S.html#sunzhuoshi"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-arcade-clone-no-multiplayer",
+      "lan_evidence_url": "https://github.com/ellisonleao/clumsy-bird",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a Flappy Bird clone played in a single browser window; its README gives only local startup instructions and documents no multiplayer. The repository has been archived since 2019. Exclude."
     },
     {
       "title": "CnC Remastered Collection",
