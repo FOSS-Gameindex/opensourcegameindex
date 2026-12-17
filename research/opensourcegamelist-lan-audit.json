@@ -127964,10 +127964,10 @@
           "url": "../developers/S.html#szunti"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan",
+      "lan_evidence_url": "https://github.com/andrettin/wyrmsun",
+      "decision": "added",
+      "notes": "Aktives Open-Source-Strategiespiel mit Multiplayer; offizielle Versionshinweise dokumentieren IP-Verbindungen und Reorganisation der Host-/Client-Menüs. Mehrspieler kann über die LAN-IP des Hosts direkt verbunden werden."
     },
     {
       "title": "X-Force: Fight For Destiny",
