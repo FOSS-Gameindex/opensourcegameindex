@@ -19966,10 +19966,10 @@
           "url": "https://github.com/core-code/CoreBreach.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "split-screen-only-commercial-data-no-lan",
+      "lan_evidence_url": "https://www.corecode.io/corebreach/CoreBreach/CoreBreach.html",
+      "decision": "excluded-no-lan-not-open-content",
+      "notes": "The official feature list advertises split-screen multiplayer and internet high scores, but no LAN/network multiplayer is documented. The source repository also states that the game data is proprietary, and the project has been inactive since 2012. Exclude."
     },
     {
       "title": "Core War",
