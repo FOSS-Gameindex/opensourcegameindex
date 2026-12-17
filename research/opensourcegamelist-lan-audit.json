@@ -83975,10 +83975,10 @@
           "url": "../developers/C.html#chris_hopp"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented; maintenance-inactive-since-2007",
+      "lan_evidence_url": "https://pygame.org/project-pillows-507-",
+      "decision": "excluded-single-player",
+      "notes": "This is the old Pygame save-the-world arcade game, not the unrelated Combat Pillows remake. Its project description shows solo arcade gameplay and no multiplayer/network mode; inactive since 2007."
     },
     {
       "title": "Pingus",
