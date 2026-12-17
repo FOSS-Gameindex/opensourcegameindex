@@ -91612,10 +91612,10 @@
           "url": "../developers/L.html#leonardo_nicolas"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle",
+      "lan_evidence_url": "https://github.com/leonicolas/ReQbert",
+      "decision": "exclude-no-multiplayer",
+      "notes": "ReQbert is a browser remake of the single-player Q*bert puzzle game; project materials document no network or LAN mode."
     },
     {
       "title": "Rescue! Max",
