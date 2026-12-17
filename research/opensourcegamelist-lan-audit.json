@@ -128103,10 +128103,10 @@
           "url": "https://svn.tuxfamily.org/viewvc.cgi/xmoto_xmoto/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-multiplayer-server-documentation-but-stale",
+      "lan_evidence_url": "https://wiki.xmoto.tuxfamily.org/index.php?title=Server_command_line",
+      "decision": "excluded-stale",
+      "notes": "Official wiki documents server-based network play, but the project is inactive since 2014 and current LAN hosting/connect instructions could not be verified; exclude from current-maintained additions."
     },
     {
       "title": "XArchon",
