@@ -84044,10 +84044,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-split-screen-multiplayer-only-no-network",
+      "lan_evidence_url": "https://pingus.github.io/news_old.html",
+      "decision": "excluded-local-only",
+      "notes": "Pingus has local split-screen cooperative/battle modes. Official archived developer news explicitly says the mode has no network support; the old TODO describes local split-screen controls."
     },
     {
       "title": "Pink Pony",
