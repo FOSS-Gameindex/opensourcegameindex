@@ -20796,10 +20796,10 @@
           "url": "../developers/V.html#varun"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://github.com/varunpant/CrappyBird",
+      "decision": "exclude",
+      "notes": "The repository describes a JavaScript/Canvas clone of Flappy Bird and includes a single-player game; no multiplayer or LAN mode is documented. The OSGL entry also marks the project inactive since 2017."
     },
     {
       "title": "Crazy Cars",
