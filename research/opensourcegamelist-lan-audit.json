@@ -18528,10 +18528,10 @@
           "url": "../developers/R.html#rohit_nirmal"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-platformer-no-multiplayer",
+      "lan_evidence_url": "https://rohit.itch.io/clonepoint",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a single-player platformer clone of Gunpoint; official instructions describe solo controls and level editing, with no multiplayer or LAN mode. The creator said in 2019 they were moving on to another game. Exclude."
     },
     {
       "title": "Clumsy Bird",
