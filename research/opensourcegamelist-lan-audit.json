@@ -48201,10 +48201,10 @@
           "url": "../developers/M.html#matthew_hopson"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Collection of small arcade games; the README lists a Space Invaders game and no multiplayer/network mode.",
+      "lan_evidence_url": "https://github.com/Hopson97/Hopson-Arcade",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The actively maintained GPL-3.0 repository describes a collection of small C++ arcade games, currently listing a Space Invaders implementation. Its README documents no multiplayer or LAN mode. Excluded from the LAN catalog."
     },
     {
       "title": "HoverRace",
