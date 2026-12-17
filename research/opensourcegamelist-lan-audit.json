@@ -10196,10 +10196,10 @@
           "url": "../developers/Y.html#yannick_a"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-game; no-multiplayer-or-network-mode-documented",
+      "lan_evidence_url": "https://github.com/yannicka/bobby",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The developer calls Bobby a small puzzle game; its website provides level selection and its source README describes compilation, levels and known solo gameplay issues. No human multiplayer, LAN, or network mode is described."
     },
     {
       "title": "Bomber",
