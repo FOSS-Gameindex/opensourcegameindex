@@ -94215,10 +94215,10 @@
           "url": "../developers/Z.html#zachary_waller"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://runelite.net/",
+      "decision": "excluded-not-a-game",
+      "notes": "RuneLite is an open-source client for Old School RuneScape, an online-only game requiring Jagex servers and accounts; it is not a standalone game or self-hostable LAN title."
     },
     {
       "title": "Runfield",
