@@ -111638,10 +111638,10 @@
           "url": "../developers/T.html#tim_nordell"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "BBS-multi-user-game-no-LAN-game-mode",
+      "lan_evidence_url": "https://clans.bbsdev.net/developer/index.html",
+      "decision": "excluded-no-lan",
+      "notes": "The Clans is a multi-user BBS door game with an Inter-BBS shared world, not a local LAN client/server game; no LAN play is documented."
     },
     {
       "title": "The Dark Mod",
