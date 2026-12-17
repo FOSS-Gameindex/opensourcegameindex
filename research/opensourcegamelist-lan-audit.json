@@ -111280,10 +111280,10 @@
           "url": "../developers/L.html#lukasz_dobrogowski"
         }
       ],
-      "lan_audit": "not-confirmed",
-      "lan_evidence_url": "https://www.wesnoth.org/",
+      "lan_audit": "confirmed-local-server-and-LAN-connection",
+      "lan_evidence_url": "https://wiki.wesnoth.org/MultiplayerServers",
       "decision": "excluded-source-already-crawled",
-      "notes": "The official project URL was already in crawled_urls.json before this audit, so the repository rule excludes a new addition. LAN-specific support was not re-verified in this pass."
+      "notes": "The official Wesnoth wiki documents hosting a local wesnothd server for LAN games, and the game can connect to server addresses directly. The title is not in games/, but its official website, repository and LAN-server wiki page are already in crawled_urls.json; the repository instructions exclude adding titles whose source or official page was previously crawled."
     },
     {
       "title": "The Bub's Brothers",
