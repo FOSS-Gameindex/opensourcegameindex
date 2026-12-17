@@ -132091,10 +132091,10 @@
           "url": "https://github.com/zeq2lite/zeq2lite.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-self-hosted-server",
+      "lan_evidence_url": "ZEQ2 Lite can host a multiplayer server locally/LAN, but its source and server instructions are legacy and the game uses Dragon Ball-derived content with rights/provenance unclear; no current maintained game source could be verified.",
+      "decision": "excluded-unmaintained-content-rights",
+      "notes": "https://zeq2.com/lite/"
     },
     {
       "title": "Zero Ballistics",
