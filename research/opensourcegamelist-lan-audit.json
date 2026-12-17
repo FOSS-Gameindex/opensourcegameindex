@@ -87141,10 +87141,10 @@
           "url": "../developers/Z.html#zak_west"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-multiplayer-documented",
+      "lan_evidence_url": "https://github.com/OrderOfThePorcupine/ProjectPorcupine",
+      "decision": "exclude",
+      "notes": "The project is a space-station building/management simulation; no multiplayer or LAN mode is documented. Project inactive since 2019."
     },
     {
       "title": "Project-Uranium-Godot",
