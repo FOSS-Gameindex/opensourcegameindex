@@ -56151,10 +56151,10 @@
           "url": "../developers/P.html#peter_storm"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "archived-no-network-multiplayer-documented",
+      "lan_evidence_url": "https://github.com/egordorichev/LastTry",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The source repository describes LastTry as a work-in-progress Terraria-inspired game, explicitly says the branch is not ready, and was archived on 2018-02-20. Its README documents building and launching but no multiplayer or LAN mode. Excluded because LAN multiplayer is not evidenced and the source is inactive."
     },
     {
       "title": "LBA2 Remake",
