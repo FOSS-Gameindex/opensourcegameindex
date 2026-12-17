@@ -19744,10 +19744,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-word-puzzle-no-multiplayer",
+      "lan_evidence_url": "https://gottcode.org/connectagram/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official project describes a word-unscrambling puzzle with saved single-player progress; no multiplayer or LAN mode is listed. It remains actively maintained (version 1.3.9 released in 2026), but is not LAN-capable. Exclude."
     },
     {
       "title": "Conquest",
