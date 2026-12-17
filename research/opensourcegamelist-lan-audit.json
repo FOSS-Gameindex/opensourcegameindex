@@ -41397,10 +41397,10 @@
           "url": "../developers/P.html#paul_elms"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-lan-mode-documented",
+      "lan_evidence_url": "https://sourceforge.net/projects/froggix/; https://codeberg.org/osgames/froggix",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is described as a Frogger clone, and no multiplayer/network mode is documented in its available project pages. The listed project is inactive since 2009. Excluded because it has no LAN multiplayer mode and is inactive."
     },
     {
       "title": "Frozen Bubble",
