@@ -58681,10 +58681,10 @@
           "url": "../developers/C.html#chad_engler"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "incomplete-single-player-remake-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/englercj/lttp",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes an incomplete browser remake of A Link to the Past and lists only single-player development tasks; no multiplayer or network mode is documented. It also notes that most game assets are copyrighted by Nintendo. The latest source commit is dated 2019-02-26. No LAN support found; excluded."
     },
     {
       "title": "LucKey Park",
