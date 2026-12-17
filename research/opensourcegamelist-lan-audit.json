@@ -20824,10 +20824,10 @@
           "url": "languages.html#basic"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "http://crazycarscpc.free.fr/indexEN.htm",
+      "decision": "exclude",
+      "notes": "The listed title is the developer’s 2012 PC remake of the 1988 Crazy Cars racing game (not similarly named modern browser games). Its project page describes a faithful single-player remake and lists Windows/Linux downloads; no LAN or multiplayer feature is documented. The OSGL entry marks it inactive since 2014."
     },
     {
       "title": "Creep Smash",
