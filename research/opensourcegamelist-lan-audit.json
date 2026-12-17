@@ -118863,10 +118863,10 @@
           "url": "https://codeberg.org/osgames/umbra.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://web.archive.org/web/20180816232325/https://markdamonhughes.com/Umbra/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Umbra is a single-player game project inactive since 2002; no LAN or network multiplayer is documented."
     },
     {
       "title": "Umoria",
