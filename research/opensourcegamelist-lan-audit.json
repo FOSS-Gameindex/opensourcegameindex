@@ -52716,10 +52716,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/kbreakout/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The current KDE application page describes the single-player brick-breaker objective and high-score progression. No multiplayer mode is offered."
     },
     {
       "title": "KDiamond",
