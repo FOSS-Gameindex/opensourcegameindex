@@ -115026,10 +115026,10 @@
           "url": "https://github.com/Amanieu/tremfusion.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://web.archive.org/web/20221006193616/https://www.tremfusion.net/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Tremfusion is a LAN/network multiplayer FPS fork of Tremulous, but the project is inactive (last active around 2009), so it fails the current-maintenance requirement."
     },
     {
       "title": "Tremulous",
