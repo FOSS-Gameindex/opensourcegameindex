@@ -23110,10 +23110,10 @@
           "url": "../developers/T.html#thorsten_jordan"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-lan-multiplayer-unimplemented",
+      "lan_evidence_url": "https://sourceforge.net/p/dangerdeep/feature-requests/",
+      "decision": "excluded-inactive-no-lan",
+      "notes": "Danger from the Deep is a single-player WW2 submarine simulator. SourceForge still lists LAN multiplayer and team multiplayer as open feature requests, so network play was planned but never implemented. The latest release is 0.4.0_pre3327 from 2010-05-08; OSGL marks the project inactive since 2011. Exclude."
     },
     {
       "title": "Dangerous Dave 2: Modification Edition",
