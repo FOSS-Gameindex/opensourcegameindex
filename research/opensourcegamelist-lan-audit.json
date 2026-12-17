@@ -86939,10 +86939,10 @@
           "url": "../developers/E.html#eugene_loza"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer",
+      "lan_evidence_url": "https://gamedev.ru/flame/forum/?id=197714",
+      "decision": "exclude",
+      "notes": "The developer explicitly answered that the Project Helena strategy game has no multiplayer."
     },
     {
       "title": "Project Porcupine",
