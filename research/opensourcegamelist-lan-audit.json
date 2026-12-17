@@ -17898,10 +17898,10 @@
           "url": "../developers/U.html#uwe_hermann"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "networked-strategy-lan-not-explicit-stale",
+      "lan_evidence_url": "https://civil.sourceforge.net/",
+      "decision": "excluded-inactive-lan-unconfirmed",
+      "notes": "The project describes a turn-based networked strategy game, but does not specify LAN support. The official site records release 0.82 in 2003; SourceForge marks it Alpha and last updated 2013. Exclude because current maintenance and LAN support are not verified."
     },
     {
       "title": "Civilization: Call To Power 2 Source Project",
