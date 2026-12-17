@@ -63871,10 +63871,10 @@
           "url": "../developers/S.html#sebastian_holc"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player puzzle platformer; official project README and game page describe the solo objectives and levels, with no multiplayer or networking mode",
+      "lan_evidence_url": "https://github.com/KOBUGE-Games/minilens",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is inactive (last release 2016; OSGL reports no development since 2018) and has no documented LAN feature."
     },
     {
       "title": "Minima",
