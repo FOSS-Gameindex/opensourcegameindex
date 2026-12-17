@@ -69751,10 +69751,10 @@
           "url": "../developers/Z.html#zoltan"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://open-ig-dev.blogspot.com/2013/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The upstream Open-IG README describes the game and its standalone resources but documents no multiplayer mode. In the developer’s 2013 project blog, the maintainer says multiplayer would improve the game and reports having no time to implement further features; no official source inspected documents a later LAN mode. An unrelated Imperium Galactica II multiplayer mode does not apply to this Open-IG remake."
     },
     {
       "title": "Open Jumpgate",
