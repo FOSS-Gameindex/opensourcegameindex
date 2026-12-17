@@ -37048,10 +37048,10 @@
           "url": "../developers/T.html#tom_mason"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "The v0.4 announcement says multiplayer was included, but the inspected official sources do not establish that connections work on a local network. The project is still described as not fully playable.",
+      "lan_evidence_url": "https://freeablo.org/2020/03/06/freeablo-v04-released/",
+      "decision": "excluded-inactive-lan-unconfirmed",
+      "notes": "Freeablo is an engine remake requiring original Diablo assets. Official news says v0.4 was released in 2020 and the game was not yet fully playable; no later maintenance was found. Multiplayer is claimed, but LAN is not explicitly confirmed, so not added."
     },
     {
       "title": "freeaoe",
