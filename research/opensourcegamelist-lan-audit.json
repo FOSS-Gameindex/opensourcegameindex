@@ -94527,10 +94527,10 @@
           "url": "../developers/V.html#vincent_fiack"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://happypenguin.yeold.org/games/s-c-o-u-r-g-e-heroes-of-lesser-renown.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Historical project page clarifies that the networking code only implemented chat, not gameplay multiplayer. OSGL marks the game inactive since 2008."
     },
     {
       "title": "SanAndreasUnity",
