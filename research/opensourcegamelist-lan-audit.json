@@ -88616,10 +88616,10 @@
           "url": "../developers/T.html#troels_kofoed_jacobsen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-strategy",
+      "lan_evidence_url": "https://happypenguin.yeold.org/games/qonk.html",
+      "decision": "exclude",
+      "notes": "Qonk is an AI-only, single-player build-and-conquer strategy game. The historical project page explicitly says multiplayer was only a possible future design; inactive since 2008."
     },
     {
       "title": "Quadrapassel",
