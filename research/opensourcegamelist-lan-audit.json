@@ -82382,10 +82382,10 @@
           "url": "../developers/R.html#robert_burke"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-multiplayer-lan-unconfirmed",
+      "lan_evidence_url": "https://www.panelattack.com/help.html",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "Panel Attack bietet Online-Matches und lokales Spiel am selben Gerät. Die offiziellen Hilfe-/Quellcode-Informationen bestätigen keinen Mehrspieler direkt über ein lokales Netzwerk."
     },
     {
       "title": "Pang Zero",
