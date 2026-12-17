@@ -93230,10 +93230,10 @@
           "url": "../developers/S.html#steven_levesque"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.slackbuilds.org/repository/15.0/games/rottexpr/",
+      "decision": "excluded-no-lan",
+      "notes": "rottexpr documents that multiplayer (comm-bat) is not truly supported; no usable LAN mode verified."
     },
     {
       "title": "RPG Tactical Fantasy Game",
