@@ -103780,10 +103780,10 @@
           "url": "../developers/Z.html#zachary_canann"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player; no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/Squalr/Squally",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Squally is a single-player educational platformer; no multiplayer or LAN mode is documented."
     },
     {
       "title": "SRB2Kart",
