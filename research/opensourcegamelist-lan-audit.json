@@ -99101,10 +99101,10 @@
           "url": "https://github.com/cricri-pingouin/SliTris.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-tetris-puzzle",
+      "lan_evidence_url": "https://github.com/cricri-pingouin/SliTris",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The linked Tetris clone is a standalone puzzle, with no network or LAN multiplayer documented; the project is inactive since 2020."
     },
     {
       "title": "Slot-Racers",
