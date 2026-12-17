@@ -20512,10 +20512,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://freebsdsoftware.org/games/cosmosmash/",
+      "decision": "exclude",
+      "notes": "Cosmosmash is a GPL-2.0 Astrosmash clone in which one player controls a base and shoots falling rocks. The project is marked inactive since 2013, and no multiplayer mode is documented."
     },
     {
       "title": "CoTerminalApps",
