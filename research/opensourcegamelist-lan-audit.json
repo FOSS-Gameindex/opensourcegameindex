@@ -116262,10 +116262,10 @@
           "url": "../developers/H.html#hassan_heydari_nasab"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/HassanHeydariNasab/turo",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Turo is a single-player Android game; its repository and F-Droid listing document no multiplayer or LAN mode. It is inactive since 2018."
     },
     {
       "title": "TurokEX",
