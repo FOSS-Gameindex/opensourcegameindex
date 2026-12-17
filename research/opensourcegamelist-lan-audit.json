@@ -95936,10 +95936,10 @@
           "url": "../developers/Z.html#zi"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/Croteam-official/Serious-Engine",
+      "decision": "excluded-not-a-game-maintenance-stale",
+      "notes": "This is an engine/source release for Serious Sam, not a standalone game. Serious Sam multiplayer supports LAN, but the engine requires original commercial game assets for the full levels and OSGL marks this upstream inactive since 2017."
     },
     {
       "title": "Serious Sam Android",
