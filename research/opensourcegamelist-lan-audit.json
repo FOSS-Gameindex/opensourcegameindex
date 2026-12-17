@@ -76100,10 +76100,10 @@
           "url": "../developers/V.html#vincent_verhoeven"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/verhoevenv/OpenNotrium",
+      "decision": "excluded-no-multiplayer",
+      "notes": "OpenNotrium enthält Code und Fehlerkorrekturen für das Top-Down-Survival-Spiel Notrium. Die offizielle Beschreibung und das Spiel selbst dokumentieren nur Einzelspieler; kein LAN-Modus."
     },
     {
       "title": "OpenNox",
