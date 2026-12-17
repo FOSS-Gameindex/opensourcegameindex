@@ -83323,10 +83323,10 @@
           "url": "../developers/W.html#weblate_bot"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "computer-opponent-no-network-multiplayer-documented",
+      "lan_evidence_url": "https://pentobi.sourceforge.io/",
+      "decision": "excluded-no-network-multiplayer",
+      "notes": "Pentobi is a Blokus computer opponent, not a network multiplayer client; official feature list covers playing against the AI and analysis, with no LAN mode."
     },
     {
       "title": "Penumbra: Overture",
