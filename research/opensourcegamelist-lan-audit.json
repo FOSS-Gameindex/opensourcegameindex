@@ -13638,10 +13638,10 @@
           "url": "../developers/K.html#karl_bartel"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-network-multiplayer-up-to-4; direct-host-address-supports-lan",
+      "lan_evidence_url": "https://github.com/karlb/castle-combat",
+      "decision": "included",
+      "notes": "The current GitHub project is an actively maintained Python/Pygame Rampart clone (version 0.9.1; latest observed commit 2026-11-08). The README confirms up to four network players; the UI has a host flow and a join flow with a manually entered server address, so it can be played over a LAN. Automatic LAN discovery is still listed as a TODO. Source code is GPL-2.0-or-later; graphics and sound effects are CC-BY-SA-4.0. Music authors are credited, but the repository does not state a separate music license. The old SourceForge page is stale and points users to GitHub."
     },
     {
       "title": "Cat Mother Dead Justice",
