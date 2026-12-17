@@ -34931,10 +34931,10 @@
           "url": "../developers/R.html#repat"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-flappy-style-game; no-multiplayer-mode",
+      "lan_evidence_url": "https://github.com/cubei/FlappyCow",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes a single-player Android Flappy Bird-style game. Its only listed network permissions are for advertising and network-state checks; no multiplayer or LAN mode is documented."
     },
     {
       "title": "Flatris",
