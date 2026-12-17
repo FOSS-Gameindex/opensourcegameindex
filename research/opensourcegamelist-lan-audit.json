@@ -64610,10 +64610,10 @@
           "url": "../developers/J.html#jochen_voss"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player ASCII driving game; official description contains solo obstacle/high-score gameplay and no multiplayer/network mode",
+      "lan_evidence_url": "https://www.seehuhn.de/programs/moon-buggy/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is actively maintained (stable release 1.1.0 in November 2025) and GPL-3.0, but has no LAN or multiplayer feature."
     },
     {
       "title": "Moonbase Assault",
