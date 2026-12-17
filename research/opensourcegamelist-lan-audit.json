@@ -13299,10 +13299,10 @@
           "url": "https://en.wikipedia.org/wiki/Microsoft_Visual_Studio"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-commercial-release-no-multiplayer-mode",
+      "lan_evidence_url": "https://store.steampowered.com/app/3040220/Captain_Blood/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The 2025 release is listed by Steam as single-player only. The linked GitHub project is game engine source code, while the released game uses proprietary commercial content; neither the official store page nor repository documentation indicates multiplayer or LAN play."
     },
     {
       "title": "Card Stories",
