@@ -109333,10 +109333,10 @@
           "url": "../developers/W.html#wolfgang_morawetz"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-LAN-client-server-2-to-6-but-stale",
+      "lan_evidence_url": "https://wfx.github.io/teg/pdf/combined.pdf",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Tenés Empanadas Graciela supports 2–6 players over a client/server connection on LAN or through the GGZ online service. The source project is inactive since 2015, so it is excluded under OSGI’s active-maintenance criterion."
     },
     {
       "title": "Tennix!",
