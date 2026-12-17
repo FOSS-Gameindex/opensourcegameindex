@@ -100153,10 +100153,10 @@
           "url": "https://github.com/Eukaryot/sonic3air.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-ghost-presence-only-no-lan-gameplay",
+      "lan_evidence_url": "https://sonic3air.org/",
+      "decision": "excluded-no-lan",
+      "notes": "The official project documents experimental Ghost Sync, which shows other players as ghosts; this is not shared multiplayer gameplay and no LAN mode is documented."
     },
     {
       "title": "Sonic Robo Blast 2",
