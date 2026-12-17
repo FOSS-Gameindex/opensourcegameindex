@@ -23393,10 +23393,10 @@
           "url": "../developers/T.html#thierry_bousquet"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "text-mode MMORPG; internet multiplayer; no LAN evidence",
+      "lan_evidence_url": "https://sourceforge.net/projects/darkcity/",
+      "decision": "excluded-no-lan",
+      "notes": "SourceForge describes DarkCity as an MMORPG played over the Internet. No local network/LAN play is documented; the project file listing and the listed project page provide no LAN mode evidence. SourceForge project files are old and the OSGL entry marks it inactive since 2012."
     },
     {
       "title": "Darkflame Universe",
