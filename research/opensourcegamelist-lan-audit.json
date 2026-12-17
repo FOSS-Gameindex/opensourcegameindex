@@ -76052,10 +76052,10 @@
           "url": "../developers/B.html#bbqgiraffe"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/BBQGiraffe/OpenNitemare3D",
+      "decision": "excluded-no-multiplayer",
+      "notes": "OpenNitemare3D implementiert den Einzelspieler-FPS Nitemare 3D neu. Die Projektquelle dokumentiert keinen Netzwerk- oder LAN-Modus."
     },
     {
       "title": "OpenNotrium",
