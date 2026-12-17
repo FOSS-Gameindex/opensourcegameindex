@@ -44628,10 +44628,10 @@
           "url": "../developers/J.html#jonathan_clark"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Multiplayer is a stated engine goal, but the project is early-development and no playable LAN mode is documented",
+      "lan_evidence_url": "https://github.com/jdmclark/gorc",
+      "decision": "excluded-no-playable-lan-multiplayer",
+      "notes": "The Gorc README says the engine recreation aims to run Jedi Knight: Dark Forces II singleplayer and multiplayer levels, but also states it is early-development, does not yet support playing through levels normally, and requires proprietary original game data. The docs do not establish that multiplayer networking or LAN play works in Gorc. Excluded because it is not a playable, LAN-capable game release."
     },
     {
       "title": "Gorillas",
