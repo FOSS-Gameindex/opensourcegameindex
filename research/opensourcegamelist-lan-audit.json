@@ -85485,10 +85485,10 @@
           "url": "../developers/S.html#sebastien_angibaud"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-no-network",
+      "lan_evidence_url": "https://happypenguin.yeold.org/games/plee-the-bear.html",
+      "decision": "exclude",
+      "notes": "The game has multiplayer, but the Linux Game Tome explicitly records no network play. Treat as local multiplayer only; project inactive since 2017."
     },
     {
       "title": "Poink",
