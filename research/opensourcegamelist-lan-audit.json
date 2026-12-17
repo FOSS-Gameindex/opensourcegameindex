@@ -50771,10 +50771,10 @@
           "url": "../developers/D.html#david_perrenoud"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://fr.readkong.com/page/creation-d-un-jeu-video-utilisant-un-moteur-physique-8516127",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Jamp is a physics puzzle in which the player controls one squirrel character through levels. The creator's project report describes only single-player keyboard and mouse controls and no networking. OSGL marks the game inactive since 2009; the listed homepage is an archived 2021 snapshot. The last release listed by LibreGameWiki is 1.0.2 (2009-08-26). Excluded for no multiplayer and stale maintenance. GPL-3.0 code and assets."
     },
     {
       "title": "JavaScript Racer",
