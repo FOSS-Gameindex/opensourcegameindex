@@ -72704,10 +72704,10 @@
           "url": "../developers/W.html#win3981"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-LAN-game-discovery-and-direct-IP",
+      "lan_evidence_url": "https://wiki.openclonk.org/w/FAQ",
+      "decision": "already-in-OSGI-confirm-LAN",
+      "notes": "The official FAQ documents LAN game discovery over UDP 11114 and direct-IP hosting/joining on TCP 11111; game connections use TCP 11112 and UDP 11113. The active OpenClonk project is already listed in OSGI, so no duplicate entry is needed."
     },
     {
       "title": "OpenCrystalCaves",
