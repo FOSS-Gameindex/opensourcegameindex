@@ -98702,10 +98702,10 @@
           "url": "../developers/V.html#vinduv"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-network-play-up-to-6-on-local-network; inactive-since-2010",
+      "lan_evidence_url": "https://slime.tuxfamily.org/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "An archived 2009 review of the official game explicitly reports network play for up to six players and says it worked on the reviewer’s own network. The OSGL project is inactive since 2010, so it is LAN-capable but excluded from current OSGI additions."
     },
     {
       "title": "Slime Volleyball",
