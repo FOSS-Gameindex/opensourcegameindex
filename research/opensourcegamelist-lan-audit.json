@@ -99406,10 +99406,10 @@
           "url": "../developers/S.html#spypunk"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-snake-game",
+      "lan_evidence_url": "https://github.com/spypunk/snake",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The listed Snake project is a standalone snake game with no network multiplayer documented; it is inactive since 2017."
     },
     {
       "title": "SnakeIA",
