@@ -42882,10 +42882,10 @@
           "url": "https://github.com/Chluverman/android-gltron.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Android port; README states multiplayer was not implemented, no LAN mode",
+      "lan_evidence_url": "https://github.com/Chluverman/android-gltron; https://gltron.andro.io/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The Android port README lists multiplayer as an unimplemented feature and says the author had no immediate plans to continue development. Third-party app descriptions let the user set the total number of players, but the code README clarifies no human multiplayer mode exists. OSGL marks it inactive since 2012. Excluded because it has no LAN multiplayer mode."
     },
     {
       "title": "GL-117",
