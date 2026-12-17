@@ -38843,10 +38843,10 @@
           "url": "../developers/A.html#anttisalonen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "No LAN or network multiplayer is documented. The available project README covers soccer game play and team data but describes no multiplayer modes or networking.",
+      "lan_evidence_url": "https://github.com/anttisalonen/freekick3",
+      "decision": "excluded-inactive-lan-unconfirmed",
+      "notes": "The project is inactive since 2015, has no published GitHub releases, and no LAN or multiplayer evidence was found."
     },
     {
       "title": "FreeLords",
