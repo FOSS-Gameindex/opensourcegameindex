@@ -130842,10 +130842,10 @@
           "url": "languages.html#blender script"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-inactive-game",
+      "lan_evidence_url": "https://apricot.blender.org/",
+      "decision": "excluded-single-player",
+      "notes": "Yo Frankie! is a Blender Game Engine single-player platformer; no network mode documented and the project has been inactive since 2009."
     },
     {
       "title": "YSoccer",
