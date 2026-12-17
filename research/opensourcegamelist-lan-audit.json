@@ -114358,10 +114358,10 @@
           "url": "../developers/E.html#erik_letson"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/ErikLetson/torso-ninja-2",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Torso Ninja 2 is a single-player follow-up; the source repository documents no multiplayer and has been inactive since 2017."
     },
     {
       "title": "TOSIOS",
