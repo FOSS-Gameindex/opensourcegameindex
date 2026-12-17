@@ -27709,10 +27709,10 @@
           "url": "../developers/S.html#szilard_biro"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-unavailable-in-this-port",
+      "lan_evidence_url": "https://github.com/urxp/drally",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official dRally README, for this open-source Death Rally engine port, explicitly lists multiplayer as unavailable. This is separate from the original commercial Death Rally, which had multiplayer; that functionality is not implemented in the listed dRally project. It also requires original game assets. Excluded from OSGI because the catalog entry has no playable multiplayer mode."
     },
     {
       "title": "DreamChess",
