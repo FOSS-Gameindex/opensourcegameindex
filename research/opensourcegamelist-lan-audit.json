@@ -42257,10 +42257,10 @@
           "url": "https://en.wikipedia.org/wiki/Make_(software)"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "No LAN game multiplayer in the current suite; some board activities are same-device turn-taking, and legacy builds included LAN chat only",
+      "lan_evidence_url": "https://gcompris.net/screenshots-en.html; https://apps.kde.org/gcompris/; https://github.com/gcompris/GCompris-gtk",
+      "decision": "excluded-no-lan-game-mode",
+      "notes": "Current official activity pages include same-device two-player board activities such as chess and tic-tac-toe; they do not document network gameplay. An older GCompris GTK translation documents a local-network chat activity, which is communication rather than multiplayer game play. The maintained suite therefore has no verified LAN game mode relevant to OSGI."
     },
     {
       "title": "GDash",
