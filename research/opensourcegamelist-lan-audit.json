@@ -83656,10 +83656,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/KD-lab-Open-Source/Perimeter",
+      "decision": "added",
+      "notes": "The current official source repository documents multiplayer over TCP/IP and cross-platform play. The original Perimeter manual has a dedicated LAN menu, and the current source port replaces DirectPlay8 with TCP/IP, preserving LAN-compatible hosting. The repository had a commit on 2026-10-21, confirming current maintenance. It requires assets from a purchased copy of Perimeter or Perimeter: Emperor Testament."
     },
     {
       "title": "Phantasy Star Rebirth",
