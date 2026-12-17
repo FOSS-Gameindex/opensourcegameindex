@@ -11368,10 +11368,10 @@
           "url": "https://github.com/marksteelz3/Atari-VR---Breakout.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/marksteelz3/Atari-VR---Breakout",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project describes itself as a 3D VR version of classic Breakout and offers no multiplayer feature in its README or repository description. Its repository contains a single commit and OSGL marks it inactive since 2017."
     },
     {
       "title": "Brick Buster",
