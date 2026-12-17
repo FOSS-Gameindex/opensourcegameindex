@@ -88803,10 +88803,10 @@
           "url": "https://en.wikipedia.org/wiki/Make_(software)"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-multiplayer-source-release-stale",
+      "lan_evidence_url": "https://github.com/id-Software/Quake",
+      "decision": "exclude",
+      "notes": "The Quake source release supports network multiplayer, including LAN through Quake-compatible servers, but the listed repository is the static original GPL source release rather than an actively maintained game project. Excluded by the active-maintenance criterion."
     },
     {
       "title": "Quake3e",
