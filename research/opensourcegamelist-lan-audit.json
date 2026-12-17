@@ -133913,10 +133913,10 @@
           "url": "../developers/S.html#simon_laszlo"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network",
+      "lan_evidence_url": "4D-TRIS is a single-player 4D Tetris puzzle; its SourceForge project is inactive.",
+      "decision": "excluded-inactive-single-player",
+      "notes": "https://sourceforge.net/projects/dtris/"
     },
     {
       "title": "54321",
