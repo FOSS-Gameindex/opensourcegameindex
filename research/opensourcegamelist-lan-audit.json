@@ -131863,10 +131863,10 @@
           "url": "../developers/Z.html#zoriarpg"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network",
+      "lan_evidence_url": "Zelda Classic is a single-player action-adventure engine/game; no LAN multiplayer is documented.",
+      "decision": "excluded-no-network",
+      "notes": "https://www.zeldaclassic.com/"
     },
     {
       "title": "zelda3",
