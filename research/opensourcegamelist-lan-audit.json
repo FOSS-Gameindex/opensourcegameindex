@@ -103536,10 +103536,10 @@
           "url": "../developers/R.html#radu124"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-single-player-game",
+      "lan_evidence_url": "https://github.com/radu124/splexhd",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The linked project is an inactive puzzle/arcade game with no network multiplayer documented."
     },
     {
       "title": "Spludlow Tetris",
