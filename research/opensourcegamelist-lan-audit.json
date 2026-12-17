@@ -91372,10 +91372,10 @@
           "url": "../developers/W.html#watabou"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-roguelike",
+      "lan_evidence_url": "https://github.com/NYRDS/remixed-dungeon",
+      "decision": "exclude-no-multiplayer",
+      "notes": "Remixed Dungeon is a single-player traditional roguelike based on Pixel Dungeon; the official repository and release notes document no multiplayer or LAN mode."
     },
     {
       "title": "Remnants of the Precursors",
