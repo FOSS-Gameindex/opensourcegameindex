@@ -50604,10 +50604,10 @@
           "url": "../developers/J.html#johnny"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-LAN-mode-documented",
+      "lan_evidence_url": "https://github.com/jaihysc/Jactorio",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Jactorio is described by its official repository as an attempt to recreate Factorio. The repository README and inspected project pages document building and development, but no multiplayer or LAN mode. The official devlog's September 2025 update says it had been a while and the maintainer has much less free time; current maintenance is therefore unclear. Excluded because LAN multiplayer is not documented or evidenced. MIT."
     },
     {
       "title": "Jagged Alliance 2 Stracciatella",
