@@ -110348,10 +110348,10 @@
           "url": "../developers/M.html#marco_benzi_tobar"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-number-placement-puzzle",
+      "lan_evidence_url": "https://github.com/Lisergishnu/TetraVex",
+      "decision": "excluded-no-multiplayer",
+      "notes": "TetraVex is a single-player edge-matching puzzle; no network multiplayer mode is documented."
     },
     {
       "title": "Tetrepetete",
