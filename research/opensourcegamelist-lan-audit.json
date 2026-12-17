@@ -27123,10 +27123,10 @@
           "url": "https://github.com/id-Software/DOOM-iOS2.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Local Wi-Fi competitive/co-op multiplayer documented; old source release is unmaintained",
+      "lan_evidence_url": "https://fabiensanglard.net/doomIphone/Doom%20Classic.htm",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The original developer’s release notes document local Wi-Fi deathmatch and co-op, using UDP port 14666. The listed GPL-2.0 source repository is a 2009 iOS v2.1 release with only two commits and no active maintenance; the old 32-bit iOS application is not a suitable current catalog entry. Excluded on maintenance/platform grounds."
     },
     {
       "title": "Doom64EX",
