@@ -131178,10 +131178,10 @@
           "url": "../developers/S.html#simen_heggestoyl"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "same-device-only",
+      "lan_evidence_url": "Zatacka X explicitly has no network mode; it is for multiple players sharing one computer.",
+      "decision": "excluded-local-multiplayer",
+      "notes": "https://fredygames.com/games/zatacka-x/"
     },
     {
       "title": "Zauberer",
