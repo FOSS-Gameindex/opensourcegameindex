@@ -24819,10 +24819,10 @@
           "url": "https://github.com/MattMatt0240/DemiGod.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "incomplete turn-based Android RPG; no multiplayer mode documented",
+      "lan_evidence_url": "https://github.com/MattMatt0240/DemiGod",
+      "decision": "excluded-no-multiplayer",
+      "notes": "This entry is the GPL-3 Android learning project, not the unrelated commercial PC game Demigod. Its README describes an incomplete turn-based single-player RPG and lists no multiplayer features. The repository has been inactive since 2013."
     },
     {
       "title": "Der Clou!",
