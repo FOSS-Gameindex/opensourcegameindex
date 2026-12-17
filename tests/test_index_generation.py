@@ -26,7 +26,7 @@ class IndexGenerationTests(unittest.TestCase):
             "master_required": False,
             "game_start": {"file": "game_start.sh", "args": ["--windowed"]},
             "category": "Strategy",
-            "game_provider_type": "ouisync",
+            "game_provider_type": "iroh",
             "version": "1.2.3",
             "runner": "proton",
             "installer_tasks": [{"name": "protontricks", "args": "vcrun2019"}],
@@ -42,15 +42,14 @@ class IndexGenerationTests(unittest.TestCase):
             "llng": {
                 "schema_version": 1,
                 "distribution": {
-                    "provider": "ouisync",
-                    "read_token": "read-only-token",
-                    "info_hash": "ouisync-repository-hash",
+                    "provider": "iroh",
+                    "token": "llng1:" + "ab" * 64,
                     "editable_files": ["game_start.sh"],
                 },
             },
         }
         if not valid:
-            metadata["llng"]["distribution"].pop("info_hash")
+            metadata["llng"]["distribution"].pop("token")
         (game_dir / "metadata.json").write_text(
             json.dumps(metadata), encoding="utf-8"
         )
@@ -77,19 +76,19 @@ class IndexGenerationTests(unittest.TestCase):
             self.assertEqual(entry["runner"], "proton")
             self.assertEqual(entry["installer_tasks"][0]["name"], "protontricks")
             self.assertEqual(entry["distribution"]["archive"]["sha256"], "a" * 64)
-            self.assertEqual(entry["llng"]["distribution"]["info_hash"], "ouisync-repository-hash")
+            self.assertEqual(entry["llng"]["distribution"]["token"], "llng1:" + "ab" * 64)
 
             build_site(root, root / "site")
             generated = json.loads((root / "site" / "index.json").read_text(encoding="utf-8"))
             self.assertEqual(generated["games"][0]["llng"], entry["llng"])
 
-    def test_validator_rejects_incomplete_ouisync_publication_metadata(self) -> None:
+    def test_validator_rejects_incomplete_publication_metadata(self) -> None:
         with tempfile.TemporaryDirectory() as temp:
             game_dir = self._write_game(Path(temp), valid=False)
 
             errors = validate_game(game_dir)
 
-            self.assertTrue(any("info_hash" in error for error in errors))
+            self.assertTrue(any("token" in error for error in errors))
 
     def test_empty_llng_templates_are_valid_and_omitted_from_generated_index(self) -> None:
         with tempfile.TemporaryDirectory() as temp:
@@ -115,8 +114,7 @@ class IndexGenerationTests(unittest.TestCase):
                         "schema_version": 1,
                         "distribution": {
                             "provider": "",
-                            "read_token": "",
-                            "info_hash": "",
+                            "token": "",
                             "editable_files": [],
                         },
                     },

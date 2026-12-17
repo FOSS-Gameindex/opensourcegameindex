@@ -27,7 +27,7 @@ The generated site visually marks LAN-capable titles with a badge and provides f
 
 The generated index uses schema version 2. Increase `source.json.index_revision` for every catalog release; LLNG rejects rollback and different content reusing an accepted revision. The generated index is an unsigned candidate. Before distributing it through LLNG, sign it with an authorized offline publisher key using the LLNG `sign_ogsi_document.py` workflow.
 
-Every game's `metadata.json` contains blank LLNG distribution templates for convenient editing. Leave them empty for catalog-only games. Ouisync-published games fill in the read token, repository `info_hash`, editable files, archive path/format/SHA-256, embedded `version.ini` path, and game `version`. The generator omits untouched templates from `index.json`, but includes completed LLNG distribution data plus optional `runner`/`installer_tasks` recommendations. `runner` can select `wine`, `proton`, or `proton-ge`; `installer_tasks` can record proven `winetricks`/`protontricks` dependencies.
+Every game's `metadata.json` contains blank LLNG distribution templates for convenient editing. Leave them empty for catalog-only games. Games published through LLNG Share fill in the `llng1:` token, editable files, archive path/format/SHA-256, embedded `version.ini` path, and game `version`. The generator omits untouched templates from `index.json`, but includes completed LLNG distribution data plus optional `runner`/`installer_tasks` recommendations. `runner` can select `wine`, `proton`, or `proton-ge`; `installer_tasks` can record proven `winetricks`/`protontricks` dependencies.
 
 ## Workflow
 

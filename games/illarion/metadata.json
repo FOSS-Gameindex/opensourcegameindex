@@ -73,8 +73,7 @@
     "schema_version": 1,
     "distribution": {
       "provider": "",
-      "read_token": "",
-      "info_hash": "",
+      "token": "",
       "editable_files": []
     }
   },

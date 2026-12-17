@@ -42,7 +42,7 @@
   ],
   "category": "Racing",
   "version": "20261215",
-  "game_provider_type": "ouisync",
+  "game_provider_type": "iroh",
   "runner": "native",
   "installer_tasks": [],
   "distribution": {
@@ -57,9 +57,8 @@
   "llng": {
     "schema_version": 1,
     "distribution": {
-      "provider": "ouisync",
-      "read_token": "https://ouisync.net/r#AwEg-ThJXS8AvOSMhT0aUVJtA1iLbxW8BglRoyuz6xpT_SsgliSjk8OWZvXBXO1DmNm2no76BqPrBV1RCPphnjtMXyo?name=supertuxkart",
-      "info_hash": "a8667b5386683db10e7b31785b21f085478a12ec",
+      "provider": "iroh",
+      "token": "llng1:c4688b40e35954f1093ef43aff46e5804b7f84126e3929209ac5a5e3cdb38c60e16bcfdc89bce8aa591ed9dfac2fc1e58a95a51c3a640c0443b7dda1d45bf7eb",
       "editable_files": [
         "game_start.cmd",
         "game_start.sh"

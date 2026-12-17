@@ -179,7 +179,7 @@ def build_index(root: Path) -> dict:
         if isinstance(capability, dict) and (
             any(
                 str(capability.get(key, "") or "").strip()
-                for key in ("provider", "read_token", "info_hash")
+                for key in ("provider", "token")
             )
             or capability.get("editable_files")
         ):

@@ -59,7 +59,7 @@ def _has_configured_value(value: object) -> bool:
 def validate_llng_distribution(metadata: dict, metadata_path: Path) -> list[str]:
     errors: list[str] = []
     provider = str(metadata.get("game_provider_type", "")).strip().lower()
-    if provider not in {"", "ouisync", "resilio", "local"}:
+    if provider not in {"", "iroh", "resilio", "local"}:
         errors.append(f"{metadata_path}: unsupported game_provider_type {provider!r}")
     runner = str(metadata.get("runner", "")).strip().lower()
     if runner not in RUNTIMES:
@@ -119,28 +119,25 @@ def validate_llng_distribution(metadata: dict, metadata_path: Path) -> list[str]
                     errors.append(f"{metadata_path}: distribution.archive.version_file must be a safe relative path")
 
     llng = metadata.get("llng")
-    if provider == "ouisync" or (llng is not None and _has_configured_value(llng)):
-        if provider != "ouisync":
-            errors.append(f"{metadata_path}: LLNG distribution metadata requires game_provider_type 'ouisync'")
+    if provider == "iroh" or (llng is not None and _has_configured_value(llng)):
+        if provider != "iroh":
+            errors.append(f"{metadata_path}: LLNG distribution metadata requires game_provider_type 'iroh'")
         if not str(metadata.get("version", "")).strip():
-            errors.append(f"{metadata_path}: Ouisync games require a non-empty version")
+            errors.append(f"{metadata_path}: LLNG Share games require a non-empty version")
         if archive_distribution is None:
-            errors.append(f"{metadata_path}: Ouisync games require distribution.archive metadata")
+            errors.append(f"{metadata_path}: LLNG Share games require distribution.archive metadata")
         if not isinstance(llng, dict) or llng.get("schema_version") != 1:
-            errors.append(f"{metadata_path}: Ouisync games require llng.schema_version 1")
+            errors.append(f"{metadata_path}: LLNG Share games require llng.schema_version 1")
             return errors
         capability = llng.get("distribution")
         if not isinstance(capability, dict):
             errors.append(f"{metadata_path}: llng.distribution must be an object")
             return errors
-        if capability.get("provider") != "ouisync":
-            errors.append(f"{metadata_path}: llng.distribution.provider must be ouisync")
-        token = capability.get("read_token")
-        if not isinstance(token, str) or not token.strip() or token != token.strip() or any(char.isspace() for char in token):
-            errors.append(f"{metadata_path}: llng.distribution.read_token must be a non-empty token without whitespace")
-        info_hash = capability.get("info_hash")
-        if not isinstance(info_hash, str) or not info_hash.strip() or any(char.isspace() for char in info_hash):
-            errors.append(f"{metadata_path}: llng.distribution.info_hash must be non-empty and contain no whitespace")
+        if capability.get("provider") != "iroh":
+            errors.append(f"{metadata_path}: llng.distribution.provider must be iroh")
+        token = capability.get("token")
+        if not isinstance(token, str) or not re.fullmatch(r"llng1:[0-9a-f]{128}", token):
+            errors.append(f"{metadata_path}: llng.distribution.token must be an llng1 token")
         editable = capability.get("editable_files")
         if not isinstance(editable, list) or len(editable) > 4096:
             errors.append(f"{metadata_path}: llng.distribution.editable_files must be a list with at most 4096 paths")

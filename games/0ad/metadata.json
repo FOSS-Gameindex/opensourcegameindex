@@ -37,7 +37,7 @@
   ],
   "category": "Strategy",
   "version": "20261108",
-  "game_provider_type": "ouisync",
+  "game_provider_type": "iroh",
   "runner": "native",
   "installer_tasks": [],
   "distribution": {
@@ -52,9 +52,8 @@
   "llng": {
     "schema_version": 1,
     "distribution": {
-      "provider": "ouisync",
-      "read_token": "https://ouisync.net/r#AwEgXJngwnXvaAbUt5M3CLpV4UVRLy2mE-DeHR51G2y4cEkg1uAgCv25zKetXvKGdsH1_-LJmVFCtBPZcLID3uK-3VQ?name=0ad",
-      "info_hash": "7687ee63ecbddaeb2b9194442bc956cb4bc16afb",
+      "provider": "iroh",
+      "token": "llng1:993985f4df6f1b32e57ef400965305b10cf897d86e7b212aa54f859de1d1a572e16bcfdc89bce8aa591ed9dfac2fc1e58a95a51c3a640c0443b7dda1d45bf7eb",
       "editable_files": [
         "game_start.cmd",
         "game_start.sh"
