@@ -52478,10 +52478,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/katomic/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The current KDE application page describes solving molecular geometry puzzles by sliding atoms between levels; no multiplayer mode is offered. Active releases continue, but the game has no LAN play."
     },
     {
       "title": "KBackgammon",
