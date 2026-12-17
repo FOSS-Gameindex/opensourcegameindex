@@ -54448,10 +54448,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/kpat/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The KDE application page describes KPatience as a single-player card sorting and solitaire game. No multiplayer mode is offered; KDE continues releasing updates, including version 26.12.0 on 2026-12-10."
     },
     {
       "title": "KQ Lives",
