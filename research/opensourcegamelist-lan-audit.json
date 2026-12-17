@@ -21540,10 +21540,10 @@
           "url": "../developers/E.html#eric_house"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://xwords.sourceforge.io/newstuff.php.html",
+      "decision": "exclude",
+      "notes": "CrossWords supports same-device play and remote turns over Bluetooth, SMS or the internet. Its official multi-device protocol connects all players to a common relay server; it does not offer LAN IP play or an in-network server, so it does not meet the LAN criterion."
     },
     {
       "title": "Crown and Cutlass",
