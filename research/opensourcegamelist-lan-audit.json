@@ -103321,10 +103321,10 @@
           "url": "../developers/C.html#conor_sheehan"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-word-puzzle",
+      "lan_evidence_url": "https://github.com/ConorSheehan1/spelling-bee",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The listed spelling game is a single-player word puzzle; its project page documents no LAN or network mode."
     },
     {
       "title": "Spelunky Classic HD HTML5",
