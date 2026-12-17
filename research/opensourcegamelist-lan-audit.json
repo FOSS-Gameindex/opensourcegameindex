@@ -21597,10 +21597,10 @@
           "url": "../developers/D.html#david_thulson"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://sourceforge.net/projects/crownandcutlass/",
+      "decision": "exclude",
+      "notes": "The listed SourceForge project is an early, unfinished 3D pirate adventure inspired by Pirates!, not a multiplayer game; project documentation marks multiplayer and network play as absent. It has been inactive since 2009."
     },
     {
       "title": "CrystalQuest",
