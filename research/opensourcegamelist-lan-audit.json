@@ -93447,10 +93447,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://fastrgv.itch.io/rufascube",
+      "decision": "excluded-no-lan",
+      "notes": "Official game description calls RufasCube a single-player slider puzzle; no network mode is described."
     },
     {
       "title": "RufasSlider",
