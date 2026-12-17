@@ -66520,10 +66520,10 @@
           "url": "../developers/J.html#jaakko_tapani_peltonen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://falconseye.sourceforge.net/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Falcon’s Eye is a graphical interface/port for NetHack and retains its original single-player gameplay. The official page lists only solo NetHack packages; no multiplayer mode is implemented. Its last listed update was 2005."
     },
     {
       "title": "NetMauMau",
