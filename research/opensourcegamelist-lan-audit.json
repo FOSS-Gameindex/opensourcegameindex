@@ -39782,10 +39782,10 @@
           "url": "https://en.wikipedia.org/wiki/Make_(software)"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-network-mode-documented",
+      "lan_evidence_url": "https://happypenguin.yeold.org/games/freenukum.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Freenukum is a single-player Duke Nukem 1 clone. The historical Linux Game Tome entry explicitly records no multiplayer and no network play; the current Rust rewrite is still work in progress and its README describes unfinished opponents, with no network mode documented. Not suitable for the LAN catalog."
     },
     {
       "title": "FreeOrion",
