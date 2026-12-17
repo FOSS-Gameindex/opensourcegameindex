@@ -34216,10 +34216,10 @@
           "url": "../developers/R.html#remi_verschelde"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-network-mode-in-current-documentation",
+      "lan_evidence_url": "https://github.com/cxong/FallingTime",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The current project README describes a single-player arcade game inspired by Fall Down; it lists requirements, build instructions and licenses but no multiplayer or networking. The repository tree contains only local-gameplay systems; no LAN evidence found. Not eligible for the LAN-focused catalog."
     },
     {
       "title": "Fallout 2 Community Edition",
