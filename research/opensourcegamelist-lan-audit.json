@@ -28309,10 +28309,10 @@
           "url": "../developers/N.html#nikolai_wuttke"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "original-single-player-game-preserved-no-multiplayer",
+      "lan_evidence_url": "https://github.com/lethal-guitar/Duke2Reconstructed",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes this as a source reconstruction that compiles to a binary identical to the original Duke Nukem II and is intended for preservation/source mods; it points users to RigelEngine for modern play. No multiplayer or LAN mode is documented in the project. Excluded from the LAN catalog."
     },
     {
       "title": "Duke3D",
