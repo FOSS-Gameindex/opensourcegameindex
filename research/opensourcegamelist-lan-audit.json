@@ -70994,10 +70994,10 @@
           "url": "../developers/M.html#mathew_velasquez"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/akemin-dayo/OpenSyobonAction",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The linked Open Syobon Action project is a single-player platformer; its maintained fork README lists only individual keyboard controls and no multiplayer mode. SourceForge lists its last update as 2015 and its downloadable binaries as 2010. A separate newer browser game named Syobon Action Multiplayer is a different project and is not this OSGI title."
     },
     {
       "title": "Open Tibia",
