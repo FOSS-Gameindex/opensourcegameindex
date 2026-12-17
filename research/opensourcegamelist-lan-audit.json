@@ -24332,10 +24332,10 @@
           "url": "https://codeberg.org/osgames/deathchase3d.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player Deathchase remake; no multiplayer evidence",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/D.html#deathchase_3d",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The archived project is an SDL remake of the 1983 Deathchase, a one-player motorcycle shooter. Neither the archived project listing nor available descriptions document multiplayer or LAN play. OSGL marks the project inactive since 2002; Codeberg could not be inspected directly during this crawl."
     },
     {
       "title": "Deathlord Relorded",
