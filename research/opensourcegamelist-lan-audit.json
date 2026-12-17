@@ -20054,10 +20054,10 @@
           "url": "../developers/P.html#pavel_savara"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://github.com/pmars-org/pmars",
+      "decision": "exclude",
+      "notes": "Core War/pMARS is a local Redcode simulator: official documentation describes warriors competing inside a simulated memory space and lists the simulator interfaces, but no network or LAN multiplayer. The SDL port documentation likewise describes a local simulator and server executable without LAN play. Current pMARS development is active, but LAN suitability is absent."
     },
     {
       "title": "CorsixTH",
