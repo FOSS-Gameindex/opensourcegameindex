@@ -46237,10 +46237,10 @@
           "url": "../developers/A.html#andrew_fenn"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "No playable game or multiplayer mode exists in the listed open-source remake; the separate 1990s commercial original had LAN play",
+      "lan_evidence_url": "https://hardwar.org/; https://github.com/andrewfenn/Hardwar; https://www.pcgamingwiki.com/wiki/Hardwar",
+      "decision": "excluded-no-playable-game",
+      "notes": "The OSGL entry is Andrew Fenn’s GPL-3.0 remake, not the commercial 1998 game. Its official site and repository both say it is pre-alpha and there is currently no game to play; consequently there is no playable LAN mode to catalog. The original commercial Hardwar did support LAN, but it is a different title and not the open-source project listed here."
     },
     {
       "title": "Harmonist: Dayoriah Clan Infiltration",
