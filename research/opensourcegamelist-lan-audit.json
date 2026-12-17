@@ -91160,10 +91160,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzles",
+      "lan_evidence_url": "https://github.com/fastrgv/Reliquarium",
+      "decision": "exclude-no-multiplayer",
+      "notes": "Reliquarium is a collection of four 3D slider puzzles; its project description and releases do not document multiplayer or networking."
     },
     {
       "title": "remc2",
