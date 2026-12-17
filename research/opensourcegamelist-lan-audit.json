@@ -67307,10 +67307,10 @@
           "url": "../developers/E.html#eugene_ivchenko"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/CommitteeOfZero/nitrosharp",
+      "decision": "excluded-no-multiplayer-commercial-content",
+      "notes": "NitroSharp is an open-source reimplementation of the N2System visual novel engine, not a standalone multiplayer game. It requires the proprietary Chaos;Head / Chaos;Head Noah game files. No multiplayer or LAN mode is documented. Excluded."
     },
     {
       "title": "NLarn",
