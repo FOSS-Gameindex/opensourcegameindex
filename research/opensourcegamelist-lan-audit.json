@@ -78620,10 +78620,10 @@
           "url": "../developers/T.html#tobias_taschner"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-documented",
+      "lan_evidence_url": "https://github.com/OpenSWE1R/openswe1r",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "OpenSWE1R ist ein noch unfertiger Port von Star Wars Episode I: Racer. Die offiziellen Projektquellen belegen keinen Netzwerk- oder LAN-Modus; die letzte Änderung am Quellcode liegt 2020 zurück."
     },
     {
       "title": "OpenTitus",
