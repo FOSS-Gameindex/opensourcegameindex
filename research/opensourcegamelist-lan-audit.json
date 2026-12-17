@@ -130382,10 +130382,10 @@
           "url": "../developers/T.html#trenton_schulz"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-remake-no-network-inactive",
+      "lan_evidence_url": "https://xu4.sourceforge.net/",
+      "decision": "excluded-single-player",
+      "notes": "xu4 is a remake of the single-player Ultima IV RPG; no multiplayer or LAN mode documented. Project inactive since 2016."
     },
     {
       "title": "Xultris",
