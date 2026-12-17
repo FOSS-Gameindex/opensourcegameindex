@@ -23689,10 +23689,10 @@
           "url": "../developers/M.html#matteo_bini"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player scrolling platform shooter; no network mode documented",
+      "lan_evidence_url": "https://github.com/davidjoffe/dave_gnukem",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official project page and source repository describe Dave Gnukem as a single-player retro scrolling platform shooter inspired by Duke Nukem 1. No multiplayer or LAN mode is documented. The project is currently maintained, but does not fit the LAN filter."
     },
     {
       "title": "Dawn",
