@@ -127130,10 +127130,10 @@
           "url": "../developers/K.html#killersoftbp"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-in-current-port",
+      "lan_evidence_url": "https://github.com/fabiangreffrath/intenseflow",
+      "decision": "excluded-no-lan",
+      "notes": "The current successor project to Wolf4SDL documents a single-player source port and does not document network play. Its continued maintenance does not carry multiplayer from unrelated classic titles."
     },
     {
       "title": "Wolfenstein 3D Source",
