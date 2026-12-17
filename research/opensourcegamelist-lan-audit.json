@@ -96355,10 +96355,10 @@
           "url": "../developers/A.html#andrea_bovo"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/spleennooname/shadow-of-the-beast-html5",
+      "decision": "excluded-maintenance-stale",
+      "notes": "This is an inactive browser remake of a single-player platform game; no LAN/network play is documented."
     },
     {
       "title": "Shadowgrounds",
