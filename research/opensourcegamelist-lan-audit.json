@@ -19924,10 +19924,10 @@
           "url": "../developers/I.html#ingo_ruhnke"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "physics-toy-no-gameplay-or-multiplayer",
+      "lan_evidence_url": "https://github.com/construo-game/construo",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The current repository describes Construo as an interactive physics construction toy, explicitly not a finished game. No multiplayer or LAN capability is documented. Exclude."
     },
     {
       "title": "Core Breach",
