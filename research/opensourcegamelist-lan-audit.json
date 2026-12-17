@@ -56702,10 +56702,10 @@
           "url": "../developers/W.html#weblate_bot"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-multiplayer-offline-challenges-only-no-lan",
+      "lan_evidence_url": "https://f-droid.org/packages/com.serwylo.lexica/",
+      "decision": "excluded-no-lan",
+      "notes": "Lexica is actively maintained and has a multiplayer feature, but the official README and F-Droid listing define it as offline challenges sent to friends by SMS, email, or QR code. There is no live network session, local-network discovery, or LAN connection mode. Excluded because its multiplayer is asynchronous/offline, not LAN multiplayer."
     },
     {
       "title": "LGames",
