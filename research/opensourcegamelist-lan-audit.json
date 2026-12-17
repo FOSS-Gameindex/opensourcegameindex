@@ -33796,10 +33796,10 @@
           "url": "../developers/W.html#wss-itguy"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "mainline-no-multiplayer; active-gpl-fork-adds-direct-ip-lan-co-op",
+      "lan_evidence_url": "https://xcast3d.com/u7-quest-of-the-companions/guide.html",
+      "decision": "included-fork",
+      "notes": "The catalogued upstream project Exult itself explicitly has no multiplayer. Added its separately named, actively maintained GPL-2 fork Quest of the Companions, which provides direct-IP connections on port 1992, supports up to 8 players plus 4 spectators, and requires users to provide their own Ultima VII: The Black Gate data. Official site lists maintained Windows and macOS builds, current version 0.9.3 dated 2026-12-12."
     },
     {
       "title": "ezQuake",
