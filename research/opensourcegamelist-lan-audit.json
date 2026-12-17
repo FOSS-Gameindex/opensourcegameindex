@@ -106452,10 +106452,10 @@
           "url": "../developers/T.html#thomas_bernard"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-game-requires-original-commercial-data",
+      "lan_evidence_url": "https://github.com/laanwj/sundog",
+      "decision": "excluded-commercial-game-data",
+      "notes": "This is a modern interpreter/port for the original single-player SunDog: Frozen Legacy and requires its proprietary Atari ST disk image; no multiplayer is present."
     },
     {
       "title": "Supaxl",
