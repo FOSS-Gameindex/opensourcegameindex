@@ -38283,10 +38283,10 @@
           "url": "../developers/X.html#xindage"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Yes for the FreeDM deathmatch content when run with a compatible network engine. Freedoom provides multiplayer-focused deathmatch maps; the official Chocolate Doom documentation explains LAN hosting and discovery. Freedoom itself is game data and requires a separate compatible engine.",
+      "lan_evidence_url": "https://www.chocolate-doom.org/Multiplayer.html",
+      "decision": "added",
+      "notes": "Added as Freedoom / FreeDM. Current official releases are actively maintained. The FreeDM content is BSD-licensed and does not include an engine; Chocolate Doom is the documented LAN engine path. No image or video was added because reuse provenance was not confirmed."
     },
     {
       "title": "FreedroidRPG",

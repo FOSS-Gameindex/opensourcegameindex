@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T03:53:38Z",
+  "generated_at_utc": "2026-12-17T03:54:43Z",
   "urls": [
     "http://a-nikolaev.github.io/curseofwar/",
     "http://abagames.sakura.ne.jp/16/consomaton/",
@@ -846,6 +846,8 @@
     "https://freeciv.fandom.com/wiki/FAQ_3.0",
     "https://freecivac.sourceforge.net/",
     "https://freecivweb.com/",
+    "https://freedoom.github.io/",
+    "https://freedoom.github.io/download.html",
     "https://freetennis.sourceforge.net/",
     "https://freetennis.sourceforge.net/manual.html",
     "https://freshports.org/games/etracer/",
@@ -1638,6 +1640,9 @@
     "https://github.com/freeciv/freeciv-web/blob/develop/README.md",
     "https://github.com/freeciv/freeciv-web/commits/develop",
     "https://github.com/freeciv/freeciv/blob/main/INSTALL",
+    "https://github.com/freedoom/freedoom",
+    "https://github.com/freedoom/freedoom.git",
+    "https://github.com/freedoom/freedoom/releases",
     "https://github.com/freeorion/freeorion",
     "https://github.com/gameflorist/dunedynasty",
     "https://github.com/gameflorist/dunedynasty/blob/master/README.txt",
@@ -3729,6 +3734,7 @@
     "https://www.chocolate-doom.org/Setup.html",
     "https://www.chocolate-doom.org/Setup/Start_multiplayer_game.html",
     "https://www.chocolate-doom.org/Setup__Join_multiplayer_game.html",
+    "https://www.chocolate-doom.org/wiki/index.php/Setup/Join_multiplayer_game",
     "https://www.classicube.net/",
     "https://www.classicube.net/download/",
     "https://www.classicube.net/forum/viewpost/1329-connect_to_local_server/",

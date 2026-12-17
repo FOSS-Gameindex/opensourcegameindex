@@ -1,0 +1,66 @@
+{
+  "game_id": "freedoom",
+  "title": "Freedoom / FreeDM",
+  "description": {
+    "de": "Freie Doom-Spielinhalte mit der Deathmatch-Kartensammlung FreeDM. Zum Spielen ist eine kompatible Doom-Engine nötig; mit Chocolate Doom sind LAN-Netzwerkpartien möglich.",
+    "en": "Free Doom game content including FreeDM, a deathmatch map set. A compatible Doom engine is required; Chocolate Doom supports LAN multiplayer.",
+    "fr": "Contenu de jeu Doom libre comprenant FreeDM, un ensemble de cartes Deathmatch. Un moteur Doom compatible est nécessaire ; Chocolate Doom permet le multijoueur en réseau local."
+  },
+  "publisher": "Freedoom project",
+  "genre": "First-person shooter",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://freedoom.github.io/",
+  "community_url": "https://github.com/freedoom/freedoom",
+  "download_url": "https://github.com/freedoom/freedoom/releases/latest",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/F.html#freedoom",
+  "links": [
+    {
+      "label": "Project website and downloads",
+      "url": "https://freedoom.github.io/"
+    },
+    {
+      "label": "Source code and releases",
+      "url": "https://github.com/freedoom/freedoom"
+    },
+    {
+      "label": "Chocolate Doom LAN instructions",
+      "url": "https://www.chocolate-doom.org/Multiplayer.html"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/F.html#freedoom"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
