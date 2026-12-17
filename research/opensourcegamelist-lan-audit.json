@@ -58578,10 +58578,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-same-device-only-no-network-mode-documented",
+      "lan_evidence_url": "https://docs.kde.org/stable5/en/lskat/lskat/lskat.pdf",
+      "decision": "excluded-local-only",
+      "notes": "The KDE handbook documents two players, each controlled by the local player with the mouse or by the computer. KDE’s official application page likewise describes a live opponent or built-in AI, with no network mode. The project is actively maintained (official page lists release 1.50.26120 on 2026-12-10), but play is confined to one device and is not LAN-capable."
     },
     {
       "title": "LTris",
