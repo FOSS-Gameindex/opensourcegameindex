@@ -108251,10 +108251,10 @@
           "url": "../developers/L.html#luismv"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-tactics-demo-no-multiplayer",
+      "lan_evidence_url": "https://tacticsgame.sourceforge.net/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Tactics Squad is an incomplete single-player real-time tactics demo; its official page/releases describe controlling a squad against stationary targets and no multiplayer."
     },
     {
       "title": "Taggem",
