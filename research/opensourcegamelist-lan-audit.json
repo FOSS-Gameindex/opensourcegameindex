@@ -47664,10 +47664,10 @@
           "url": "../developers/R.html#redirect"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player HTML5 falling-block puzzle; project description and gameplay expose no multiplayer or LAN mode.",
+      "lan_evidence_url": "https://github.com/Hextris/Hextris; https://hextris.io/",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The official repository describes Hextris as a fast-paced puzzle game inspired by Tetris and links only single-player browser builds; no multiplayer or network play is documented. Excluded from the LAN catalog."
     },
     {
       "title": "Hexwar",
