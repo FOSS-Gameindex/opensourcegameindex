@@ -26434,10 +26434,10 @@
           "url": "../developers/V.html#vivicoder"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player RPG; no LAN or multiplayer mode; latest official bugfix notice in 2025",
+      "lan_evidence_url": "https://dnt.dnteam.org/cgi-bin/news.py",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project’s official description/news characterize DNT as an unfinished single-player RPG (later reframed as a moddable RPG engine); no multiplayer or LAN mode is documented. The latest official news found is a bugfix release dated 2025-11-04, but the game still lacks LAN multiplayer and does not qualify."
     },
     {
       "title": "Dodge",
