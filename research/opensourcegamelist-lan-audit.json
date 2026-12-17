@@ -12951,10 +12951,10 @@
           "url": "https://gradle.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-memory-game-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/tube42/candymem",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is an Android match-two memory game. Its README and F-Droid listing describe the game and build/download details but no multiplayer or LAN mode; the latest listed F-Droid version is 1.7.0 from 2018."
     },
     {
       "title": "Cannon Smash",
