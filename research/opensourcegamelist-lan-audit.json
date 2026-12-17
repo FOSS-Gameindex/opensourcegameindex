@@ -28022,10 +28022,10 @@
           "url": "../developers/M.html#matthew_surabian"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-remake-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/MattSurabian/DuckHunt-JS",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official GitHub README describes Duck Hunt JS as a JavaScript/HTML5 implementation of the Duck Hunt arcade game. Its listed game logic, setup, and feature documentation contain no multiplayer or networking mode. The project is actively hosted, but it does not fit the LAN multiplayer catalog scope."
     },
     {
       "title": "Duck Marines",
