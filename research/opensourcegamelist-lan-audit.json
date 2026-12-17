@@ -25239,10 +25239,10 @@
           "url": "../developers/O.html#omniblade"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-network/LAN multiplayer; active GPL-3 reimplementation requires game data or supported freeware demo",
+      "lan_evidence_url": "https://github.com/dethrace-labs/dethrace/pull/366",
+      "decision": "added-original-game-data-or-free-demo-required",
+      "notes": "The official repository merged PR #366, described by its author as adding full network support similar to the original Carmageddon. The project is actively maintained (latest inspected commit 2026-12-14; release v0.11.0 from 2026-11-21). The original Carmageddon manual documents network games for up to five friends (six total). The GPL-3 reimplementation does not include game data; an official copy or supported freeware demo is required. Added with this requirement stated."
     },
     {
       "title": "Devana",
