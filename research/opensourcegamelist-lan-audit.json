@@ -76933,10 +76933,10 @@
           "url": "../developers/T.html#thomas_buck"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-lan-unconfirmed",
+      "lan_evidence_url": "https://openraider.sourceforge.net/",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "OpenRaider beschreibt sich als Multiplayer- und Einzelspieler-Tomb-Raider-Clone. Die offiziellen Projektquellen nennen jedoch keinen LAN-Mehrspielermodus; der Quellcode stammt aus einem sehr alten Projektstand und wird nicht aktiv gepflegt."
     },
     {
       "title": "OpenRCT2",
