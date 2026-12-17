@@ -71237,10 +71237,10 @@
           "url": "../developers/W.html#winghawk"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/opentibia/yatc",
+      "decision": "excluded-inactive-proprietary-assets",
+      "notes": "The linked Open Tibia server creates a private MMORPG world, and the Open Tibia YATC client lets players enter a server address, so a self-hosted instance can be used over LAN. The server repository is archived (owner archived it in 2020; upstream organization shows no server updates after 2018). YATC requires Tibia.spr, Tibia.dat, and Tibia.pic from another client and says these copyrighted files cannot be provided. The listed project is not a maintained, self-contained open game suitable for OSGI."
     },
     {
       "title": "Open Valley",
