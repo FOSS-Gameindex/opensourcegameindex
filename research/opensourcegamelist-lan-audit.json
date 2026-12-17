@@ -105807,10 +105807,10 @@
           "url": "../developers/X.html#xoto10"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "chess-engine-not-standalone-game",
+      "lan_evidence_url": "https://stockfishchess.org/",
+      "decision": "excluded-not-a-game",
+      "notes": "Stockfish is a chess engine intended to be used with a chess GUI, not a standalone multiplayer game; no LAN mode to catalog."
     },
     {
       "title": "Stone Kingdoms",
