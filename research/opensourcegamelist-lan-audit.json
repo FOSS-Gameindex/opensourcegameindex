@@ -40110,10 +40110,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-network-mode-documented",
+      "lan_evidence_url": "https://www.popot.org/get_the_games.php?game=FreePrince",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "FreePrince is an incomplete recreation of the original Prince of Persia, with no multiplayer or LAN mode documented. The OSGL entry marks it inactive since 2011; the source archive lists a 2011 build and says it still needs substantial work. Excluded from the LAN catalog."
     },
     {
       "title": "FreeRails",
