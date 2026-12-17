@@ -107703,10 +107703,10 @@
           "url": "https://en.wikipedia.org/wiki/Make_(software)"
         }
       ],
-      "lan_audit": "verified",
-      "lan_evidence_url": "https://anti.itch.io/super-tux-party",
-      "decision": "excluded-local-only",
-      "notes": "The project distribution labels the game local multiplayer and lists 1–4 players on one system; no network multiplayer is documented. Current published release is from 2022."
+      "lan_audit": "confirmed-self-hosted-server-with-editable-host-and-port",
+      "lan_evidence_url": "https://gitlab.com/SuperTuxParty/SuperTuxParty/-/blob/dev/client/menus/main_menu.gd",
+      "decision": "added",
+      "notes": "The official project documents network multiplayer and provides a downloadable server. The client lets players add a server by host and port, so a server on the local network can be joined directly. GPL-3.0; Windows, macOS, Linux and server downloads are available. The project is in alpha; latest tagged game release is v1.0 release candidate (2022), with current repository translation activity."
     },
     {
       "title": "Supremacy",
