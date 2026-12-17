@@ -67786,10 +67786,10 @@
           "url": "../developers/W.html#wesley"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://codeberg.org/wesbot/nova-pinball",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Nova Pinball is actively maintained at its developer-linked Codeberg home (latest commit 2026-09-25), but its gameplay is a single-player pinball table; the README describes one player controlling both flippers and has no multiplayer or LAN mode. The former GitHub repository was archived. Excluded from the LAN catalog."
     },
     {
       "title": "Nox Imperii",
