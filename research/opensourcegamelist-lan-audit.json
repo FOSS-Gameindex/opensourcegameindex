@@ -64717,10 +64717,10 @@
           "url": "../developers/A.html#andy_balaam"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://mopesnake.sourceforge.net/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project page describes a single-player Snake game and documents only solo controls and game modes. No network or local multiplayer is documented; SourceForge lists the project last updated in 2022 and points to the Codeberg location."
     },
     {
       "title": "Morpheus Web Remake",
