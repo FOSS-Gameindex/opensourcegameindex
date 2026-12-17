@@ -130916,10 +130916,10 @@
           "url": "../developers/M.html#massimo_modica"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-same-device-multiplayer-only",
+      "lan_evidence_url": "https://sourceforge.net/projects/ysoccer/",
+      "decision": "excluded-local-only",
+      "notes": "The project supports multiple controls on the same machine, but its programmer explicitly stated network play is unavailable. The browser build also disables networking."
     },
     {
       "title": "Zandronum",
