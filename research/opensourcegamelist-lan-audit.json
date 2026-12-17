@@ -132166,10 +132166,10 @@
           "url": "../developers/M.html#muschick_christian"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-server",
+      "lan_evidence_url": "Zero Ballistics is multiplayer-only and has a dedicated server that can be joined over LAN/direct IP, but project development ended around 2011; it is not an actively maintained OSGI addition.",
+      "decision": "excluded-stale",
+      "notes": "http://www.zeroballistics.com/"
     },
     {
       "title": "Zero-K",
