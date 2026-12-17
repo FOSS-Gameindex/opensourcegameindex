@@ -29698,10 +29698,10 @@
           "url": "../developers/J.html#jakubtomsu"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-multiplayer-or-lan-mode-documented",
+      "lan_evidence_url": "https://github.com/jakubtomsu/dungeon-of-quake",
+      "decision": "excluded-inactive-no-lan",
+      "notes": "The official README describes a simple first-person shooter, documents no multiplayer mode, and notes that the project had not been updated in a long time. GitHub marks the repository archived and read-only since 2024-06-28; the latest release is an alpha. No LAN evidence, and no active maintenance, so exclude."
     },
     {
       "title": "Dungeon Quest",
