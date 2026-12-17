@@ -128041,10 +128041,10 @@
           "url": "../developers/S.html#sebastian_gingter"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-strategy-inactive",
+      "lan_evidence_url": "https://www.xforce-online.de/downloads.php",
+      "decision": "excluded-stale",
+      "notes": "Official downloads still list beta 0.915 from 2009; OSGL marks the game inactive since 2011. No gameplay LAN mode was documented in the official pages."
     },
     {
       "title": "X-Moto",
