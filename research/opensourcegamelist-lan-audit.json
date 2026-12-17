@@ -34336,10 +34336,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "faithful-single-player-reimplementation; no-network-mode",
+      "lan_evidence_url": "https://github.com/alexbatalov/fallout1-ce",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official README describes a faithful reimplementation of the original Fallout gameplay and requires users to own the original game data. No multiplayer or networking mode is documented in the project or release notes."
     },
     {
       "title": "Fanwor",
