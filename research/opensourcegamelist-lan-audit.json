@@ -49885,10 +49885,10 @@
           "url": "../developers/J.html#joachim_breitner"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-self-hosted-network-server-and-client; LAN-suitable-but-stale",
+      "lan_evidence_url": "https://github.com/dividuum/infon",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Official website describes network play against others over the Internet. The project README documents compiling and running a local ./infond server, then connecting the client with ./infon localhost; the Debian manpage says the server listens for telnet and graphical clients on port 1234. This supports LAN play by connecting clients to a server on the local network, although no dedicated LAN browser/discovery is documented. OSGL marks the project beta and inactive since 2012, so it is excluded under OSGI’s maintenance requirement. GPL."
     },
     {
       "title": "Intricacy",
