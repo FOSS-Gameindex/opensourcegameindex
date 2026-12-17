@@ -83156,10 +83156,10 @@
           "url": "../developers/Z.html#zeck"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-not-present-in-current-port; original-game-LAN-does-not-carry-over",
+      "lan_evidence_url": "https://forums.duke4.net/topic/10872-pcexhumed-exhumedpowerslave-pc-port/page__p__332970",
+      "decision": "excluded-no-multiplayer-in-port",
+      "notes": "The original PC game supports LAN, but the PCExhumed port does not implement multiplayer; its maintainer explicitly said multiplayer is not present and could be added. The upstream README also only documents single-player installation."
     },
     {
       "title": "Peg-E",
