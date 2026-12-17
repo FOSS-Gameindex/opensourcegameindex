@@ -81674,10 +81674,10 @@
           "url": "../developers/V.html#vladimir_meister"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-only",
+      "lan_evidence_url": "https://sourceforge.net/projects/ospace/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Outer Space ist eine browserbasierte, rundenbasierte Online-Mehrspieler-Strategie. Die offizielle SourceForge-Seite zeigt als letztes Update 2013; sie beschreibt ein Online-Universum, keinen LAN-Modus."
     },
     {
       "title": "Outpost HD",
