@@ -53178,10 +53178,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/khangman/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The current KDE application page describes the classic hangman word-guessing game for one player, with word categories and difficulty levels. No multiplayer mode is offered."
     },
     {
       "title": "Kigo",
