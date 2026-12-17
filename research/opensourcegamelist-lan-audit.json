@@ -54735,10 +54735,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/kreversi/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The KDE application page explicitly describes KReversi as a one-player strategy game against the computer; no LAN or human multiplayer is offered. KDE continues releasing updates, including version 2.1.26120 on 2026-12-10."
     },
     {
       "title": "Kroz",
