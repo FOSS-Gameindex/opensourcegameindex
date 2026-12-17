@@ -63253,10 +63253,10 @@
           "url": "../developers/S.html#sebastian"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "voxel-game-challenge-project; no-multiplayer-or-network-mode-documented",
+      "lan_evidence_url": "https://github.com/Hopson97/MineCraft-One-Week-Challenge",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The upstream README describes a C++ voxel-game challenge built in one week, documents the single-player building/rendering project and a 2025 SFML update, but lists no multiplayer or networking feature. No LAN play is documented. Excluded."
     },
     {
       "title": "minecraft-weekend",
