@@ -65147,10 +65147,10 @@
           "url": "../developers/W.html#webgeek1234"
         }
       ],
-      "lan_audit": "not-confirmed",
-      "lan_evidence_url": "https://github.com/Javanaise/mrboom-libretro",
-      "decision": "excluded-lan-unconfirmed",
-      "notes": "The official repository describes RetroArch netplay and an 8-player game, but the game source does not document local LAN discovery or direct local server connections. Frontend netplay support alone was not treated as a verified game LAN mode."
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://mrboom.mumblecore.org/",
+      "decision": "added",
+      "notes": "The project documents an eight-player Bomberman clone and netplay. For multiplayer across computers, the Libretro core uses RetroArch Netplay, which supports clients connecting directly to a host IP on the same local network; this is platform-assisted netplay, not an in-game LAN browser. MIT-licensed source and a project image/video are available on official pages."
     },
     {
       "title": "Mrfuze",
