@@ -69930,10 +69930,10 @@
           "url": "../developers/R.html#rj_wood"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/openlegend/core-rules",
+      "decision": "excluded-not-a-game",
+      "notes": "The official repository contains YAML source text for tabletop role-playing rules published on OpenLegendRPG.com. It is a tabletop RPG ruleset, not a video game, so it has no digital LAN multiplayer mode to include in OSGI."
     },
     {
       "title": "Open Meridian",
