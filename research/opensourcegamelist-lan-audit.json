@@ -53101,10 +53101,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://docs.kde.org/stable_kf6/en/kfourinline/kfourinline/kfourinline.pdf",
+      "decision": "added",
+      "notes": "The current KDE handbook explains two-computer network play: one computer is the server, the other connects by hostname and port; players can use a host on their LAN. A two-player Connect Four game. KDE application releases continue (26.12.0 dated 2026-12-10); GPL-2.0-or-later."
     },
     {
       "title": "KGoldrunner",

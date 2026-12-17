@@ -1,0 +1,63 @@
+{
+  "game_id": "kfourinline",
+  "title": "KFourInLine",
+  "description": {
+    "de": "KDEs Vier-Gewinnt-Spiel für zwei Personen. Netzwerkpartien funktionieren über eine direkte Verbindung zu Hostname oder IP-Adresse und Port; im LAN verbindet sich der Client mit der lokalen Adresse des Hosts.",
+    "en": "KDE’s two-player Connect Four game. Network matches use a direct host and port connection; on a LAN, the client can connect to the host’s local address.",
+    "fr": "Jeu de Puissance 4 de KDE pour deux joueurs. Les parties en réseau utilisent une connexion directe à un hôte et un port ; en LAN, le client peut se connecter à l’adresse locale de l’hôte."
+  },
+  "publisher": "KDE",
+  "release_year": 1995,
+  "genre": "Board game",
+  "lan_supported": true,
+  "max_players": "2",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://apps.kde.org/kfourinline/",
+  "download_url": "https://apps.kde.org/kfourinline/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/K.html#kfourinline",
+  "links": [
+    {
+      "label": "KDE application page and downloads",
+      "url": "https://apps.kde.org/kfourinline/"
+    },
+    {
+      "label": "Official handbook and network setup",
+      "url": "https://docs.kde.org/stable_kf6/en/kfourinline/kfourinline/kfourinline.pdf"
+    },
+    {
+      "label": "KDE source repository",
+      "url": "https://invent.kde.org/games/kfourinline"
+    }
+  ],
+  "category": "Board",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
