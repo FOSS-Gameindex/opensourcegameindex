@@ -63968,10 +63968,10 @@
           "url": "../developers/B.html#bruno_felix_rezende_ribeiro"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player Prince of Persia implementation; official project feature list places network play among planned features, not implemented functionality",
+      "lan_evidence_url": "https://oitofelix.github.io/mininim/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Although described as under active rolling development, the official feature list marks network play as planned; no LAN mode is available to catalog."
     },
     {
       "title": "MiniPacman",
