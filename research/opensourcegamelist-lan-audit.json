@@ -18083,10 +18083,10 @@
           "url": "../developers/S.html#stefan_wouters-yaowanasap"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "unplayable-development-halted-no-multiplayer",
+      "lan_evidence_url": "https://github.com/Solen1985/CivOne",
+      "decision": "excluded-inactive-no-lan",
+      "notes": "The project is an unfinished Civilization engine implementation, currently classified as unplayable with halted development; its repository has seen no updates since 2021. No LAN or multiplayer feature is documented. Exclude."
     },
     {
       "title": "Classic Blades of Exile",
