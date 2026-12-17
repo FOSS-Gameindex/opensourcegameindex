@@ -107815,10 +107815,10 @@
           "url": "../developers/X.html#xaleros"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "engine-project-requires-commercial-Unreal-content",
+      "lan_evidence_url": "https://github.com/dpjudas/SurrealEngine",
+      "decision": "excluded-commercial-game-data",
+      "notes": "SurrealEngine is an engine/source project for Unreal Tournament and requires proprietary Unreal game assets to play; it is not a self-contained game entry."
     },
     {
       "title": "Survivor",
