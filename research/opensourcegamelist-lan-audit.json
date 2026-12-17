@@ -78811,10 +78811,10 @@
           "url": "../developers/R.html#riperiperi"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/LazyDuchess/OpenTS2",
+      "decision": "excluded-no-multiplayer",
+      "notes": "OpenTS2 ist eine aktive, noch unfertige Neuimplementierung von The Sims 2. Die offiziellen Projektinformationen enthalten keine Mehrspieler- oder LAN-Funktion; das Einzelspielerspiel bleibt dafür ungeeignet."
     },
     {
       "title": "OpenTTD",
