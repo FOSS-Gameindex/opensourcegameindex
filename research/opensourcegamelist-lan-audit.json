@@ -97289,10 +97289,10 @@
           "url": "../developers/J.html#jan_rietema"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-rpg-no-network-mode-documented",
+      "lan_evidence_url": "https://code.google.com/archive/p/silvertree/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The archived project is inactive since 2007 and provides no evidence of a LAN mode."
     },
     {
       "title": "Simitone",
