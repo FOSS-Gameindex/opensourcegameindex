@@ -130445,10 +130445,10 @@
           "url": "../developers/M.html#mike_schuette"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-browser-extension",
+      "lan_evidence_url": "https://github.com/mackers/xultris",
+      "decision": "excluded-single-player",
+      "notes": "Xultris is a single-player Tetris variant distributed as a Firefox extension; no network multiplayer documented. Inactive since 2011."
     },
     {
       "title": "Xye",
