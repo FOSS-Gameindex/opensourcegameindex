@@ -119602,10 +119602,10 @@
           "url": "../developers/D.html#david_griffith"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/DavidGriffith/uninvited",
+      "decision": "excluded-commercial-game-data",
+      "notes": "uninvited is a source port/reimplementation of the commercial adventure game and requires its original proprietary data; it is not an independently playable LAN game."
     },
     {
       "title": "Unity Tetris",
