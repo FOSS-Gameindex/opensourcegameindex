@@ -74497,10 +74497,10 @@
           "url": "../developers/I.html#ice"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-engine-reimplementation-no-confirmed-lan-mode",
+      "lan_evidence_url": "https://launchpad.net/openhomm",
+      "decision": "exclude-inactive-lan-unconfirmed",
+      "notes": "OpenHoMM is an old, inactive engine recreation of Heroes of Might and Magic III. The inspected project sources do not confirm a working LAN multiplayer build or current maintenance; exclude."
     },
     {
       "title": "OpenHoW",
