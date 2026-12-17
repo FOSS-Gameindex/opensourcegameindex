@@ -50138,10 +50138,10 @@
           "url": "../developers/S.html#sience"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "networked-client-for-external-UO-freeshards; LAN-unconfirmed; source-and-assets-stale",
+      "lan_evidence_url": "https://github.com/kblaschke/Iris2",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Iris2 is a client for Ultima Online freeshards, not a standalone game/server. Its README says a legal Ultima Online copy is required; its About text says development is inactive and the repository is archival. The README also states the bundled models and textures have no license. Although it connects to multiplayer shards and has a configurable shard profile, no LAN/local-shard setup is documented in the inspected official sources, so LAN support is unconfirmed. Excluded for inactive maintenance and unclear asset licensing."
     },
     {
       "title": "Ironseed",
