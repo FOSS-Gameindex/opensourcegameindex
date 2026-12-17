@@ -124604,10 +124604,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan",
+      "lan_evidence_url": "https://voxelands.neocities.org/download",
+      "decision": "excluded-stale",
+      "notes": "Voxelands unterstützt Einzelspieler und Mehrspieler auf Servern, darunter selbst gehostete Server, die lokal erreichbar sind. Die offizielle Downloadseite nennt weiterhin Stable 1704.00 (2017); Entwicklung/Veröffentlichung ist seitdem nicht aktuell genug für eine Neuaufnahme."
     },
     {
       "title": "VoxeLibre",
