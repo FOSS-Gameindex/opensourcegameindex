@@ -1,0 +1,76 @@
+{
+  "game_id": "frozen-bubble",
+  "title": "Frozen Bubble: Battle Royale",
+  "description": {
+    "de": "Aktiv gepflegter C++/SDL3-Port des klassischen Frozen Bubble 2 mit LAN- und Online-Mehrspieler. LAN-Spieler verbinden sich mit einem Server im lokalen Netz; Netzwerkpartien bieten bis zu 20 Plätze.",
+    "en": "Actively maintained C++/SDL3 port of classic Frozen Bubble 2 with LAN and online multiplayer. LAN players connect to a server on the local network; network rooms support up to 20 players.",
+    "fr": "Portage C++/SDL3 activement maintenu du jeu classique Frozen Bubble 2, avec multijoueur en réseau local et en ligne. En LAN, les joueurs rejoignent un serveur du réseau local ; les parties réseau accueillent jusqu'à 20 joueurs."
+  },
+  "publisher": "dchau360 (independent community port)",
+  "release_year": 2002,
+  "genre": "Puzzle",
+  "lan_supported": true,
+  "max_players": "2–5 local on one device; up to 20 networked (LAN cap unspecified)",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://fb.servequake.com/",
+  "community_url": "https://github.com/dchau360/frozen-bubble-sdl3/issues",
+  "download_url": "https://github.com/dchau360/frozen-bubble-sdl3/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/F.html#frozen_bubble",
+  "links": [
+    {
+      "label": "Project website and downloads",
+      "url": "https://fb.servequake.com/"
+    },
+    {
+      "label": "LAN and multiplayer guide",
+      "url": "https://fb.servequake.com/multiplayer/"
+    },
+    {
+      "label": "Source code (GPL-2.0)",
+      "url": "https://github.com/dchau360/frozen-bubble-sdl3"
+    },
+    {
+      "label": "Latest releases",
+      "url": "https://github.com/dchau360/frozen-bubble-sdl3/releases"
+    },
+    {
+      "label": "Original Android port (GPL-2.0-or-later)",
+      "url": "https://github.com/videogameboy76/frozenbubbleandroid"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/F.html#frozen_bubble"
+    }
+  ],
+  "category": "Puzzle",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

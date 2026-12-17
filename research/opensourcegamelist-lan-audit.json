@@ -41494,10 +41494,10 @@
           "url": "../developers/V.html#videogameboy76"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-game-mode-and-local-network-server; LAN player cap unspecified",
+      "lan_evidence_url": "https://fb.servequake.com/multiplayer/; https://www.gsp.com/cgi-bin/man.cgi?section=1&topic=frozen-bubble",
+      "decision": "added",
+      "notes": "The original Frozen Bubble supports LAN games via local UDP server discovery for up to five players. The actively maintained Frozen Bubble: Battle Royale SDL3 port preserves the original fb-server protocol; its multiplayer guide confirms LAN GAME finds servers on the local network and supports self-hosted servers. The port is GPL-2.0 and its latest release v2.4.176 was published 2026-12-16. The LAN player cap for the current port is not specifically stated. Added using the maintained SDL3 port."
     },
     {
       "title": "FTE QuakeWorld",
