@@ -16389,10 +16389,10 @@
           "url": "../developers/T.html#tom_rune_flo"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/AMDmi3/cavezofphear",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The maintained terminal Boulder Dash/Digger-like game describes a single player escaping through caves, with no multiplayer or LAN mode documented. The repository confirms its current maintainer; exclusion is due to lack of multiplayer."
     },
     {
       "title": "cc94",
