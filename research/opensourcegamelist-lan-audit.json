@@ -68015,10 +68015,10 @@
           "url": "../developers/N.html#nathaniel_woods"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://sourceforge.net/projects/nstars/",
+      "decision": "excluded-no-multiplayer-and-inactive",
+      "notes": "NStars is an unfinished pre-alpha clone of the turn-based strategy game Stars!, not a documented real-time LAN multiplayer game. The SourceForge project is marked pre-alpha and its last update was 2013-04-09; OSGL records the code as inactive since 2004. Excluded from OSGI."
     },
     {
       "title": "NullpoMino",
