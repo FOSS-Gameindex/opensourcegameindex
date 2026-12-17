@@ -121659,10 +121659,10 @@
           "url": "../developers/Y.html#yury_zhuravlev"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan",
+      "lan_evidence_url": "https://github.com/stalkerg/vangers-srv",
+      "decision": "added",
+      "notes": "Aktueller Vangers-Client unterstützt Mehrspieler mit einem separat gestarteten, aktiv gepflegten Rust-Server (TCP 2197). Ein selbst gehosteter Server ist im LAN erreichbar; Clients können über die Serveradresse beitreten. Die historische Anleitung dokumentiert zusätzlich explizit den LAN-Modus."
     },
     {
       "title": "Vanilla-Conquer",
