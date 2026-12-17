@@ -66626,8 +66626,8 @@
       ],
       "lan_audit": "verified",
       "lan_evidence_url": "https://manpages.debian.org/testing/netpanzer/netpanzer.6.en.html",
-      "decision": "added",
-      "notes": "The manpage documents play over LAN and direct server connections. The official project README provides a dedicated server and current releases; v0.9.2 was published after the 2017 release hiatus. Server configuration defaults to 8 players and supports changing the cap."
+      "decision": "already-in-catalog",
+      "notes": "Already present in OSGI as games/netpanzer. The official project has current v0.9.2 releases (Nov 2026), a dedicated-server setup guide and local network play support; clients can connect to a self-hosted server. Added the official GPL-licensed project icon as catalog media."
     },
     {
       "title": "Netrek",

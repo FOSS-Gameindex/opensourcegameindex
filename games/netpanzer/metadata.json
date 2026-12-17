@@ -67,5 +67,9 @@
   "game_start": {
     "file": "",
     "args": []
+  },
+  "media": {
+    "image_url": "https://raw.githubusercontent.com/netpanzer/netpanzer/master/netpanzer.png",
+    "image_source_url": "https://github.com/netpanzer/netpanzer"
   }
 }
