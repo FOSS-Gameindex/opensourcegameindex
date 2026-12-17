@@ -42603,10 +42603,10 @@
           "url": "../developers/M.html#martin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Network multiplayer supports up to 4 clients; TCP server on host port 54321, so private-LAN connections are possible; designed primarily for AI bots",
+      "lan_evidence_url": "https://github.com/sandsmark/aicompo-tg17",
+      "decision": "excluded-inactive-lan-capable",
+      "notes": "The README documents a TCP connection to the machine running the game on port 54321, a 1–4 player start threshold, and human key controls as well as AI bots. Clients can connect to a host on a private LAN. However, the project is an AI competition case, and OSGL marks it inactive since 2016; no recent maintenance was found. LAN-capable, but excluded from OSGI additions under the active-maintenance criterion."
     },
     {
       "title": "Gift Grabber",
