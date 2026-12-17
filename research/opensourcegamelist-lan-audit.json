@@ -18029,10 +18029,10 @@
           "url": "https://svn.code.sf.net/p/civitas/svn"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-collaborative-game-but-abandoned",
+      "lan_evidence_url": "https://sourceforge.net/projects/civitas/",
+      "decision": "excluded-inactive",
+      "notes": "The project is explicitly a collaborative educational city-building game for children cooperating over a network, so network multiplayer is supported. It has been inactive since 2017; the newest listed file is a Blender project dated 2014. Exclude because current maintenance and a usable current game build are not available."
     },
     {
       "title": "CivOne",
