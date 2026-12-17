@@ -78423,10 +78423,10 @@
           "url": "../developers/Y.html#yvt"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-multiplayer-lan-unconfirmed",
+      "lan_evidence_url": "https://github.com/yvt/openspades/releases",
+      "decision": "excluded-maintenance-stale",
+      "notes": "OpenSpades ist ein online-orientierter FPS-Clone und setzt eine Netzwerkverbindung voraus. Die offiziellen Quellen belegen keinen expliziten LAN-Modus; die letzte offizielle Release-Version ist 0.1.3 und die aktive Projektpflege ist seit längerem ausgesetzt."
     },
     {
       "title": "OpenSR",
