@@ -16251,10 +16251,10 @@
           "url": "../developers/R.html#remi_verschelde"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-same-device-only-up-to-4-players",
+      "lan_evidence_url": "https://lebottinlinux.vps.a-lec.org/Bottin_0-C_files/CaveExpress-14045.html",
+      "decision": "excluded-local-only",
+      "notes": "CaveExpress offers cooperative multiplayer for up to four players, but available documentation identifies this as on-device/local multiplayer and no LAN/network mode is documented for CaveExpress. The repository separately documents network multiplayer for CavePacker. Auditing CaveExpress as its own title, exclude it from LAN filtering."
     },
     {
       "title": "CavePacker",
