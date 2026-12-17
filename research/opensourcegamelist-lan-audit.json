@@ -56242,10 +56242,10 @@
           "url": "../developers/S.html#sendellx"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-multiplayer-documented;incomplete-and-original-assets-required",
+      "lan_evidence_url": "https://github.com/LBALab/lba2remake",
+      "decision": "excluded-incomplete",
+      "notes": "The active repository describes a browser-based reimplementation of Little Big Adventure 1 and 2, but says it is not completable yet and requires the original commercial game's files. Its README documents no multiplayer or LAN mode. Excluded because the remake is still incomplete and LAN support is not evidenced."
     },
     {
       "title": "LBreakout2",
