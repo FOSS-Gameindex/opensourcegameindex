@@ -54000,10 +54000,10 @@
           "url": "../developers/M.html#marlene_knoche"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.sanguinik.de/2012/11/11/knight-of-wor-ein-wizard-of-wor-remake/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The developers report one playable level and one keyboard-controlled player; multiplayer is listed only as a planned future feature. The project is marked inactive since 2015 in OSGL, so it is not eligible for OSGI."
     },
     {
       "title": "Knights",
