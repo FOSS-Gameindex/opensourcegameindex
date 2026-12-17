@@ -37492,10 +37492,10 @@
           "url": "../developers/S.html#stewart_adcock"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Yes, inherited from its Freeciv codebase: the project describes the multiplayer Freeciv base and its official page documents running a game server. Freeciv clients join local network servers. The LAN capability of the 2003 snapshot is therefore expected, though not independently tested.",
+      "lan_evidence_url": "https://freecivac.sourceforge.net/",
+      "decision": "excluded-inactive-despite-lan",
+      "notes": "FreecivAC is a GPL-2.0 Freeciv codebase enhancement with multiplayer inherited from Freeciv, but official project updates stopped in 2003 (last patches dated July 24, 2003; SourceForge last update 2013). No active maintenance; excluded from OSGI."
     },
     {
       "title": "Freeciv-web",
