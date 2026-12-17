@@ -73831,10 +73831,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "archived-flight-simulator-toolkit-not-a-current-game",
+      "lan_evidence_url": "https://web.archive.org/web/20220330013747/http://ariel.ucs.unimelb.edu.au/~gjo/",
+      "decision": "exclude-toolkit-inactive-no-lan-game",
+      "notes": "OpenFly is an inactive Flight Sim Toolkit project rather than a maintained standalone game. Its archived material does not document any multiplayer or LAN mode."
     },
     {
       "title": "OpenFNaF",
