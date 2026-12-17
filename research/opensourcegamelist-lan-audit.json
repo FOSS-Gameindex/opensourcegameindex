@@ -82641,10 +82641,10 @@
           "url": "../developers/M.html#mvbarracuda"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-rpg-no-network-mode-documented; maintenance-inactive",
+      "lan_evidence_url": "https://web.archive.org/web/20200710221424/http://blog.parpg.net/",
+      "decision": "excluded-inactive-single-player",
+      "notes": "PARPG is an inactive post-apocalyptic RPG project; its design specification describes a single-player RPG, with no multiplayer or LAN implementation."
     },
     {
       "title": "PARSEC47",
