@@ -109596,10 +109596,10 @@
           "url": "https://en.wikipedia.org/wiki/Make_(software)"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "incomplete-terraria-clone-no-multiplayer-evidence",
+      "lan_evidence_url": "https://gitlab.com/hydren/terrarium",
+      "decision": "excluded-no-multiplayer",
+      "notes": "This specific Terrarium is an unfinished Terraria-clone project; its source and available project description document no multiplayer or LAN mode."
     },
     {
       "title": "TES3MP",
