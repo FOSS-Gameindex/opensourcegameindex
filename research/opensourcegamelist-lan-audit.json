@@ -9424,10 +9424,10 @@
           "url": "https://en.wikipedia.org/wiki/Make_(software)"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-time-trial-no-multiplayer-or-network-mode",
+      "lan_evidence_url": "https://happypenguin.yeold.org/games/bloboats.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Bloboats is a single-player boat racing/time-trial game. Historical Linux game catalog data explicitly marks both multiplayer and network play unavailable. References to beating a friend concern comparing recorded completion times, not live multiplayer. OSGL reports the project inactive since 2006."
     },
     {
       "title": "Blobwars: Metal Blob Solid",
