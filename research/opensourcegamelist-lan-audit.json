@@ -32132,10 +32132,10 @@
           "url": "../developers/0.html#racascou"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-atari-racing-tribute; no-multiplayer-mode",
+      "lan_evidence_url": "https://rafaelcastrocouto.github.io/enduro/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official browser build is an Atari Enduro tribute with single-player steering and acceleration controls. Its source repository and itch.io page document no multiplayer, networking, or LAN mode. It is not LAN-capable."
     },
     {
       "title": "engge",
