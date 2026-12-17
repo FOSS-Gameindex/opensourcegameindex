@@ -27307,10 +27307,10 @@
           "url": "../developers/R.html#roman_hargrave"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "LAN multiplayer documented; local servers auto-discovered; TCP; project stale since 2021",
+      "lan_evidence_url": "https://manual.dengine.net/guide/2.3/man/doomsday",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official manual documents TCP multiplayer, automatic LAN server discovery, and the ability to host private servers. However, the latest stable release is 2.3.1 from 2021 (2.3.2 remained a candidate build), with no active development or recent releases. Excluded from OSGI on maintenance grounds."
     },
     {
       "title": "Dope Wars",
