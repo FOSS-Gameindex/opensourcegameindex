@@ -75405,10 +75405,10 @@
           "url": "../developers/0.html#eh_matt"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-planned",
+      "lan_evidence_url": "https://github.com/OpenLoco/OpenLoco/blob/master/README.md",
+      "decision": "excluded-no-current-multiplayer",
+      "notes": "OpenLoco ist aktiv und nennt eine solide Mehrspieler-Erfahrung als Entwicklungsziel. Die aktuelle README beschreibt das als Ziel, nicht als bereits verfügbaren Modus; LAN ist daher derzeit nicht bestätigt."
     },
     {
       "title": "OpenMC2",
