@@ -114566,10 +114566,10 @@
           "url": "../developers/M.html#mathieu"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/Casmo/tower-defense",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Tower Defense is a single-player browser game, with no network or LAN multiplayer documented. The project is inactive since 2014."
     },
     {
       "title": "Tower Toppler",
