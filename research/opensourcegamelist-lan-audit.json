@@ -89319,10 +89319,10 @@
           "url": "../developers/T.html#tttppp"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle",
+      "lan_evidence_url": "https://www.artificialworlds.net/rabbit-escape/",
+      "decision": "exclude-no-multiplayer",
+      "notes": "Rabbit Escape is a single-player puzzle game about guiding rabbits to safety; project documentation and the official game description do not document multiplayer or networking."
     },
     {
       "title": "Race Into Space",
