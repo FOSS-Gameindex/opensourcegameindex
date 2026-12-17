@@ -66462,10 +66462,10 @@
           "url": "../developers/W.html#warwick_allison"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://sourceforge.net/projects/nethack/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project explicitly describes NetHack as a single-player dungeon exploration game. Its official website confirms active maintenance and the 5.0.0 release, but no network or local multiplayer mode."
     },
     {
       "title": "NetHack - Falcon's Eye",
