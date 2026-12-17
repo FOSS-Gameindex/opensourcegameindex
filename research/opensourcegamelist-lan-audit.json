@@ -102894,10 +102894,10 @@
           "url": "https://en.wikipedia.org/wiki/Make_(software)"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "duplicate-of-space-shooter-c; no-network-mode",
+      "lan_evidence_url": "https://github.com/tsherif/space-shooter.c",
+      "decision": "excluded-maintenance-stale",
+      "notes": "This is a duplicate OSGL listing of Space Shooter C (index 1349), the same inactive single-player project; no multiplayer mode is documented."
     },
     {
       "title": "SpaceCadetPinball",
