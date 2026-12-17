@@ -59631,10 +59631,10 @@
           "url": "../developers/X.html#x_fennec"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-mode-confirmed-up-to-8-players;-udp-29104-and-lan-beacon-29105;-current-forks-active-2026",
+      "lan_evidence_url": "https://github.com/Link4Electronics/ManiaDrive/blob/main/raydium/headers/network.h",
+      "decision": "added-as-maniadrive",
+      "notes": "The original ManiaDrive provides LAN and Internet modes; the original server supports up to 8 clients. Current source confirms UDP gameplay on port 29104 and a LAN discovery beacon on port 29105. The old CQFD project is inactive, but the desktop modernization fork was updated 2026-07-20 and its AppImage distribution published 2026-11-01; a GPL Android port with LAN join support released v1.2-android2 on 2026-10-25. Android clients join a mania_server hosted on PC. Added as games/maniadrive."
     },
     {
       "title": "Manic Digger",

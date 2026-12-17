@@ -1,0 +1,85 @@
+{
+  "game_id": "maniadrive",
+  "title": "ManiaDrive",
+  "description": {
+    "de": "Ein quelloffenes Stunt-Rennspiel im Stil von TrackMania. Der LAN-Modus unterstützt bis zu acht Spieler; der Android-Port verbindet sich mit einem auf einem PC gestarteten mania_server.",
+    "en": "An open-source TrackMania-inspired stunt racer. Its LAN mode supports up to eight players; the Android port joins a mania_server hosted on a PC.",
+    "fr": "Un jeu de course acrobatique open source inspiré de TrackMania. Le mode LAN prend en charge jusqu'à huit joueurs ; le port Android rejoint un mania_server hébergé sur PC."
+  },
+  "publisher": "CQFD Corp.; modernized fork by Link4Electronics",
+  "release_year": 2006,
+  "genre": "Arcade racing",
+  "lan_supported": true,
+  "max_players": "8",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/Link4Electronics/ManiaDrive",
+  "community_url": "https://github.com/Link4Electronics/ManiaDrive/issues",
+  "download_url": "https://github.com/pkgforge-dev/ManiaDrive-AppImage/releases/latest",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/M.html#maniadrive",
+  "media": {
+    "image_url": "https://raw.githubusercontent.com/richardyusan/maniadrive-android/main/docs/screenshots/driving-checkpoints.jpg",
+    "image_source_url": "https://github.com/richardyusan/maniadrive-android",
+    "image_license": "GPL-2.0-or-later"
+  },
+  "links": [
+    {
+      "label": "Modernized desktop source code (GPL-2.0-or-later)",
+      "url": "https://github.com/Link4Electronics/ManiaDrive"
+    },
+    {
+      "label": "Linux AppImage releases",
+      "url": "https://github.com/pkgforge-dev/ManiaDrive-AppImage/releases"
+    },
+    {
+      "label": "Android port and LAN setup (requires a PC-hosted mania_server)",
+      "url": "https://github.com/richardyusan/maniadrive-android"
+    },
+    {
+      "label": "Android APK releases",
+      "url": "https://github.com/richardyusan/maniadrive-android/releases"
+    },
+    {
+      "label": "Network protocol, UDP port 29104 and LAN beacon port 29105",
+      "url": "https://github.com/Link4Electronics/ManiaDrive/blob/main/raydium/headers/network.h"
+    },
+    {
+      "label": "Original SourceForge project",
+      "url": "https://sourceforge.net/projects/maniadrive/"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/M.html#maniadrive"
+    }
+  ],
+  "category": "Arcade",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
