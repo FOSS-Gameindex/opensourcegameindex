@@ -89582,10 +89582,10 @@
           "url": "../developers/J.html#jval1972"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-source-remake",
+      "lan_evidence_url": "https://github.com/jval1972/Rad-X",
+      "decision": "exclude-no-multiplayer",
+      "notes": "The official README describes RAD as a remake/engine recreation of Radix and lists rendering, scripting, and content features but no multiplayer or networking. The released builds are Windows-only and require original Radix data."
     },
     {
       "title": "Radakan",
