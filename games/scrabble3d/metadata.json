@@ -1,0 +1,71 @@
+{
+  "game_id": "scrabble3d",
+  "title": "Scrabble3D",
+  "description": {
+    "de": "Aktuell gepflegte Open-Source-Scrabble-Variante mit 2D- und 3D-Spielbrettern. Direkte Netzwerkpartien funktionieren im LAN über eine Client-Server-Verbindung; der Host öffnet das Spiel und bis zu drei Clients verbinden sich über die lokale Adresse. Standardport ist 5001.",
+    "en": "An actively maintained open-source Scrabble variant with 2D and 3D boards. Direct LAN games use a client/server connection: the host starts a game and up to three clients connect using the local address. The default port is 5001.",
+    "fr": "Variante de Scrabble open source maintenue, avec plateaux 2D et 3D. Les parties en réseau local utilisent une connexion client-serveur : l'hôte démarre une partie et jusqu'à trois clients se connectent à son adresse locale. Le port par défaut est 5001."
+  },
+  "publisher": "Scrabble3D project",
+  "genre": "Word game",
+  "lan_supported": true,
+  "max_players": "4",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://scrabble3d.itch.io/scrabble3d",
+  "community_url": "https://scrabble.sourceforge.net/wiki/",
+  "download_url": "https://scrabble3d.itch.io/scrabble3d",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/S.html#scrabble3d",
+  "links": [
+    {
+      "label": "Official project and downloads",
+      "url": "https://scrabble3d.itch.io/scrabble3d"
+    },
+    {
+      "label": "LAN and network setup guide",
+      "url": "https://scrabble.sourceforge.net/wiki/index.php/Usage:Network"
+    },
+    {
+      "label": "Game manual",
+      "url": "https://scrabble.sourceforge.net/"
+    },
+    {
+      "label": "Source code (GPL-3.0)",
+      "url": "https://github.com/Scrabble3D/4.0"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/S.html#scrabble3d"
+    }
+  ],
+  "category": "Board game",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
