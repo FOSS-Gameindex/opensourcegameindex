@@ -12189,10 +12189,10 @@
           "url": "../developers/Z.html#zbrox"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://bygfoot.sourceforge.io/new/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Bygfoot is a football management game where one player manages a team and simulates leagues. The official project overview documents team management and league progression but no multiplayer or LAN mode. The project is actively maintained (version 3.0.0 released in February 2026), but does not fit the LAN catalog scope."
     },
     {
       "title": "BZFlag",
