@@ -59785,10 +59785,10 @@
           "url": "https://github.com/davidcavazos/marble-madness-3d.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "incomplete-single-player-prototype; no-multiplayer-or-network-mode-documented; inactive-since-2012",
+      "lan_evidence_url": "https://github.com/davidcavazos/marble-madness-3d",
+      "decision": "excluded-no-multiplayer-and-inactive",
+      "notes": "The listed GitHub project is an incomplete 3D remake prototype; its README says the planned controls were not implemented yet and contains no multiplayer or networking feature. GitHub API shows the latest commit on 2012-10-27 and no releases. A newer Android app with the same title is a separate product by reeware games and is not this OSGL repository. Excluded."
     },
     {
       "title": "Marble Marcher",
