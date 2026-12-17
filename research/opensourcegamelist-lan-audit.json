@@ -95551,10 +95551,10 @@
           "url": "../developers/T.html#tom_kliethermes"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/quaap/SeafoodBerserker",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Official README describes a solo arcade game and the repository is inactive since 2018; no LAN mode documented."
     },
     {
       "title": "Seahorse Adventures",
