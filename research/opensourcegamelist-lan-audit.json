@@ -117035,10 +117035,10 @@
           "url": "../developers/V.html#vincent_ch_ma"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://tuxracer.sourceforge.net/",
+      "decision": "excluded-local-only-maintenance-stale",
+      "notes": "Tux Racer has local two-player split-screen racing but no LAN mode; its original project has been inactive since 2001."
     },
     {
       "title": "Tux Rider",
