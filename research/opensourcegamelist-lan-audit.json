@@ -82763,10 +82763,10 @@
           "url": "../developers/T.html#tadej_novak"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://particle-clicker.web.cern.ch/",
+      "decision": "excluded-single-player",
+      "notes": "Particle Clicker is an educational incremental game. Official site/repository document no multiplayer or LAN play."
     },
     {
       "title": "Pasang Emas",
