@@ -25286,10 +25286,10 @@
           "url": "../developers/D.html#devland"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "browser strategy multiplayer; no LAN mode documented; stale source/releases",
+      "lan_evidence_url": "https://sourceforge.net/projects/devana/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Devana is an online browser strategy game with multiplayer, but no LAN play is documented. It is a PHP/MySQL web application that could theoretically be hosted locally, but the latest listed release is the 2013 beta and SourceForge project activity was last updated 2016-02-12; no current maintained game release is verified. Excluded from active LAN additions."
     },
     {
       "title": "Devilution",
