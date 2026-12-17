@@ -52364,10 +52364,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/kapman/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The current KDE application page describes Kapman as a Pac-Man clone where one player clears a maze and contains no multiplayer mode. The game is actively released, but it has no LAN play."
     },
     {
       "title": "Kartering",
