@@ -56363,10 +56363,10 @@
           "url": "../developers/M.html#michael_speck"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-multiplayer-in-current-release",
+      "lan_evidence_url": "https://lgames.sourceforge.io/LBreakoutHD/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official page describes LBreakoutHD as a scalable remake of LBreakout2 focused on clearing levels with a paddle and ball. It is actively maintained (version 1.2.4 released 2026-09-05), but the project page and current release information describe no multiplayer or network mode. Unlike LBreakout2, its listed features do not include LAN play; excluded for lack of LAN support."
     },
     {
       "title": "LegionGame",
