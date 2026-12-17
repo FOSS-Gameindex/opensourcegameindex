@@ -45438,10 +45438,10 @@
           "url": "../developers/A.html#augustin_preda"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player Snake adaptation; official game description documents no multiplayer or LAN mode",
+      "lan_evidence_url": "https://gustysserpents.sourceforge.net/; https://sourceforge.net/p/gustysserpents/news/",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The official page describes one player controlling a snake to collect objects and documents no multiplayer or network play. SourceForge news ends with releases in June 2009; OSGL marks the project inactive since 2014. Excluded because LAN multiplayer is not evidenced and the project is inactive."
     },
     {
       "title": "Gweled",
