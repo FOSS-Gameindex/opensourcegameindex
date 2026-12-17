@@ -57012,10 +57012,10 @@
           "url": "../developers/V.html#vherid_direhv"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-multiplayer-documented;latest-listed-release-2012",
+      "lan_evidence_url": "https://www.bay12games.com/lcs/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The original developer describes Liberal Crime Squad as a political strategy/RPG and links the community source project; its official page documents downloads but no multiplayer or LAN mode. SourceForge lists the community project's latest release as 4.06 from 2012 (last update 2015-09-25), while OSGL marks it inactive since 2012. Excluded because LAN multiplayer is not evidenced and maintenance is stale."
     },
     {
       "title": "Liberation Circuit",
