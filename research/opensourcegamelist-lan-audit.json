@@ -51990,10 +51990,10 @@
           "url": "../developers/S.html#spypunk"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-inactive",
+      "lan_evidence_url": "https://github.com/spypunk/tetris",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The official repository describes a Java Tetris clone with single-game keyboard controls and documents no multiplayer or LAN mode. Its latest release is from 2017, matching OSGL’s inactive status. Excluded from the LAN catalog."
     },
     {
       "title": "Kaetram",
