@@ -41230,10 +41230,10 @@
           "url": "../developers/W.html#worldrave"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-only-no-lan",
+      "lan_evidence_url": "https://fofix.readthedocs.io/en/latest/quickstart/features.html; https://fofix.readthedocs.io/en/latest/misc/releasenotes.html",
+      "decision": "excluded-local-only",
+      "notes": "FoFiX supports multiplayer gameplay for up to four players, and its release notes document 3- and 4-player modes. The official documentation and repository do not document network/LAN play; the multiplayer is local to one game instance. Excluded because it has no LAN multiplayer mode."
     },
     {
       "title": "Friday Night Funkin'",
