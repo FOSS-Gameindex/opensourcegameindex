@@ -113610,10 +113610,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/T.html",
+      "decision": "excluded-no-lan",
+      "notes": "Thrust is a single-player arcade port; project information does not document network play."
     },
     {
       "title": "Thugaim",
