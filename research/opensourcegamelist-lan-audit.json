@@ -111900,10 +111900,10 @@
           "url": "../developers/H.html#hajo"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-single-player-jewel-puzzle",
+      "lan_evidence_url": "https://sourceforge.net/projects/jewelhunt/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Jewelhunt is an inactive single-player puzzle game; project pages/releases document no multiplayer or LAN mode."
     },
     {
       "title": "The Knights of Alentejo",
