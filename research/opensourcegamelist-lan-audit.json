@@ -103614,10 +103614,10 @@
           "url": "../developers/T.html#tomas_slusny"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "game-framework-not-playable-game",
+      "lan_evidence_url": "https://github.com/deathbeam/spooker",
+      "decision": "excluded-not-a-game",
+      "notes": "Spooker Framework is a reusable game framework, not a standalone playable game; it has no LAN mode to catalog."
     },
     {
       "title": "Spring: 1944",
