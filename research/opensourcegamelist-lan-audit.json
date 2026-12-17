@@ -123246,10 +123246,10 @@
           "url": "../developers/O.html#ooxi"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/ooxi/violetland",
+      "decision": "excluded-no-lan",
+      "notes": "Die offizielle Repository-Beschreibung von Violetland führt ein Einzelspieler-Survivalspiel gegen Monster auf; ein Netzwerk-Mehrspielermodus ist nicht dokumentiert."
     },
     {
       "title": "Vircadia",
