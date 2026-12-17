@@ -64268,10 +64268,10 @@
           "url": "../developers/K.html#kevin_krammer"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player cave-flight action game in the available release; official TODO list still lists implementing a network multiplayer game as unfinished",
+      "lan_evidence_url": "https://moagg.sourceforge.net/todo.html",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "The project website and latest release notes were last published in December 2008 (version 1.95b); network multiplayer remained a TODO, so there is no LAN mode and no active maintenance."
     },
     {
       "title": "Mocha Doom",
