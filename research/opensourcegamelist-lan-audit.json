@@ -79072,10 +79072,10 @@
           "url": "../developers/V.html#vit_sefl"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-confirmed",
+      "lan_evidence_url": "https://wiki.openttd.org/en/Manual/Server",
+      "decision": "already-in-osgi",
+      "notes": "OpenTTD unterstützt dedizierte Netzwerkserver, lokale Nutzung und LAN-Suche. Offizielle Dokumentation beschreibt multiplayer für bis zu 255 Spieler. Das Spiel ist bereits im OSGI-Katalog."
     },
     {
       "title": "OpenTyrian",
