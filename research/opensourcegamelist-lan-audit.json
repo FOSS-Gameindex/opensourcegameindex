@@ -115866,10 +115866,10 @@
           "url": "../developers/T.html#trevor_cordes"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://web.archive.org/web/20230819200646/https://trophy.sourceforge.io/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "TROPHY is a single-player racing game; project descriptions and source provide no multiplayer mode. The project is inactive since 2012."
     },
     {
       "title": "TrueCraft",
