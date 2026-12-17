@@ -46362,10 +46362,10 @@
           "url": "https://github.com/tg12/harmonyblocks.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player falling-shape relaxation puzzle; project description and README document no multiplayer or LAN mode",
+      "lan_evidence_url": "https://github.com/tg12/harmonyblocks; https://github.com/C-Jeril/harmonyblocks",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The project describes a solo puzzle where a player aligns falling shapes; its README lists gameplay and relaxation features but no multiplayer or network play. The current C-Jeril repository is a small fork of the original project and does not add a network mode. Excluded because it is not LAN-capable."
     },
     {
       "title": "Harris",
