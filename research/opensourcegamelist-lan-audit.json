@@ -127186,10 +127186,10 @@
           "url": "https://en.wikipedia.org/wiki/Make_(software)"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-only-planned",
+      "lan_evidence_url": "https://github.com/id-Software/wolf3d",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The original source release says it is not guaranteed to build and lists making a multiplayer game only as a possible project idea; the source itself is not a LAN-enabled game."
     },
     {
       "title": "Wolfpack Empire",
