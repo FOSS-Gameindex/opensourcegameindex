@@ -34642,10 +34642,10 @@
           "url": "../developers/V.html#viachaslau_tratsiak"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-campaign-only; discontinued-2020",
+      "lan_evidence_url": "https://eightsines.com/fire-strike/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The official site marks the game discontinued on 2020-04-20. Its gameplay description is a 35-level single-player campaign, and the maintainer’s repository says the project is finished with no further support planned. No multiplayer or LAN mode is documented."
     },
     {
       "title": "First Strike",
