@@ -61437,10 +61437,10 @@
           "url": "https://codeberg.org/osgames/mercenarycommander.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-LAN-or-network-multiplayer-documented; inactive-since-2010",
+      "lan_evidence_url": "https://codeberg.org/osgames/mercenarycommander",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "The archived project descriptions characterize Mercenary Commander as a turn-based Android strategy game with simultaneous turns, but provide no evidence of network multiplayer or LAN play. OSGL marks it inactive since 2010; no current maintained game release was found. Excluded."
     },
     {
       "title": "Meridian 59",
