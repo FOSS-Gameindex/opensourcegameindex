@@ -82701,10 +82701,10 @@
           "url": "../developers/E.html#evil_mr_henry"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only; maintenance-inactive-since-2003",
+      "lan_evidence_url": "https://www.asahi-net.or.jp/~cs8k-cyu/windows/p47_e.html",
+      "decision": "excluded-inactive-single-player",
+      "notes": "PARSEC47 is a single-player bullet-hell shooter; no multiplayer/network mode documented. Project inactive since 2003."
     },
     {
       "title": "Particle Clicker",
