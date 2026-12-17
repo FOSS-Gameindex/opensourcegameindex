@@ -74770,10 +74770,10 @@
           "url": "../developers/V.html#vyhd"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer",
+      "lan_evidence_url": "https://github.com/openitg/openitg",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Das offizielle OpenITG-Repository ist archiviert und die Projektaktivität endete 2020. Die offiziellen Quellen dokumentieren keinen LAN-Mehrspielermodus; rhythm game wurde nicht als LAN-Titel bestätigt."
     },
     {
       "title": "OpenJazz",
