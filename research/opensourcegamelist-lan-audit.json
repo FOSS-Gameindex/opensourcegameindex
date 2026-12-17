@@ -10505,10 +10505,10 @@
           "url": "../developers/P.html#petr_gajdusek"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "same-computer-local-multiplayer-only; official-site-says-no-network-support",
+      "lan_evidence_url": "https://bombic.sourceforge.net/",
+      "decision": "excluded-local-only",
+      "notes": "The developer says Bombic has deathmatch and cooperative multiplayer, but explicitly states it has no network support and must be played on one computer. OSGL marks the project halted/inactive. No LAN mode."
     },
     {
       "title": "Bombic2",
