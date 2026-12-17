@@ -48346,10 +48346,10 @@
           "url": "../developers/D.html#dale_harvey"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player browser Pac-Man clone; its source repository contains no documented multiplayer/network mode.",
+      "lan_evidence_url": "https://github.com/daleharvey/pacman",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The GitHub project is an HTML5 Pac-Man clone with only eight commits and no multiplayer/network implementation or mode documented. OSGL marks it inactive since 2013. Excluded."
     },
     {
       "title": "HTML5-Asteroids",
