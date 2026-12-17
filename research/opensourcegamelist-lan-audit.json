@@ -91222,10 +91222,10 @@
           "url": "../developers/T.html#turican0"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-supported-experimental-alpha",
+      "lan_evidence_url": "https://github.com/turican0/remc2/blob/development/Network%20Guide.txt",
+      "decision": "add-remc2",
+      "notes": "The project guide explicitly documents `--network server <port>` and client connections to the host IP, including a 192.168.x.x LAN example. Network play is in alpha; Magic Carpet 2 commercial data is required. The repo publishes multiplayer-tagged alpha releases, but feature status differs by branch, so the listing flags it experimental."
     },
     {
       "title": "REminiscence / REinforced",
