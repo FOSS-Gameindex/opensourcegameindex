@@ -73167,10 +73167,10 @@
           "url": "../developers/W.html#wavehack"
         }
       ],
-      "lan_audit": "verified",
-      "lan_evidence_url": "https://github.com/OpenDominion/OpenDominion",
-      "decision": "excluded-lan-unconfirmed",
-      "notes": "OpenDominion is an active AGPL browser strategy game, and its repository documents a Docker development setup. The current public game runs as a multi-week online PBBG, but I found no official documentation for production self-hosting on a LAN or for local clients joining an intranet instance. LAN support is therefore unconfirmed for catalog purposes."
+      "lan_audit": "online persistent browser strategy, no LAN mode or self-hosting documentation",
+      "lan_evidence_url": "https://www.opendominion.net/",
+      "decision": "exclude-no-lan-party-mode",
+      "notes": "OpenDominion is an active, persistent text-based browser strategy game played in hosted rounds. Official documentation describes the online service but does not document offline/LAN operation or a supported local server. Its asynchronous, persistent format is not a LAN-party mode."
     },
     {
       "title": "openDOW",
