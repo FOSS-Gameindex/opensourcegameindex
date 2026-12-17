@@ -47121,10 +47121,10 @@
           "url": "../developers/F.html#franco_franks"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "LAN PvP is implemented: the client exposes LAN host creation and joining, with network server code in the repository; the Steam release is tagged LAN PvP and lists multiplayer.",
+      "lan_evidence_url": "https://github.com/francot514/CivHeroes; https://steamdb.info/app/676490/mods/; https://steamspy.com/app/676490/",
+      "decision": "added-to-osgi",
+      "notes": "The source repo contains the LAN lobby UI and host/join client/server code. Steam metadata identifies LAN PvP and multiplayer. The source repo is GPL-2.0 and states the game art/media are under the Free Art License; its README includes preview.png. GitHub API reports a latest source commit on 2026-12-05, so maintenance is current. The former Steam release is retired; the active source repository is the download/build path. Added to OSGI with source build details."
     },
     {
       "title": "Heroes of Wesnoth",
