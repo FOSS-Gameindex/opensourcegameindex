@@ -20619,10 +20619,10 @@
           "url": "../developers/Y.html#yanara_aristiguieta"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://github.com/Dariasteam/Cows-Revenge",
+      "decision": "exclude",
+      "notes": "The project README describes a casual single-player platformer and documents no network or LAN multiplayer. It has been inactive since 2021; its code is GPL-3.0 but its artwork is CC BY-NC-SA 4.0, which also prevents treating the complete game as freely redistributable."
     },
     {
       "title": "Crack Attack!",
