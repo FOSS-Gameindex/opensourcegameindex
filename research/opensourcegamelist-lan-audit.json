@@ -69542,10 +69542,10 @@
           "url": "../developers/M.html#mike_gerdes"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/mgerdes/Open-Golf",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Open Golf is a cross-platform minigolf game with a course editor. Its official README documents the platforms and tools but no LAN or multiplayer feature; OSGL describes it as single-player. The repository last changed in 2024, while OSGL marks development inactive since 2022. Excluded."
     },
     {
       "title": "Open Greedy",
