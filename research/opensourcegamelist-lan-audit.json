@@ -96825,10 +96825,10 @@
           "url": "../developers/V.html#vaguerant"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-adventure-no-network-mode",
+      "lan_evidence_url": "https://github.com/HarbourMasters/Shipwright",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official project README describes the Ocarina of Time single-player port; it documents no multiplayer or LAN mode. OSGI requires licensed original game assets, so this is not a LAN catalog candidate."
     },
     {
       "title": "shiromino",
