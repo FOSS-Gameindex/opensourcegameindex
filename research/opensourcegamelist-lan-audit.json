@@ -30555,10 +30555,10 @@
           "url": "../developers/U.html#usernameak"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-networking; hyper3dge-splitscreen-local-only",
+      "lan_evidence_url": "https://edge.sourceforge.net/edit_guide/compliance.htm",
+      "decision": "excluded-local-only",
+      "notes": "The official EDGE compliance guide says the port has no multiplayer because its legacy networking has no suitable replacement. The related hyper3DGE fork advertises split-screen local play, but that is same-device multiplayer rather than LAN. hyper3DGE’s SourceForge page lists its last update as 2019-06-06; no LAN-capable mode is documented for the OSGI entry."
     },
     {
       "title": "EDuke32",
