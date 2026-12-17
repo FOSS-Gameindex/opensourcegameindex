@@ -89238,10 +89238,10 @@
           "url": "../developers/V.html#vittorio_romeo"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-source-port",
+      "lan_evidence_url": "https://aliveteam.github.io/faq",
+      "decision": "exclude-no-multiplayer",
+      "notes": "R.E.L.I.V.E. replaces the original Oddworld engine for Abe’s Oddysee and Exoddus and requires original game files; official project materials describe the port and its scope but no multiplayer functionality."
     },
     {
       "title": "Rabbit Escape",
