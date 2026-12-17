@@ -116168,10 +116168,10 @@
           "url": "../developers/D.html#darkrose"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://gitlab.com/osgames/turious",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Turious is an incomplete/inactive single-player game project with no verified LAN multiplayer mode; last project activity dates to 2014."
     },
     {
       "title": "Turn of War",
