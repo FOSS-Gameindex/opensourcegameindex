@@ -64936,10 +64936,10 @@
           "url": "../developers/X.html#xintrea"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://webhamster.ru/site/page/index/articles/projectcode/447",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project page describes a camera-controlled Arkanoid clone and version 0.2.0, with no network or multi-player feature. The repository and project page show no later development after 2017."
     },
     {
       "title": "Mpango",
