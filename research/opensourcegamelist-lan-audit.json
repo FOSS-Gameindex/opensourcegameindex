@@ -11638,10 +11638,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "http://briquolo.free.fr/en/index.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "OSGL identifies Briquolo as a Breakout-style arcade game. The official home and download pages are no longer accessible, and no multiplayer mode is listed in the catalog metadata. The title is marked inactive since 2008, so there is no evidence for LAN or other multiplayer."
     },
     {
       "title": "British Bingo",
