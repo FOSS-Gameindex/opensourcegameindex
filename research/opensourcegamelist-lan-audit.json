@@ -99010,10 +99010,10 @@
           "url": "https://github.com/cricri-pingouin/SliSame.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-samegame-puzzle",
+      "lan_evidence_url": "https://github.com/cricri-pingouin/SliSame",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The linked SameGame clone is a standalone puzzle with no network multiplayer mode documented."
     },
     {
       "title": "SliSnake",
