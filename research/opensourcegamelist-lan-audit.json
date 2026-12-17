@@ -40470,10 +40470,10 @@
           "url": "../developers/F.html#franco_franks"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-local-host-client-server",
+      "lan_evidence_url": "https://github.com/francot514/FreeSims",
+      "decision": "added",
+      "notes": "The current source implements host/client multiplayer: hosting opens a server listener on port 37564, and joining clients connect to a supplied hostname on that port. This supports LAN use, although the README says the project is not intended as an online game and gives little setup guidance. The repository was updated 2026-12-15. Requires original Sims 1 game files; only the engine source is MPL-2.0."
     },
     {
       "title": "FreeSpace 2 Source Code Project",
