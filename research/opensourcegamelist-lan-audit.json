@@ -43495,10 +43495,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Experimental host/client networking; LAN is suggested but not clearly confirmed; game logic remains a later roadmap milestone",
+      "lan_evidence_url": "https://github.com/afwbkbc/glsmac; https://github.com/afwbkbc/glsmac/releases",
+      "decision": "excluded-incomplete-lan-unconfirmed",
+      "notes": "The README lists v0.3 as basic multiplayer with host/join and a lobby, and the current development release is still v0.3. It describes server-client hosting with direct connections and says nearby players may have low lag (perhaps LAN), but does not confirm supported LAN play. The roadmap places core turn processing and most gameplay in v0.4 and later. It also requires proprietary assets from an original Alpha Centauri copy. Excluded because LAN support is not clearly established and the current prototype is not yet a complete playable strategy game."
     },
     {
       "title": "GLSpeed",
