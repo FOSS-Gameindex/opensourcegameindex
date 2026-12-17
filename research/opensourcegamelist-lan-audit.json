@@ -126251,10 +126251,10 @@
           "url": "../developers/O.html#olli_hectigo_etuaho"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://web.archive.org/web/20220727232259/http://www.oletus.fi/static/whichwayisup/",
+      "decision": "excluded-local-only",
+      "notes": "Which Way Is Up? hat nur lokales Mehrspieler-/Koop-Spiel am selben Gerät; keine LAN-Verbindung."
     },
     {
       "title": "Widelands",
