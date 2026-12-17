@@ -65826,10 +65826,10 @@
           "url": "../developers/E.html#etienne_girard"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://naev.org/plugins/",
+      "decision": "added",
+      "notes": "The base game is single-player, but the official Naev plugin catalog lists Sea of Multiplayers (AGPL-3.0, development) for Naev >=0.13. It enables an arena server or peer-to-peer world sharing, and the plugin supports connecting to a reachable peer by IP. Network code is disabled by default (`lua_enet = true` is required) and the project describes the mode as experimental/limited. Naev is actively developed (0.13.5 stable, 0.14 beta in 2026)."
     },
     {
       "title": "Nanosaur",

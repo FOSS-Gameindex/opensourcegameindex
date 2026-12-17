@@ -1,0 +1,70 @@
+{
+  "game_id": "naev",
+  "title": "Naev",
+  "description": {
+    "de": "Ein quelloffenes Weltraumspiel mit Erkundung, Handel und Kämpfen. Der optionale, experimentelle Plugin Sea of Multiplayers ermöglicht Netzwerkpartien über einen selbst gehosteten Arena-Server oder Peer-to-Peer-Verbindungen; lua_enet muss aktiviert sein.",
+    "en": "An open-source space game about exploration, trade, and combat. The optional experimental Sea of Multiplayers plugin enables network sessions through a self-hosted arena server or peer-to-peer connections; lua_enet must be enabled.",
+    "fr": "Un jeu spatial open source d'exploration, de commerce et de combat. Le plugin optionnel et expérimental Sea of Multiplayers permet des parties en réseau via un serveur d'arène auto-hébergé ou des connexions pair-à-pair ; lua_enet doit être activé."
+  },
+  "publisher": "Naev DevTeam",
+  "genre": "Space trading and combat",
+  "lan_supported": true,
+  "runtime_support": ["native"],
+  "website_url": "https://naev.org/",
+  "download_url": "https://naev.org/downloads/",
+  "page_url": "https://naev.org/",
+  "media": {
+    "image_url": "https://naev.org/imgs/screenshots_0.13.0/blackhole.webp",
+    "image_source_url": "https://naev.org/media/",
+    "video_url": "https://www.youtube.com/watch?v=voeB--pGsoY",
+    "video_title": "Naev 0.12.0 Trailer"
+  },
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://naev.org/"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://naev.org/downloads/"
+    },
+    {
+      "label": "Official plugin catalog",
+      "url": "https://naev.org/plugins/"
+    },
+    {
+      "label": "Sea of Multiplayers plugin source",
+      "url": "https://github.com/ThrosturX/naev-multiplayer"
+    },
+    {
+      "label": "Source mirror",
+      "url": "https://github.com/naev/naev"
+    }
+  ],
+  "category": "RPG",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {"file": "", "args": []}
+}
