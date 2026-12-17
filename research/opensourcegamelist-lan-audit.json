@@ -27458,10 +27458,10 @@
           "url": "https://github.com/TheYellowArchitect/doubledamnation.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-same-device-only-shared-screen-co-op",
+      "lan_evidence_url": "https://store.steampowered.com/app/1015190/Double_Damnation/",
+      "decision": "excluded-local-only",
+      "notes": "Steam lists shared/split-screen co-op and Remote Play Together, while the official GitHub README describes co-op but documents no network/LAN mode; the Steam store notes the game requires a controller and a friend. Its gameplay is same-device co-op, not LAN multiplayer. The listed GitHub source uses Unity 2018.1.1 and the OSGL entry marks it inactive since 2022. Excluded from the LAN catalog."
     },
     {
       "title": "doukutsu-rs",
