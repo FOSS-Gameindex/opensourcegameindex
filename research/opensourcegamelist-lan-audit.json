@@ -22513,10 +22513,10 @@
           "url": "../developers/Y.html#yukyduky"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-network-mode-documented",
+      "lan_evidence_url": "https://github.com/CytopiaTeam/Cytopia",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes Cytopia as a city-building simulation and documents no multiplayer or LAN mode; current gameplay is a single-player work in progress. The project remains active (repository updated 2026-10-09), but it is not LAN-capable."
     },
     {
       "title": "D2X-XL",
