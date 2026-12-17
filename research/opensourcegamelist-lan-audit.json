@@ -72750,10 +72750,10 @@
           "url": "../developers/S.html#simon_sandstrom"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-mode-found-project-inactive",
+      "lan_evidence_url": "https://github.com/OpenCrystalCaves/OpenCrystalCaves",
+      "decision": "exclude-no-lan-and-inactive",
+      "notes": "OpenCrystalCaves is an inactive since-2017 reimplementation of the single-player Crystal Caves platformer. The official repository provides no network multiplayer or LAN mode."
     },
     {
       "title": "OpenD2",
