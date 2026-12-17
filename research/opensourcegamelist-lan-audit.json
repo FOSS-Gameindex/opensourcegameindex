@@ -86066,10 +86066,10 @@
           "url": "https://gitlab.com/m210/PowerslaveGDX.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-support-unconfirmed",
+      "lan_evidence_url": "https://gitlab.com/m210/PowerslaveGDX",
+      "decision": "exclude",
+      "notes": "PowerslaveGDX is a source port requiring commercial game data. Its official source/project pages do not document LAN or network multiplayer; third-party clone listings were not treated as sufficient confirmation."
     },
     {
       "title": "Powerslide remake",
