@@ -54220,10 +54220,10 @@
           "url": "../developers/J.html#job_talle"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://store.steampowered.com/app/1518810/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official store listing specifies Single-player only, so there is no LAN multiplayer. The source repository describes a koi-breeding game; its Apache-2.0-with-Commons-Clause license also limits commercial use."
     },
     {
       "title": "Kolf",
