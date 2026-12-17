@@ -25929,10 +25929,10 @@
           "url": "../developers/P.html#plug13"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "No multiplayer or LAN mode documented; early-stage recreation",
+      "lan_evidence_url": "https://github.com/mofr/Diablerie",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes Diablerie as a very early-stage work in progress and documents no multiplayer feature or LAN mode. Its MIT-licensed code does not change that it does not meet the catalog’s LAN multiplayer scope. Diablo II: Lord of Destruction 1.14 game files are required and are not included."
     },
     {
       "title": "diablo-js",
