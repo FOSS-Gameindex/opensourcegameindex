@@ -10044,10 +10044,10 @@
           "url": "https://github.com/hepfnepf/Blutfest.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only; no-multiplayer-or-network-mode-documented",
+      "lan_evidence_url": "https://github.com/hepfnepf/Blutfest",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The developer describes Blutfest as a work-in-progress top-down shooter where the player fights zombie hordes and survives as long as possible. Its controls and README document solo play only; no multiplayer or LAN mode is described. The project is actively developed, but does not meet the LAN criterion."
     },
     {
       "title": "Boardspace.net",
