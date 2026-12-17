@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T03:49:55Z",
+  "generated_at_utc": "2026-12-17T03:50:21Z",
   "urls": [
     "http://a-nikolaev.github.io/curseofwar/",
     "http://abagames.sakura.ne.jp/16/consomaton/",
@@ -469,6 +469,7 @@
     "https://codeberg.org/osgames/eos-game",
     "https://codeberg.org/osgames/eos-game.git",
     "https://codeberg.org/osgames/firststrike.git",
+    "https://codeberg.org/osgames/fsc.git",
     "https://codeberg.org/osgames/uaf",
     "https://codeberg.org/tslocum/boxcars",
     "https://codenamecpp.github.io/carnage3d/web/carnage3D_wasm.html",
@@ -2679,6 +2680,8 @@
     "https://sourceforge.net/p/etw/code/HEAD/tree/",
     "https://sourceforge.net/p/extremetuxracer/wiki/",
     "https://sourceforge.net/p/extremetuxracer/wiki/Releases/",
+    "https://sourceforge.net/p/fsc/news/",
+    "https://sourceforge.net/p/fsc/news/2026/08/a-new-version-using-sdlgl2/",
     "https://sourceforge.net/p/holtz/code/HEAD",
     "https://sourceforge.net/p/holtz/news/",
     "https://sourceforge.net/p/q2pro/mailman/",
@@ -2870,6 +2873,8 @@
     "https://sourceforge.net/projects/foobillardplus/files/",
     "https://sourceforge.net/projects/freemars/",
     "https://sourceforge.net/projects/freemars/files/",
+    "https://sourceforge.net/projects/fsc/",
+    "https://sourceforge.net/projects/fsc/files",
     "https://sourceforge.net/projects/gnukem/",
     "https://sourceforge.net/projects/gnukem/files/gnukem/",
     "https://sourceforge.net/projects/holtz/",

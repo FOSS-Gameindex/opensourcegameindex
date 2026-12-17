@@ -36872,10 +36872,10 @@
           "url": "../developers/P.html#paul_mueller"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "The current project page does not document multiplayer. Recent FSC2 news describes the rewrite as not yet playable and says its first goal is single-player functionality; no LAN mode is available in the evidence reviewed.",
+      "lan_evidence_url": "https://sourceforge.net/p/fsc/news/",
+      "decision": "excluded-no-lan-incomplete-rewrite",
+      "notes": "The legacy OSGL entry is inactive since 2017, though a new FSC2 rewrite has seen 2026 activity. That rewrite is still a non-playable barebone, and LAN multiplayer is not documented."
     },
     {
       "title": "Free Tennis",
