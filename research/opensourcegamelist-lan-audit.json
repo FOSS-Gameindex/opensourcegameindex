@@ -118380,10 +118380,10 @@
           "url": "../developers/M.html#mrman4th"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/bradhannah/Ultima5Redux",
+      "decision": "excluded-commercial-game-data",
+      "notes": "Ultima 5 Redux is a single-player fan remake that requires original Ultima V game data; no LAN mode is documented."
     },
     {
       "title": "Ultimate Stunts",
