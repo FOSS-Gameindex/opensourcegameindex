@@ -104021,10 +104021,10 @@
           "url": "../developers/A.html#adam_djellouli"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "explicitly-single-player-no-network-play",
+      "lan_evidence_url": "https://github.com/djeada/Standard-of-Iron",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project documentation explicitly describes Standard of Iron as single-player with no network play."
     },
     {
       "title": "Star Maiden Astraea Rio",
