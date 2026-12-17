@@ -30833,10 +30833,10 @@
           "url": "../developers/F.html#felipe_lima"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "football-manager-android-app; no-multiplayer-or-lan-mode-documented",
+      "lan_evidence_url": "https://github.com/EliFUT/android",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes a football-manager-style Android app and documents a production web API, but no multiplayer or LAN mode. The official project site is archived, and the Android repository has had no commits since 2020. Later, unrelated Elifoot releases with multiplayer do not change this separate open-source app’s feature set."
     },
     {
       "title": "Ella - The Game",
