@@ -60028,10 +60028,10 @@
           "url": "../developers/A.html#ania_kubow"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-browser-platformer; no-multiplayer-or-network-mode; inactive",
+      "lan_evidence_url": "https://github.com/kubowania/mario",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "The upstream repository describes this as a JavaScript/Kaboom.js Mario tutorial game and provides no multiplayer or networking feature. OSGL marks it inactive since 2021; the source repository contains only nine commits. Excluded."
     },
     {
       "title": "Mario Objects",
