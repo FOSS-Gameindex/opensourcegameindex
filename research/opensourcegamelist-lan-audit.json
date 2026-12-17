@@ -47907,10 +47907,10 @@
           "url": "../developers/N.html#nebuleon"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player cave-flying arcade game similar to Flappy Bird; the project README documents no multiplayer/network mode.",
+      "lan_evidence_url": "https://github.com/Nebuleon/hocoslamfy",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The project is a cave-flying arcade game for PC/OpenDingux; its official repository is archived and the source/docs contain no multiplayer or LAN mode. Excluded."
     },
     {
       "title": "HoDoKu",
