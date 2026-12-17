@@ -10239,10 +10239,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "explicitly-single-player-arcade-game; no-multiplayer-mode",
+      "lan_evidence_url": "https://apps.kde.org/bomber/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "KDE explicitly describes Bomber as a single-player arcade game: pilot a descending plane and destroy buildings. Current releases are actively maintained, but there is no multiplayer or LAN mode."
     },
     {
       "title": "BomberClone",
