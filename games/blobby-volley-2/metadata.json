@@ -1,0 +1,80 @@
+{
+  "game_id": "blobby-volley-2",
+  "title": "Blobby Volley 2",
+  "description": {
+    "de": "Ein schnelles Arcade-Volleyballspiel für zwei Spieler. Die Desktop-Version unterstützt LAN- und Online-Spiele sowie Partien gegen Computergegner.",
+    "en": "A fast arcade volleyball game for two players. The desktop version supports LAN and online matches, as well as play against computer opponents.",
+    "fr": "Un jeu de volley-ball arcade rapide pour deux joueurs. La version de bureau prend en charge les parties en réseau local et en ligne, ainsi que le jeu contre des adversaires contrôlés par l'ordinateur."
+  },
+  "publisher": "Blobby Volley 2 Team",
+  "release_year": 2014,
+  "genre": "Arcade sports",
+  "lan_supported": true,
+  "max_players": "2",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://blobbyvolley.de/",
+  "community_url": "https://discord.gg/HD43jVr",
+  "download_url": "https://blobbyvolley.de/download.php",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/B.html#blobby_volley_2",
+  "media": {
+    "video_url": "https://www.youtube.com/watch?v=0qjMU9QA1rU",
+    "video_title": "Blobby Volley 2 Gameplay"
+  },
+  "links": [
+    {
+      "label": "Official website and news",
+      "url": "https://blobbyvolley.de/"
+    },
+    {
+      "label": "Downloads for Linux, Windows, and macOS",
+      "url": "https://blobbyvolley.de/download.php"
+    },
+    {
+      "label": "LAN and network match instructions",
+      "url": "https://www.blobby-liga.de/blobby-anleitung.php"
+    },
+    {
+      "label": "Source code (GPL-2.0)",
+      "url": "https://github.com/danielknobe/blobbyvolley2"
+    },
+    {
+      "label": "Community Discord",
+      "url": "https://discord.gg/HD43jVr"
+    },
+    {
+      "label": "Gameplay video",
+      "url": "https://www.youtube.com/watch?v=0qjMU9QA1rU"
+    }
+  ],
+  "category": "Sports",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

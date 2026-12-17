@@ -9374,10 +9374,10 @@
           "url": "../developers/S.html#sven_rech"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-game-mode-two-player-dedicated-server-direct-connect",
+      "lan_evidence_url": "https://blobbyvolley.de/",
+      "decision": "added",
+      "notes": "The official site distinguishes the Xbox release as lacking LAN/online multiplayer, confirming these features in the PC version; the desktop build ships on Linux, Windows and macOS. The project manual/repository documents a dedicated server on port 1234, while league instructions describe network play and direct connection to a host. GitHub commit history shows active development through July 2026. Added as a two-player LAN sports game; source is GPL-2.0. No image was added because the available official artwork did not have a clear reuse license; a third-party gameplay video is linked."
     },
     {
       "title": "Bloboats",
