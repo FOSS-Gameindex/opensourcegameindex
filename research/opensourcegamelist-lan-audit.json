@@ -111818,10 +111818,10 @@
           "url": "https://svn.code.sf.net/p/skeldal/code"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-rpg",
+      "lan_evidence_url": "https://www.pcgamingwiki.com/wiki/Gates_of_Skeldal",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The Gates of Skeldal is a single-player dungeon-crawler RPG with no network or LAN mode documented."
     },
     {
       "title": "The House",
