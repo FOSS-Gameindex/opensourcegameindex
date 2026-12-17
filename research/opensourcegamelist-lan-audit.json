@@ -71347,10 +71347,10 @@
           "url": "../developers/S.html#smcgill"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.openyahtzee.org/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official project released version 1.10 in April 2026, so the OSGL inactivity label is outdated. The current feature list describes a classic Yahtzee implementation and a high-score list; neither the official site nor current repository README documents multiplayer or network play. It is not LAN-suitable for OSGI."
     },
     {
       "title": "Open Zelda",
