@@ -49509,10 +49509,10 @@
           "url": "../developers/D.html#dulsi"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://identicalsoftware.com/inertiablast/",
+      "decision": "excluded-no-LAN",
+      "notes": "The developer describes a single-ship mission to retrieve energy pods, and the project page and source repository document no multiplayer or network mode. A separate project named Inertia Blast II is not this OSGL-listed game. No LAN support was verified."
     },
     {
       "title": "Inexor",
