@@ -99361,10 +99361,10 @@
           "url": "../developers/A.html#andy_balaam"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "game-development-library-not-game",
+      "lan_evidence_url": "https://gitlab.com/smolpxl/smolpxl",
+      "decision": "excluded-not-a-game",
+      "notes": "The official project describes Smolpxl as a JavaScript library and collection of small games for learning game development, rather than a single standalone game; no LAN mode is documented."
     },
     {
       "title": "snake",
