@@ -94264,10 +94264,10 @@
           "url": "../developers/P.html#paul_rouget"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.igre.games/en/runfield/",
+      "decision": "excluded-no-lan",
+      "notes": "Runfield is a single-player endless browser runner; no network multiplayer documented."
     },
     {
       "title": "Ryzom Core",
