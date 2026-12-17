@@ -113713,10 +113713,10 @@
           "url": "../developers/J.html#jonas_eschenburg"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/indyjo/Thunder-Lightning",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The original TnL project documentation and repository describe a single-player flight/RTS simulator; an independent source explicitly notes it was written without multiplayer support. Project is inactive."
     },
     {
       "title": "Thyme",
