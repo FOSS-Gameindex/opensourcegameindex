@@ -73583,10 +73583,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-mode-unverified-and-maintenance-inactive",
+      "lan_evidence_url": "https://gitlab.com/opene2140/opene2140",
+      "decision": "exclude-inactive-lan-unconfirmed",
+      "notes": "OpenE2140 is an incomplete remake of the commercial Earth 2140 RTS and OSGL lists development as inactive since 2020. The official project does not establish a current supported LAN release; exclude under OSGI maintenance criteria."
     },
     {
       "title": "OpenEnroth",
