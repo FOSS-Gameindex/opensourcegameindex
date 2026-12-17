@@ -45507,10 +45507,10 @@
           "url": "../developers/W.html#wes_ellis"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player match-three puzzle; the official page lists solo score, timed, and endless modes, with no network play",
+      "lan_evidence_url": "https://gweled.org/",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The official page describes aligning gems, saving/resuming a game, and solo timed or endless modes; it documents no multiplayer or LAN mode. Excluded because Gweled is not LAN-capable."
     },
     {
       "title": "GZDoom",
