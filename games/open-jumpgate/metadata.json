@@ -1,0 +1,71 @@
+{
+  "game_id": "open-jumpgate",
+  "title": "OpenGate (Open Jumpgate)",
+  "description": {
+    "de": "Ein quelloffenes Weltraum-MMO-Projekt, inspiriert von Jumpgate. Ein selbst gehosteter Server ermöglicht Mehrspieler über LAN.",
+    "en": "An open-source space MMO project inspired by Jumpgate. A self-hosted server allows multiplayer over LAN.",
+    "fr": "Un projet de MMO spatial open source inspiré de Jumpgate. Un serveur auto-hébergé permet le multijoueur en LAN."
+  },
+  "publisher": "OpenGate Project",
+  "genre": "Space simulation",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://sourceforge.net/projects/opengate/",
+  "community_url": "https://gitlab.com/Turb/opengate/",
+  "discord_url": "https://discord.gg/TVr2zsUFxq",
+  "download_url": "https://pypi.org/project/opengate-game/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/O.html#open_jumpgate",
+  "links": [
+    {
+      "label": "Project page",
+      "url": "https://sourceforge.net/projects/opengate/"
+    },
+    {
+      "label": "Source and current development",
+      "url": "https://gitlab.com/Turb/opengate/"
+    },
+    {
+      "label": "Download and server setup",
+      "url": "https://pypi.org/project/opengate-game/"
+    },
+    {
+      "label": "SourceForge code repository",
+      "url": "https://sourceforge.net/p/opengate/code/"
+    },
+    {
+      "label": "Community Discord",
+      "url": "https://discord.gg/TVr2zsUFxq"
+    }
+  ],
+  "category": "Simulation",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

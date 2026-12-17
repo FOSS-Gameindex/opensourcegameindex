@@ -1,0 +1,64 @@
+{
+  "game_id": "openkrush",
+  "title": "OpenKrush",
+  "description": {
+    "de": "Ein OpenRA-Mod für das Echtzeitstrategiespiel KKND mit LAN- und Online-Mehrspieler. Benötigt Spieldaten aus einer legalen KKND-Installation.",
+    "en": "An OpenRA mod for the KKND real-time strategy game with LAN and online multiplayer. Requires game data from a legal KKND installation.",
+    "fr": "Un mod OpenRA du jeu de stratégie en temps réel KKND avec multijoueur en réseau local et en ligne. Nécessite les données d'une installation légale de KKND."
+  },
+  "publisher": "OpenKrush Project",
+  "genre": "Real-time strategy",
+  "lan_supported": true,
+  "runtime_support": ["native"],
+  "website_url": "https://github.com/IceReaper/OpenKrush",
+  "community_url": "https://www.moddb.com/mods/openkrush",
+  "download_url": "https://github.com/IceReaper/OpenKrush/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/O.html#openkrush",
+  "links": [
+    {
+      "label": "Project and source",
+      "url": "https://github.com/IceReaper/OpenKrush"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/IceReaper/OpenKrush/releases"
+    },
+    {
+      "label": "LAN and project information",
+      "url": "https://www.moddb.com/mods/openkrush"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/O.html#openkrush"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

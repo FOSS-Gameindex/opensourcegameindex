@@ -1,0 +1,71 @@
+{
+  "game_id": "dethrace-carmageddon",
+  "title": "Dethrace (Carmageddon)",
+  "description": {
+    "de": "GPL-3-Neuimplementierung des Codes von Carmageddon (1997) für aktuelle Systeme. Unterstützt Netzwerk- und LAN-Partien für bis zu sechs Personen. Spieldaten sind nicht enthalten; erforderlich sind Dateien aus einer eigenen Carmageddon-Kopie oder einer unterstützten kostenlosen Demo.",
+    "en": "GPL-3 reimplementation of the Carmageddon (1997) code for modern systems. Supports network and LAN races for up to six players. Game data is not included; files from an owned Carmageddon copy or a supported free demo are required.",
+    "fr": "Réimplémentation GPL-3 du code de Carmageddon (1997) pour les systèmes actuels. Prend en charge les parties en réseau local et multijoueur jusqu’à six personnes. Les données du jeu ne sont pas incluses ; il faut les fichiers d’une copie de Carmageddon possédée ou d’une démo gratuite compatible."
+  },
+  "publisher": "Dethrace Labs",
+  "release_year": 1997,
+  "genre": "Vehicular combat",
+  "lan_supported": true,
+  "max_players": "6",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/dethrace-labs/dethrace",
+  "download_url": "https://github.com/dethrace-labs/dethrace/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/D.html#dethrace",
+  "links": [
+    {
+      "label": "Source code and current development (GPL-3.0)",
+      "url": "https://github.com/dethrace-labs/dethrace"
+    },
+    {
+      "label": "Downloads and releases",
+      "url": "https://github.com/dethrace-labs/dethrace/releases"
+    },
+    {
+      "label": "Merged network multiplayer implementation",
+      "url": "https://github.com/dethrace-labs/dethrace/pull/366"
+    },
+    {
+      "label": "Original Carmageddon network-play manual",
+      "url": "https://rr2000.cwaboard.co.uk/gallery/albums/userpics/10001/Carmageddon_-_Driver_Handbook.pdf#page=24"
+    },
+    {
+      "label": "Setup and game-data requirements",
+      "url": "https://github.com/dethrace-labs/dethrace"
+    }
+  ],
+  "category": "Racing",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "game_id": "penumbra-overture-coop",
+  "title": "Penumbra: Overture Co-op",
+  "description": {
+    "de": "GPL-lizenziertes Koop-Mod für Penumbra: Overture mit LAN-Spiel für bis zu vier Personen. Benötigt eine gekaufte Steam-Version für die Original-Spieldaten.",
+    "en": "A GPL-licensed co-op mod for Penumbra: Overture with LAN play for up to four players. Requires a purchased Steam copy for the original game data.",
+    "fr": "Un mod coopératif sous licence GPL pour Penumbra: Overture, avec jeu en réseau local jusqu’à quatre joueurs. Une copie Steam achetée est nécessaire pour les données originales du jeu."
+  },
+  "publisher": "Quasi Interactive",
+  "release_year": 2026,
+  "genre": "Cooperative survival horror",
+  "lan_supported": true,
+  "max_players": "Up to 4",
+  "runtime_support": [
+    "windows"
+  ],
+  "website_url": "https://github.com/QuasiInteractive/penumbra-overture-coop",
+  "community_url": "https://github.com/QuasiInteractive/penumbra-overture-coop/issues",
+  "download_url": "https://github.com/QuasiInteractive/penumbra-overture-coop/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/P.html#penumbra_overture",
+  "links": [
+    {
+      "label": "Source and project information",
+      "url": "https://github.com/QuasiInteractive/penumbra-overture-coop"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/QuasiInteractive/penumbra-overture-coop/releases"
+    },
+    {
+      "label": "Original game required",
+      "url": "https://store.steampowered.com/app/22180/"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/P.html#penumbra_overture"
+    }
+  ],
+  "category": "Adventure",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "game_id": "open-rails",
+  "title": "Open Rails",
+  "description": {
+    "de": "Open-Source-Eisenbahnsimulator mit gemeinsamem Mehrspielerbetrieb über LAN oder Internet.",
+    "en": "An open-source train simulator with shared multiplayer sessions over LAN or the internet.",
+    "fr": "Un simulateur ferroviaire open source avec des sessions multijoueur partagées en LAN ou sur Internet."
+  },
+  "publisher": "Open Rails Team",
+  "genre": "Train simulator",
+  "lan_supported": true,
+  "max_players": "10+ (no built-in cap; server-dependent)",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.openrails.org/",
+  "community_url": "https://discord.gg/kCAB2CMswd",
+  "download_url": "https://www.openrails.org/download/program/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/O.html#open_rails",
+  "links": [
+    {
+      "label": "Project site",
+      "url": "https://www.openrails.org/"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://www.openrails.org/download/program/"
+    },
+    {
+      "label": "LAN multiplayer guide",
+      "url": "https://open-rails.readthedocs.io/en/latest/multiplayer.html"
+    },
+    {
+      "label": "Free routes and content",
+      "url": "https://www.openrails.org/download/content/"
+    },
+    {
+      "label": "Source and GPL-3.0 license",
+      "url": "https://github.com/openrails/openrails"
+    }
+  ],
+  "category": "Simulation",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  },
+  "release_year": 2009,
+  "media": {
+    "video_url": "https://www.youtube.com/watch?v=ZY2_UYvacXg",
+    "video_title": "New features in Release 1.5.1"
+  }
+}

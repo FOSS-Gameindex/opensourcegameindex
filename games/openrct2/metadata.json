@@ -1,0 +1,68 @@
+{
+  "game_id": "openrct2",
+  "title": "OpenRCT2",
+  "description": {
+    "de": "Quelloffene Neuimplementierung und Erweiterung von RollerCoaster Tycoon 2 mit kooperativem Mehrspieler, bei dem mehrere Spieler gemeinsam einen Park bauen können. LAN-Verbindungen zu einem gehosteten Server sind per lokaler IP möglich; Spieldaten von RollerCoaster Tycoon 2 oder RollerCoaster Tycoon Classic werden benötigt.",
+    "en": "An open-source reimplementation and expansion of RollerCoaster Tycoon 2 with cooperative multiplayer, where several players can build on the same park. LAN players can connect to a hosted server by local IP; game data from RollerCoaster Tycoon 2 or RollerCoaster Tycoon Classic is required.",
+    "fr": "Une réimplémentation et extension open source de RollerCoaster Tycoon 2 avec un mode coopératif où plusieurs joueurs construisent le même parc. Les joueurs sur réseau local peuvent rejoindre un serveur hébergé par adresse IP locale ; les données de RollerCoaster Tycoon 2 ou RollerCoaster Tycoon Classic sont nécessaires."
+  },
+  "publisher": "OpenRCT2 Project",
+  "genre": "Construction and management simulation",
+  "lan_supported": true,
+  "runtime_support": ["native"],
+  "website_url": "https://openrct2.io/",
+  "community_url": "https://github.com/OpenRCT2/OpenRCT2",
+  "download_url": "https://openrct2.io/download",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/O.html#openrct2",
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://openrct2.io/"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://openrct2.io/download"
+    },
+    {
+      "label": "Multiplayer guide",
+      "url": "https://docs.openrct2.io/en/latest/playing/multiplayer/"
+    },
+    {
+      "label": "Source",
+      "url": "https://github.com/OpenRCT2/OpenRCT2"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/O.html#openrct2"
+    }
+  ],
+  "category": "Simulation",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

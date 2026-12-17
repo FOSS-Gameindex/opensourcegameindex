@@ -1,0 +1,71 @@
+{
+  "game_id": "castle-combat",
+  "title": "Castle-Combat",
+  "description": {
+    "de": "Ein Open-Source-Klon von Rampart für bis zu vier Personen. Spielbar an einem Rechner oder über Netzwerk; im LAN hostet eine Person das Spiel, die anderen verbinden sich mit der lokalen Adresse.",
+    "en": "An open-source Rampart clone for up to four players. Play on one computer or over a network; for LAN games, one player hosts and others join using the host's local address.",
+    "fr": "Un clone open source de Rampart pour quatre personnes maximum. Jouable sur un même ordinateur ou en réseau ; en LAN, une personne héberge la partie et les autres rejoignent son adresse locale."
+  },
+  "publisher": "Karl Bartel",
+  "genre": "Strategy",
+  "lan_supported": true,
+  "max_players": "4",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/karlb/castle-combat",
+  "community_url": "https://github.com/karlb/castle-combat/issues",
+  "download_url": "https://github.com/karlb/castle-combat#installation",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/C.html#castle-combat",
+  "links": [
+    {
+      "label": "Project and installation",
+      "url": "https://github.com/karlb/castle-combat"
+    },
+    {
+      "label": "Source code",
+      "url": "https://github.com/karlb/castle-combat"
+    },
+    {
+      "label": "License and asset credits",
+      "url": "https://github.com/karlb/castle-combat/blob/main/LICENSE"
+    },
+    {
+      "label": "Issues",
+      "url": "https://github.com/karlb/castle-combat/issues"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/C.html#castle-combat"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

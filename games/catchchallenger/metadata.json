@@ -1,0 +1,70 @@
+{
+  "game_id": "catchchallenger",
+  "title": "CatchChallenger",
+  "description": {
+    "de": "Ein rundenbasiertes Kreaturen-Rollenspiel mit Erkundung, Handwerk und eigenem LAN-Server.",
+    "en": "A turn-based creature RPG with exploration, crafting, and a self-hosted LAN server.",
+    "fr": "Un jeu de rôle de capture de créatures au tour par tour avec exploration, artisanat et serveur LAN privé."
+  },
+  "publisher": "CatchChallenger Project",
+  "release_year": 2012,
+  "genre": "Role-playing game",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://catchchallenger.herman-brule.com/",
+  "download_url": "https://catchchallenger.herman-brule.com/download.html",
+  "page_url": "https://catchchallenger.herman-brule.com/rules.html",
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://catchchallenger.herman-brule.com/"
+    },
+    {
+      "label": "LAN and self-hosting information",
+      "url": "https://catchchallenger.herman-brule.com/rules.html"
+    },
+    {
+      "label": "Download",
+      "url": "https://catchchallenger.herman-brule.com/download.html"
+    },
+    {
+      "label": "Client and server source (GPL-3.0)",
+      "url": "https://github.com/alphaonex86/CatchChallenger"
+    },
+    {
+      "label": "Example datapack",
+      "url": "https://github.com/alphaonex86/CatchChallenger-datapack"
+    }
+  ],
+  "category": "RPG",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

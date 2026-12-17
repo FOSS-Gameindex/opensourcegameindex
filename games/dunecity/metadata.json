@@ -1,16 +1,18 @@
 {
   "game_id": "dunecity",
-  "title": "Dune City / Legacy",
-  "description":   {
-    "de": "Ein quelloffenes Remake von Dune II mit LAN- und Internet-Mehrspieler.",
-    "en": "An open-source remake of Dune II with LAN and internet multiplayer support.",
-    "fr": "Un remake open source de Dune II avec multijoueur en réseau local et sur Internet."
+  "title": "Dune City / Dune Legacy",
+  "description": {
+    "de": "Open-Source-Remake von Dune II mit LAN-Mehrspieler, direkter IP-Verbindung und gemeinsam spielbarer Kampagne.",
+    "en": "Open-source Dune II remake with LAN multiplayer, direct-IP connections, and cooperative campaigns.",
+    "fr": "Remake open source de Dune II avec multijoueur en réseau local, connexion directe par IP et campagnes coopératives."
   },
   "publisher": "Dune Legacy Team",
   "genre": "Real-time strategy",
   "lan_supported": true,
   "max_players": "8",
-  "runtime_support": ["native"],
+  "runtime_support": [
+    "native"
+  ],
   "website_url": "https://dunelegacy.com/",
   "community_url": "https://dunelegacy.com/metaserver/",
   "download_url": "https://dunelegacy.sourceforge.net/website/downloads.html",
@@ -26,16 +28,23 @@
       "url": "https://dunelegacy.com/"
     },
     {
+      "label": "LAN and co-op guide",
+      "url": "https://dunelegacy.com/coop.html"
+    },
+    {
       "label": "Downloads",
       "url": "https://dunelegacy.sourceforge.net/website/downloads.html"
     },
     {
-      "label": "Gallery",
-      "url": "https://dunelegacy.sourceforge.net/website/gallery.html"
+      "label": "Source code",
+      "url": "https://github.com/dunecity-project/dunecity"
+    },
+    {
+      "label": "Release history",
+      "url": "https://dunelegacy.com/changelog.html"
     }
   ],
   "category": "Strategy",
-
   "version": "",
   "game_provider_type": "",
   "runner": "",
@@ -60,5 +69,9 @@
   },
   "size_gb": null,
   "master_required": null,
-  "game_start": {"file": "","args": []}
+  "game_start": {
+    "file": "",
+    "args": []
+  },
+  "page_url": "https://dunelegacy.com/coop.html"
 }

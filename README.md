@@ -2,6 +2,8 @@
 
 Public, reviewable metadata for open-source games.
 
+This catalog is a side project alongside [Open Source Game List](https://trilarion.github.io/opensourcegames/index.html), a broader directory of open-source games.
+
 This repository is a public source for a broader open-source game catalog that can also be consumed by tools like LANLauncherNG.
 
 What this repository provides:

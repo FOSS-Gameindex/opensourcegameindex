@@ -1,0 +1,73 @@
+{
+  "game_id": "2004scape",
+  "title": "2004Scape (Lost City)",
+  "description": {
+    "de": "Quelloffenes Remake von RuneScape 2 (Stand Mai 2004) mit selbst hostbarem Spielserver und integriertem Webclient. Im LAN verbinden sich Spieler über die lokale Adresse des Hosts. Das Projekt bildet kommerzielle RuneScape-Inhalte nach.",
+    "en": "Open-source recreation of RuneScape 2 as of May 2004, with a self-hostable game server and built-in web client. Players on a LAN connect using the host's local address. The project recreates commercial RuneScape content.",
+    "fr": "Recréation open source de RuneScape 2 dans sa version de mai 2004, avec serveur auto-hébergeable et client web intégré. Les joueurs du réseau local se connectent à l'adresse locale de l'hôte. Le projet recrée des contenus commerciaux de RuneScape."
+  },
+  "publisher": "Lost City contributors",
+  "release_year": 2023,
+  "genre": "MMORPG",
+  "lan_supported": true,
+  "max_players": "Unspecified; server capacity dependent",
+  "website_url": "https://2004scape.org/",
+  "community_url": "https://lostcity.rs/",
+  "download_url": "https://github.com/LostCityRS/Server",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/0.html#2004scape",
+  "links": [
+    {
+      "label": "Current project, self-hosting setup and web client (MIT)",
+      "url": "https://github.com/LostCityRS/Server"
+    },
+    {
+      "label": "Original server repository (archived)",
+      "url": "https://github.com/2004scape/Server"
+    },
+    {
+      "label": "2004Scape website",
+      "url": "https://2004scape.org/"
+    },
+    {
+      "label": "Project background",
+      "url": "https://lostcity.rs/t/faq-what-is-lost-city/16"
+    },
+    {
+      "label": "LAN setup example",
+      "url": "https://www.youtube.com/watch?v=6wYzK1IZ_z8"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/0.html#2004scape"
+    }
+  ],
+  "category": "Role-playing",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

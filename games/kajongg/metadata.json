@@ -1,0 +1,68 @@
+{
+  "game_id": "kajongg",
+  "title": "Kajongg",
+  "description": {
+    "de": "Mahjong-Spiel für vier Personen mit einem selbst hostbaren Server für Mehrspielerpartien im LAN.",
+    "en": "A four-player Mahjong game with a self-hostable server for multiplayer sessions over LAN.",
+    "fr": "Un jeu de Mahjong pour quatre joueurs avec un serveur hébergeable pour des parties multijoueur en LAN."
+  },
+  "publisher": "KDE",
+  "genre": "Board game",
+  "lan_supported": true,
+  "max_players": "4 per table",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://apps.kde.org/kajongg/",
+  "community_url": "https://discord.gg/kCAB2CMswd",
+  "download_url": "https://apps.kde.org/kajongg/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/K.html#kajongg",
+  "links": [
+    {
+      "label": "KDE application page and downloads",
+      "url": "https://apps.kde.org/kajongg/"
+    },
+    {
+      "label": "LAN and server setup guide",
+      "url": "https://docs.kde.org/trunk_kf6/en/kajongg/kajongg/humanplay.html"
+    },
+    {
+      "label": "Player handbook",
+      "url": "https://docs.kde.org/trunk_kf6/en/kajongg/kajongg/interface.html"
+    },
+    {
+      "label": "Source code",
+      "url": "https://invent.kde.org/games/kajongg"
+    }
+  ],
+  "category": "Board",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  },
+  "release_year": 2009
+}

@@ -1,0 +1,75 @@
+{
+  "game_id": "galaxy-forces-v2",
+  "title": "Galaxy Forces V2",
+  "description": {
+    "de": "Open-Source-2D-Weltraumspiel mit Rennen, Dogfights und kooperativen Missionen. Für LAN-Partien verbindet man sich über die IP-Adresse mit einem lokalen Server; der Server nutzt TCP-Port 1999.",
+    "en": "Open-source 2D space game with races, dogfights and cooperative missions. For LAN play, connect to a local server by IP address; the server uses TCP port 1999.",
+    "fr": "Jeu spatial 2D open source avec courses, combats et missions coopératives. Pour jouer en LAN, connectez-vous à un serveur local par adresse IP ; le serveur utilise le port TCP 1999."
+  },
+  "publisher": "Galaxy Forces V2 contributors",
+  "release_year": 2001,
+  "genre": "2D space shooter",
+  "lan_supported": true,
+  "runtime_support": [
+    "native",
+    "wine"
+  ],
+  "website_url": "https://galaxyv2.sourceforge.io/",
+  "download_url": "https://sourceforge.net/projects/galaxyv2/files/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/G.html#galaxy_forces_v2",
+  "links": [
+    {
+      "label": "Official project page and game instructions",
+      "url": "https://galaxyv2.sourceforge.io/"
+    },
+    {
+      "label": "SourceForge project and downloads",
+      "url": "https://sourceforge.net/projects/galaxyv2/files/"
+    },
+    {
+      "label": "Official code and build instructions",
+      "url": "https://sourceforge.net/p/galaxyv2/code/HEAD/tree/"
+    },
+    {
+      "label": "Official project wiki",
+      "url": "https://sourceforge.net/p/galaxyv2/wiki/Home/"
+    },
+    {
+      "label": "Networking implementation notes",
+      "url": "https://galaxyv2.sourceforge.io/implementation.html"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/G.html#galaxy_forces_v2"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

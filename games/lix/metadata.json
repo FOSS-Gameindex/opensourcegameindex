@@ -1,0 +1,77 @@
+{
+  "game_id": "lix",
+  "title": "Lix",
+  "description": {
+    "de": "Ein kostenloses, quelloffenes Echtzeit-Knobelspiel mit privaten Netzwerkpartien und eigenem Mehrspieler-Server.",
+    "en": "A free, open-source real-time puzzle game with private network matches and a standalone multiplayer server.",
+    "fr": "Un jeu de réflexion en temps réel gratuit et open source, avec des parties réseau privées et un serveur multijoueur autonome."
+  },
+  "publisher": "SimonN",
+  "genre": "Puzzle",
+  "lan_supported": true,
+  "max_players": "8",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.lixgame.com/",
+  "download_url": "https://github.com/SimonN/LixD/releases",
+  "community_url": "https://www.lemmingsforums.net/index.php?board=8.0",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/L.html#lix",
+  "media": {
+    "image_url": "https://www.lixgame.com/img/lix-d-screenshot.png",
+    "image_source_url": "https://www.lixgame.com/",
+    "video_url": "https://www.youtube.com/watch?v=e35LjKmwRUE",
+    "video_title": "Lix - How To Play, Game Features, Tips & Tricks!"
+  },
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://www.lixgame.com/"
+    },
+    {
+      "label": "Downloads and releases",
+      "url": "https://github.com/SimonN/LixD/releases"
+    },
+    {
+      "label": "Network multiplayer and server instructions",
+      "url": "https://github.com/SimonN/LixD"
+    },
+    {
+      "label": "Source (CC0)",
+      "url": "https://github.com/SimonN/LixD"
+    },
+    {
+      "label": "Community forum",
+      "url": "https://www.lemmingsforums.net/index.php?board=8.0"
+    }
+  ],
+  "category": "Puzzle",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

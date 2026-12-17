@@ -1,0 +1,79 @@
+{
+  "game_id": "flightgear",
+  "title": "FlightGear",
+  "description": {
+    "de": "Ein aktiv entwickelter Open-Source-Flugsimulator mit Netzwerk-Multiplayer. Über einen privaten Multiplayer-Server und direkte IP-/Port-Konfiguration können mehrere Piloten im selben LAN gemeinsam fliegen.",
+    "en": "An actively developed open-source flight simulator with network multiplayer. Players can fly together over a private multiplayer server and direct IP/port configuration on the same LAN.",
+    "fr": "Un simulateur de vol open source activement développé avec multijoueur en réseau. Plusieurs pilotes peuvent voler ensemble sur le même LAN via un serveur privé et une configuration directe par IP/port."
+  },
+  "publisher": "The FlightGear project",
+  "release_year": 2026,
+  "genre": "Flight simulator",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.flightgear.org/",
+  "community_url": "https://forum.flightgear.org/",
+  "download_url": "https://www.flightgear.org/download/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/F.html#flightgear",
+  "links": [
+    {
+      "label": "Official project site",
+      "url": "https://www.flightgear.org/"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://www.flightgear.org/download/"
+    },
+    {
+      "label": "Multiplayer setup guide",
+      "url": "https://wiki.flightgear.org/Howto:Multiplayer"
+    },
+    {
+      "label": "Set up a multiplayer server",
+      "url": "https://wiki.flightgear.org/Howto:Set_up_a_multiplayer_server"
+    },
+    {
+      "label": "Source code (GPL-2)",
+      "url": "https://gitlab.com/flightgear/flightgear"
+    },
+    {
+      "label": "Community forum",
+      "url": "https://forum.flightgear.org/"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/F.html#flightgear"
+    }
+  ],
+  "category": "Simulation",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

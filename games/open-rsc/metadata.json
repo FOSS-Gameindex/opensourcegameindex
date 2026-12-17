@@ -1,0 +1,72 @@
+{
+  "game_id": "open-rsc",
+  "title": "Open RSC",
+  "description": {
+    "de": "Open-Source-Nachbau von RuneScape Classic mit lokal betreibbarem Spielserver für eigene Mehrspielerwelten.",
+    "en": "An open-source recreation of RuneScape Classic with a self-hostable game server for private multiplayer worlds.",
+    "fr": "Une recréation open source de RuneScape Classic avec un serveur de jeu hébergeable pour des mondes multijoueur privés."
+  },
+  "publisher": "OpenRSC Project",
+  "genre": "MMORPG",
+  "lan_supported": true,
+  "max_players": "8 by default; configurable",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://rsc.vet/",
+  "community_url": "https://discord.com/invite/openrsc",
+  "download_url": "https://github.com/Open-RSC/Core-Framework",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/O.html#open_rsc",
+  "links": [
+    {
+      "label": "Project website",
+      "url": "https://rsc.vet/"
+    },
+    {
+      "label": "Source and downloads",
+      "url": "https://github.com/Open-RSC/Core-Framework"
+    },
+    {
+      "label": "Linux setup guide",
+      "url": "https://github.com/Open-RSC/Core-Framework/blob/develop/Linux%20Getting%20Started%20Guide.md"
+    },
+    {
+      "label": "Self-hosted server guide",
+      "url": "https://rsc.vet/wiki/index.php?title=Running_your_own_server"
+    },
+    {
+      "label": "Discord",
+      "url": "https://discord.com/invite/openrsc"
+    }
+  ],
+  "category": "RPG",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  },
+  "release_year": 2018
+}

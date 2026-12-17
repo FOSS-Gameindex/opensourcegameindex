@@ -1,0 +1,76 @@
+{
+  "game_id": "forge",
+  "title": "Forge",
+  "description": {
+    "de": "Eine quelloffene, inoffizielle Regel-Engine für Magic: The Gathering. Spiele allein gegen die KI oder in LAN-Partien mit bis zu acht Spielern.",
+    "en": "An open-source, unofficial rules engine for Magic: The Gathering. Play solo against AI or in LAN matches with up to eight players.",
+    "fr": "Un moteur de règles open source et non officiel pour Magic: The Gathering. Jouez seul contre l'IA ou en réseau local jusqu'à huit joueurs."
+  },
+  "publisher": "Card-Forge community",
+  "genre": "Collectible card game",
+  "lan_supported": true,
+  "max_players": "8",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://card-forge.github.io/forge/",
+  "community_url": "https://github.com/Card-Forge/forge/discussions",
+  "discord_url": "https://discord.com/invite/HcPJNyD66a",
+  "download_url": "https://github.com/Card-Forge/forge/releases/latest",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/F.html#forge",
+  "links": [
+    {
+      "label": "Project website",
+      "url": "https://card-forge.github.io/forge/"
+    },
+    {
+      "label": "LAN and network play guide",
+      "url": "https://github.com/Card-Forge/forge/wiki/Network-Play"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://github.com/Card-Forge/forge/releases/latest"
+    },
+    {
+      "label": "Source code and GPL-3.0 license",
+      "url": "https://github.com/Card-Forge/forge"
+    },
+    {
+      "label": "Community discussions",
+      "url": "https://github.com/Card-Forge/forge/discussions"
+    },
+    {
+      "label": "Discord",
+      "url": "https://discord.com/invite/HcPJNyD66a"
+    }
+  ],
+  "category": "Card",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

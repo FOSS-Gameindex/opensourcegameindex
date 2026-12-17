@@ -1,0 +1,67 @@
+{
+  "game_id": "free-allegiance",
+  "title": "Free Allegiance",
+  "description": {
+    "de": "Quelloffene Community-Fortführung von Allegiance: ein Multiplayer-Weltraumspiel aus Echtzeitstrategie und direktem Raumkampf. Mit AllSrvUI lassen sich LAN-Spiele hosten.",
+    "en": "Open-source community continuation of Allegiance, a multiplayer space game combining real-time strategy and direct space combat. LAN games can be hosted with AllSrvUI.",
+    "fr": "Continuation communautaire open source d'Allegiance, un jeu spatial multijoueur mêlant stratégie en temps réel et combat spatial direct. Les parties en réseau local peuvent être hébergées avec AllSrvUI."
+  },
+  "publisher": "Free Allegiance community",
+  "genre": "Real-time strategy / space combat",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/FreeAllegiance/Allegiance",
+  "community_url": "https://github.com/FreeAllegiance/Allegiance",
+  "discord_url": "https://discord.gg/TXGmynB",
+  "download_url": "https://store.steampowered.com/app/700480/Microsoft_Allegiance/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/F.html#free_allegiance",
+  "links": [
+    {
+      "label": "Project, client and server source (MIT)",
+      "url": "https://github.com/FreeAllegiance/Allegiance"
+    },
+    {
+      "label": "LAN capability and server update notes",
+      "url": "https://store.steampowered.com/oldnews/?appgroupname=Microsoft+Allegiance&appids=700480&enddate=1577865600&feed=steam_community_announcements"
+    },
+    {
+      "label": "Free Steam client",
+      "url": "https://store.steampowered.com/app/700480/Microsoft_Allegiance/"
+    },
+    {
+      "label": "Discord community",
+      "url": "https://discord.gg/TXGmynB"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

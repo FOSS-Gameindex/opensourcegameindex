@@ -1,0 +1,67 @@
+{
+  "game_id": "spring-1944",
+  "title": "Spring: 1944",
+  "description": {
+    "de": "Ein groß angelegtes WWII-Strategiespiel für die Spring-Engine. Für LAN-Partien wird ein lokaler Spring-Lobbyserver benötigt; die Spieler verbinden sich mit dessen LAN-Adresse und hosten anschließend eine Schlacht. Der Spielcode steht unter GPL-2.0, die Assets unter CC BY-NC 3.0.",
+    "en": "A large-scale WWII RTS for the Spring engine. LAN sessions use a locally hosted Spring lobby server; players connect to its LAN address before hosting a battle. The game code is GPL-2.0, while the assets are CC BY-NC 3.0.",
+    "fr": "Un jeu de stratégie WWII à grande échelle pour le moteur Spring. Les parties en réseau local nécessitent un serveur de lobby Spring hébergé localement ; les joueurs s'y connectent via son adresse LAN avant d'héberger une bataille. Le code est sous GPL-2.0 et les ressources sous CC BY-NC 3.0."
+  },
+  "publisher": "Spring: 1944 Project",
+  "genre": "Real-time strategy",
+  "lan_supported": true,
+  "max_players": "Double-digit; game and engine dependent",
+  "runtime_support": [
+    "native",
+    "wine"
+  ],
+  "website_url": "https://spring1944.net/",
+  "download_url": "https://spring1944.net/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/S.html#spring_1944",
+  "links": [
+    {
+      "label": "Website and game information",
+      "url": "https://spring1944.net/"
+    },
+    {
+      "label": "Source (GPL-2.0 code; CC BY-NC 3.0 assets)",
+      "url": "https://github.com/spring1944/spring1944"
+    },
+    {
+      "label": "Spring LAN setup guide",
+      "url": "https://github.com/beyond-all-reason/springrts_engine_wiki_mirror/wiki/Spring_on_a_LAN"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/S.html#spring_1944"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

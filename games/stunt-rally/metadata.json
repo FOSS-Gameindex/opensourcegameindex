@@ -1,0 +1,66 @@
+{
+  "game_id": "stunt-rally",
+  "title": "Stunt Rally",
+  "description": {
+    "de": "Ein 3D-Rallyespiel mit direkter Netzwerkverbindung über das lokale Netzwerk. Das aktuelle Projekt Stunt Rally 3 nahm die Entwicklung im November 2026 wieder auf.",
+    "en": "A 3D rally racing game with direct-connect multiplayer over the local network. The current Stunt Rally 3 project resumed development in November 2026.",
+    "fr": "Un jeu de rallye 3D avec multijoueur par connexion directe sur le réseau local. Le projet actuel Stunt Rally 3 a repris son développement en novembre 2026."
+  },
+  "publisher": "Stunt Rally Project",
+  "genre": "Racing",
+  "lan_supported": true,
+  "runtime_support": [
+    "native",
+    "wine"
+  ],
+  "website_url": "https://cryham.org/stuntrally/",
+  "download_url": "https://cryham.org/stuntrally/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/S.html#stunt_rally",
+  "links": [
+    {
+      "label": "Website and downloads",
+      "url": "https://cryham.org/stuntrally/"
+    },
+    {
+      "label": "Multiplayer guide",
+      "url": "https://github.com/stuntrally/stuntrally3/blob/main/docs/Multiplayer.md"
+    },
+    {
+      "label": "Source (GPL-3.0)",
+      "url": "https://github.com/stuntrally/stuntrally3"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/S.html#stunt_rally"
+    }
+  ],
+  "category": "Racing",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

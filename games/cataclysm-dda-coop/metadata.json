@@ -1,0 +1,80 @@
+{
+  "game_id": "cataclysm-dda-coop",
+  "title": "Cataclysm: Dark Days Ahead CO-OP",
+  "description": {
+    "de": "Zwei-Personen-Co-op-Fork von Cataclysm: Dark Days Ahead. Ein Spieler hostet eine Welt; der zweite verbindet sich im selben LAN über die lokale IP des Hosts.",
+    "en": "A two-player co-op fork of Cataclysm: Dark Days Ahead. One player hosts a world; the second joins over the same LAN using the host’s local IP.",
+    "fr": "Un fork coop à deux joueurs de Cataclysm: Dark Days Ahead. Un joueur héberge un monde et le second le rejoint sur le même réseau local avec l’adresse IP locale de l’hôte."
+  },
+  "publisher": "CDDA CO-OP contributors",
+  "genre": "Roguelike survival RPG",
+  "lan_supported": true,
+  "max_players": "2",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://cddacoop.com/",
+  "community_url": "https://cddacoop.com/discord",
+  "discord_url": "https://discord.gg/MzBD4v3xAU",
+  "download_url": "https://cddacoop.com/#download",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/C.html#cataclysm_dark_days_ahead",
+  "links": [
+    {
+      "label": "Project and player guide",
+      "url": "https://cddacoop.com/"
+    },
+    {
+      "label": "Download",
+      "url": "https://cddacoop.com/#download"
+    },
+    {
+      "label": "Source",
+      "url": "https://github.com/busterbogheart/Cataclysm-DDA-multi"
+    },
+    {
+      "label": "Issues",
+      "url": "https://github.com/busterbogheart/Cataclysm-DDA-multi/issues"
+    },
+    {
+      "label": "Community",
+      "url": "https://cddacoop.com/discord"
+    },
+    {
+      "label": "Upstream Cataclysm: Dark Days Ahead",
+      "url": "https://github.com/CleverRaven/Cataclysm-DDA"
+    },
+    {
+      "label": "License",
+      "url": "https://github.com/busterbogheart/Cataclysm-DDA-multi/blob/master/LICENSE.txt"
+    }
+  ],
+  "category": "Role-playing",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "game_id": "xconq",
+  "title": "Xconq",
+  "description": {
+    "de": "Freies, rundenbasiertes Strategiespiel-System mit zahlreichen Szenarien und bis zu 31 menschlichen oder KI-gesteuerten Seiten. Der gepflegte Fork unterstützt Peer-to-Peer-Netzwerkpartien über Hostname und TCP-Port; der Netzwerkcode ist laut Maintainer nur für vertrauenswürdige LAN-Mitspieler gedacht.",
+    "en": "Free turn-based strategy game system with many scenarios and up to 31 human or AI sides. The maintained fork supports peer-to-peer games by hostname and TCP port; maintainers say its networking should only be used with trusted LAN peers.",
+    "fr": "Système de stratégie au tour par tour libre proposant de nombreux scénarios et jusqu'à 31 camps humains ou contrôlés par l'IA. Le fork maintenu permet des parties pair à pair via nom d'hôte et port TCP ; ses mainteneurs recommandent de limiter le réseau aux partenaires de confiance sur le LAN."
+  },
+  "publisher": "Xconq contributors",
+  "release_year": 1987,
+  "genre": "Turn-based strategy",
+  "lan_supported": true,
+  "max_players": "31 sides (human and AI combined)",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://xconq.sourceforge.net/",
+  "community_url": "https://github.com/brentjohnson/xconq/issues",
+  "download_url": "https://github.com/brentjohnson/xconq",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/X.html#xconq",
+  "links": [
+    {
+      "label": "Project website",
+      "url": "https://xconq.sourceforge.net/"
+    },
+    {
+      "label": "Maintained source fork (GPL-2.0)",
+      "url": "https://github.com/brentjohnson/xconq"
+    },
+    {
+      "label": "Network game manual",
+      "url": "https://sourceware.org/xconq/manual/xconq_40.html"
+    },
+    {
+      "label": "LAN network security review",
+      "url": "https://github.com/brentjohnson/xconq/blob/master/doc/net-security-review.md"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/X.html#xconq"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

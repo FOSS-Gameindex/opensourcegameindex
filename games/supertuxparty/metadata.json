@@ -1,0 +1,69 @@
+{
+  "game_id": "supertuxparty",
+  "title": "SuperTuxParty",
+  "description": {
+    "de": "Ein quelloffenes Partyspiel im Stil von Mario Party. Mehrspielerpartien laufen über einen Server; hoste ihn im lokalen Netzwerk und trage dessen LAN-Adresse im Spiel ein.",
+    "en": "An open-source party game inspired by Mario Party. Multiplayer runs through a server; host one on the local network and add its LAN address in the game.",
+    "fr": "Un jeu de fête open source inspiré de Mario Party. Le multijoueur passe par un serveur que l'on peut héberger sur le réseau local et ajouter dans le jeu avec son adresse LAN."
+  },
+  "publisher": "SuperTuxParty Project",
+  "genre": "Party",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://supertux.party/",
+  "download_url": "https://supertux.party/download/latest/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/S.html#supertuxparty",
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://supertux.party/"
+    },
+    {
+      "label": "Downloads for Windows, macOS, Linux and server",
+      "url": "https://supertux.party/download/latest/"
+    },
+    {
+      "label": "Source code (GPL-3.0)",
+      "url": "https://gitlab.com/SuperTuxParty/SuperTuxParty"
+    },
+    {
+      "label": "Online multiplayer and self-hosted server announcement",
+      "url": "https://supertux.party/posts/beta-v1.0-release-candidate/"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/S.html#supertuxparty"
+    }
+  ],
+  "category": "Party",
+  "version": "Alpha v1.0 release candidate",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": false,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

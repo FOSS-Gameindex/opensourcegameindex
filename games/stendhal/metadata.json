@@ -1,0 +1,78 @@
+{
+  "game_id": "stendhal",
+  "title": "Stendhal",
+  "description": {
+    "de": "Open-Source-MMORPG mit selbst hostbarem Spielserver. Für eine private Runde verbinden sich Clients manuell mit der lokalen IP des Servers; eine automatische LAN-Suche ist nicht dokumentiert.",
+    "en": "An open-source MMORPG with a self-hostable game server. For a private session, clients connect manually to the server’s local IP; automatic LAN discovery is not documented.",
+    "fr": "Un MMORPG open source avec serveur de jeu auto-hébergeable. Pour une partie privée, les clients se connectent manuellement à l’adresse IP locale du serveur ; la recherche automatique sur le LAN n’est pas documentée."
+  },
+  "publisher": "Arianne Project",
+  "genre": "MMORPG",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://stendhalgame.org/",
+  "community_url": "https://stendhalgame.org/wiki/Ask_For_Help",
+  "download_url": "https://stendhalgame.org/download.html",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/S.html#stendhal",
+  "links": [
+    {
+      "label": "Project website",
+      "url": "https://stendhalgame.org/"
+    },
+    {
+      "label": "Desktop, Android, and server downloads",
+      "url": "https://stendhalgame.org/download.html"
+    },
+    {
+      "label": "Self-hosted server guide",
+      "url": "https://stendhalgame.org/wiki/Host_a_Stendhal_Server"
+    },
+    {
+      "label": "Linux localhost server guide",
+      "url": "https://stendhalgame.org/wiki/StendhalLocalhostServerOnLinux"
+    },
+    {
+      "label": "Server configuration",
+      "url": "https://stendhalgame.org/wiki/Configuration_file_server.ini"
+    },
+    {
+      "label": "Source (GPL-2.0+ for Java client and server)",
+      "url": "https://github.com/arianne/stendhal"
+    },
+    {
+      "label": "Help and community",
+      "url": "https://stendhalgame.org/wiki/Ask_For_Help"
+    }
+  ],
+  "category": "Role-playing",
+  "version": "1.49.1",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

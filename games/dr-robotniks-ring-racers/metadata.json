@@ -1,0 +1,74 @@
+{
+  "game_id": "dr-robotniks-ring-racers",
+  "title": "Dr. Robotnik's Ring Racers",
+  "description": {
+    "de": "Ein quelloffenes Kart-Rennspiel mit lokalem und Online-Mehrspieler; die Entwickler dokumentieren LAN-spezifisches Verhalten für gehostete Partien.",
+    "en": "An open-source kart racer with local and online multiplayer; the developers document LAN-specific behavior for hosted games.",
+    "fr": "Un jeu de course de karts open source avec multijoueur local et en ligne ; les développeurs documentent le comportement spécifique au LAN des parties hébergées."
+  },
+  "publisher": "Kart Krew Dev",
+  "release_year": 2024,
+  "genre": "Kart racing",
+  "lan_supported": true,
+  "max_players": "16",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.kartkrew.org/",
+  "community_url": "https://kartkrew.org/discord",
+  "download_url": "https://github.com/KartKrewDev/RingRacers/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/D.html#dr_robotniks_ring_racers",
+  "media": {
+    "image_url": "https://www.kartkrew.org/news/media/25preview/Co-Op%20Image%201.jpg",
+    "image_source_url": "https://www.kartkrew.org/news/2026-11-17_dr-robotniks-ring-racers-version-25-sneak-peek.html",
+    "video_url": "https://www.youtube.com/watch?v=KvAJCrdhrrQ",
+    "video_title": "Dr. Robotnik's Ring Racers - Promo (2024)"
+  },
+  "links": [
+    {
+      "label": "Website and downloads",
+      "url": "https://www.kartkrew.org/"
+    },
+    {
+      "label": "LAN and multiplayer notes",
+      "url": "https://www.kartkrew.org/news/2025-11-02_dr-robotniks-ring-racers-version-24.html"
+    },
+    {
+      "label": "Community",
+      "url": "https://kartkrew.org/discord"
+    },
+    {
+      "label": "Source",
+      "url": "https://github.com/KartKrewDev/RingRacers"
+    }
+  ],
+  "category": "Racing",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

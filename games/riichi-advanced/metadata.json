@@ -1,0 +1,72 @@
+{
+  "game_id": "riichi-advanced",
+  "title": "Riichi Advanced",
+  "description": {
+    "de": "Erweiterbares Mahjong-Webspiel mit öffentlichen und privaten Mehrspieler-Räumen. Der Phoenix-Server lässt sich im LAN selbst hosten; Mitspieler verbinden sich per Browser. Die Varianten unterstützen unterschiedliche Spielerzahlen, meist zwei bis vier.",
+    "en": "An extensible mahjong web game with public and private multiplayer rooms. Its Phoenix server can be self-hosted on a LAN; players join in a browser. Rulesets support different player counts, commonly two to four.",
+    "fr": "Jeu de mahjong web extensible avec salons multijoueurs publics et privés. Son serveur Phoenix peut être auto-hébergé sur un réseau local ; les joueurs le rejoignent avec un navigateur. Les variantes acceptent différents nombres de joueurs, généralement de deux à quatre."
+  },
+  "publisher": "Riichi Advanced contributors",
+  "genre": "Mahjong",
+  "lan_supported": true,
+  "max_players": "4 (varies by ruleset)",
+  "website_url": "https://riichiadvanced.com/",
+  "community_url": "https://discord.gg/5QQHmZQavP",
+  "download_url": "https://github.com/EpicOrange/riichi_advanced",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/R.html#riichi_advanced",
+  "links": [
+    {
+      "label": "Play online",
+      "url": "https://riichiadvanced.com/"
+    },
+    {
+      "label": "Source code (AGPL-3.0)",
+      "url": "https://github.com/EpicOrange/riichi_advanced"
+    },
+    {
+      "label": "Self-host installation guide",
+      "url": "https://github.com/EpicOrange/riichi_advanced/blob/main/INSTALL.md"
+    },
+    {
+      "label": "Server LAN binding configuration",
+      "url": "https://github.com/EpicOrange/riichi_advanced/blob/main/config/dev.exs"
+    },
+    {
+      "label": "Discord community",
+      "url": "https://discord.gg/5QQHmZQavP"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/R.html#riichi_advanced"
+    }
+  ],
+  "category": "Puzzle",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

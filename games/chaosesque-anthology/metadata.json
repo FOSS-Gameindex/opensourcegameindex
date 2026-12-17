@@ -1,0 +1,70 @@
+{
+  "game_id": "chaosesque-anthology",
+  "title": "Chaos Esque Anthology",
+  "description": {
+    "de": "Eigenständiges, auf Xonotic basierendes FPS-Sandbox-Spiel mit zusätzlichen Waffen, Fahrzeugen, Bau-, Zauber- und Spielmodi. Unterstützt Mehrspieler über LAN und Internet.",
+    "en": "A standalone Xonotic-based FPS sandbox with expanded weapons, vehicles, building, spells and game modes. Supports multiplayer over LAN and the internet.",
+    "fr": "Un bac à sable FPS autonome basé sur Xonotic, avec des armes, véhicules, construction, sorts et modes de jeu supplémentaires. Le multijoueur fonctionne en LAN et sur Internet."
+  },
+  "publisher": "Chaos Esque Team",
+  "genre": "First-person shooter",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://sourceforge.net/projects/chaosesqueanthology/",
+  "community_url": "https://sourceforge.net/p/chaosesqueanthology/discussion/",
+  "download_url": "https://sourceforge.net/projects/chaosesqueanthology/files/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/C.html#chaos_esque_anthology",
+  "links": [
+    {
+      "label": "Project page",
+      "url": "https://sourceforge.net/projects/chaosesqueanthology/"
+    },
+    {
+      "label": "Downloads (two volumes)",
+      "url": "https://sourceforge.net/projects/chaosesqueanthology/files/"
+    },
+    {
+      "label": "Source",
+      "url": "https://github.com/MikeeUSA/ChaosEsque-Anthology"
+    },
+    {
+      "label": "LAN menu evidence",
+      "url": "https://github.com/MikeeUSA/ChaosEsque-Anthology/blob/main/tooltips.db"
+    },
+    {
+      "label": "Community discussion",
+      "url": "https://sourceforge.net/p/chaosesqueanthology/discussion/"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

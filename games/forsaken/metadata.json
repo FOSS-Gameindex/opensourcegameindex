@@ -1,0 +1,72 @@
+{
+  "game_id": "forsaken",
+  "title": "Forsaken",
+  "description": {
+    "de": "Aktiver Community-Port des 6DoF-Shooters Forsaken (1998) mit Peer-to-Peer-LAN-Partien. Spieler können die lokale IP des Hosts direkt eingeben.",
+    "en": "An actively maintained community port of the 6DoF shooter Forsaken (1998), with peer-to-peer LAN matches. Players can enter the host's local IP directly.",
+    "fr": "Un port communautaire maintenu du jeu de tir 6DoF Forsaken (1998), avec des parties en réseau local pair-à-pair. Les joueurs peuvent saisir directement l'adresse IP locale de l'hôte."
+  },
+  "publisher": "ForsakenX community",
+  "release_year": 1998,
+  "genre": "6DoF first-person shooter",
+  "lan_supported": true,
+  "runtime_support": [
+    "native",
+    "wine"
+  ],
+  "website_url": "https://forsakenx.github.io/",
+  "community_url": "https://github.com/ForsakenX/forsaken/issues",
+  "download_url": "https://github.com/ForsakenX/forsaken/wiki/Download-and-installation",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/F.html#forsaken",
+  "links": [
+    {
+      "label": "Project website",
+      "url": "https://forsakenx.github.io/"
+    },
+    {
+      "label": "LAN and network FAQ",
+      "url": "https://github.com/ForsakenX/forsaken/wiki/Networking-faq"
+    },
+    {
+      "label": "Networking documentation",
+      "url": "https://github.com/ForsakenX/forsaken/wiki/Networking"
+    },
+    {
+      "label": "Downloads and installation",
+      "url": "https://github.com/ForsakenX/forsaken/wiki/Download-and-installation"
+    },
+    {
+      "label": "Source code and licensing information",
+      "url": "https://github.com/ForsakenX/forsaken"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

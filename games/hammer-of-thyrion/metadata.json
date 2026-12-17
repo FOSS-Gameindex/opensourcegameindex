@@ -1,0 +1,75 @@
+{
+  "game_id": "hammer-of-thyrion",
+  "title": "Hexen II: Hammer of Thyrion",
+  "description": {
+    "de": "GPL-2.0-Quellport von Hexen II mit Koop- und Wettkampfpartien im LAN für bis zu 16 Spieler. Eine kostenlose Demo ist verfügbar; für das Vollspiel und die Erweiterung werden die jeweiligen Spieldaten benötigt.",
+    "en": "GPL-2.0 source port of Hexen II with cooperative and competitive LAN multiplayer for up to 16 players. A free demo is available; the full game and expansion require their respective game data.",
+    "fr": "Port source GPL-2.0 de Hexen II avec multijoueur coopératif et compétitif en LAN jusqu’à 16 joueurs. Une démo gratuite est disponible ; le jeu complet et son extension nécessitent leurs fichiers de données respectifs."
+  },
+  "publisher": "Hammer of Thyrion contributors",
+  "genre": "First-person shooter",
+  "lan_supported": true,
+  "max_players": "16",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://uhexen2.sourceforge.net/",
+  "community_url": "https://sourceforge.net/projects/uhexen2/",
+  "download_url": "https://uhexen2.sourceforge.net/download.html",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/H.html#hammer_of_thyrion",
+  "links": [
+    {
+      "label": "Project website",
+      "url": "https://uhexen2.sourceforge.net/"
+    },
+    {
+      "label": "Downloads, including the free Hexen II demo",
+      "url": "https://uhexen2.sourceforge.net/download.html"
+    },
+    {
+      "label": "Networking and multiplayer documentation",
+      "url": "https://uhexen2.sourceforge.net/readme.html"
+    },
+    {
+      "label": "Source code and current development",
+      "url": "https://sourceforge.net/p/uhexen2/uhexen2/ci/master/tree/"
+    },
+    {
+      "label": "License",
+      "url": "https://sourceforge.net/p/uhexen2/uhexen2/ci/master/tree/docs/COPYING"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/H.html#hammer_of_thyrion"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "game_id": "openomf",
+  "title": "OpenOMF",
+  "description": {
+    "de": "Open-Source-Remake des Kampfspiels One Must Fall 2097 mit direktem Peer-to-Peer-Spiel über UDP im LAN. Benötigt die kostenlosen Original-Spieldaten.",
+    "en": "An open-source remake of One Must Fall 2097 with direct peer-to-peer UDP multiplayer over LAN. Requires the original game data, which is freeware.",
+    "fr": "Un remake open source de One Must Fall 2097 avec du multijoueur pair à pair direct en UDP sur réseau local. Nécessite les données originales du jeu, désormais gratuites."
+  },
+  "publisher": "OpenOMF Project",
+  "genre": "Fighting",
+  "lan_supported": true,
+  "max_players": "2",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.openomf.org/",
+  "download_url": "https://github.com/omf2097/openomf/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/O.html#openomf",
+  "links": [
+    {
+      "label": "Project website",
+      "url": "https://www.openomf.org/"
+    },
+    {
+      "label": "Downloads and releases",
+      "url": "https://github.com/omf2097/openomf/releases"
+    },
+    {
+      "label": "Peer-to-peer and network documentation",
+      "url": "https://github.com/omf2097/openomf/blob/master/NETWORKING.md"
+    },
+    {
+      "label": "Source (MIT)",
+      "url": "https://github.com/omf2097/openomf"
+    }
+  ],
+  "category": "Fighting",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

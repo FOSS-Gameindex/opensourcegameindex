@@ -1,0 +1,78 @@
+{
+  "game_id": "kam-remake",
+  "title": "KaM Remake",
+  "description": {
+    "de": "Echtzeit-Strategiespiel-Remake von Knights and Merchants mit LAN-Mehrspieler für bis zu 12 Spieler und zwei Zuschauer. Benötigt die Original-Spieldaten von The Peasants Rebellion.",
+    "en": "A real-time strategy remake of Knights and Merchants with LAN multiplayer for up to 12 players and two spectators. Requires the original The Peasants Rebellion game data.",
+    "fr": "Un remake de stratégie en temps réel de Knights and Merchants avec un mode multijoueur en LAN jusqu’à 12 joueurs et deux spectateurs. Nécessite les données originales de The Peasants Rebellion."
+  },
+  "publisher": "KaM Remake community",
+  "release_year": 2008,
+  "genre": "Real-time strategy",
+  "lan_supported": true,
+  "max_players": "12 players + 2 spectators",
+  "runtime_support": [
+    "native",
+    "wine"
+  ],
+  "website_url": "https://www.kamremake.com/",
+  "community_url": "https://discord.gg/UkkYceR",
+  "discord_url": "https://discord.gg/UkkYceR",
+  "download_url": "https://www.kamremake.com/download/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/K.html#kam_remake",
+  "links": [
+    {
+      "label": "Official website and current downloads",
+      "url": "https://www.kamremake.com/"
+    },
+    {
+      "label": "Dedicated server LAN instructions",
+      "url": "https://github.com/Kromster80/kam_remake/blob/master/Readme/Readme_eng.html"
+    },
+    {
+      "label": "Active development source repository",
+      "url": "https://github.com/reyandme/kam_remake"
+    },
+    {
+      "label": "Official release candidate announcement (2026)",
+      "url": "https://www.kamremake.com/2026/09/announcing-release-candidate/"
+    },
+    {
+      "label": "Community Discord",
+      "url": "https://discord.gg/UkkYceR"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/K.html#kam_remake"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "game_id": "doom-legacy",
+  "title": "Doom Legacy",
+  "description": {
+    "de": "GPL-lizenzierter Doom-Quellport mit kooperativem und kompetitivem LAN-Mehrspieler. Ein Server lässt sich im lokalen Netz automatisch finden oder per IP verbinden; Standard-Port ist UDP 5029. Bis zu 32 Spieler. Ein IWAD (Originaldaten oder freie Ersatzdaten wie FreeDoom) wird benötigt.",
+    "en": "GPL-licensed Doom source port with cooperative and competitive LAN multiplayer. Local servers can be discovered automatically or joined by IP; the default port is UDP 5029. Supports up to 32 players. An IWAD (original game data or a free replacement such as FreeDoom) is required.",
+    "fr": "Portage source de Doom sous licence GPL avec multijoueur coopératif et compétitif en réseau local. Les serveurs locaux sont détectés automatiquement ou accessibles par IP ; le port UDP par défaut est 5029. Jusqu’à 32 joueurs. Un IWAD (données originales ou remplacement libre comme FreeDoom) est nécessaire."
+  },
+  "publisher": "Doom Legacy contributors",
+  "genre": "First-person shooter",
+  "lan_supported": true,
+  "max_players": "32",
+  "runtime_support": [
+    "native",
+    "wine"
+  ],
+  "website_url": "https://doomlegacy.sourceforge.net/",
+  "community_url": "https://sourceforge.net/p/doomlegacy/discussion/",
+  "download_url": "https://sourceforge.net/projects/doomlegacy/files/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/D.html#doom_legacy",
+  "links": [
+    {
+      "label": "Official project site",
+      "url": "https://doomlegacy.sourceforge.net/"
+    },
+    {
+      "label": "Downloads and releases",
+      "url": "https://sourceforge.net/projects/doomlegacy/files/"
+    },
+    {
+      "label": "User manual with LAN setup and connection instructions",
+      "url": "https://doomlegacy.sourceforge.net/docs/legacy.html"
+    },
+    {
+      "label": "Install manual and IWAD requirements",
+      "url": "https://doomlegacy.sourceforge.net/docs/INSTALL.html"
+    },
+    {
+      "label": "Network changelog and compatibility notes",
+      "url": "https://doomlegacy.sourceforge.net/docs/whatsnew.html"
+    },
+    {
+      "label": "SourceForge project and GPL license details",
+      "url": "https://sourceforge.net/projects/doomlegacy/"
+    },
+    {
+      "label": "SourceForge discussion forum",
+      "url": "https://sourceforge.net/p/doomlegacy/discussion/"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

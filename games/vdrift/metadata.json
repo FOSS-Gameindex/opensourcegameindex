@@ -1,0 +1,65 @@
+{
+  "game_id": "vdrift",
+  "title": "VDrift",
+  "description": {
+    "de": "Eine quelloffene Fahrzeugsimulation mit Schwerpunkt auf Drift-Rennen. Netzwerk-Client und dedizierter Server ermöglichen Mehrspielerpartien über einen selbst gehosteten Server im LAN.",
+    "en": "An open-source driving simulator focused on drift racing. Its network client and dedicated server allow multiplayer races through a self-hosted server on a LAN.",
+    "fr": "Un simulateur de conduite open source axé sur le drift. Son client réseau et son serveur dédié permettent des courses multijoueur via un serveur auto-hébergé sur un réseau local."
+  },
+  "publisher": "VDrift Project",
+  "genre": "Racing simulation",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "http://vdrift.net/",
+  "download_url": "https://github.com/VDrift/vdrift",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/V.html#vdrift",
+  "links": [
+    {
+      "label": "Source code (GPL-3.0)",
+      "url": "https://github.com/VDrift/vdrift"
+    },
+    {
+      "label": "Network client and server code",
+      "url": "https://github.com/VDrift/vdrift/tree/master/src/net"
+    },
+    {
+      "label": "Build instructions",
+      "url": "https://github.com/VDrift/vdrift/blob/master/docs/Compiling.md"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/V.html#vdrift"
+    }
+  ],
+  "category": "Racing",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": false,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

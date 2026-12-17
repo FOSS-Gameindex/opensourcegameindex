@@ -1,0 +1,78 @@
+{
+  "game_id": "mah-jong",
+  "title": "Mah-Jong",
+  "description": {
+    "de": "Ein quelloffenes Client-Server-Spiel für klassisches chinesisches Mahjong. Hoste ein Spiel und lade bis zu drei weitere Spieler per TCP im LAN ein.",
+    "en": "An open-source client/server game of Chinese Classical Mahjong. Host a game and invite up to three other players over TCP on a LAN.",
+    "fr": "Un jeu de Mahjong chinois classique open source en mode client-serveur. Hébergez une partie et invitez jusqu'à trois autres joueurs en TCP sur un réseau local."
+  },
+  "publisher": "Julian Bradfield",
+  "genre": "Mahjong",
+  "lan_supported": true,
+  "max_players": "4",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://mahjong.julianbradfield.org/",
+  "download_url": "https://mahjong.julianbradfield.org/getting.html",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/M.html#mah-jong",
+  "links": [
+    {
+      "label": "Official project site and GPL source",
+      "url": "https://mahjong.julianbradfield.org/"
+    },
+    {
+      "label": "TCP multiplayer setup and player guide",
+      "url": "https://mahjong.julianbradfield.org/using.html"
+    },
+    {
+      "label": "Source code download, current version 1.17.2",
+      "url": "https://mahjong.julianbradfield.org/Source/mj-1.17.2-src.tar.gz"
+    },
+    {
+      "label": "News and release history",
+      "url": "https://mahjong.julianbradfield.org/news.html"
+    },
+    {
+      "label": "Linux binaries",
+      "url": "https://mahjong.julianbradfield.org/Linux/"
+    },
+    {
+      "label": "Windows binaries",
+      "url": "https://mahjong.julianbradfield.org/Windows/"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/M.html#mah-jong"
+    }
+  ],
+  "category": "Board",
+  "version": "1.17.2",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "game_id": "intricacy",
+  "title": "Intricacy",
+  "description": {
+    "de": "Ein quelloffenes, rundenbasiertes Knobelspiel mit selbst hostbarem Mehrspieler-Server, der auch im LAN genutzt werden kann.",
+    "en": "An open-source, turn-based puzzle game with a self-hostable multiplayer server that can also be used over a LAN.",
+    "fr": "Un jeu de réflexion open source au tour par tour avec un serveur multijoueur auto-hébergeable utilisable sur un réseau local."
+  },
+  "publisher": "Martin Bays",
+  "release_year": 2013,
+  "genre": "Puzzle",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://mbays.sdf.org/intricacy/",
+  "download_url": "https://mbays.sdf.org/intricacy/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/I.html#intricacy",
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://mbays.sdf.org/intricacy/"
+    },
+    {
+      "label": "Server build and setup",
+      "url": "https://mbays.sdf.org/intricacy/BUILD"
+    },
+    {
+      "label": "Source (GPL-3.0-or-later)",
+      "url": "https://thegonz.net/~intricacy/intricacy.git"
+    },
+    {
+      "label": "Community (Libera.Chat IRC)",
+      "url": "https://web.libera.chat/#intricacy"
+    }
+  ],
+  "category": "Puzzle",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

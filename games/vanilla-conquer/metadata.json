@@ -1,0 +1,61 @@
+{
+  "game_id": "vanilla-conquer",
+  "title": "Vanilla Conquer",
+  "description": {
+    "de": "Plattformübergreifende freie Neuimplementierung der ersten Command-&-Conquer-Engine für Tiberian Dawn und Red Alert. Der Netzwerkmodus unterstützt UDP-Partien im LAN. Zum Spielen werden Spieldateien benötigt; die offiziellen Freeware-Ausgaben von Tiberian Dawn und Red Alert werden unterstützt.",
+    "en": "A cross-platform open-source reimplementation of the first Command & Conquer engine for Tiberian Dawn and Red Alert. Its networking supports UDP LAN matches. Game data is required; the official freeware editions of Tiberian Dawn and Red Alert are supported.",
+    "fr": "Une réimplémentation libre et multiplateforme du premier moteur Command & Conquer pour Tiberian Dawn et Red Alert. Le mode réseau prend en charge les parties UDP en réseau local. Des fichiers de jeu sont requis ; les éditions gratuites officielles de Tiberian Dawn et Red Alert sont compatibles."
+  },
+  "publisher": "The Assembly Armada",
+  "genre": "Real-time strategy",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/TheAssemblyArmada/Vanilla-Conquer",
+  "download_url": "https://github.com/TheAssemblyArmada/Vanilla-Conquer/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/V.html#vanilla_conquer",
+  "links": [
+    {
+      "label": "Source code (GPL-3.0)",
+      "url": "https://github.com/TheAssemblyArmada/Vanilla-Conquer"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/TheAssemblyArmada/Vanilla-Conquer/releases"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/V.html#vanilla_conquer"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": false,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

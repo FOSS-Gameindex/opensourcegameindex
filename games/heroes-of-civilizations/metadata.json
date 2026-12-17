@@ -1,0 +1,69 @@
+{
+  "game_id": "heroes-of-civilizations",
+  "title": "Heroes of Civilizations",
+  "description": {
+    "de": "Open-Source-Strategiesammelkartenspiel mit LAN-PvP für bis zu vier Spieler.",
+    "en": "Open-source strategy card game with LAN PvP for up to four players.",
+    "fr": "Jeu de cartes stratégique open source avec PvP en LAN jusqu’à quatre joueurs."
+  },
+  "publisher": "Heroes Dev Team",
+  "release_year": 2017,
+  "genre": "Strategy card game",
+  "lan_supported": true,
+  "max_players": "4",
+  "runtime_support": [
+    "windows",
+    "wine"
+  ],
+  "website_url": "https://github.com/francot514/CivHeroes",
+  "community_url": "https://github.com/francot514/CivHeroes/issues",
+  "download_url": "https://github.com/francot514/CivHeroes",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/H.html#heroes_of_civilizations",
+  "media": {
+    "image_url": "https://raw.githubusercontent.com/francot514/CivHeroes/master/preview.png",
+    "image_source_url": "https://github.com/francot514/CivHeroes/blob/master/README.md"
+  },
+  "links": [
+    {
+      "label": "Source code and build requirements",
+      "url": "https://github.com/francot514/CivHeroes"
+    },
+    {
+      "label": "Steam page (retired)",
+      "url": "https://store.steampowered.com/app/676490/Heroes_of_Civilizations/"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/H.html#heroes_of_civilizations"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "game_id": "netpanzer",
+  "title": "NetPanzer",
+  "description": {
+    "de": "Echtzeit-Taktikspiel mit Panzerschlachten, Dedicated Servern und direkten Verbindungen über LAN.",
+    "en": "A real-time tactics game with tank battles, dedicated servers, and direct connections over LAN.",
+    "fr": "Un jeu de tactique en temps réel avec des batailles de chars, des serveurs dédiés et des connexions directes en LAN."
+  },
+  "publisher": "NetPanzer Project",
+  "genre": "Real-time strategy",
+  "lan_supported": true,
+  "max_players": "8 by default; configurable",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://netpanzer.io/",
+  "community_url": "https://discord.gg/kCAB2CMswd",
+  "download_url": "https://github.com/netpanzer/netpanzer/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/N.html#netpanzer",
+  "links": [
+    {
+      "label": "Project site",
+      "url": "https://netpanzer.io/"
+    },
+    {
+      "label": "Downloads and releases",
+      "url": "https://github.com/netpanzer/netpanzer/releases"
+    },
+    {
+      "label": "Dedicated server guide",
+      "url": "https://github.com/netpanzer/netpanzer/blob/master/docs/SERVER-HOWTO.md"
+    },
+    {
+      "label": "LAN multiplayer details",
+      "url": "https://manpages.debian.org/testing/netpanzer/netpanzer.6.en.html"
+    },
+    {
+      "label": "Source",
+      "url": "https://github.com/netpanzer/netpanzer"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  },
+  "media": {
+    "image_url": "https://raw.githubusercontent.com/netpanzer/netpanzer/master/netpanzer.png",
+    "image_source_url": "https://github.com/netpanzer/netpanzer"
+  }
+}

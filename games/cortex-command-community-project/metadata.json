@@ -1,0 +1,71 @@
+{
+  "game_id": "cortex-command-community-project",
+  "title": "Cortex Command Community Project",
+  "description": {
+    "de": "Open-Source-Fortsetzung des physikbasierten 2D-Action-Strategiespiels Cortex Command. Die Community-Version bietet Netzwerk-Mehrspieler über LAN.",
+    "en": "An open-source continuation of the physics-based 2D action strategy game Cortex Command. The community project supports network multiplayer over LAN.",
+    "fr": "Une continuation open source du jeu d’action-stratégie 2D basé sur la physique Cortex Command. Le projet communautaire permet le multijoueur en réseau local."
+  },
+  "publisher": "Cortex Command Community",
+  "release_year": 2019,
+  "genre": "Action, Strategy",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://cortex-command-community.github.io/",
+  "community_url": "https://discord.com/invite/TSU6StNQUG",
+  "download_url": "https://github.com/cortex-command-community/Cortex-Command-Community-Project/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/C.html#cortex_command_community_project",
+  "links": [
+    {
+      "label": "Project website",
+      "url": "https://cortex-command-community.github.io/"
+    },
+    {
+      "label": "Downloads and releases",
+      "url": "https://github.com/cortex-command-community/Cortex-Command-Community-Project/releases"
+    },
+    {
+      "label": "LAN multiplayer guide",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2302213847"
+    },
+    {
+      "label": "Source code (AGPL-3.0)",
+      "url": "https://github.com/cortex-command-community/Cortex-Command-Community-Project"
+    },
+    {
+      "label": "Community Discord",
+      "url": "https://discord.com/invite/TSU6StNQUG"
+    }
+  ],
+  "category": "Action",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

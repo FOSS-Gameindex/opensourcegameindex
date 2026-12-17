@@ -1,0 +1,71 @@
+{
+  "game_id": "bridge-command",
+  "title": "Bridge Command",
+  "description": {
+    "de": "Ein quelloffener Schiffs- und Radarsimulator mit experimentellem Mehrspielermodus im lokalen Netzwerk.",
+    "en": "An open-source ship and radar simulator with experimental local network multiplayer.",
+    "fr": "Un simulateur open source de navire et de radar avec un mode multijoueur expérimental en réseau local."
+  },
+  "publisher": "Bridge Command",
+  "genre": "Simulation",
+  "lan_supported": true,
+  "max_players": "Scenario-dependent",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.bridgecommand.co.uk/",
+  "community_url": "https://www.bridgecommand.co.uk/forum/",
+  "download_url": "https://www.bridgecommand.co.uk/Download",
+  "page_url": "https://www.bridgecommand.co.uk/Doc/Current/multiplayer.html",
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://www.bridgecommand.co.uk/"
+    },
+    {
+      "label": "Multiplayer guide",
+      "url": "https://www.bridgecommand.co.uk/Doc/Current/multiplayer.html"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://www.bridgecommand.co.uk/Download"
+    },
+    {
+      "label": "Community forum",
+      "url": "https://www.bridgecommand.co.uk/forum/"
+    },
+    {
+      "label": "Source",
+      "url": "https://github.com/bridgecommand/bc"
+    }
+  ],
+  "category": "Simulation",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

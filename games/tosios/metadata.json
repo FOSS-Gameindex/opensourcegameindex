@@ -1,0 +1,76 @@
+{
+  "game_id": "tosios",
+  "title": "TOSIOS",
+  "description": {
+    "de": "Selbst hostbarer Browser-Shooter mit Deathmatch und Team-Deathmatch. Mit Docker oder Yarn starten und Mitspieler über die lokale IP-Adresse und Port 3001 verbinden.",
+    "en": "A self-hostable browser shooter with deathmatch and team deathmatch. Run it with Docker or Yarn and have players connect through the host’s local IP address and port 3001.",
+    "fr": "Un jeu de tir dans le navigateur, auto-hébergeable, avec des modes chacun pour soi et en équipes. Lancez-le avec Docker ou Yarn et faites rejoindre les joueurs via l’adresse IP locale de l’hôte et le port 3001."
+  },
+  "publisher": "Aymeric Chauvin",
+  "release_year": 2019,
+  "genre": "Shooter",
+  "lan_supported": true,
+  "website_url": "https://tosios.online/",
+  "community_url": "https://github.com/halftheopposite/TOSIOS/issues",
+  "download_url": "https://github.com/halftheopposite/TOSIOS/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/T.html#tosios",
+  "media": {
+    "image_url": "https://raw.githubusercontent.com/halftheopposite/TOSIOS/master/images/banner.jpg",
+    "image_source_url": "https://github.com/halftheopposite/TOSIOS/blob/master/README.md"
+  },
+  "links": [
+    {
+      "label": "Play online",
+      "url": "https://tosios.online/"
+    },
+    {
+      "label": "Source code (MIT)",
+      "url": "https://github.com/halftheopposite/TOSIOS"
+    },
+    {
+      "label": "Self-hosting and LAN instructions",
+      "url": "https://github.com/halftheopposite/TOSIOS#running"
+    },
+    {
+      "label": "Downloads and releases",
+      "url": "https://github.com/halftheopposite/TOSIOS/releases"
+    },
+    {
+      "label": "Community and issue tracker",
+      "url": "https://github.com/halftheopposite/TOSIOS/issues"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/T.html#tosios"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

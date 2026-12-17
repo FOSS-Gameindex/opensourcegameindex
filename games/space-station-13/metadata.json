@@ -1,0 +1,83 @@
+{
+  "game_id": "space-station-13",
+  "title": "Space Station 13 (/tg/station)",
+  "description": {
+    "de": "Multiplayer-Sandboxsimulation über eine Raumschiffbesatzung. Dieser Eintrag bezieht sich auf den aktiv gepflegten Codezweig /tg/station. Ein privater Server lässt sich lokal starten; Mitspieler verbinden sich direkt über IP-Adresse und Port, also auch im LAN. Der Spielcode steht unter AGPL-3.0, benötigt aber die proprietäre BYOND-Plattform.",
+    "en": "A multiplayer sandbox simulation about a crew operating a space station. This entry covers the actively maintained /tg/station codebase. A private server can be run locally; other players connect directly by IP address and port, so it can be played over a LAN. The game code is AGPL-3.0 licensed but requires the proprietary BYOND platform.",
+    "fr": "Une simulation bac à sable multijoueur où un équipage fait fonctionner une station spatiale. Cette fiche concerne le code /tg/station, activement maintenu. Il est possible d'héberger un serveur privé local ; les autres joueurs s'y connectent directement par adresse IP et port, y compris sur un LAN. Le code du jeu est sous licence AGPL-3.0, mais nécessite la plateforme propriétaire BYOND."
+  },
+  "publisher": "Space Station 13 community (/tg/station contributors)",
+  "release_year": 2003,
+  "genre": "Multiplayer simulation",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://spacestation13.com/",
+  "community_url": "https://tgstation13.org/",
+  "download_url": "https://www.byond.com/download/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/S.html#space_station_13",
+  "links": [
+    {
+      "label": "Space Station 13 project site",
+      "url": "https://spacestation13.com/"
+    },
+    {
+      "label": "/tg/station source code (AGPL-3.0)",
+      "url": "https://github.com/tgstation/tgstation"
+    },
+    {
+      "label": "Official /tg/station server setup guide",
+      "url": "https://github.com/tgstation/tgstation/blob/master/.github/guides/RUNNING_A_SERVER.md"
+    },
+    {
+      "label": "BYOND direct-IP connection documentation",
+      "url": "https://www.byond.com/docs/publish"
+    },
+    {
+      "label": "BYOND platform download (required)",
+      "url": "https://www.byond.com/download/"
+    },
+    {
+      "label": "Official player guide and server browser",
+      "url": "https://spacestation13.com/play/how-to"
+    },
+    {
+      "label": "Community website",
+      "url": "https://tgstation13.org/"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/S.html#space_station_13"
+    }
+  ],
+  "category": "Simulation",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

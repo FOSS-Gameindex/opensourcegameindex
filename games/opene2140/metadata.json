@@ -1,0 +1,89 @@
+{
+  "game_id": "opene2140",
+  "title": "OpenE2140",
+  "description": {
+    "de": "Aktives, quelloffenes Earth-2140-Remake auf OpenRA mit Online- und LAN-Mehrspieler. Benötigt die Original-Spieldaten von Earth 2140; die Demo reicht nicht.",
+    "en": "Actively developed, open-source Earth 2140 remake built on OpenRA with online and LAN multiplayer. Requires original Earth 2140 game data; the demo is insufficient.",
+    "fr": "Remake open source de Earth 2140 en développement actif, basé sur OpenRA, avec multijoueur en ligne et en réseau local. Nécessite les données originales de Earth 2140 ; la démo ne suffit pas."
+  },
+  "publisher": "OpenE2140 developers",
+  "release_year": 2025,
+  "genre": "Real-time strategy",
+  "lan_supported": true,
+  "max_players": "8 (map-dependent)",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://opene2140.net/",
+  "community_url": "https://discord.gg/KNcX5BxA37",
+  "discord_url": "https://discord.gg/KNcX5BxA37",
+  "download_url": "https://opene2140.net/download/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/E.html#earth_2140_on_openra",
+  "links": [
+    {
+      "label": "Official website",
+      "url": "https://opene2140.net/"
+    },
+    {
+      "label": "Download",
+      "url": "https://opene2140.net/download/"
+    },
+    {
+      "label": "Installation and original assets",
+      "url": "https://opene2140.net/how-to-install/"
+    },
+    {
+      "label": "FAQ (LAN and multiplayer)",
+      "url": "https://opene2140.net/faq/"
+    },
+    {
+      "label": "Release history",
+      "url": "https://opene2140.net/releases/"
+    },
+    {
+      "label": "Source code",
+      "url": "https://github.com/OpenE2140/OpenE2140"
+    },
+    {
+      "label": "GitHub releases",
+      "url": "https://github.com/OpenE2140/OpenE2140/releases"
+    },
+    {
+      "label": "Multiplayer alpha trailer",
+      "url": "https://dalek.zone/w/ejPG78GsWPgyRzWCE8if7S"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/E.html#earth_2140_on_openra"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

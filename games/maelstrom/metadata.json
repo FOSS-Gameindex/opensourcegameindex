@@ -1,0 +1,78 @@
+{
+  "game_id": "maelstrom",
+  "title": "Maelstrom",
+  "description": {
+    "de": "Ein quelloffener Asteroids-Action-Port des Macintosh-Klassikers. Hoste oder betrete kooperative und kompetitive LAN-Partien mit bis zu drei Spielern.",
+    "en": "An open-source action port of the classic Macintosh Asteroids-like game. Host or join cooperative and competitive LAN matches for up to three players.",
+    "fr": "Un portage d'action open source du classique Asteroids-like sur Macintosh. Hébergez ou rejoignez des parties coopératives et compétitives en réseau local jusqu'à trois joueurs."
+  },
+  "publisher": "Sam Lantinga; original game by Ambrosia Software",
+  "release_year": 1992,
+  "genre": "Arcade shooter",
+  "lan_supported": true,
+  "max_players": "3",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/libsdl-org/Maelstrom",
+  "community_url": "https://github.com/libsdl-org/Maelstrom/issues",
+  "download_url": "https://github.com/libsdl-org/Maelstrom/releases/latest",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/M.html#maelstrom",
+  "media": {
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4239950/e9f335f96ec13187d24a5439f8337b1561b05e20/header.jpg",
+    "image_source_url": "https://store.steampowered.com/app/4239950/Maelstrom/",
+    "video_url": "https://www.youtube.com/watch?v=TfkexYtd62w",
+    "video_title": "Maelstrom Port Part 1"
+  },
+  "links": [
+    {
+      "label": "Official project and source code (Zlib license)",
+      "url": "https://github.com/libsdl-org/Maelstrom"
+    },
+    {
+      "label": "Network multiplayer documentation",
+      "url": "https://github.com/libsdl-org/Maelstrom/blob/main/README.network.txt"
+    },
+    {
+      "label": "Downloads and releases",
+      "url": "https://github.com/libsdl-org/Maelstrom/releases"
+    },
+    {
+      "label": "Steam page with LAN PvP and co-op features",
+      "url": "https://store.steampowered.com/app/4239950/Maelstrom/"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/M.html#maelstrom"
+    }
+  ],
+  "category": "Arcade",
+  "version": "4.0.2",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "game_id": "netrek",
+  "title": "Netrek",
+  "description": {
+    "de": "Teamorientierte Weltraum-Kampfsimulation für bis zu 16 Personen mit selbst hostbarem Server für LAN-Partys.",
+    "en": "A team-based space combat simulation for up to 16 players with a self-hostable server for LAN parties.",
+    "fr": "Une simulation de combat spatial en équipe jusqu’à 16 joueurs avec un serveur hébergeable pour les LAN parties."
+  },
+  "publisher": "Netrek community",
+  "genre": "Team-based space strategy",
+  "lan_supported": true,
+  "max_players": "16",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.netrek.org/",
+  "community_url": "https://discord.gg/kCAB2CMswd",
+  "download_url": "https://www.netrek.org/downloads/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/N.html#netrek",
+  "links": [
+    {
+      "label": "Project site",
+      "url": "https://www.netrek.org/"
+    },
+    {
+      "label": "Downloads for clients and server",
+      "url": "https://www.netrek.org/downloads/"
+    },
+    {
+      "label": "LAN server support",
+      "url": "https://www.netrek.org/about/"
+    },
+    {
+      "label": "Local server build guide",
+      "url": "https://github.com/quozl/netrek"
+    },
+    {
+      "label": "Server source",
+      "url": "https://github.com/netrek/netrek-server"
+    }
+  ],
+  "category": "Action",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  },
+  "release_year": 1988
+}

@@ -1,0 +1,65 @@
+{
+  "game_id": "super-retro-mega-wars",
+  "title": "Super Retro Mega Wars",
+  "description": {
+    "de": "Ein quelloffenes Android-Arcadespiel, in dem Spieler in unterschiedlichen Retro-Minispielen gegeneinander antreten. Mehrspielerpartien benötigen einen Server, der im lokalen Netzwerk selbst gehostet werden kann.",
+    "en": "An open-source Android arcade game where players compete in different retro-style mini-games. Multiplayer requires a server that can be self-hosted on a local network.",
+    "fr": "Un jeu d'arcade Android open source où les joueurs s'affrontent dans différents mini-jeux rétro. Le multijoueur nécessite un serveur qui peut être hébergé sur le réseau local."
+  },
+  "publisher": "Super Retro Mega Wars Project",
+  "genre": "Arcade",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/retrowars/retrowars",
+  "download_url": "https://f-droid.org/packages/com.serwylo.retrowars/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/S.html#super_retro_mega_wars",
+  "links": [
+    {
+      "label": "Source code (GPL-3.0)",
+      "url": "https://github.com/retrowars/retrowars"
+    },
+    {
+      "label": "F-Droid download",
+      "url": "https://f-droid.org/packages/com.serwylo.retrowars/"
+    },
+    {
+      "label": "Self-hosted server setup",
+      "url": "https://github.com/retrowars/retrowars-servers"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/S.html#super_retro_mega_wars"
+    }
+  ],
+  "category": "Arcade",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": false,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

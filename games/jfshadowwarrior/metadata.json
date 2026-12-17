@@ -1,0 +1,72 @@
+{
+  "game_id": "jfshadowwarrior",
+  "title": "JonoF's Shadow Warrior Port (JFShadowWarrior)",
+  "description": {
+    "de": "Aktiver GPL-2.0+-Quellport des Shooters Shadow Warrior (1997) für aktuelle Windows-, macOS- und Linux-Systeme. Unterstützt LAN-Mehrspieler mit bis zu acht Spielern (vier mit Shareware-Daten); das Spiel benötigt importierte Original- oder Shareware-Daten.",
+    "en": "An actively maintained GPL-2.0+ source port of the 1997 shooter Shadow Warrior for current Windows, macOS, and Linux systems. Supports LAN multiplayer for up to eight players (four with shareware data); imported original or shareware game data is required.",
+    "fr": "Un port source sous GPL-2.0+, activement maintenu, du jeu de tir Shadow Warrior (1997), pour Windows, macOS et Linux actuels. Le multijoueur en LAN accueille jusqu’à huit joueurs (quatre avec les données shareware) ; les données originales ou shareware doivent être importées."
+  },
+  "publisher": "3D Realms; source port by Jonathon Fowler and contributors",
+  "release_year": 1997,
+  "genre": "First-person shooter",
+  "lan_supported": true,
+  "max_players": "8 (4 with shareware data)",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.jonof.id.au/jfsw/",
+  "community_url": "https://github.com/jonof/jfsw/issues",
+  "download_url": "https://www.jonof.id.au/jfsw/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/J.html#jonofs_shadow_warrior_port_jfsw",
+  "links": [
+    {
+      "label": "Official project page and downloads",
+      "url": "https://www.jonof.id.au/jfsw/"
+    },
+    {
+      "label": "Source code and build instructions",
+      "url": "https://github.com/jonof/jfsw"
+    },
+    {
+      "label": "Official multiplayer, LAN and setup documentation",
+      "url": "https://jonof.id.au/jfsw/readme.html"
+    },
+    {
+      "label": "Community and issue tracker",
+      "url": "https://github.com/jonof/jfsw/issues"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/J.html#jonofs_shadow_warrior_port_jfsw"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

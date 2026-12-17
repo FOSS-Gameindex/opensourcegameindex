@@ -1,0 +1,67 @@
+{
+  "game_id": "snakeia",
+  "title": "SnakeIA",
+  "description": {
+    "de": "Open-Source-Snake-Spiel mit Battle-Royale-Mehrspielermodus. Der offizielle Socket.IO-Server kann lokal betrieben werden; der Client verbindet sich mit einer angegebenen Server-URL und einem Port.",
+    "en": "Open-source Snake game with a Battle Royale multiplayer mode. Its official Socket.IO server can be run locally, and the client connects to a supplied server URL and port.",
+    "fr": "Jeu Snake open source avec un mode multijoueur Battle Royale. Son serveur Socket.IO officiel peut être hébergé localement et le client se connecte à une URL et un port indiqués."
+  },
+  "publisher": "Eliastik",
+  "genre": "Arcade",
+  "lan_supported": true,
+  "max_players": "20 per room by default (server configurable)",
+  "runtime_support": [
+    "native",
+    "web"
+  ],
+  "website_url": "https://github.com/Eliastik/snakeia",
+  "download_url": "https://github.com/Eliastik/snakeia",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/S.html#snakeia",
+  "links": [
+    {
+      "label": "Game client source (GPL-3.0)",
+      "url": "https://github.com/Eliastik/snakeia"
+    },
+    {
+      "label": "Dedicated server source and local hosting instructions (GPL-3.0)",
+      "url": "https://github.com/Eliastik/snakeia-server"
+    },
+    {
+      "label": "Online demo",
+      "url": "https://www.eliastiksofts.com/snakeia/demo/"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/S.html#snakeia"
+    }
+  ],
+  "category": "Arcade",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

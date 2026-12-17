@@ -1,0 +1,63 @@
+{
+  "game_id": "mr-boom",
+  "title": "Mr.Boom",
+  "description": {
+    "de": "Ein quelloffener Bomberman-Klon für bis zu acht Spieler. Der Libretro-Port ermöglicht Netzwerkpartien über RetroArch-Netplay, auch im lokalen Netzwerk.",
+    "en": "An open-source Bomberman clone for up to eight players. The Libretro port supports network play through RetroArch Netplay, including local network sessions.",
+    "fr": "Un clone open source de Bomberman jusqu'à huit joueurs. Le port Libretro permet le jeu en réseau via RetroArch Netplay, y compris sur un réseau local."
+  },
+  "publisher": "Mr.Boom contributors",
+  "genre": "Action",
+  "lan_supported": true,
+  "max_players": "8",
+  "runtime_support": ["native"],
+  "website_url": "https://mrboom.mumblecore.org/",
+  "download_url": "https://github.com/Javanaise/mrboom-libretro/releases",
+  "page_url": "https://mrboom.mumblecore.org/",
+  "media": {
+    "image_url": "https://mrboom.mumblecore.org/mrboom-256.png",
+    "image_source_url": "https://mrboom.mumblecore.org/",
+    "video_url": "https://www.youtube.com/watch?v=_0rw36mA9mM",
+    "video_title": "Downloading and Playing Mr. Boom Core"
+  },
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://mrboom.mumblecore.org/"
+    },
+    {
+      "label": "Source",
+      "url": "https://github.com/Javanaise/mrboom-libretro"
+    },
+    {
+      "label": "RetroArch Netplay guide",
+      "url": "https://docs.libretro.com/guides/netplay-getting-started/"
+    }
+  ],
+  "category": "Action",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {"file": "", "args": []}
+}

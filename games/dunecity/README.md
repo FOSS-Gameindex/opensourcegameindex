@@ -1,9 +1,10 @@
-# Dune Legacy
+# Dune City / Dune Legacy
 
-Open-source remake of Dune II with LAN and internet multiplayer.
+Open-source Dune II remake with LAN and direct-IP multiplayer. The current Dune City release also supports cooperative campaigns.
 
 ## Links
 
-- Website: https://dunelegacy.com/
-- Downloads: https://dunelegacy.sourceforge.net/website/downloads.html
-- Gallery: https://dunelegacy.sourceforge.net/website/gallery.html
+- Website and downloads: https://dunelegacy.com/
+- LAN and co-op guide: https://dunelegacy.com/coop.html
+- Source code: https://github.com/dunecity-project/dunecity
+- Release history: https://dunelegacy.com/changelog.html

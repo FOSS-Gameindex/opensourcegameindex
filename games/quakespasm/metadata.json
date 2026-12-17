@@ -1,0 +1,66 @@
+{
+  "game_id": "quakespasm",
+  "title": "QuakeSpasm",
+  "description": {
+    "de": "Plattformübergreifende, aktiv gepflegte Engine für Quake mit klassischem TCP/IP-Mehrspieler über LAN. Die originalen Spieldaten werden benötigt.",
+    "en": "A cross-platform, actively maintained engine for Quake with classic TCP/IP multiplayer over LAN. Original game data is required.",
+    "fr": "Moteur multiplateforme maintenu pour Quake, avec mode multijoueur TCP/IP classique en réseau local. Les données originales du jeu sont nécessaires."
+  },
+  "publisher": "QuakeSpasm project",
+  "genre": "First-person shooter",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://quakespasm.sourceforge.net/Quakespasm.html",
+  "community_url": "https://github.com/sezero/quakespasm",
+  "download_url": "https://sourceforge.net/projects/quakespasm/files/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/Q.html#quakespasm",
+  "links": [
+    {
+      "label": "Project page and changelog",
+      "url": "https://quakespasm.sourceforge.net/Quakespasm.html"
+    },
+    {
+      "label": "Source code",
+      "url": "https://github.com/sezero/quakespasm"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://sourceforge.net/projects/quakespasm/files/"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/Q.html#quakespasm"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

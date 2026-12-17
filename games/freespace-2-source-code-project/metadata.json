@@ -1,0 +1,74 @@
+{
+  "game_id": "freespace-2-source-code-project",
+  "title": "FreeSpace 2 Source Code Project (FSO)",
+  "description": {
+    "de": "Aktiv weiterentwickelte Open-Source-Engine für den Weltraumkampfsimulator FreeSpace 2. Sie unterstützt kooperative und kompetitive LAN-Partien mit bis zu zwölf menschlichen Spielern. Zum Spielen werden die Originaldaten von FreeSpace 2 benötigt.",
+    "en": "Actively developed open-source engine for the FreeSpace 2 space combat simulator. It supports cooperative and competitive LAN games with up to twelve human players. Original FreeSpace 2 game data is required.",
+    "fr": "Moteur libre en développement actif pour le simulateur de combat spatial FreeSpace 2. Il prend en charge les parties en LAN coopératives et compétitives jusqu’à douze joueurs humains. Les données originales de FreeSpace 2 sont nécessaires."
+  },
+  "publisher": "FreeSpace Source Code Project",
+  "release_year": 2002,
+  "genre": "Space combat simulator",
+  "lan_supported": true,
+  "max_players": "12",
+  "runtime_support": [
+    "native",
+    "wine",
+    "proton"
+  ],
+  "website_url": "https://scp.indiegames.us/",
+  "community_url": "https://www.hard-light.net/",
+  "download_url": "https://scp.indiegames.us/downloads.php",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/F.html#freespace_2_source_code_project",
+  "links": [
+    {
+      "label": "Project website and downloads",
+      "url": "https://scp.indiegames.us/"
+    },
+    {
+      "label": "Source code (Unlicense)",
+      "url": "https://github.com/scp-fs2open/fs2open.github.com"
+    },
+    {
+      "label": "LAN and multiplayer setup guide",
+      "url": "https://wiki.hard-light.net/index.php/Portal:Multiplayer"
+    },
+    {
+      "label": "Multiplayer getting started guide",
+      "url": "https://pxo.nottheeye.com/games/supported"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/F.html#freespace_2_source_code_project"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

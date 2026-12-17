@@ -1,9 +1,10 @@
 # OpenHV
 
-Open-source competitive strategy game with LAN and online multiplayer.
+An open-source science-fiction RTS with skirmish AI, a map editor, and LAN and Internet multiplayer.
 
 ## Links
 
-- Website: https://openhv.net
-- Repository: https://github.com/OpenHV/OpenHV
-- Wiki: https://github.com/OpenHV/OpenHV
+- Website: https://www.openhv.net/
+- Download: https://github.com/OpenHV/OpenHV/releases
+- Source: https://github.com/OpenHV/OpenHV
+- Community: https://matrix.to/#/+openhv:matrix.org

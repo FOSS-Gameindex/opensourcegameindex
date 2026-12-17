@@ -1,0 +1,68 @@
+{
+  "game_id": "yamagi-quake-ii",
+  "title": "Yamagi Quake II",
+  "description": {
+    "de": "Aktiv gepflegter, plattformübergreifender Quake-II-Port mit Dedicated-Server-Build und Netzwerk-Koop. Für LAN-Partien hostet ein Spieler lokal und die übrigen verbinden sich über die Host-IP. Die kooperative Kampagne unterstützt bis zu vier Spieler; eigene Quake-II-Spieldaten sind erforderlich.",
+    "en": "Actively maintained, cross-platform Quake II port with a dedicated server build and network co-op. For LAN games, one player hosts locally and the others connect to the host IP. The co-op campaign supports up to four players; original Quake II game data is required.",
+    "fr": "Portage multiplateforme de Quake II activement maintenu, avec serveur dédié et coopération en réseau. Pour jouer en LAN, un joueur héberge localement la partie et les autres se connectent à l'adresse IP de l'hôte. La campagne coopérative accepte jusqu'à quatre joueurs ; les données originales de Quake II sont nécessaires."
+  },
+  "publisher": "Yamagi Quake II contributors",
+  "release_year": 1997,
+  "genre": "First-person shooter",
+  "lan_supported": true,
+  "max_players": "4 cooperative campaign; up to 16 in standard multiplayer",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.yamagi.org/quake2/",
+  "community_url": "https://github.com/yquake2/yquake2/issues",
+  "download_url": "https://www.yamagi.org/quake2/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/Y.html#yamagi_quake_ii",
+  "links": [
+    {
+      "label": "Official project site and downloads",
+      "url": "https://www.yamagi.org/quake2/"
+    },
+    {
+      "label": "Source code (GPL-2.0)",
+      "url": "https://github.com/yquake2/yquake2"
+    },
+    {
+      "label": "Latest releases and change log",
+      "url": "https://github.com/yquake2/yquake2/releases"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/Y.html#yamagi_quake_ii"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

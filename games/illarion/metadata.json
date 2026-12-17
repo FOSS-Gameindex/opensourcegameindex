@@ -1,0 +1,87 @@
+{
+  "game_id": "illarion",
+  "title": "Illarion",
+  "description": {
+    "de": "Open-Source-Fantasy-MMORPG mit eigenständigem Server. Das Projekt bietet einen lokalen Docker-Entwicklungsserver und der Client kann einen benutzerdefinierten Server verwenden; damit ist ein selbst gehosteter Server im LAN möglich. Das Setup richtet sich an Entwickler und erfordert Docker, Client-/Server-Repositories, Karten und Skripte sowie eine Datenbank. Clientcode: GPL-3.0; Server und Spielinhalte: AGPL-3.0.",
+    "en": "An open-source fantasy MMORPG with its own server. The project provides a local Docker development server and the client supports a user-defined server, so a self-hosted server can be used over a LAN. The setup is intended for developers and requires Docker, client/server repositories, maps and scripts, and a database. Client code is GPL-3.0; server and game content are AGPL-3.0.",
+    "fr": "Un MMORPG fantastique open source avec son propre serveur. Le projet fournit un serveur de développement Docker local et le client prend en charge un serveur défini par l'utilisateur, ce qui permet d'utiliser un serveur hébergé sur un LAN. Cette configuration destinée aux développeurs nécessite Docker, les dépôts client/serveur, les cartes et scripts ainsi qu'une base de données. Le code client est sous GPL-3.0 ; le serveur et le contenu du jeu sont sous AGPL-3.0."
+  },
+  "publisher": "Illarion e.V.",
+  "genre": "Fantasy MMORPG",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://illarion.org/general/us_startpage.php",
+  "community_url": "https://discord.com/invite/yj3htPN",
+  "discord_url": "https://discord.com/invite/yj3htPN",
+  "download_url": "https://illarion-ev.itch.io/illarion",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/I.html#illarion",
+  "links": [
+    {
+      "label": "Official project website",
+      "url": "https://illarion.org/general/us_startpage.php"
+    },
+    {
+      "label": "Official client downloads",
+      "url": "https://illarion-ev.itch.io/illarion"
+    },
+    {
+      "label": "Open-source repositories and licenses",
+      "url": "https://illarion.org/development/us_opensource.php"
+    },
+    {
+      "label": "Local Docker development server setup",
+      "url": "https://github.com/Illarion-eV/Illarion-Dev"
+    },
+    {
+      "label": "Server source (AGPL-3.0)",
+      "url": "https://github.com/Illarion-eV/Illarion-Server"
+    },
+    {
+      "label": "Client source (GPL-3.0)",
+      "url": "https://github.com/Illarion-eV/Illarion-Java"
+    },
+    {
+      "label": "Maps and game scripts (AGPL-3.0)",
+      "url": "https://github.com/Illarion-eV/Illarion-Content"
+    },
+    {
+      "label": "Discord community",
+      "url": "https://discord.com/invite/yj3htPN"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/I.html#illarion"
+    }
+  ],
+  "category": "Role Playing",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

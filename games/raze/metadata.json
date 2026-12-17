@@ -1,0 +1,71 @@
+{
+  "game_id": "raze",
+  "title": "Raze",
+  "description": {
+    "de": "Aktiv gepflegter Source-Port für mehrere Build-Engine-Spiele mit IP-Netzwerkspiel. LAN-Mehrspieler hängt vom jeweiligen Spielmodul ab; originale Spieldaten sind erforderlich.",
+    "en": "An actively maintained source port for several Build engine games with IP multiplayer. LAN play depends on the selected game module; original game data is required.",
+    "fr": "Portage source maintenu pour plusieurs jeux Build avec jeu en réseau IP. Le mode LAN dépend du module de jeu choisi ; les données originales sont nécessaires."
+  },
+  "publisher": "Raze contributors",
+  "genre": "First-person shooter",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://raze.zdoom.org/",
+  "community_url": "https://forum.zdoom.org/viewforum.php?f=351",
+  "discord_url": "https://dsc.gg/zdoom",
+  "download_url": "https://github.com/ZDoom/Raze/releases/latest",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/R.html#raze",
+  "links": [
+    {
+      "label": "Project website and wiki",
+      "url": "https://raze.zdoom.org/"
+    },
+    {
+      "label": "Source code and licensing information",
+      "url": "https://github.com/ZDoom/Raze"
+    },
+    {
+      "label": "Downloads and releases",
+      "url": "https://github.com/ZDoom/Raze/releases"
+    },
+    {
+      "label": "Official project forum",
+      "url": "https://forum.zdoom.org/viewforum.php?f=351"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/R.html#raze"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "game_id": "librequake",
+  "title": "LibreQuake",
+  "description": {
+    "de": "Freie Quake-Spielinhalte mit Deathmatch-Karten. Zum Spielen ist eine kompatible Engine wie FTEQW nötig; die offizielle Anleitung beschreibt Deathmatch im LAN.",
+    "en": "Free Quake game content with deathmatch maps. A compatible engine such as FTEQW is required; the official guide documents LAN deathmatch.",
+    "fr": "Contenu libre pour Quake avec des cartes Deathmatch. Un moteur compatible comme FTEQW est requis ; le guide officiel décrit le Deathmatch en réseau local."
+  },
+  "publisher": "LibreQuake project",
+  "genre": "First-person shooter",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://librequake.queer.sh/",
+  "community_url": "https://github.com/lavenderdotpet/LibreQuake",
+  "discord_url": "https://discord.gg/nsr6DTF6RX",
+  "download_url": "https://github.com/lavenderdotpet/LibreQuake/releases/latest",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/L.html#librequake",
+  "media": {
+    "image_url": "https://raw.githubusercontent.com/lavenderdotpet/LibreQuake/main/screenshots/maps_example.png",
+    "image_source_url": "https://github.com/lavenderdotpet/LibreQuake",
+    "video_url": "https://www.youtube.com/watch?v=DmIUdm-qdzQ",
+    "video_title": "LibreQuake (WIP) episode 1 gameplay"
+  },
+  "links": [
+    {
+      "label": "Project website",
+      "url": "https://librequake.queer.sh/"
+    },
+    {
+      "label": "Source code and BSD-licensed game content",
+      "url": "https://github.com/lavenderdotpet/LibreQuake"
+    },
+    {
+      "label": "Downloads and releases",
+      "url": "https://github.com/lavenderdotpet/LibreQuake/releases"
+    },
+    {
+      "label": "Official LAN deathmatch setup guide",
+      "url": "https://github.com/lavenderdotpet/LibreQuake/blob/main/docs/deathmatch-setup-guide.txt"
+    },
+    {
+      "label": "Discord community",
+      "url": "https://discord.gg/nsr6DTF6RX"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/L.html#librequake"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

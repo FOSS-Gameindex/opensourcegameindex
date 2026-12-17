@@ -1,0 +1,76 @@
+{
+  "game_id": "dune-dynasty",
+  "title": "Dune Dynasty",
+  "description": {
+    "de": "GPL-2.0-Erweiterung und Quellport von Dune II mit Mehrspieler für bis zu sechs Personen. Ein Host ist im LAN über seine lokale IP-Adresse erreichbar; UDP-Port 10700. Originale Dune-II-PAK-Dateien werden benötigt.",
+    "en": "GPL-2.0 enhancement and source port of Dune II with multiplayer for up to six players. A host can be reached over LAN via its local IP address; UDP port 10700. Original Dune II PAK files are required.",
+    "fr": "Amélioration et portage source de Dune II sous GPL-2.0, avec multijoueur jusqu'à six joueurs. Un hôte est accessible sur le réseau local via son adresse IP locale ; port UDP 10700. Les fichiers PAK originaux de Dune II sont requis."
+  },
+  "publisher": "Dune Dynasty contributors",
+  "genre": "Real-time strategy",
+  "lan_supported": true,
+  "max_players": "6",
+  "runtime_support": [
+    "native",
+    "wine"
+  ],
+  "website_url": "https://github.com/gameflorist/dunedynasty",
+  "community_url": "https://github.com/gameflorist/dunedynasty/discussions",
+  "download_url": "https://github.com/gameflorist/dunedynasty/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/D.html#dune_dynasty",
+  "links": [
+    {
+      "label": "Current project fork and source code",
+      "url": "https://github.com/gameflorist/dunedynasty"
+    },
+    {
+      "label": "Downloads and releases",
+      "url": "https://github.com/gameflorist/dunedynasty/releases"
+    },
+    {
+      "label": "Multiplayer setup and UDP port",
+      "url": "https://github.com/gameflorist/dunedynasty#multiplayer"
+    },
+    {
+      "label": "Original SourceForge project",
+      "url": "https://sourceforge.net/projects/dunedynasty/"
+    },
+    {
+      "label": "Dune Dynasty project website",
+      "url": "https://dunedynasty.sourceforge.net/"
+    },
+    {
+      "label": "OpenDUNE engine project",
+      "url": "https://github.com/OpenDUNE/OpenDUNE"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

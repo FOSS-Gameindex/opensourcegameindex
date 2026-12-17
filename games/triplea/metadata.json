@@ -1,0 +1,89 @@
+{
+  "game_id": "triplea",
+  "title": "TripleA",
+  "description": {
+    "de": "Open-Source-Engine für rundenbasierte Grand Strategy mit hunderten Karten. Eine Partie kann direkt gehostet werden; andere verbinden sich über die lokale IP des Hosts, daher ist LAN-Spiel ohne Online-Lobby möglich. Die Spielerzahl hängt von der Karte ab. Läuft auf Windows, macOS und Linux und benötigt Java 8 oder neuer.",
+    "en": "An open-source, turn-based grand-strategy engine with hundreds of maps. Players can host a direct network game and connect using the host's local IP address, so LAN play does not require the online lobby. Player count depends on the selected map. Runs on Windows, macOS, and Linux and requires Java 8 or newer.",
+    "fr": "Un moteur de grande stratégie au tour par tour open source avec des centaines de cartes. Les joueurs peuvent héberger une partie réseau directe et se connecter à l'adresse IP locale de l'hôte, ce qui permet de jouer en LAN sans passer par le salon en ligne. Le nombre de joueurs dépend de la carte choisie. Fonctionne sous Windows, macOS et Linux et nécessite Java 8 ou ultérieur."
+  },
+  "publisher": "TripleA contributors",
+  "release_year": 2001,
+  "genre": "Turn-based grand strategy",
+  "lan_supported": true,
+  "max_players": "Map-dependent",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://triplea-game.org/",
+  "community_url": "https://forums.triplea-game.org/",
+  "discord_url": "https://discord.gg/2zCfquRPxw",
+  "download_url": "https://triplea-game.org/download/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/T.html#triplea",
+  "links": [
+    {
+      "label": "Official website and maps",
+      "url": "https://triplea-game.org/"
+    },
+    {
+      "label": "Downloads and current release",
+      "url": "https://triplea-game.org/download/"
+    },
+    {
+      "label": "Direct connection over LAN (community administrator confirmation)",
+      "url": "https://forums.triplea-game.org/topic/2137/is-there-a-members-list-and-a-way-of-messaging-people-by-there-username/12"
+    },
+    {
+      "label": "Hosting guide and default TCP port",
+      "url": "https://triplea-game.org/user-guide/how-to-host"
+    },
+    {
+      "label": "Source code (GPL-3.0)",
+      "url": "https://github.com/triplea-game/triplea"
+    },
+    {
+      "label": "Community forum",
+      "url": "https://forums.triplea-game.org/"
+    },
+    {
+      "label": "Discord",
+      "url": "https://discord.gg/2zCfquRPxw"
+    },
+    {
+      "label": "Latest release",
+      "url": "https://github.com/triplea-game/triplea/releases/latest"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/T.html#triplea"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

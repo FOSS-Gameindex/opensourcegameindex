@@ -1,0 +1,72 @@
+{
+  "game_id": "freebloks-3d-android",
+  "title": "Freebloks 3D for Android",
+  "description": {
+    "de": "Quelloffene Android-Umsetzung des Legespiels Blokus. Unterstützt Mehrspielerpartien über WLAN/LAN, Internet und Bluetooth sowie bis zu vier Spieler.",
+    "en": "Open-source Android implementation of the Blokus board game. Supports multiplayer over Wi-Fi/LAN, the Internet, and Bluetooth, with up to four players.",
+    "fr": "Version Android libre du jeu de plateau Blokus. Prend en charge le multijoueur par Wi-Fi/LAN, Internet et Bluetooth, jusqu'à quatre joueurs."
+  },
+  "publisher": "Sascha Hlusiak",
+  "release_year": 2012,
+  "genre": "Strategy board game",
+  "lan_supported": true,
+  "max_players": "4",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.saschahlusiak.de/freebloks-3d-android/",
+  "community_url": "https://github.com/shlusiak/Freebloks-Android",
+  "download_url": "https://f-droid.org/packages/de.saschahlusiak.freebloks/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/F.html#freebloks_3d_for_android",
+  "links": [
+    {
+      "label": "Project website",
+      "url": "https://www.saschahlusiak.de/freebloks-3d-android/"
+    },
+    {
+      "label": "Source code (GPL-2.0-or-later)",
+      "url": "https://github.com/shlusiak/Freebloks-Android"
+    },
+    {
+      "label": "F-Droid download",
+      "url": "https://f-droid.org/packages/de.saschahlusiak.freebloks/"
+    },
+    {
+      "label": "Google Play download",
+      "url": "https://play.google.com/store/apps/details?id=de.saschahlusiak.freebloks"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/F.html#freebloks_3d_for_android"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

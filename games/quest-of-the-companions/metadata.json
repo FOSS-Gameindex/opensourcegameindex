@@ -1,0 +1,92 @@
+{
+  "game_id": "quest-of-the-companions",
+  "title": "Quest of the Companions (Ultima VII)",
+  "description": {
+    "de": "Ein aktiv gepflegter GPL-2-Fork von Exult mit Koop für Ultima VII: The Black Gate. Bis zu acht Personen spielen gemeinsam; direkte IP-Verbindungen über Port 1992 ermöglichen LAN-Partien. Die Originaldaten von Ultima VII werden benötigt.",
+    "en": "An actively maintained GPL-2 fork of Exult that adds co-op to Ultima VII: The Black Gate. Up to eight players can play together; direct IP connections on port 1992 support LAN play. Original Ultima VII game data is required.",
+    "fr": "Un fork GPL-2 d’Exult, activement maintenu, qui ajoute le jeu coopératif à Ultima VII: The Black Gate. Jusqu’à huit personnes peuvent jouer ensemble ; les connexions directes par IP sur le port 1992 permettent le jeu en LAN. Les fichiers originaux d’Ultima VII sont nécessaires."
+  },
+  "publisher": "XCAST3D",
+  "release_year": 2026,
+  "genre": "Role-playing game",
+  "lan_supported": true,
+  "max_players": "8 players + 4 spectators",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://xcast3d.com/u7-quest-of-the-companions/",
+  "community_url": "https://github.com/xcast3d/exult-co-op-mode/issues",
+  "download_url": "https://xcast3d.com/u7-quest-of-the-companions/#download",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/E.html#exult",
+  "links": [
+    {
+      "label": "Official project site",
+      "url": "https://xcast3d.com/u7-quest-of-the-companions/"
+    },
+    {
+      "label": "Player guide and LAN connection instructions",
+      "url": "https://xcast3d.com/u7-quest-of-the-companions/guide.html"
+    },
+    {
+      "label": "Changelog",
+      "url": "https://xcast3d.com/u7-quest-of-the-companions/changelog.html"
+    },
+    {
+      "label": "Windows download",
+      "url": "https://downloads.xcast3d.com/u7-qotc/latest/windows"
+    },
+    {
+      "label": "macOS download",
+      "url": "https://downloads.xcast3d.com/u7-qotc/latest/macos"
+    },
+    {
+      "label": "Source code (GPL-2)",
+      "url": "https://github.com/xcast3d/exult-co-op-mode"
+    },
+    {
+      "label": "Issues",
+      "url": "https://github.com/xcast3d/exult-co-op-mode/issues"
+    },
+    {
+      "label": "Upstream Exult project",
+      "url": "https://exult.sourceforge.io/"
+    },
+    {
+      "label": "Upstream Exult FAQ (no multiplayer)",
+      "url": "https://exult.info/faq.html"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/E.html#exult"
+    }
+  ],
+  "category": "RPG",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

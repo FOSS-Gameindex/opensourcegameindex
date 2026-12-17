@@ -1,0 +1,76 @@
+{
+  "game_id": "dxx-rebirth",
+  "title": "DXX-Rebirth (Descent & Descent II)",
+  "description": {
+    "de": "Quelloffene Quelltext-Portierung von Descent und Descent II mit UDP-Mehrspieler über LAN und Internet. Der Standard-Port ist UDP 42424; Spielinhalte sind separat erforderlich.",
+    "en": "Open-source source port of Descent and Descent II with UDP multiplayer over LAN and the internet. Default port is UDP 42424; game data is required separately.",
+    "fr": "Portage open source de Descent et Descent II avec multijoueur UDP en réseau local et sur Internet. Le port par défaut est UDP 42424 ; les données du jeu sont requises séparément."
+  },
+  "publisher": "DXX-Rebirth Team",
+  "release_year": 2005,
+  "genre": "First-person shooter",
+  "lan_supported": true,
+  "max_players": "8 competitive; 4 cooperative (Descent II)",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/dxx-rebirth/dxx-rebirth",
+  "community_url": "https://github.com/dxx-rebirth/dxx-rebirth/discussions",
+  "download_url": "https://github.com/dxx-rebirth/dxx-rebirth/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/D.html#dxx-rebirth",
+  "links": [
+    {
+      "label": "Source code",
+      "url": "https://github.com/dxx-rebirth/dxx-rebirth"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/dxx-rebirth/dxx-rebirth/releases"
+    },
+    {
+      "label": "Installation and game data",
+      "url": "https://github.com/dxx-rebirth/dxx-rebirth/blob/master/INSTALL.markdown"
+    },
+    {
+      "label": "License details",
+      "url": "https://github.com/dxx-rebirth/dxx-rebirth/blob/master/COPYING.txt"
+    },
+    {
+      "label": "Original project site",
+      "url": "https://www.dxx-rebirth.com/"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/D.html#dxx-rebirth"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

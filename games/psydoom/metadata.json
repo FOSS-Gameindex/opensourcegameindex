@@ -1,0 +1,67 @@
+{
+  "game_id": "psydoom",
+  "title": "PsyDoom",
+  "description": {
+    "de": "Aktiver PC-Port von PlayStation Doom und Final Doom. Der Link-Kabel-Modus ist über TCP für zwei Spieler emuliert; ein Spieler hostet, der andere verbindet sich per IP. Erfordert ein eigenes Disc-Image.",
+    "en": "Active PC backport of PlayStation Doom and Final Doom. The original link-cable mode is emulated over TCP for two players; one player hosts and the other connects by IP. Requires a disc image you provide.",
+    "fr": "Portage PC actif de Doom et Final Doom sur PlayStation. Le mode câble link original est émulé via TCP pour deux joueurs ; l’un héberge et l’autre se connecte par IP. Une image disque fournie par l’utilisateur est requise."
+  },
+  "publisher": "PsyDoom contributors",
+  "genre": "First-person shooter",
+  "lan_supported": true,
+  "max_players": "2",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/BodbDearg/PsyDoom",
+  "community_url": "https://github.com/BodbDearg/PsyDoom/issues",
+  "download_url": "https://github.com/BodbDearg/PsyDoom/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/P.html#psydoom",
+  "links": [
+    {
+      "label": "Source code (GPL-3.0)",
+      "url": "https://github.com/BodbDearg/PsyDoom"
+    },
+    {
+      "label": "LAN multiplayer setup and requirements",
+      "url": "https://github.com/BodbDearg/PsyDoom/blob/master/README.md"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/BodbDearg/PsyDoom/releases"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/P.html#psydoom"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "game_id": "unitystation",
+  "title": "Unitystation",
+  "description": {
+    "de": "Open-Source-Mehrspieler-Remake von Space Station 13: Eine Crew betreibt eine simulierte Raumstation und reagiert auf Gefahren und Saboteure. Der Client kann als Listenserver dienen; alternativ lässt sich ein dedizierter Server hosten. Für LAN verbinden sich Mitspieler mit der lokalen IP-Adresse des Hosts über Port 7777. Eine automatische LAN-Suche ist nicht dokumentiert.",
+    "en": "An open-source multiplayer remake of Space Station 13, where a crew runs a simulated space station and responds to hazards and antagonists. The client can host a listen server, or you can run a dedicated server. For LAN play, friends connect to the host's local IP address on port 7777; automatic LAN discovery is not documented.",
+    "fr": "Remake multijoueur open source de Space Station 13 : l’équipage gère une station spatiale simulée et fait face aux dangers et aux saboteurs. Le client peut héberger une partie, ou un serveur dédié peut être lancé. En LAN, les joueurs rejoignent l’adresse IP locale de l’hôte sur le port 7777 ; la recherche automatique sur le LAN n’est pas documentée."
+  },
+  "publisher": "Unitystation contributors",
+  "genre": "Role-playing, simulation",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.unitystation.org/",
+  "community_url": "https://discord.com/invite/tFcTpBp",
+  "discord_url": "https://discord.com/invite/tFcTpBp",
+  "download_url": "https://www.unitystation.org/download",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/U.html#unitystation",
+  "links": [
+    {
+      "label": "Project website",
+      "url": "https://www.unitystation.org/"
+    },
+    {
+      "label": "Launcher download",
+      "url": "https://www.unitystation.org/download"
+    },
+    {
+      "label": "Host and join guide",
+      "url": "https://wiki.unitystation.org/index.php/Host_a_Server"
+    },
+    {
+      "label": "Dedicated server guide",
+      "url": "https://unitystation.github.io/unitystation/development/Hosting-a-Server/"
+    },
+    {
+      "label": "Source (AGPL-3.0)",
+      "url": "https://github.com/unitystation/unitystation"
+    },
+    {
+      "label": "Community",
+      "url": "https://discord.com/invite/tFcTpBp"
+    },
+    {
+      "label": "OpenSourceGameList entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/U.html#unitystation"
+    }
+  ],
+  "category": "Simulation"
+}

@@ -1,0 +1,65 @@
+{
+  "game_id": "naval-battle",
+  "title": "Naval Battle",
+  "description": {
+    "de": "KDE-Umsetzung von Schiffe versenken für zwei Personen. Eine Person hostet das Netzwerkspiel; die andere verbindet sich über Hostname oder IP-Adresse. Das ermöglicht direkte LAN-Partien.",
+    "en": "KDE's Battleship game for two players. One player hosts a network game and the other connects by hostname or IP address, allowing direct LAN play.",
+    "fr": "Une version KDE de la bataille navale pour deux joueurs. Une personne héberge la partie en réseau et l'autre s'y connecte par nom d'hôte ou adresse IP, ce qui permet de jouer sur un réseau local."
+  },
+  "publisher": "KDE",
+  "genre": "Strategy board game",
+  "lan_supported": true,
+  "max_players": "2",
+  "runtime_support": ["native"],
+  "website_url": "https://apps.kde.org/knavalbattle/",
+  "download_url": "https://flathub.org/apps/org.kde.knavalbattle",
+  "page_url": "https://apps.kde.org/knavalbattle/",
+  "media": {
+    "image_url": "https://cdn.kde.org/screenshots/knavalbattle/knavalbattle.png",
+    "image_source_url": "https://apps.kde.org/knavalbattle/"
+  },
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://apps.kde.org/knavalbattle/"
+    },
+    {
+      "label": "Download (Flathub)",
+      "url": "https://flathub.org/apps/org.kde.knavalbattle"
+    },
+    {
+      "label": "Handbook",
+      "url": "https://docs.kde.org/stable_kf6/en/knavalbattle/knavalbattle/knavalbattle.pdf"
+    },
+    {
+      "label": "Source",
+      "url": "https://invent.kde.org/games/knavalbattle"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {"file": "", "args": []}
+}

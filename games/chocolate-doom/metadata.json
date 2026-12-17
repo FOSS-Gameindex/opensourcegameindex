@@ -1,0 +1,76 @@
+{
+  "game_id": "chocolate-doom",
+  "title": "Chocolate Doom",
+  "description": {
+    "de": "Open-Source-Source-Port der klassischen Doom-Engine-Spiele mit LAN-Koop und Deathmatch für bis zu vier Spieler. Ein Spieler hostet lokal; weitere finden den Server im LAN und treten bei. Passende WAD-Spieldaten werden separat benötigt.",
+    "en": "An open-source source port for classic Doom-engine games with LAN co-op and deathmatch for up to four players. One player hosts locally; others can discover and join the server on the LAN. Compatible WAD game data is required separately.",
+    "fr": "Un port source open source des jeux classiques basés sur le moteur Doom, avec coopération et deathmatch en LAN jusqu’à quatre joueurs. Un joueur héberge la partie et les autres peuvent trouver le serveur sur le réseau local. Les fichiers WAD compatibles sont nécessaires séparément."
+  },
+  "publisher": "Chocolate Doom developers",
+  "genre": "First-person shooter",
+  "lan_supported": true,
+  "max_players": "4",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://www.chocolate-doom.org/",
+  "community_url": "https://www.chocolate-doom.org/Multiplayer.html",
+  "discord_url": "https://discord.gg/chocolate-doom",
+  "download_url": "https://www.chocolate-doom.org/downloads.html",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/C.html#chocolate_doom",
+  "links": [
+    {
+      "label": "Project website",
+      "url": "https://www.chocolate-doom.org/"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://www.chocolate-doom.org/downloads.html"
+    },
+    {
+      "label": "Source",
+      "url": "https://github.com/chocolate-doom/chocolate-doom"
+    },
+    {
+      "label": "LAN multiplayer guide",
+      "url": "https://www.chocolate-doom.org/Multiplayer.html"
+    },
+    {
+      "label": "LAN server discovery",
+      "url": "https://www.chocolate-doom.org/Setup__Join_multiplayer_game.html"
+    },
+    {
+      "label": "License",
+      "url": "https://github.com/chocolate-doom/chocolate-doom/blob/master/COPYING.md"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "game_id": "choria",
+  "title": "Choria",
+  "description": {
+    "de": "Open-Source-Action-RPG mit LAN-Spiel. Ein Spieler kann direkt im Spiel einen Server starten oder einen Dedicated Server betreiben; andere verbinden sich über den LAN-Browser oder die Host-Adresse. Kämpfe unterstützen bis zu 8 gegen 8 Spieler.",
+    "en": "An open-source action RPG with LAN play. A player can host from the game or run a dedicated server; others join through the LAN browser or by host address. Battles support up to 8 vs. 8 players.",
+    "fr": "Un jeu de rôle et d’action open source jouable en réseau local. Un joueur peut héberger une partie depuis le jeu ou lancer un serveur dédié ; les autres rejoignent via le navigateur LAN ou l’adresse de l’hôte. Les combats prennent en charge jusqu’à 8 contre 8 joueurs."
+  },
+  "publisher": "Alan Witkowski",
+  "release_year": 2008,
+  "genre": "Action RPG",
+  "lan_supported": true,
+  "max_players": "16 per battle (8 vs. 8)",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://choria.gitlab.io/",
+  "community_url": "https://gitlab.com/choria/code/-/issues",
+  "download_url": "https://gitlab.com/choria/code/-/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/C.html#choria",
+  "media": {
+    "image_url": "https://choria.gitlab.io/img/screenshots/a.webp",
+    "image_source_url": "https://choria.gitlab.io/",
+    "video_url": "https://www.youtube.com/watch?v=Y0N00ymT5ag",
+    "video_title": "Choria 1.0 trailer"
+  },
+  "links": [
+    {
+      "label": "Official website and screenshots",
+      "url": "https://choria.gitlab.io/"
+    },
+    {
+      "label": "LAN multiplayer and server guide",
+      "url": "https://choria.gitlab.io/game-guide/"
+    },
+    {
+      "label": "Downloads and current releases",
+      "url": "https://gitlab.com/choria/code/-/releases"
+    },
+    {
+      "label": "Source code (GPL-3.0)",
+      "url": "https://gitlab.com/choria/code"
+    },
+    {
+      "label": "Community and issue tracker",
+      "url": "https://gitlab.com/choria/code/-/issues"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/C.html#choria"
+    }
+  ],
+  "category": "RPG",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
