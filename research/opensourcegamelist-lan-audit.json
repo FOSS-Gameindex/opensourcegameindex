@@ -86686,10 +86686,10 @@
           "url": "../developers/M.html#martin_horner"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-idle-game",
+      "lan_evidence_url": "https://github.com/sandsmark/progress-quest",
+      "decision": "exclude",
+      "notes": "The official project is a single-player Progress Quest remake/idle game; no multiplayer or network functionality is documented."
     },
     {
       "title": "Project Alexandria",
