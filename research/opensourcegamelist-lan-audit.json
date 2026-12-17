@@ -128486,10 +128486,10 @@
           "url": "../developers/M.html#matthew_skala"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-peer-to-peer-trusted-network",
+      "lan_evidence_url": "https://sourceware.org/xconq/manual/xconq_40.html",
+      "decision": "added-xconq",
+      "notes": "The official manual documents peer-to-peer multiplayer by connecting to a host and TCP port; the actively updated source fork includes a security review recommending trusted channels such as LAN only."
     },
     {
       "title": "xdigger",
