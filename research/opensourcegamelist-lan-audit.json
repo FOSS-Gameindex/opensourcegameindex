@@ -57702,10 +57702,10 @@
           "url": "https://github.com/hackcraft-de/linwarrior.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-play-indicated",
+      "lan_evidence_url": "https://happypenguin.yeold.org/games/linwarrior-3d.html",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "Linwarrior 3D is an incomplete mech mission simulation. The historical Linux Game Tome entry has no multiplayer or network play listed, and the current GitHub repository describes itself as a public backup. The OSGL entry marks the project inactive since 2010; it is not suitable for addition as an actively maintained LAN game."
     },
     {
       "title": "Lionheart Remake",
