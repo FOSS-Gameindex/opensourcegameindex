@@ -21847,10 +21847,10 @@
           "url": "https://github.com/sharkdp/cube-composer.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://github.com/sharkdp/cube-composer",
+      "decision": "exclude",
+      "notes": "Cube Composer is a browser-based programming puzzle for one player: compose operations to transform colored cubes into target positions. Its official README and playable page document no multiplayer or LAN mode."
     },
     {
       "title": "Cubosphere",
