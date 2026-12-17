@@ -19696,10 +19696,10 @@
           "url": "../developers/A.html#alejandro_kondrasky"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-survival-online-play-future-roadmap-only",
+      "lan_evidence_url": "https://github.com/Drasky-Vanderhoff/CommonDrops",
+      "decision": "excluded-no-current-multiplayer",
+      "notes": "The README says the current version contains a basic playable survival mode; its roadmap lists online play only as a possible future feature. No present multiplayer or LAN mode is available. Exclude."
     },
     {
       "title": "Connectagram",
