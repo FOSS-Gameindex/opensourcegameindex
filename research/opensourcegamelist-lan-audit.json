@@ -100012,10 +100012,10 @@
           "url": "../developers/X.html#xvays"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan; already-represented-by-opensoldat",
+      "lan_evidence_url": "https://wiki.soldat.pl/index.php/Getting_Started",
+      "decision": "already-in-osgi",
+      "notes": "The Soldat documentation explicitly supports querying LAN servers and joining by server IP/port. OSGI already catalogs the actively maintained OpenSoldat project as the open-source Soldat game, so this duplicate listing does not need another entry."
     },
     {
       "title": "Sole Collector",
