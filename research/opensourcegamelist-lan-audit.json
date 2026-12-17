@@ -108552,10 +108552,10 @@
           "url": "../developers/G.html#graeme_gott"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-word-puzzle",
+      "lan_evidence_url": "https://gottcode.org/tanglet/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Tanglet is a timed single-player Boggle-style word puzzle with no network mode."
     },
     {
       "title": "Tangomon",
