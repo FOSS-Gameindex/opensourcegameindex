@@ -57175,10 +57175,10 @@
           "url": "../developers/H.html#hugo_locurcio"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-single-player-work-in-progress-no-network-mode",
+      "lan_evidence_url": "https://github.com/Calinou/libre-pinball",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The source README describes Libre Pinball as a work in progress with one playable table and controls for a single pinball table; no multiplayer or network mode is documented. OSGL marks the project inactive since 2015. Excluded because it has no LAN multiplayer and is inactive."
     },
     {
       "title": "LibreMines",
