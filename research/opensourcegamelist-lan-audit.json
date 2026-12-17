@@ -29600,10 +29600,10 @@
           "url": "../developers/J.html#jwvhewitt"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-party-rpg; no-network-multiplayer-or-lan-mode-documented",
+      "lan_evidence_url": "https://github.com/jwvhewitt/dmeternal",
+      "decision": "excluded-inactive-no-lan",
+      "notes": "The project is a party-based roguelike RPG in which one player controls a group of adventurers; its official repository documents no network or LAN mode. The upstream listing marks the project inactive since 2016. It is not suitable for the actively maintained LAN catalog."
     },
     {
       "title": "Dungeon Monkey Unlimited",
