@@ -1,0 +1,64 @@
+{
+  "game_id": "powerslide-remake",
+  "title": "Powerslide Remake",
+  "description": {
+    "de": "Open-Source-Remake des Rennspiels Powerslide mit Multiplayer über einen selbst gehosteten Webserver im lokalen Netzwerk. Die Original-Spieldaten werden benötigt.",
+    "en": "Open-source remake of the Powerslide racing game with multiplayer through a self-hosted web server on a local network. Original game data is required.",
+    "fr": "Remake open source du jeu de course Powerslide avec multijoueur via un serveur web auto-hébergé sur un réseau local. Les données du jeu original sont requises."
+  },
+  "publisher": "Powerslide Remake contributors",
+  "genre": "Racing",
+  "lan_supported": true,
+  "max_players": "Not specified",
+  "runtime_support": [
+    "native",
+    "wine"
+  ],
+  "website_url": "https://github.com/dm999/powerslideremake",
+  "community_url": "https://www.moddb.com/mods/powerslideremake",
+  "download_url": "https://www.moddb.com/mods/powerslideremake",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/P.html#powerslide_remake",
+  "links": [
+    {
+      "label": "Source code and LAN multiplayer setup",
+      "url": "https://github.com/dm999/powerslideremake"
+    },
+    {
+      "label": "ModDB project and downloadable server",
+      "url": "https://www.moddb.com/mods/powerslideremake"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/P.html#powerslide_remake"
+    }
+  ],
+  "category": "Racing",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

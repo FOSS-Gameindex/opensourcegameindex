@@ -86126,10 +86126,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan",
+      "lan_evidence_url": "https://github.com/dm999/powerslideremake",
+      "decision": "add",
+      "notes": "The MIT-licensed remake documents multiplayer using a web server deployed on a local-network PC; clients use the local server IP. It specifies TCP/UDP 8800 and UDP 8700. Original Powerslide .pf game data is required. The OSGL entry marks the active project beta."
     },
     {
       "title": "pq2",
