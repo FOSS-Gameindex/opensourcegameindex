@@ -129804,10 +129804,10 @@
           "url": "https://gitlab.com/xonlegacy/xonlegacy.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-source-already-crawled",
+      "lan_evidence_url": "https://xonotic.org/faq/",
+      "decision": "excluded-source-already-crawled",
+      "notes": "Official FAQ confirms listen or dedicated server hosting on UDP 26000 for network games; clients can connect over LAN. Both the official project site and source repository were already listed in crawled_urls.json, so no duplicate entry is added."
     },
     {
       "title": "XorCurses",
