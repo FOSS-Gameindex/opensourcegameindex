@@ -86237,10 +86237,10 @@
           "url": "../developers/G.html#graham_burgess"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-network-multiplayer-stale",
+      "lan_evidence_url": "https://manpages.debian.org/bullseye/prboom-plus-game-server/prboom-plus-game-server.6.en.html",
+      "decision": "exclude",
+      "notes": "PrBoom+ supports TCP/IP network co-op/deathmatch via a separate game server and clients can connect by hostname, so LAN play is supported. Excluded because this specific project is inactive since 2016 and does not meet the active-maintenance criterion."
     },
     {
       "title": "Prescription Wars",
