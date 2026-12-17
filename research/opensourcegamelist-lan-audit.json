@@ -50722,10 +50722,10 @@
           "url": "../developers/Z.html#z33ky"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-LAN-mode-documented",
+      "lan_evidence_url": "https://github.com/ja2-stracciatella/ja2-stracciatella",
+      "decision": "excluded-no-multiplayer",
+      "notes": "JA2 Stracciatella is an actively maintained, cross-platform runtime port of the original Jagged Alliance 2 and requires the original game data. Its official README and run guide document installation, configuration and starting the game, but no multiplayer, networking or LAN mode. The official project description says it aims to preserve vanilla gameplay while improving stability and fixing bugs. No LAN feature is documented or evidenced. The official site lists release 0.22.1 (2025-10-06)."
     },
     {
       "title": "Jamp",
