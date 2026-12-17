@@ -1,0 +1,79 @@
+{
+  "game_id": "ecwolf",
+  "title": "ECWolf",
+  "description": {
+    "de": "Aktiv gepflegter Source-Port für Wolfenstein 3D, Spear of Destiny und weitere kompatible Spiele. Unterstützt Koop- und Deathmatch-Partien über LAN mit bis zu 11 Teilnehmern. Die passenden Spieldaten werden separat benötigt; Shareware-Daten sind auf der offiziellen Downloadseite verfügbar.",
+    "en": "An actively maintained source port for Wolfenstein 3D, Spear of Destiny, and other compatible games. Supports cooperative and deathmatch LAN games for up to 11 players. Matching game data is required separately; shareware data is available from the official download page.",
+    "fr": "Un port source activement maintenu pour Wolfenstein 3D, Spear of Destiny et d’autres jeux compatibles. Il prend en charge le jeu coopératif et le combat à mort en réseau local jusqu’à 11 joueurs. Les données de jeu correspondantes sont requises séparément ; des données shareware sont disponibles sur la page officielle de téléchargement."
+  },
+  "publisher": "ECWolf project",
+  "genre": "First-person shooter",
+  "lan_supported": true,
+  "max_players": "11",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://maniacsvault.net/ecwolf/",
+  "community_url": "https://matrix.to/#/#ecwolf:matrix.org",
+  "download_url": "https://github.com/ECWolfEngine/ECWolf/releases/latest",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/E.html#ecwolf",
+  "links": [
+    {
+      "label": "Official website",
+      "url": "https://maniacsvault.net/ecwolf/"
+    },
+    {
+      "label": "Official downloads and shareware data",
+      "url": "https://maniacsvault.net/ecwolf/download.php"
+    },
+    {
+      "label": "Source repository",
+      "url": "https://github.com/ECWolfEngine/ECWolf"
+    },
+    {
+      "label": "Latest releases",
+      "url": "https://github.com/ECWolfEngine/ECWolf/releases"
+    },
+    {
+      "label": "Official LAN multiplayer guide",
+      "url": "https://maniacsvault.net/ecwolf/multiplayer.php"
+    },
+    {
+      "label": "Community Matrix room",
+      "url": "https://matrix.to/#/#ecwolf:matrix.org"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/E.html#ecwolf"
+    }
+  ],
+  "category": "Shooter",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

@@ -30429,10 +30429,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-coop-and-deathmatch; up-to-11-players",
+      "lan_evidence_url": "https://maniacsvault.net/ecwolf/multiplayer.php",
+      "decision": "added",
+      "notes": "The official guide documents a peer-to-peer LAN mode, host/join by IP, cooperative play by default, optional deathmatch, and up to 11 nodes. It recommends LAN because internet latency makes play impractical. The official project released ECWolf 1.4.2 on 2026-11-10 and provides Linux builds. Matching Wolfenstein-family game data is required; the official download page provides shareware data. Added as a native source-port catalog entry, with the original-data requirement documented."
     },
     {
       "title": "EDGE",
