@@ -28729,10 +28729,10 @@
           "url": "../developers/P.html#paul_luu"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-rpg; no-network-multiplayer-documented",
+      "lan_evidence_url": "https://github.com/bernardosulzbach/dungeon",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official project describes a text-based open-world RPG where one player controls a character. Its README, official game page, and current release notes document no multiplayer, network, or LAN mode. The project is maintained and BSD-3-Clause licensed, but does not fit the LAN multiplayer catalog scope."
     },
     {
       "title": "Dungeon Craft",
