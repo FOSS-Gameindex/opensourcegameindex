@@ -12646,10 +12646,10 @@
           "url": "../developers/S.html#sean_j_mckiernan"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-no-network-or-multiplayer-code-found",
+      "lan_evidence_url": "https://github.com/Mekire/cabbages-and-kings",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a Python/Pygame action RPG. Its README and source tree contain no multiplayer or networking implementation; the source is a single-player game. OSGL currently marks it mature and active."
     },
     {
       "title": "Cadaver",
