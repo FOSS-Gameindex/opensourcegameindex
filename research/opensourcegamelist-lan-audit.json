@@ -29481,10 +29481,10 @@
           "url": "../developers/Z.html#zhang_kai"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only; online server supports spectating and ghosts, not shared multiplayer",
+      "lan_evidence_url": "https://crawl.develz.org/wordpress/about",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official About page says DCSS is played offline or on public telnet/SSH servers, where players can watch others and encounter their ghosts. The official repository documents online competition and spectating; the game manual describes it as strictly single player. Its self-hostable WebTiles service provides browser access to separate single-player sessions, not LAN multiplayer. Active GPL-2.0+ project, but not eligible for the LAN catalog."
     },
     {
       "title": "Dungeon Eye",
