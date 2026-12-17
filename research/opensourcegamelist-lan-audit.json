@@ -49433,10 +49433,10 @@
           "url": "../developers/J.html#joerg_czeranski"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-self-hosted-tcp-ip-server-on-local-network",
+      "lan_evidence_url": "https://www.linux-community.de/ausgaben/linuxuser/2002/02/imaze/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The LinuxCommunity guide explains how to start an iMaze server for the local network and have other players connect using the host name or IP address. This is LAN-capable. The upstream game version is 1.4 from the early 2000s; the Codeberg copy imported the original source as a single snapshot in 2025 without current development. OSGL marks it inactive since 2001, so it does not meet the active-maintenance criterion."
     },
     {
       "title": "Imperium",
