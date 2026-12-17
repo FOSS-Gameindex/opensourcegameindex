@@ -117754,10 +117754,10 @@
           "url": "../developers/M.html#max"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/Marisa-Chan/UA_source",
+      "decision": "excluded-commercial-game-data",
+      "notes": "UA_source supports multiplayer by direct IP and LAN, but is an engine reimplementation that requires the original proprietary Urban Assault files, so it is not a self-contained OSGI game entry."
     },
     {
       "title": "UAlbion",
