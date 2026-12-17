@@ -27529,10 +27529,10 @@
           "url": "../developers/P.html#periwinkle"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-co-op-only-no-netplay",
+      "lan_evidence_url": "https://doukutsu-rs.gitbook.io/docs/faq",
+      "decision": "excluded-local-only",
+      "notes": "The official FAQ explicitly says local co-op is available on PC and Android, while remote co-op/netplay is not supported and is not planned. The Libretro documentation likewise identifies this as 2-player local multiplayer. The project is actively maintained (official 1.0.0 release dated 2026-06-03) and requires separate Cave Story data files. Excluded because it has no LAN/network mode."
     },
     {
       "title": "Dr. Robotnik's Ring Racers",
