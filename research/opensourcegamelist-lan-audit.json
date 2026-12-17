@@ -61886,10 +61886,10 @@
           "url": "https://packaging.python.org/tutorials/packaging-projects/#configuring-metadata"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "legacy-lineage-once-had-network-play;-currently-listed-branches-single-player-or-web-hosted; no-maintained-LAN-mode",
+      "lan_evidence_url": "https://github.com/SimHacker/micropolis",
+      "decision": "excluded-no-current-lan-and-inactive",
+      "notes": "The upstream README notes that an early X11/Tcl/Tk lineage included multiplayer, but the OLPC branch removed it; the repository is now primarily historical and points development to MicropolisCore. The OSGL-listed MicropolisOnline instance is archived and was an online web service, not a maintained LAN release. No current maintained LAN mode is available. Excluded."
     },
     {
       "title": "micropolisJS",
