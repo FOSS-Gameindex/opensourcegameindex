@@ -13435,10 +13435,10 @@
           "url": "../developers/N.html#neuromancer"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-split-screen-up-to-4; no-network-or-lan-mode",
+      "lan_evidence_url": "https://github.com/codenamecpp/carnage3d/blob/master/README.md",
+      "decision": "excluded-local-only",
+      "notes": "The open-source GTA 1 reimplementation supports split-screen play with up to four local players, configured with -numplayers. Its README says the project is at a very early stage and requires original GTA 1 or demo data. No network or LAN mode is documented or implemented."
     },
     {
       "title": "Cart Life",
