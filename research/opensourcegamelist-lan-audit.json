@@ -99720,10 +99720,10 @@
           "url": "../developers/G.html#guy_langston"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-sokoban-solver",
+      "lan_evidence_url": "https://sokosolve.sourceforge.net/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "SokoSolve is an inactive Sokoban puzzle and solver project; its documentation provides no multiplayer or LAN mode."
     },
     {
       "title": "Solaris",
