@@ -73880,10 +73880,10 @@
           "url": "../developers/I.html#ian"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "work-in-progress-single-player-remake-no-network-mode",
+      "lan_evidence_url": "https://github.com/MotoLegacy/OpenFNaF",
+      "decision": "exclude-incomplete-no-lan",
+      "notes": "OpenFNaF is a work-in-progress reimplementation of Five Nights at Freddy’s. Its official README gives no multiplayer/network feature, and the project is not a playable LAN game."
     },
     {
       "title": "Openfrag",
