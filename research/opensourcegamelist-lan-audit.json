@@ -69324,10 +69324,10 @@
           "url": "../developers/X.html#xracer"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/OpenApoc/OpenApoc",
+      "decision": "excluded-no-multiplayer-commercial-content",
+      "notes": "OpenApoc is an actively maintained open-source reimplementation of X-COM: Apocalypse, but the upstream README requires the original game files. The original game is single-player, and OpenApoc documents no LAN or other multiplayer support. Excluded."
     },
     {
       "title": "Open Flood",
