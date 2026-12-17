@@ -114105,10 +114105,10 @@
           "url": "../developers/T.html#tom_niget"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/TOMB5/TOMB5",
+      "decision": "excluded-commercial-game-data",
+      "notes": "TOMB5 reimplements the Tomb Raider V engine but requires original Tomb Raider Chronicles data; the engine is not a self-contained game and no LAN mode is documented."
     },
     {
       "title": "TORCS, The Open Racing Car Simulator",
