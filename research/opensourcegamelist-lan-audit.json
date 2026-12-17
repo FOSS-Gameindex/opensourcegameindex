@@ -33461,10 +33461,10 @@
           "url": "../developers/M.html#max_kowarski"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "shared-screen-local-coop-and-pvp; no-lan-mode",
+      "lan_evidence_url": "https://store.steampowered.com/app/1237260/Evil_Cult/",
+      "decision": "excluded-local-only",
+      "notes": "The current Evil Cult version supports shared/split-screen PvP and co-op on the same device. The official Steam feature list documents those local modes and no LAN or online multiplayer mode. A third-party listing claims Linux LAN support, but this conflicts with the official store page and has no supporting project documentation. It is not LAN-capable for OSGI."
     },
     {
       "title": "Excellent Bifurcation",
