@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T02:35:32.977941Z",
+  "generated_at_utc": "2026-12-17T02:36:05.049854Z",
   "urls": [
     "http://a-nikolaev.github.io/curseofwar/",
     "http://abagames.sakura.ne.jp/16/consomaton/",
@@ -3476,6 +3476,11 @@
     "https://github.com/dreamchess/dreamchess",
     "https://www.dreamchess.org/",
     "https://www.dreamchess.org/releases",
-    "https://github.com/dreamchess/dreamchess/releases"
+    "https://github.com/dreamchess/dreamchess/releases",
+    "https://trilarion.github.io/opensourcegames/games/D.html#drl",
+    "https://drl.chaosforge.org/",
+    "https://drl.chaosforge.org/downloads",
+    "https://github.com/chaosforgeorg/drl",
+    "https://drl.chaosforge.org/wiki/Game_Settings"
   ]
 }

@@ -27871,10 +27871,10 @@
           "url": "../developers/K.html#kornel_kisielewicz"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-roguelike-no-multiplayer",
+      "lan_evidence_url": "https://drl.chaosforge.org/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official ChaosForge page describes DRL as a roguelike; the 0.10 release and official source README document gameplay and development but no multiplayer or LAN mode. The game remains actively maintained (DRL 0.10 released August 2025) under GPL-2.0, but it does not fit the multiplayer catalog scope."
     },
     {
       "title": "DroidZebra",
