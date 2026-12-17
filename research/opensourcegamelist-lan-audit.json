@@ -29842,10 +29842,10 @@
           "url": "../developers/R.html#ron_schnell"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-text-adventure; no-network-multiplayer-or-lan-mode-documented",
+      "lan_evidence_url": "https://www.gnu.org/software/emacs/manual/html_node/emacs/Amusements.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Dunnet is a text adventure run inside Emacs. GNU Emacs documents it as a command that runs the adventure, and the original source is a single-player text adventure. No multiplayer or LAN mode is documented. GNU Emacs itself is actively maintained, but Dunnet does not fit the LAN game catalog."
     },
     {
       "title": "Dust Racing 2D",
