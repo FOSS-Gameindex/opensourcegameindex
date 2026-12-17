@@ -126898,10 +126898,10 @@
           "url": "../developers/A.html#adrien_geets"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-engine-reimplementation-no-network-mode",
+      "lan_evidence_url": "https://github.com/AdrienTD/wkbre",
+      "decision": "excluded-no-lan",
+      "notes": "The author describes wkbre as an engine/editor intended mainly for single-player and documents no network mode."
     },
     {
       "title": "wkbre2",
