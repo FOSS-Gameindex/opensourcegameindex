@@ -1,0 +1,70 @@
+{
+  "game_id": "freefalcon",
+  "title": "FreeFalcon",
+  "description": {
+    "de": "Quelloffene Kampfflugsimulation mit dynamischer Kampagne und Mehrspielerbetrieb. Die FreeFalcon-5-Dokumentation beschreibt lokale Partien mit Server und Clients, die sich über IP verbinden. Für Build und Betrieb wird eine vorhandene FreeFalcon-Installation benötigt.",
+    "en": "Open-source combat flight simulator with a dynamic campaign and multiplayer. FreeFalcon 5 documentation describes local games with a server and clients connecting by IP. An existing FreeFalcon installation is required to build and run the current source.",
+    "fr": "Simulateur de combat aérien libre avec campagne dynamique et mode multijoueur. La documentation de FreeFalcon 5 décrit des parties locales avec un serveur et des clients qui se connectent par IP. Une installation existante de FreeFalcon est requise pour compiler et exécuter le code actuel."
+  },
+  "publisher": "FreeFalcon project",
+  "genre": "Combat flight simulator",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/FreeFalcon/freefalcon-central",
+  "community_url": "https://github.com/FreeFalcon/freefalcon-central",
+  "download_url": "https://github.com/FreeFalcon/freefalcon-central",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/F.html#freefalcon",
+  "links": [
+    {
+      "label": "Project and source code (BSD-2-Clause)",
+      "url": "https://github.com/FreeFalcon/freefalcon-central"
+    },
+    {
+      "label": "Build instructions and requirements",
+      "url": "https://github.com/FreeFalcon/freefalcon-central#build-instructions"
+    },
+    {
+      "label": "FreeFalcon 5 multiplayer guide (legacy documentation)",
+      "url": "https://manualzz.com/doc/32751754/freefalcon-5.0-flight-simulator-companion-guide"
+    },
+    {
+      "label": "Falcon 4.0 LAN and TCP/IP background",
+      "url": "https://www.cgwmuseum.org/galleries/issues/cgw_156.pdf"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/F.html#freefalcon"
+    }
+  ],
+  "category": "Simulation",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

@@ -38535,10 +38535,10 @@
           "url": "../developers/V.html#vinny_diehl"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Yes. FreeFalcon 5 multiplayer documentation describes one player hosting a server and clients joining with its IP address; Falcon 4.0 documentation confirms TCP/IP LAN play. Current source is BSD-2-Clause and project activity continued in 2026.",
+      "lan_evidence_url": "https://manualzz.com/doc/32751754/freefalcon-5.0-flight-simulator-companion-guide",
+      "decision": "added",
+      "notes": "Added with a caveat: current source requires an existing FreeFalcon installation, and LAN instructions were found in legacy FreeFalcon 5 documentation rather than current build docs. Windows only per current Visual Studio build requirements. No media added because no reusable assets were confirmed."
     },
     {
       "title": "FreeGemas",
