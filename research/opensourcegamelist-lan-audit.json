@@ -115186,10 +115186,10 @@
           "url": "../developers/Z.html#zturtleman"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://web.archive.org/web/20200114115219/http://www.tremulous.net/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Tremulous is a standalone multiplayer FPS with LAN server discovery and direct server play; the original project has been inactive since 2016, so it is not eligible for a new entry."
     },
     {
       "title": "Tressette",
