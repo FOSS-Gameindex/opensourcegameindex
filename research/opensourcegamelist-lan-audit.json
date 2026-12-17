@@ -42332,10 +42332,10 @@
           "url": "../developers/R.html#romlok"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Game development library for Godot, not a standalone game; no LAN mode to assess",
+      "lan_evidence_url": "https://github.com/romlok/godot-gdhexgrid",
+      "decision": "excluded-not-a-game",
+      "notes": "The listed repository describes GDHexGrid as a GDScript implementation of a hexagonal grid for Godot, i.e. reusable game-development code rather than a playable game. It does not document multiplayer or LAN features. Excluded as not a standalone game and not an OSGI LAN catalog entry."
     },
     {
       "title": "GearHead",
