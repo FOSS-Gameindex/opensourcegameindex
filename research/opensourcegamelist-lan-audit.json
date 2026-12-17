@@ -53437,10 +53437,10 @@
           "url": "https://github.com/rossturner/king-under-the-mountain.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.kickstarter.com/projects/rocketjumptechnology/king-under-the-mountain-0/faqs?comment=Q29tbWVudC0zNDQwMzU2MA%3D%3D",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The developer FAQ explicitly says there are no plans for direct multiplayer or co-op, only asynchronous visits to other players’ settlements; this is not LAN multiplayer. Steam currently lists the game as single-player and says its last developer update was over four years ago. Although the source is MIT-licensed, the game has no supported LAN mode and is not actively maintained as a game."
     },
     {
       "title": "Kingdoms",
