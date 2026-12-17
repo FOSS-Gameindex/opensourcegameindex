@@ -81752,10 +81752,10 @@
           "url": "../developers/R.html#robert_toth"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-documented",
+      "lan_evidence_url": "https://github.com/OutpostUniverse/OPHD",
+      "decision": "excluded-no-lan",
+      "notes": "Outpost HD ist eine Neuimplementierung des Einzelspieler-Spiels Outpost. Das offizielle Repository beschreibt keinen LAN-Modus; Multiplayer-Patches in Outpost 2 beziehen sich auf das separate Originalspiel."
     },
     {
       "title": "Overgod",
