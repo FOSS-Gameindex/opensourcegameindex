@@ -47032,10 +47032,10 @@
           "url": "../developers/S.html#sven_nilsen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Minecraft-inspired voxel world viewer/clone; README documents opening a local world and no multiplayer mode. The associated server repository is a separate project and also inactive.",
+      "lan_evidence_url": "https://github.com/PistonDevelopers/hematite; https://github.com/PistonDevelopers/hematite_server",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The main project README is marked deprecated and instructs users to open a local Minecraft world; it does not document network play. A separately listed hematite_server repository does not establish an integrated playable LAN mode, and the project is inactive. Excluded."
     },
     {
       "title": "Hero of Allacrost",
