@@ -44995,10 +44995,10 @@
           "url": "https://github.com/evgenyzinoviev/gravitydefied.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Trial-racing port; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://github.com/evgenyzinoviev/gravitydefied; https://f-droid.org/de/packages/org.happysanta.gd/",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The listed Android port reproduces the original J2ME Gravity Defied and adds level mods, but its README and F-Droid listing document no multiplayer feature. The latest F-Droid version is 1.1.1 from 2016; OSGL marks development inactive since 2015. Excluded because it has no LAN multiplayer and is inactive."
     },
     {
       "title": "Greenius' Civil War",
