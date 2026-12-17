@@ -73694,10 +73694,10 @@
           "url": "../developers/Z.html#zippanto"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-engine-reimplementation-original-files-required",
+      "lan_evidence_url": "https://github.com/OpenEnroth/OpenEnroth",
+      "decision": "exclude-no-lan-original-game-required",
+      "notes": "OpenEnroth reimplements the Might and Magic VI engine, requiring the original game data. Its official project materials describe a single-player RPG and do not document multiplayer or LAN support."
     },
     {
       "title": "OpenEtG",
