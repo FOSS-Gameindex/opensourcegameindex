@@ -79794,10 +79794,10 @@
           "url": "../developers/K.html#kalman_andrasi"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://sourceforge.net/projects/kursk/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Operation Citadel (Kursk) ist ein rundenbasiertes Einzelspieler-Kriegsspiel. Die offiziellen Projekt- und Downloadseiten nennen keinen Mehrspieler- oder LAN-Modus."
     },
     {
       "title": "OPMon",
