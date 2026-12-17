@@ -106765,10 +106765,10 @@
           "url": "../developers/S.html#secularsteve"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-LAN-via-self-hosted-server",
+      "lan_evidence_url": "https://github.com/retrowars/retrowars-servers",
+      "decision": "added",
+      "notes": "The game requires a multiplayer server, and the project documents how to run your own server. A locally hosted server supports LAN sessions; project code is GPL-3.0 and active in 2026."
     },
     {
       "title": "Super Tilt Bro",
