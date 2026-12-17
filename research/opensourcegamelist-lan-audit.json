@@ -107752,10 +107752,10 @@
           "url": "../developers/M.html#mike_strobel"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "LAN-evidence-not-verified-for-archived-OSGL-project",
+      "lan_evidence_url": "https://web.archive.org/web/20210701002124/https://archive.codeplex.com/?p=supremacy",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The OSGL project is an inactive CodePlex-era 4X game, and I found no project-specific LAN documentation that confirms LAN support for this open-source entry. A similarly named commercial game has LAN, which is not sufficient evidence for this project."
     },
     {
       "title": "SurrealEngine",
