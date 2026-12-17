@@ -88089,10 +88089,10 @@
           "url": "../developers/Z.html#zhennansu"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-chess-client-no-lan",
+      "lan_evidence_url": "https://github.com/pychess/pychess",
+      "decision": "exclude",
+      "notes": "The listed PyChess desktop client supports online chess through FICS, an external internet chess server; official docs do not describe self-hosting or LAN play."
     },
     {
       "title": "pycraft",
