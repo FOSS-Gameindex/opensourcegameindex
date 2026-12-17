@@ -84657,10 +84657,10 @@
           "url": "https://github.com/tassaron/pipe-puzzle.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-game-no-network-mode-documented",
+      "lan_evidence_url": "https://rainey.tech/game/pipe-puzzle",
+      "decision": "excluded-single-player",
+      "notes": "Pipe Puzzle is an individual puzzle game; project page documents no multiplayer or network play."
     },
     {
       "title": "PipePanic",
