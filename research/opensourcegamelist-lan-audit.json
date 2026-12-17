@@ -91760,10 +91760,10 @@
           "url": "../developers/M.html#max_savenkov"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-game-stale",
+      "lan_evidence_url": "https://github.com/MaxSavenkov/drdestructo2",
+      "decision": "exclude-maintenance-stale",
+      "notes": "Return of Dr. Destructo is an inactive since 2015 single-player remake; its project materials document no LAN or network multiplayer."
     },
     {
       "title": "Return to the Roots",
