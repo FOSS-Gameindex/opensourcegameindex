@@ -16138,10 +16138,10 @@
           "url": "../developers/M.html#michael"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-same-device-only-2-players",
+      "lan_evidence_url": "https://github.com/dogballs/cattle-bity",
+      "decision": "excluded-local-only",
+      "notes": "The project documents multiplayer for two players on one PC. Its official source and browser demo do not document network/LAN play, so it is local-only and not suitable for LAN filtering."
     },
     {
       "title": "CaveCube",
