@@ -41118,10 +41118,10 @@
           "url": "../developers/S.html#sami_kyostila"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-only-no-lan",
+      "lan_evidence_url": "https://github.com/skyostil/fretsonfire; https://github.com/fretsonfire/FretsOnFire",
+      "decision": "excluded-local-only",
+      "notes": "The original Frets on Fire code exposes a local player-count setting, and the community documentation describes multiple players, but no LAN/network mode is documented. The current Python 3 migration explicitly defers networking, while the original listed repository is inactive. Excluded because it has no LAN multiplayer mode."
     },
     {
       "title": "Frets on Fire X",
