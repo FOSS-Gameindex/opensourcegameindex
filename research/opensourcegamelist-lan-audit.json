@@ -100067,10 +100067,10 @@
           "url": "../developers/S.html#steve_smith"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-single-player-horror-demo",
+      "lan_evidence_url": "https://github.com/SteveSmith16384/3DHorrorGame",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The OSGL-listed 3D horror project is inactive since 2018 and documents no network multiplayer."
     },
     {
       "title": "Song of Albion",
