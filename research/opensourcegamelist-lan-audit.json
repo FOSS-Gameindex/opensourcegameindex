@@ -104826,10 +104826,10 @@
           "url": "../developers/D.html#drummyfish"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-platform-game",
+      "lan_evidence_url": "https://gitlab.com/drummyfish/Steamer-Duck",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Steamer Duck is a single-player platform game; no multiplayer or network mode is described."
     },
     {
       "title": "Stendhal",
