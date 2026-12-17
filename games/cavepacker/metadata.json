@@ -1,0 +1,70 @@
+{
+  "game_id": "cavepacker",
+  "title": "CavePacker",
+  "description": {
+    "de": "Sokoban-Puzzlespiel mit Netzwerk-Mehrspieler. Spieler lösen Karten gemeinsam; ein Headless-Server lässt sich mit der Option -server starten.",
+    "en": "A Sokoban puzzle game with network multiplayer. Players solve maps together; a headless server can be started with the -server option.",
+    "fr": "Un jeu de puzzle de type Sokoban avec multijoueur en réseau. Les joueurs résolvent des cartes ensemble ; un serveur sans interface peut être lancé avec l’option -server."
+  },
+  "publisher": "CaveProductions",
+  "genre": "Puzzle",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/mgerhardy/caveexpress",
+  "community_url": "https://github.com/mgerhardy/caveexpress/issues",
+  "download_url": "https://github.com/mgerhardy/caveexpress/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/C.html#cavepacker",
+  "links": [
+    {
+      "label": "Project website",
+      "url": "http://www.caveproductions.org/"
+    },
+    {
+      "label": "Source",
+      "url": "https://github.com/mgerhardy/caveexpress"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://github.com/mgerhardy/caveexpress/releases"
+    },
+    {
+      "label": "CavePacker server man page",
+      "url": "https://manpages.ubuntu.com/manpages/focal/man6/cavepacker.6.html"
+    },
+    {
+      "label": "Issues",
+      "url": "https://github.com/mgerhardy/caveexpress/issues"
+    }
+  ],
+  "category": "Puzzle",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

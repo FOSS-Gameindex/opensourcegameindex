@@ -16319,10 +16319,10 @@
           "url": "../developers/R.html#remi_verschelde"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-network-multiplayer-suitable-for-lan",
+      "lan_evidence_url": "https://github.com/mgerhardy/caveexpress",
+      "decision": "included",
+      "notes": "The project README specifically describes CavePacker as a Sokoban game with network-based multiplayer and multiplayer maps; the CavePacker man page also documents a headless -server mode. The game is actively maintained in the CaveExpress repository (3,909 commits; current releases/nightly builds). Host and client can be run on the same local network. CaveExpress is a separate game in the same repository and is audited separately."
     },
     {
       "title": "CAVEZ of PHEAR",
