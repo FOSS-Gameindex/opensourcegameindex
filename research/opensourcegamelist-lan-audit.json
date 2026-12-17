@@ -125551,10 +125551,10 @@
           "url": "../developers/C.html#copx_sherm_pendley"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://web.archive.org/web/20100826104818/http://todoom.sourceforge.net:80/",
+      "decision": "excluded-stale",
+      "notes": "Warp Rogue ist ein seit 2010 inaktives Rogue-like; kein Netzwerkmodus belegt."
     },
     {
       "title": "WarriorJS",
