@@ -118336,10 +118336,10 @@
           "url": "../developers/S.html#stump"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/erodozer/UlDunAd",
+      "decision": "excluded-no-multiplayer",
+      "notes": "UlDunAd is an inactive single-player pygame game; its source and project listing document no multiplayer or LAN mode."
     },
     {
       "title": "Ultima 5 Redux",
