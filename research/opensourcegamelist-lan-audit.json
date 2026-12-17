@@ -125424,10 +125424,10 @@
           "url": "../developers/Y.html#yuna"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan",
+      "lan_evidence_url": "https://stratagus.com/?page_id=133",
+      "decision": "excluded-source-already-crawled",
+      "notes": "Die offizielle Projektseite bestätigt lokalen und Online-Mehrspielermodus für Wargus; die offizielle Wargus-Seite und Quellcode-URL waren bereits in crawled_urls.json. Daher keine Neuaufnahme nach Repo-Regel. Zum Spielen ist Warcraft-II-Originalmaterial nötig."
     },
     {
       "title": "Wario-Land-3",
