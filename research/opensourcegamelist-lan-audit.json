@@ -102794,10 +102794,10 @@
           "url": "../developers/M.html#mk"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-single-player-space-trading-rpg",
+      "lan_evidence_url": "https://github.com/SpaceTraderGame/SpaceTrader-Windows",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The Windows Space Trader port is inactive since 2009 and its docs provide no LAN multiplayer mode."
     },
     {
       "title": "Space War",
