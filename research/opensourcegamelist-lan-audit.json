@@ -105471,10 +105471,10 @@
           "url": "../developers/0.html#tommy_li"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-lobby-multiplayer-no-lan",
+      "lan_evidence_url": "https://www.pcgamingwiki.com/wiki/StepMania",
+      "decision": "excluded-no-lan",
+      "notes": "StepMania offers local same-machine play and community online lobby options, but no native LAN multiplayer mode is documented."
     },
     {
       "title": "Stockfish",
