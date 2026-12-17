@@ -124833,10 +124833,10 @@
           "url": "../developers/Y.html#yussur_mustafa_oraji"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "http://distractionware.com/blog/2020/01/vvvvvv-is-now-open-source/",
+      "decision": "excluded-no-lan",
+      "notes": "VVVVVV ist ein Plattformspiel für Einzelspieler; der Quellcode ist offen, aber ein LAN-Mehrspielermodus gehört nicht zum Spiel."
     },
     {
       "title": "Walic",
