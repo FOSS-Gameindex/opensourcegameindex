@@ -99317,10 +99317,10 @@
           "url": "../developers/R.html#ray_burgemeestre"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-only; inactive",
+      "lan_evidence_url": "https://demontpx.com/smash-battle/",
+      "decision": "excluded-local-only",
+      "notes": "The project homepage describes local 2–4-player play. Networked play appeared only in a separate experimental branch, not the OSGL-listed game; no shipped LAN mode is documented. The project is inactive."
     },
     {
       "title": "Smolpxl",
