@@ -110393,10 +110393,10 @@
           "url": "../developers/T.html#thomas_perl"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-tetris-style-game-no-network-mode",
+      "lan_evidence_url": "https://thp.io/2013/tetrepetete/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Tetrepetete is a single-player tetromino game; no multiplayer or LAN mode is documented."
     },
     {
       "title": "Tetris (in C and NCURSES)",
