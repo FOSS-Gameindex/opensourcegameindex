@@ -73758,10 +73758,10 @@
           "url": "../developers/W.html#wesley_m_botello-smith"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-card-game-no-LAN-or-local-server-documented",
+      "lan_evidence_url": "https://etg.dek.im/",
+      "decision": "exclude-no-lan-mode",
+      "notes": "OpenEtG is a browser-based online collectible card game. Official materials describe playing through its hosted service; no LAN game mode or supported self-hosted local multiplayer server is documented."
     },
     {
       "title": "OpenFire",
