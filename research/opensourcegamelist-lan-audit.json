@@ -116626,10 +116626,10 @@
           "url": "../developers/W.html#william_kendrick"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/tux4kids/tuxmath/blob/master/doc/README",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Tux, of Math Command includes LAN competition: one computer runs the tuxmath server and clients discover it on the local network. The last upstream release dates to 2014, so it is not actively maintained and is excluded from new OSGI additions."
     },
     {
       "title": "Tux Paint",
