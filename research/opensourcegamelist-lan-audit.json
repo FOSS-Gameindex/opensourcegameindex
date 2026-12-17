@@ -123140,10 +123140,10 @@
           "url": "../developers/A.html#anton_norup_sorensen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://web.archive.org/web/20230924192552/http://stjerneskud.info/vertigo/",
+      "decision": "excluded-stale",
+      "notes": "Vertigo ist ein seit 2002 inaktiver Titel; die archivierte Projektseite dokumentiert keinen LAN-Modus."
     },
     {
       "title": "Vib-Ribbon Minus",
