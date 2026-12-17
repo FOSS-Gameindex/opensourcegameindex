@@ -91516,10 +91516,10 @@
           "url": "../developers/Z.html#ziemas"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-engine-stale",
+      "lan_evidence_url": "https://github.com/seedhartha/reone",
+      "decision": "exclude-maintenance-stale",
+      "notes": "reone is an engine for the single-player Knights of the Old Republic games and is archived since 2020; its project documentation describes no LAN play."
     },
     {
       "title": "Replica Island",
