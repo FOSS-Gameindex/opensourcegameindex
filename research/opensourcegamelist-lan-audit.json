@@ -9667,10 +9667,10 @@
           "url": "../developers/J.html#jean_luc_pons"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only; no-multiplayer-or-network-play",
+      "lan_evidence_url": "https://www.blockout.net/blockout2/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official site describes the game as a single-player adaptation with an online high-score database and replay uploads, not multiplayer. A legacy Linux Game Tome entry explicitly marks Multiplayer and Network Play as no. SourceForge lists the last project update as 2014-05-09; current score uploads do not add a LAN mode."
     },
     {
       "title": "Blockrain",
