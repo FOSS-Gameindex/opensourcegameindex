@@ -16703,10 +16703,10 @@
           "url": "../developers/S.html#sir_ranjid"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-multiplayer",
+      "lan_evidence_url": "https://github.com/MikeeUSA/ChaosEsque-Anthology/blob/main/tooltips.db",
+      "decision": "included",
+      "notes": "The project is a standalone Xonotic-based FPS/RTS sandbox with LAN play. Its multiplayer menu tooltip explicitly says “Play online, against your friends in LAN”; the project page lists deathmatch, CTF and domination. SourceForge shows an active beta with updated releases through 2026-07-11 and describes the code and media as free/open source. Requires downloading both ISO volumes (about 6 GB total)."
     },
     {
       "title": "Chariot",
