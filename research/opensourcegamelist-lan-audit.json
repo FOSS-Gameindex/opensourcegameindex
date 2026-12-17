@@ -34522,10 +34522,10 @@
           "url": "../developers/S.html#stefan_aldinger"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-ai-opponents-only; no-network-play; inactive",
+      "lan_evidence_url": "https://facsimulation.sourceforge.net/index.html",
+      "decision": "excluded-inactive-lan-unconfirmed",
+      "notes": "The official news log describes AI opponents, multiple opponents and dogfights, but no network or human multiplayer. SourceForge lists the project as Alpha and last updated 2015-08-03; the official news stops in 2012. Excluded as inactive and lacking LAN evidence."
     },
     {
       "title": "Fire Madness",
