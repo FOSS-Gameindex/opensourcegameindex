@@ -60076,10 +60076,10 @@
           "url": "../developers/R.html#ronny_remesnik"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-platformer-and-level-editor; no-multiplayer-or-network-mode",
+      "lan_evidence_url": "https://github.com/jazzyjester/Mario-Game",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The current upstream README describes a Mario-inspired platform game and level editor, including a 2026 macOS rewrite, but no multiplayer or networking. It is actively maintained but does not support LAN multiplayer. Excluded."
     },
     {
       "title": "Mars, Land of No Mercy",
