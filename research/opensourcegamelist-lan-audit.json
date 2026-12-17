@@ -100458,10 +100458,10 @@
           "url": "../developers/Z.html#zwip-zwap_zapony"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-up-to-32-self-hosted",
+      "lan_evidence_url": "https://wiki.srb2.org/wiki/Multiplayer",
+      "decision": "added",
+      "notes": "The SRB2 Wiki documents network multiplayer modes; the LAN mode supports up to 32 players. The game is actively maintained (official repo pushed Dec 2026; 2.2.15 is the latest patch) and has an open GPL-2.0 codebase."
     },
     {
       "title": "Sootl",
