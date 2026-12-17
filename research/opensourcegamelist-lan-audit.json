@@ -122935,10 +122935,10 @@
           "url": "../developers/A.html#alex_gleason"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://voadi.com/",
+      "decision": "excluded-no-lan",
+      "notes": "Die offizielle Seite beschreibt Vegan on a Desert Island als narratives Einzelspieler-Adventure; keine Netzwerkpartien sind dokumentiert."
     },
     {
       "title": "Veloren",
