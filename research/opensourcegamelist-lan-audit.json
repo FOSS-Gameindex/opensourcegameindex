@@ -53528,10 +53528,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/kiriki/",
+      "decision": "excluded-local-only",
+      "notes": "The current KDE application page supports up to six participants in turn-based dice play, but describes them as seats in the same game instance (default: one human and five computer opponents). No network or LAN connection is documented."
     },
     {
       "title": "KittenMaxit",
