@@ -38478,10 +38478,10 @@
           "url": "../developers/X.html#xenofungus"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "No. The project wiki says direct client/server connections are not supported; multiplayer currently requires sharing turn files via PBW/PBEM or similar asynchronous services. That is not LAN multiplayer.",
+      "lan_evidence_url": "https://github.com/ekolis/FrEee/wiki/ClientServerArchitecture",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The project is actively maintained and had a 2026 release, but its supported multiplayer architecture is asynchronous file exchange, not local network play."
     },
     {
       "title": "FreeFalcon",
