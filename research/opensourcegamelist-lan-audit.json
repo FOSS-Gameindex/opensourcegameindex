@@ -91556,10 +91556,10 @@
           "url": "https://archive.softwareheritage.org/browse/origin/http://replicaisland.googlecode.com/svn//directory/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-platformer-stale",
+      "lan_evidence_url": "https://archive.softwareheritage.org/",
+      "decision": "exclude-maintenance-stale",
+      "notes": "Replica Island is a single-player Android platform game, and its source project has been inactive since 2011. No LAN multiplayer is documented."
     },
     {
       "title": "ReQbert",
