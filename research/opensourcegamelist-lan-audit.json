@@ -78716,10 +78716,10 @@
           "url": "https://github.com/OpenTPW/OpenTPW.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-documented",
+      "lan_evidence_url": "https://github.com/OpenTPW/OpenTPW",
+      "decision": "excluded-no-lan",
+      "notes": "OpenTPW ist eine quelloffene Neuimplementierung von Sim Theme Park / Theme Park World. Die offiziellen Projektinformationen und das Repository dokumentieren keinen Netzwerk- oder LAN-Mehrspieler."
     },
     {
       "title": "OpenTriad",
