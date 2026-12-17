@@ -127785,10 +127785,10 @@
           "url": "../developers/T.html#tassadarx"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-self-hosted-lan-server-client",
+      "lan_evidence_url": "https://github.com/design1online/WTF-Adventure",
+      "decision": "added-wtf-adventure",
+      "notes": "Current official repository documents a self-hostable Node.js/WebSocket game server, defaults to binding 0.0.0.0, lets clients connect to a configured IP, and allows up to 200 players; clients can connect to the host LAN IP."
     },
     {
       "title": "WWW",
