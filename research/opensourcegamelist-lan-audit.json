@@ -23271,10 +23271,10 @@
           "url": "../developers/Z.html#zhdophanti"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-browser-game-no-lan-server-documented",
+      "lan_evidence_url": "https://sourceforge.net/projects/darkdestiny/",
+      "decision": "excluded-inactive-no-lan",
+      "notes": "Dark Destiny is a turn-based browser strategy game for internet play that depends on a web server and database; neither the official project description nor the archived project materials document a LAN mode or standalone local server. SourceForge lists its last update as 2016-05-16, and OSGL marks it inactive since 2016. Exclude."
     },
     {
       "title": "Dark Oberon",
