@@ -89046,10 +89046,10 @@
           "url": "../developers/L.html#luckey_productions"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-only",
+      "lan_evidence_url": "https://luckeyproductions.itch.io/quatter",
+      "decision": "exclude-no-lan-mode",
+      "notes": "The official game listing advertises local multiplayer for two players, which is same-device play and does not provide a network/LAN mode."
     },
     {
       "title": "Quick Curver",
