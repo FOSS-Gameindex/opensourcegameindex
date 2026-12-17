@@ -42131,10 +42131,10 @@
           "url": "../developers/V.html#valerio_colella"
         }
       ],
-      "lan_audit": "verified",
-      "lan_evidence_url": "https://github.com/Gang-Garrison-2/Gang-Garrison-2",
-      "decision": "added",
-      "notes": "Official game guide supports private hosted servers, manual IP connections and a player-configurable port; disabling lobby announcements keeps the game private. Current website download is 2.9.2; project site states MPL-2.0."
+      "lan_audit": "LAN-compatible: host a server and join it directly by IP; server guide describes hosting",
+      "lan_evidence_url": "https://www.ganggarrison.com/readme.html; https://www.ganggarrison.com/forums/index.php?topic=38084.0",
+      "decision": "already-in-osgi",
+      "notes": "The official gameplay guide documents manually joining a server by IP, and the server guide covers hosting; this supports private LAN sessions. The project already exists in OSGI as games/gang-garrison-2 with lan_supported=true and direct-IP LAN wording. It is not added again; the preexisting source URL is already in crawled_urls.json."
     },
     {
       "title": "Garith",
