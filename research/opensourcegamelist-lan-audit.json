@@ -104058,10 +104058,10 @@
           "url": "https://en.wikipedia.org/wiki/MIT_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-vn-no-lan-evidence",
+      "lan_evidence_url": "https://web.archive.org/web/20160422072505/https://lgdb.org/game/star_maiden_rio",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The archived listing and available game/community material describe a Ren’Py visual novel/RPG, with no multiplayer or LAN mode evidenced; the downloadable build and source are old."
     },
     {
       "title": "Star Ruler 2",
