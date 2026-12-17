@@ -67537,10 +67537,10 @@
           "url": "../developers/A.html#alistair_rutherford"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/alistairrutherford/noiz2-droid",
+      "decision": "excluded-no-multiplayer-and-inactive",
+      "notes": "Noiz2-droid is an Android port of Kenta Cho’s single-player vector shoot-em-up Noiz2. Neither the project description nor the F-Droid listing documents multiplayer or LAN play. The listing dates from 2012 and the OSGL entry is inactive. Excluded."
     },
     {
       "title": "Noiz2sa",
