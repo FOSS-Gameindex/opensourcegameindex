@@ -68158,10 +68158,10 @@
           "url": "../developers/T.html#tim_edmonds"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://gitlab.com/thp/numptyphysics",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The project README describes a solo drawing-and-physics puzzle: draw structures to guide the red token to the yellow goal. It does not document multiplayer or networking. The GitLab README’s latest change is dated 2021-06-06 and OSGL lists the project inactive since 2016. Excluded."
     },
     {
       "title": "Nuncabola",
