@@ -55377,10 +55377,10 @@
           "url": "../developers/M.html#mbays"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://mbays.freeshell.org/kuklomenos/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The official page describes Kuklomenos as a short abstract shoot-em-up and documents no multiplayer mode. OSGL marks development inactive since 2012; the listed latest version is 0.4.5."
     },
     {
       "title": "KungFoo Barracuda",
