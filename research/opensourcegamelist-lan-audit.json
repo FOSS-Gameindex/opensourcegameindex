@@ -84115,10 +84115,10 @@
           "url": "../developers/T.html#thomas_weber"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-split-screen-multiplayer-up-to-4-no-lan",
+      "lan_evidence_url": "https://ginkgo.github.io/pink-pony/",
+      "decision": "excluded-local-only",
+      "notes": "Official page documents up to four players on one device via split-screen and keyboard/gamepad only; no network/LAN play is provided. Project inactive since 2017."
     },
     {
       "title": "Pioneer",
