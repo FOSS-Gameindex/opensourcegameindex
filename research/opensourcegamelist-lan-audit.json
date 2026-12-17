@@ -128702,10 +128702,10 @@
           "url": "../developers/S.html#steve_hardt"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-self-hosted-tcp-udp-server",
+      "lan_evidence_url": "https://www.xevil.com/docs/instructions",
+      "decision": "added-xevil",
+      "notes": "Official manual confirms client/server multiplayer over TCP/IP, playable over LAN; a host runs a server and clients connect by hostname or IP, default port 6066. The current maintenance fork was updated in 2026."
     },
     {
       "title": "xGreed",
