@@ -131997,10 +131997,10 @@
           "url": "../developers/V.html#vlag"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network",
+      "lan_evidence_url": "Zelda: Mystery of Solarus DX is a single-player fan adventure; no multiplayer or LAN play is documented. The game also uses Zelda-derived assets.",
+      "decision": "excluded-no-network",
+      "notes": "https://gitlab.com/solarus-games/games/zsdx"
     },
     {
       "title": "Zen!",
