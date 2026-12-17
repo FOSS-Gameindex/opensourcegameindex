@@ -81868,10 +81868,10 @@
           "url": "../developers/S.html#stephan_vedder"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-and-online-multiplayer-lan-unconfirmed",
+      "lan_evidence_url": "https://www.wolfire.com/blog/2021/12/Overgrowth-Online-Multiplayer-Prototype/",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "Overgrowth hat lokale Mehrspieler-Modi am selben Gerät und Wolfire veröffentlichte einen Online-Multiplayer-Prototyp. Die offiziellen Quellen dokumentieren keinen LAN-Modus. Der Quellcode ist offen, die kommerziellen Spieldaten sind separat."
     },
     {
       "title": "Pac Go",
