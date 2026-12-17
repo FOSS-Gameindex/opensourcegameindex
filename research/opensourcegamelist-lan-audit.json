@@ -43803,10 +43803,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player Hearts game against three computer opponents; no network or LAN mode",
+      "lan_evidence_url": "https://sources.debian.org/src/gnome-hearts/0.3-2/help/C/gnome-hearts.xml; https://manpages.debian.org/unstable/gnome-hearts/gnome-hearts.6.en.html",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The game manual says Hearts is played with four seats: the human player and three computer opponents. The Debian manual lists no multiplayer/network options, and a review of version 0.3 explicitly notes that it does not support network play. OSGL marks development inactive since 2015. Excluded because it has no LAN multiplayer and is inactive."
     },
     {
       "title": "Gnomescroll",
