@@ -59515,10 +59515,10 @@
           "url": "../developers/J.html#julian_bradfield"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-supported-client-server-over-tcp-up-to-4-players; current-release-2025",
+      "lan_evidence_url": "https://mahjong.julianbradfield.org/using.html",
+      "decision": "added-as-mah-jong",
+      "notes": "The official guide documents an Internet TCP socket, entering a host and port to join a server, and player IDs 1–4; the official About page describes four humans or a mix of humans and computer players. The developer released version 1.17.2 on 2025-09-07, confirming current maintenance. Added as games/mah-jong. The official site hosts screenshots but gives no explicit media license; no official video was found, so media is omitted."
     },
     {
       "title": "ManaPlus",
