@@ -63301,10 +63301,10 @@
           "url": "../developers/J.html#jdh"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "voxel-sandbox-clone; no-multiplayer-or-network-mode-documented",
+      "lan_evidence_url": "https://github.com/jdah/minecraft-weekend",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The upstream README describes an open-world voxel sandbox and lists procedural terrain, entities, lighting and block features, but no multiplayer or networking. The project is a short game-jam style clone and does not provide a LAN mode. Excluded."
     },
     {
       "title": "Mines",
