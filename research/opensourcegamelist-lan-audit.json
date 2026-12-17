@@ -103362,10 +103362,10 @@
           "url": "https://github.com/yancharkin/SpelunkyClassicHDhtml5.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-platformer-remake",
+      "lan_evidence_url": "https://github.com/yancharkin/SpelunkyClassicHDhtml5",
+      "decision": "excluded-no-multiplayer",
+      "notes": "This HTML5 Spelunky Classic HD remake is a single-player platform game; no network mode is documented."
     },
     {
       "title": "SpelunkyPSP",
