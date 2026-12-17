@@ -82203,10 +82203,10 @@
           "url": "https://github.com/denix666/pacman.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/denix666/pacman",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Der gelistete Pac-Man-Klon in Rust dokumentiert nur Einzelspieler und keine Netzwerkfunktion."
     },
     {
       "title": "Pacman 吃豆游戏",
