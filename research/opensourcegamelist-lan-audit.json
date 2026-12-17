@@ -96515,10 +96515,10 @@
           "url": "../developers/J.html#javier_marin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://sourceforge.net/projects/sharpkonquest/",
+      "decision": "excluded-no-lan",
+      "notes": "SharpKonquest is a single-player turn-based strategy game; the old project page and SourceForge listing document no multiplayer or network play. Inactive since 2007."
     },
     {
       "title": "Shattered Pixel Dungeon",
