@@ -44150,10 +44150,10 @@
           "url": "../developers/Y.html#y2s82"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Settlement/roguelike game; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://github.com/y2s82/goblin_camp; https://gitlab.com/dhyannataraj/goblins-lot",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The listed open-source project is the Dwarf-Fortress-like Goblin Camp later renamed Goblins’ Lot. Its repository describes a single-player settlement simulation/roguelike and does not document multiplayer or LAN play. The GitLab mirror says it receives occasional improvements and bug fixes, but no current LAN-capable gameplay is evidenced; OSGL records the original project as inactive since 2012. Excluded because LAN multiplayer is not supported or documented."
     },
     {
       "title": "Goblin Hack",
