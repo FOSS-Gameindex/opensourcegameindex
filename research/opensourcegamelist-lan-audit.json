@@ -31151,10 +31151,10 @@
           "url": "../developers/J.html#jazztickets"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "current-build-network-disabled; historical-incomplete-deathmatch-only",
+      "lan_evidence_url": "https://gitlab.com/empty-clip/code/-/blob/master/CMakeLists.txt",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The current official source build defines AE_NO_NETWORK, disabling networking. The project changelog says older versions removed networking code and disabled an incomplete deathmatch mode; the 2006-era Linux Game Tome entry predates these removals. Current official docs and the latest 2.0.4 line describe a single-player campaign, with no LAN mode. The project is actively maintained, but its current build is not LAN-capable."
     },
     {
       "title": "EmptyEpsilon",
