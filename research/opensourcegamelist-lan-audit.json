@@ -125505,10 +125505,10 @@
           "url": "../developers/Y.html#yekcim"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan",
+      "lan_evidence_url": "https://github.com/warmux/warmux",
+      "decision": "excluded-stale",
+      "notes": "WarMUX unterstützt Netzwerkpartien mit direkter Verbindung/Server und damit LAN-Spiel, ist laut OSGL aber seit 2018 inaktiv; keine aktuelle Pflege für Neuaufnahme."
     },
     {
       "title": "Warp Rogue",
