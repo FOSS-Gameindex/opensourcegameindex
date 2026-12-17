@@ -60274,10 +60274,10 @@
           "url": "../developers/T.html#textbrowser"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-against-ai; no-multiplayer-or-network-mode",
+      "lan_evidence_url": "https://github.com/nurfalie/maxit",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository and project website both explicitly describe Maxit as a single-player game against an AI opponent. No multiplayer or networking mode is documented. Excluded."
     },
     {
       "title": "Mazer",
