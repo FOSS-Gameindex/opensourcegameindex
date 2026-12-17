@@ -23201,10 +23201,10 @@
           "url": "https://github.com/DaoCloud/dao-2048.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-number-puzzle-no-multiplayer",
+      "lan_evidence_url": "https://daocloud.github.io/dao-2048/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official browser game and repository describe standard single-player 2048 gameplay, with no multiplayer or LAN mode. The repository is active, but the game is not LAN-capable."
     },
     {
       "title": "Dark Destiny",
