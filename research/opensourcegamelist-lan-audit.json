@@ -59310,10 +59310,10 @@
           "url": "../developers/Y.html#yi-tao"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only; project-states-pvp-and-online-play-not-planned",
+      "lan_evidence_url": "https://magarena.github.io/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official site and GitHub README describe Magarena as a single-player fantasy card game against a computer opponent. The project Game Design wiki says PvP or online play is not planned. No LAN multiplayer is documented. GitHub API shows the latest commit on 2023-04-24; exclusion is based on the explicitly single-player design."
     },
     {
       "title": "Magic Gardeners Tournament",
