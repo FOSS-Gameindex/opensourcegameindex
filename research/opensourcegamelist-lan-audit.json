@@ -90279,10 +90279,10 @@
           "url": "../developers/A.html#adrian_siekierka"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-source-reconstruction",
+      "lan_evidence_url": "https://github.com/asiekierka/reconstruction-of-zzt",
+      "decision": "exclude-no-multiplayer",
+      "notes": "The project is a source reconstruction of the single-player ZZT game; its catalog record and project materials document no multiplayer or LAN play."
     },
     {
       "title": "Recursive Runner",
