@@ -131725,10 +131725,10 @@
           "url": "../developers/Z.html#zzyzx"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "engine-multiplayer",
+      "lan_evidence_url": "ZDoom supports network play as an engine, but upstream ZDoom development ended in 2017 and its code is superseded by forks; the listed project is not suitable as a maintained OSGI game entry.",
+      "decision": "excluded-stale-engine",
+      "notes": "https://zdoom.org/index"
     },
     {
       "title": "Zed Online",
