@@ -54832,10 +54832,10 @@
           "url": "../developers/E.html#eugene_loza"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://decoherence.itch.io/kryftolike",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The developer describes a single-character roguelike exploration game with keyboard, mouse, and touch controls; no multiplayer mode is offered. The page lists a GPLv3 code license and updates through June 2024."
     },
     {
       "title": "Krystal Drop",
