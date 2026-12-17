@@ -71790,10 +71790,10 @@
           "url": "../developers/S.html#silkut"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-network-mode-found",
+      "lan_evidence_url": "https://sourceforge.net/projects/openalchemist/",
+      "decision": "exclude-no-lan-and-inactive",
+      "notes": "The project description identifies OpenAlchemist as a GPL puzzle game reimplementing Natural Chimie; SourceForge reports its last update in 2013. No multiplayer or network mode is documented."
     },
     {
       "title": "OpenArena",
