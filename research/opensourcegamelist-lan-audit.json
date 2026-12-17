@@ -57994,10 +57994,10 @@
           "url": "../developers/R.html#rui-17"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-multiplayer-in-engine-source",
+      "lan_evidence_url": "https://github.com/LBALab/lba1-classic-community",
+      "decision": "excluded-no-multiplayer;archived;proprietary-assets-required",
+      "notes": "The source repository is an engine preservation project, not a complete redistributable game; its README explicitly says game assets are proprietary and must be obtained separately. Repository documentation/build targets show no multiplayer or network play. The community repository was archived read-only on 2025-11-28. Not LAN-capable and not suitable for addition."
     },
     {
       "title": "Little Big Adventure 2 - Engine source code",
