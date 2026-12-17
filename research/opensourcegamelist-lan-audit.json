@@ -45257,10 +45257,10 @@
           "url": "../developers/W.html#warren_schudy"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Robot programming RTS/simulation; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://grobots.sourceforge.net/; https://grobots.sourceforge.net/docs/overview.html; https://sourceforge.net/projects/grobots/",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The official overview describes a competition between robot teams in one simulation and the website describes sides, tournaments, and sporadic maintenance; neither documents network play. SourceForge reports its last update as 2015-01-07, consistent with OSGL marking the project inactive since 2014. Excluded because LAN multiplayer is not evidenced and the project is inactive."
     },
     {
       "title": "gta2net",
