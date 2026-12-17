@@ -22248,10 +22248,10 @@
           "url": "../developers/G.html#graeme_gott"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-maze-no-multiplayer",
+      "lan_evidence_url": "https://gottcode.org/cutemaze/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official page describes one character collecting targets in procedurally generated mazes and lists no multiplayer mode. The game remains actively maintained (version 1.3.7 released 2026-07-23), but is single-player and not LAN-capable."
     },
     {
       "title": "Cuyo",
