@@ -42012,10 +42012,10 @@
           "url": "https://github.com/snauts/game-lv.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player point-and-click adventure; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://github.com/snauts/game-lv; https://piepe.lv/game-lv/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official project README describes GameLV as an adventure game and documents the source/assets and build process without any multiplayer or network mode. The official site links the Windows/Linux downloads and gameplay video; a package description also identifies it as a point-and-click adventure. Excluded because it has no LAN multiplayer mode."
     },
     {
       "title": "Gang Garrison 2",
