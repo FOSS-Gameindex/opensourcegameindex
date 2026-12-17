@@ -1,0 +1,70 @@
+{
+  "game_id": "freerails",
+  "title": "FreeRails",
+  "description": {
+    "de": "Quelloffenes Eisenbahn-Strategie- und Managementspiel in Echtzeit. FreeRails bietet Netzwerkpartien mit lokalem Hosting; Verbindungen lassen sich auf das LAN beschränken.",
+    "en": "Open-source real-time railway strategy and management game. FreeRails supports network games hosted locally, with connections restrictable to the LAN.",
+    "fr": "Jeu libre de stratégie et de gestion ferroviaire en temps réel. FreeRails permet d’héberger des parties en réseau local et de limiter les connexions au LAN."
+  },
+  "publisher": "FreeRails community",
+  "genre": "Real-time strategy / management",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/Trilarion/freerails",
+  "community_url": "https://github.com/Trilarion/freerails",
+  "download_url": "https://github.com/Trilarion/freerails/releases/latest",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/F.html#freerails",
+  "links": [
+    {
+      "label": "Project and source code (GPL-3.0-or-later)",
+      "url": "https://github.com/Trilarion/freerails"
+    },
+    {
+      "label": "Latest releases",
+      "url": "https://github.com/Trilarion/freerails/releases"
+    },
+    {
+      "label": "Player manual and documentation",
+      "url": "https://freerails.readthedocs.io/en/latest/"
+    },
+    {
+      "label": "Network and server documentation",
+      "url": "https://freerails.readthedocs.io/en/latest/development.html"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/F.html#freerails"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

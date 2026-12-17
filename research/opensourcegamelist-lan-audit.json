@@ -40155,10 +40155,10 @@
           "url": "http://freerails.cvs.sourceforge.net"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-local-hosting-restricted-local-connections",
+      "lan_evidence_url": "https://freerails.readthedocs.io/en/latest/development.html",
+      "decision": "added",
+      "notes": "The current FreeRails continuation is actively maintained: the official repository records a commit on 2026-12-16 and says development is ongoing. Its documentation describes hosting a network game, a desktop client plus server, and an option that limits connections to local clients (enabled by default). Source license is GPL-3.0-or-later. The listed SourceForge project is the inactive historical predecessor; this entry points to the current continuation. No maximum player count is stated."
     },
     {
       "title": "FreeRCT",
