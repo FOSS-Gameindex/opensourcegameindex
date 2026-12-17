@@ -80209,10 +80209,10 @@
           "url": "../developers/R.html#remi_verschelde"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-only",
+      "lan_evidence_url": "http://identicalsoftware.com/ostrichriders/",
+      "decision": "excluded-local-only",
+      "notes": "Ostrich Riders ist ein Joust-Klon mit lokalem Mehrspieler am selben Gerät. Eine LAN-Funktion ist auf der offiziellen Seite nicht dokumentiert."
     },
     {
       "title": "osu!",
