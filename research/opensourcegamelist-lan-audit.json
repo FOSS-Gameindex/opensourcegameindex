@@ -83365,10 +83365,10 @@
           "url": "https://github.com/FrictionalGames/PenumbraOverture.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/QuasiInteractive/penumbra-overture-coop",
+      "decision": "added-open-source-lan-co-op-mod",
+      "notes": "The base Penumbra: Overture game is single-player, but this current GPL-licensed source mod adds explicit LAN/internet co-op for up to four players (LAN server browser; internet via VPN/direct forwarding). Requires a purchased Steam copy for the original game assets. Catalogued as the distinct Penumbra: Overture Co-op project, not as the unmodified base game."
     },
     {
       "title": "Peragro Tempus",
