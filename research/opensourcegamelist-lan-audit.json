@@ -22631,10 +22631,10 @@
           "url": "https://github.com/CruiserOne/Daedalus.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-maze-tools-no-network-multiplayer",
+      "lan_evidence_url": "https://www.astrolog.org/labyrnth/daedalus.htm",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The OSGL-listed Daedalus is a Windows maze creation, solving, and simulation program. Its official feature list describes individual maze tools and scripted sample games, with no network or LAN multiplayer. It remains actively maintained, but does not fit the LAN catalog."
     },
     {
       "title": "Daggerfall Unity",
