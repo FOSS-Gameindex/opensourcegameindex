@@ -120361,10 +120361,10 @@
           "url": "../developers/Z.html#ziiiiiplock"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://wiki.unitystation.org/index.php/Host_a_Server",
+      "decision": "added",
+      "notes": "Unitystation is an actively developed, open-source multiplayer remake of Space Station 13. Official hosting instructions document a listen server or dedicated server and client join by IP on port 7777; local clients can connect using the host’s LAN address."
     },
     {
       "title": "Unknown Horizons",
