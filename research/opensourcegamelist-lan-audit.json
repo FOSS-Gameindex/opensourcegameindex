@@ -18706,10 +18706,10 @@
           "url": "../developers/P.html#picryott"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-strategy-port-no-network",
+      "lan_evidence_url": "https://aperture-software.github.io/colditz-escape/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a port of a single-player Amiga game in which one player controls four prisoners. Its official page lists controls and installation, but no multiplayer or LAN mode. Exclude."
     },
     {
       "title": "Colobot: Gold Edition",
