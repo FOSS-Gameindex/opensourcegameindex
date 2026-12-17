@@ -84708,10 +84708,10 @@
           "url": "https://gradle.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-game-no-network-mode-documented; maintenance-inactive-since-2016",
+      "lan_evidence_url": "https://github.com/rnauber/pipepanic-android",
+      "decision": "excluded-single-player",
+      "notes": "PipePanic is an Android pipe-connection puzzle for one player; no network/multiplayer mode is documented. Inactive since 2016."
     },
     {
       "title": "PipeWalker",
