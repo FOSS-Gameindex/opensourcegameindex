@@ -47072,10 +47072,10 @@
           "url": "https://en.wikipedia.org/wiki/Autoconf"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player 2D role-playing game; project README explicitly describes the game as single-player and no LAN/network mode is documented.",
+      "lan_evidence_url": "https://github.com/rootslinux/allacrost; https://trilarion.github.io/opensourcegames/games/H.html#hero_of_allacrost",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The project source mirror describes Hero of Allacrost as a free-to-play single-player RPG. OSGL links to an archived website/download and an unreachable Bitbucket repository, but regardless of maintenance status the title has no documented LAN multiplayer. Excluded."
     },
     {
       "title": "Heroes of Civilizations",
