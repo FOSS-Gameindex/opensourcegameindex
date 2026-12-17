@@ -126672,10 +126672,10 @@
           "url": "https://gitlab.com/m210/WitchavenGDX.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "original-game-lan-but-port-unconfirmed",
+      "lan_evidence_url": "https://osgameclones.com/witchaven/",
+      "decision": "excluded-unverified-port",
+      "notes": "The original Witchaven supports LAN over IPX, but WitchavenGDX is a sporadic source port and its listed documentation does not confirm the original networking works in this port."
     },
     {
       "title": "Wizardry Legacy",
