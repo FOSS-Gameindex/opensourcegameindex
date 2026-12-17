@@ -89870,10 +89870,10 @@
           "url": "../developers/W.html#wenta"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-play-current-source",
+      "lan_evidence_url": "https://github.com/wenta/rapid-dominance/blob/main/PROJECT_AUDIT.md",
+      "decision": "exclude-no-lan-mode",
+      "notes": "Although the legacy README says it can play over a network, the current project audit explicitly scopes out network play; current source includes no networking implementation. It is an Apache-2.0 browser strategy game but currently solo/local against bots."
     },
     {
       "title": "Raptor",
