@@ -118936,10 +118936,10 @@
           "url": "../developers/M.html#michael_r_cook"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://umoria.org/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Umoria is a single-player roguelike and does not provide multiplayer or LAN play."
     },
     {
       "title": "Unciv",
