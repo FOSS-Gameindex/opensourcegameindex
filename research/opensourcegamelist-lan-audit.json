@@ -73212,10 +73212,10 @@
           "url": "../developers/R.html#rofl0r"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "incomplete single-player reimplementation; no LAN evidence",
+      "lan_evidence_url": "https://github.com/rofl0r/openDOW",
+      "decision": "exclude-no-lan-incomplete-original-game-context",
+      "notes": "openDOW is an incomplete reimplementation related to the commercial Dogs of War game. Its listed source provides no documented network multiplayer or LAN mode; exclude from OSGI."
     },
     {
       "title": "OpenDR",
