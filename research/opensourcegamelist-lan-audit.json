@@ -99589,10 +99589,10 @@
           "url": "../developers/W.html#wansti"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-mode; maintenance-stale",
+      "lan_evidence_url": "https://web.archive.org/web/20190618040544/http://joey101.arcticpaint.com/snowballz/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Contemporary project coverage explicitly reports that Snowballz includes a LAN mode. The game has been inactive since 2007, so it is LAN-capable but excluded from new OSGI additions."
     },
     {
       "title": "Sokoban",
