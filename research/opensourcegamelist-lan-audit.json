@@ -92123,10 +92123,10 @@
           "url": "../developers/P.html#paulo_assis"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://sourceforge.net/projects/rickyd/",
+      "decision": "excluded-no-lan",
+      "notes": "RickyD is a halted single-player Rick Dangerous remake; no multiplayer mode documented."
     },
     {
       "title": "Rigs of Rods",
