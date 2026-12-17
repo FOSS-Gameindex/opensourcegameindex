@@ -72386,10 +72386,10 @@
           "url": "../developers/F.html#frodrigo"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player city-building game; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://sourceforge.net/projects/opencity/",
+      "decision": "exclude-single-player-no-lan",
+      "notes": "OpenCity is a city-building simulation. Its official project materials describe solo city construction and do not document multiplayer or LAN play. The project is inactive (OSGL lists no releases since 2015)."
     },
     {
       "title": "OpenCiv1",
