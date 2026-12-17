@@ -132822,10 +132822,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "unverified",
+      "lan_evidence_url": "Zugspiel is a GPL-2 C++ train simulation. The legacy homepage and download are unavailable, and no reliable LAN/multiplayer documentation could be verified.",
+      "decision": "excluded-unavailable-legacy-source",
+      "notes": "http://www.ph2.net/zugspiel/"
     },
     {
       "title": "zztgo",
