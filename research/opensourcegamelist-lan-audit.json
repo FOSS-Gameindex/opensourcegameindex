@@ -41779,10 +41779,10 @@
           "url": "../developers/G.html#ghoster738"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-playable-gameplay-yet; no-multiplayer-or-network-mode",
+      "lan_evidence_url": "https://github.com/Ghoster738/Future-Cop-MIT",
+      "decision": "excluded-incomplete",
+      "notes": "The official README states there is no gameplay yet: the project currently has map/model viewers and resource extraction tools only. It also requires original commercial game data. Although Future Cop: L.A.P.D. itself has LAN multiplayer, there is no playable implementation here to provide it. Excluded as an incomplete engine project."
     },
     {
       "title": "Galaxy Forces V2",
