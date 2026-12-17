@@ -82305,10 +82305,10 @@
           "url": "../developers/C.html#chregi"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://pacman.platzh1rsch.ch/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "pacman-canvas ist ein Pac-Man-Klon für den Browser ohne Mehrspielerfunktion. Die Quelle dokumentiert nur Einzelspieler."
     },
     {
       "title": "Palapeli",
