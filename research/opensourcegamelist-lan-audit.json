@@ -126155,10 +126155,10 @@
           "url": "../developers/J.html#jan_mulder"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://web.archive.org/web/20190113091506/http://janmulder.com/scripts/hangman/",
+      "decision": "excluded-stale",
+      "notes": "WebHangman ist seit 2003 inaktiv und ein einfacher Hangman-Webspiel-Prototyp ohne belegten Netzwerk-Mehrspielermodus."
     },
     {
       "title": "WebQuake",
