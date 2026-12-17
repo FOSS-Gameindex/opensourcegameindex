@@ -35484,10 +35484,10 @@
           "url": "../developers/W.html#wcout"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-scrolling-shooter; no-multiplayer-mode",
+      "lan_evidence_url": "https://github.com/wcout/FLTrator",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official game description is a single-player ship shooter with ten levels controlled by keyboard; listed features include a level editor but no networking or multiplayer. SourceForge reports version 2.6 last updated 2023-04-19; the project is not suitable for LAN cataloging."
     },
     {
       "title": "Fluid Table Tennis",
