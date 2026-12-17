@@ -59092,10 +59092,10 @@
           "url": "../developers/T.html#tom_pittlik"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-supported-tcp-or-udp-up-to-8-players; inactive",
+      "lan_evidence_url": "https://codeberg.org/osgames/machinations/src/branch/master/network.cpp",
+      "decision": "excluded-lan-capable-but-inactive",
+      "notes": "The source implements host and client networking over TCP/IP or UDP (network.cpp); the code defines MAX_PLAYERS as 8. This confirms network play suitable for a LAN. The OSGL entry marks the game inactive since 2003; the Codeberg repository is a conversion/import mirror and its latest commit is dated 2018-09-01, so it does not meet the active-maintenance criterion for additions."
     },
     {
       "title": "Maelstrom",
