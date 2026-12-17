@@ -85805,10 +85805,10 @@
           "url": "../developers/V.html#vikingorrino"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-documented",
+      "lan_evidence_url": "https://github.com/juanjepl/polisgame",
+      "decision": "exclude",
+      "notes": "The archived turn-based ancient-Greece strategy project has no documented multiplayer mode in its official source material; inactive since 2016."
     },
     {
       "title": "POSTAL 1 Open Source",
