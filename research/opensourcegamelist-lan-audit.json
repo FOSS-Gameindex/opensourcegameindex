@@ -43977,10 +43977,10 @@
           "url": "../developers/S.html#sylvain_beucler"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player RPG engine; no multiplayer mode documented",
+      "lan_evidence_url": "https://freedink.org/about; https://freedink.org/",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "Die offizielle Projektseite beschreibt FreeDink als portable Engine für das Einzelspieler-Adventure Dink Smallwood und D-Mods; Statusangaben betreffen Plattformkompatibilität und Enginepflege, nicht Multiplayer. Keine LAN- oder Netzwerkfunktion ist dokumentiert. Ausgeschlossen, weil kein Mehrspielermodus belegt ist."
     },
     {
       "title": "GNU Shogi",
