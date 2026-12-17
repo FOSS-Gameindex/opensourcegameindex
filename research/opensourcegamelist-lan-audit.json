@@ -85055,10 +85055,10 @@
           "url": "https://github.com/xxxcucus/planes.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-multiplayer-requires-account; LAN-and-self-hosting-unconfirmed",
+      "lan_evidence_url": "https://xxxcucus.github.io/planes/",
+      "decision": "excluded-online-only-lan-unconfirmed",
+      "notes": "Planes has two-player online games, but the official site requires an account for multiplayer and documents no LAN mode or local server. LAN suitability is not confirmed."
     },
     {
       "title": "PlaneShift",
