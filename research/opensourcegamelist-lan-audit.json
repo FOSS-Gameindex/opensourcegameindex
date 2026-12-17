@@ -114194,10 +114194,10 @@
           "url": "../developers/R.html#remi_coulom"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://torcs.sourceforge.net/api/faq.html",
+      "decision": "excluded-local-only-maintenance-stale",
+      "notes": "The official FAQ confirms up to four split-screen players, not network LAN multiplayer. TORCS development is inactive, so it is ineligible for a new OSGI entry."
     },
     {
       "title": "Tornado",
