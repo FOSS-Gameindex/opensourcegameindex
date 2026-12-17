@@ -97780,10 +97780,10 @@
           "url": "../developers/G.html#graeme_gott"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-no-network-mode",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/S.html#simsu",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project presents a single-player puzzle; no LAN mode is documented."
     },
     {
       "title": "Simutrans",
