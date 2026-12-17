@@ -74922,10 +74922,10 @@
           "url": "../developers/S.html#strike"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-lan-unconfirmed",
+      "lan_evidence_url": "https://github.com/shinyquagsire23/OpenJKDF2/releases",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "OpenJKDF2 dokumentiert IPv6-Mehrspieler über GameNetworkingSockets. Die überprüften offiziellen Quellen belegen keinen LAN-Modus oder LAN-Discovery. Für das Spiel werden Originaldateien von Jedi Knight: Dark Forces II benötigt."
     },
     {
       "title": "OpenKrush",
