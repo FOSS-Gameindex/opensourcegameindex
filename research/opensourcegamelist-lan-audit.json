@@ -25796,10 +25796,10 @@
           "url": "../developers/L.html#lukasz_lapinski"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "TCP/IP multiplayer; suitable for LAN play",
+      "lan_evidence_url": "https://github.com/diasurgical/DevilutionX/blob/master/Packaging/windows/README.txt",
+      "decision": "excluded-license-nonfree",
+      "notes": "The official Windows packaging notes document TCP/IP multiplayer (port 6112), which works on a LAN. The project is actively maintained and original Diablo game data are required. The official repository uses the Sustainable Use License, which restricts use and distribution to non-commercial purposes; it is not an OSI-approved open-source license. Excluded from OSGI despite LAN capability."
     },
     {
       "title": "dhewm3",
