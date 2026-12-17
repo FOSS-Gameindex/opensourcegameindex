@@ -79134,10 +79134,10 @@
           "url": "../developers/Y.html#yuri_kunde_schlesner"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-multiplayer-lan-unconfirmed",
+      "lan_evidence_url": "https://github.com/opentyrian/opentyrian",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "OpenTyrian enthält einen Netzwerk-Mehrspielermodus über UDP mit Hole Punching. Die geprüfte offizielle Dokumentation bestätigt keinen spezifischen LAN-Modus oder LAN-Discovery; lokal nutzbares LAN-Spiel wurde daher nicht belegt."
     },
     {
       "title": "OpenTyrian2000",
