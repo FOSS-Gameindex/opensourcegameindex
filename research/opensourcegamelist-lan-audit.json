@@ -64893,10 +64893,10 @@
           "url": "../developers/S.html#sebb"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/teruk/movbizz",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The project is a browser-based remake of Movie Business, a turn-based movie-management game. Its repository documents the game and web installation, but no LAN play or local multiplayer mode; OSGL and repository history indicate development stopped around 2015."
     },
     {
       "title": "MoveNoid",
