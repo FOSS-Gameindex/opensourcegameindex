@@ -78106,10 +78106,10 @@
           "url": "../developers/N.html#nicholas_ochoa"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-documented",
+      "lan_evidence_url": "https://github.com/OpenSC2K/OpenSC2K",
+      "decision": "excluded-no-lan",
+      "notes": "OpenSC2K ist eine in Rust und Godot geschriebene Neuimplementierung von SimCity 2000. Das offizielle Repository dokumentiert keinen Netzwerk- oder LAN-Mehrspieler. Die Projektliste weist zudem auf ungeklärte Copyright-Probleme hin."
     },
     {
       "title": "OpenSkyscraper",
