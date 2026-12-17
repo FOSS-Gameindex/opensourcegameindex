@@ -24950,10 +24950,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-LAN; active GPL-3 community engine requires original game data",
+      "lan_evidence_url": "https://manualmachine.com/gamespc/descent3/1118366-user-manual/",
+      "decision": "added-original-game-data-required",
+      "notes": "The Descent Developers community repository is GPL-3.0 and received a commit on 2026-12-15. The game supports LAN multiplayer according to the Descent 3 manual. The official open-source engine release does not include game assets; users must separately own/acquire files from an official copy, as stated in the repository USAGE.md. Added with this requirement clearly shown."
     },
     {
       "title": "Destination Sol",
