@@ -112737,10 +112737,10 @@
           "url": "../developers/H.html#hunter_drum"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/T.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The-Trail project is an inactive single-player game and has no documented network multiplayer mode."
     },
     {
       "title": "Theme Park Builder 3D CAD",
