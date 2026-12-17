@@ -133801,10 +133801,10 @@
           "url": "../developers/P.html#paul_hicks"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-x11-display",
+      "lan_evidence_url": "3Dc has a network option that opens the other player display over X11; this is remote X display, not a native LAN game session, and the project has been inactive since 2000.",
+      "decision": "excluded-stale-non-game-network",
+      "notes": "https://packages.debian.org/sid/3dchess"
     },
     {
       "title": "4D Maze Game",
