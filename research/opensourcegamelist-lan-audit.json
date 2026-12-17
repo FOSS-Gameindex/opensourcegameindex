@@ -30890,10 +30890,10 @@
           "url": "https://github.com/Crazy-Marvin/EllaTheGame.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-endless-runner; no-multiplayer-mode-documented",
+      "lan_evidence_url": "https://github.com/Crazy-Marvin/EllaTheGame",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official site and source repository describe a single-player endless runner about a dog collecting coins and avoiding obstacles. The repository mentions leaderboards and achievements, but no multiplayer or LAN mode. The project is actively maintained, but does not fit the LAN catalog."
     },
     {
       "title": "ElonaFoobar",
