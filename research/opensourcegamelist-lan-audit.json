@@ -88381,10 +88381,10 @@
           "url": "https://codeberg.org/osgames/pysol.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-solitaire",
+      "lan_evidence_url": "http://www.pysol.org/",
+      "decision": "exclude",
+      "notes": "PySol is a collection of solitaire games for one player; no multiplayer mode. Project inactive since 2004."
     },
     {
       "title": "PySol Fan Club edition",
