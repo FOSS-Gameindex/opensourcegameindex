@@ -17775,10 +17775,10 @@
           "url": "../developers/R.html#reubene"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "prototype-no-playable-multiplayer",
+      "lan_evidence_url": "https://github.com/axx0/Civ2-clone",
+      "decision": "excluded-no-lan",
+      "notes": "The current project README lists only loading a save/scenario, moving around and moving units among the implemented features. It documents no multiplayer or LAN mode; assets from the original commercial Civilization II are required. Exclude."
     },
     {
       "title": "Civic Nightmare",
