@@ -22315,10 +22315,10 @@
           "url": "../developers/I.html#immanuel_halupczok"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "same-device-two-player-no-network-play",
+      "lan_evidence_url": "https://www.karimmi.de/cuyo/",
+      "decision": "excluded-local-only-inactive",
+      "notes": "Cuyo is a puzzle game for up to two players sharing one computer. A feature listing confirms multiplayer but explicitly says network play is unavailable. The official page lists version 2.1.0 from October 2014 as the latest release; exclude as local-only and inactive."
     },
     {
       "title": "Cytadela",
