@@ -19529,10 +19529,10 @@
           "url": "../developers/Z.html#z33ky"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "four-player-local-mode-no-network-documented",
+      "lan_evidence_url": "https://clonekeenplus.sourceforge.io/",
+      "decision": "excluded-no-lan",
+      "notes": "The official project advertises a four-player mode, but its website documents no network or LAN feature; this is local multiplayer on one device. The interpreter also requires the original game files, with select shareware episodes available through its downloader. Exclude from the LAN catalog."
     },
     {
       "title": "Commander Wars",
