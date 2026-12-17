@@ -52854,10 +52854,10 @@
           "url": "../developers/K.html#keendreams"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://store.steampowered.com/app/2496830/Commander_Keen_in_Keen_Dreams_Definitive_Edition/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The open-source repository is a source release of the original Commander Keen in Keen Dreams game; the official-ish product listing for the same title identifies it as single-player, and no LAN mode is documented. The OSGL entry marks the source project inactive since 2014; its GitHub repository has only eight commits and no active development."
     },
     {
       "title": "KeeperFX",
