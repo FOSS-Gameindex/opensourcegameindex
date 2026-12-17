@@ -130989,10 +130989,10 @@
           "url": "https://hg.osdn.net/view/zandronum/zandronum-installer"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-server",
+      "lan_evidence_url": "Zandronum supports client/server network play and can host local servers, but the project is marked inactive in OSGL; its upstream source/site has already been crawled in OSGI.",
+      "decision": "excluded-already-crawled",
+      "notes": "https://zandronum.com/"
     },
     {
       "title": "ZAngband",
