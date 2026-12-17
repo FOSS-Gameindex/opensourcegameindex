@@ -92811,10 +92811,10 @@
           "url": "https://git.artsoft.org/rocksndiamonds.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.artsoft.org/rocksndiamonds/about/",
+      "decision": "confirmed-network-multiplayer-up-to-4",
+      "notes": "Official feature list confirms network multiplayer for up to four players when the selected level set supports it. The FAQ explains server/client network mode and host IP; currently maintained and GPL-2.0 source is available."
     },
     {
       "title": "Rogue Clone IV",
