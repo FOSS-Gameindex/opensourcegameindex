@@ -109426,10 +109426,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-terminal-puzzle",
+      "lan_evidence_url": "https://github.com/fastrgv/TermFrogger",
+      "decision": "excluded-no-multiplayer",
+      "notes": "TermFrogger is a command-line single-player Frogger-style game with no network mode."
     },
     {
       "title": "Terminal Overload",
