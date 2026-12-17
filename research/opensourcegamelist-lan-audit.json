@@ -74340,10 +74340,10 @@
           "url": "../developers/Z.html#ziemas"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-game-engine-port-original-assets-required",
+      "lan_evidence_url": "https://opengoal.dev/",
+      "decision": "exclude-no-lan-original-game-required",
+      "notes": "OpenGOAL provides a PC port and tooling for the commercial Jak and Daxter game. The original game files are required, and no multiplayer/network mode is documented for the single-player title."
     },
     {
       "title": "OpenGoo",
