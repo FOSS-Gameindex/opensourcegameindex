@@ -25165,10 +25165,10 @@
           "url": "../developers/Z.html#zweihander_101"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player space shooter; no network/LAN multiplayer documented",
+      "lan_evidence_url": "https://github.com/MovingBlocks/DestinationSol",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official continuation repository describes Destination Sol as an arcade space shooter where the player explores and hires mercenaries that follow the player. The README, controls, and project overview describe no player-to-player or LAN mode. The game has active source maintenance, but is not a LAN candidate."
     },
     {
       "title": "Dethrace",
