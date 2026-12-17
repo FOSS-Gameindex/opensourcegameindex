@@ -108670,10 +108670,10 @@
           "url": "../developers/N.html#nottooart"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-tank-game-LAN-unconfirmed",
+      "lan_evidence_url": "https://zod.fandom.com/ru/wiki/Главная",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "The project is inactive and its available game/wiki material does not confirm LAN support; multiplayer networking could not be verified."
     },
     {
       "title": "TankistOnline",
