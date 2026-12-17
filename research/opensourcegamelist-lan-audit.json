@@ -63915,10 +63915,10 @@
           "url": "../developers/E.html#eric_w_brown"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player RPG/adventure; the official itch.io page tags it Singleplayer and describes a complete solo campaign; no multiplayer or LAN mode",
+      "lan_evidence_url": "https://feneric.itch.io/minima",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The available game version is 1.1.2 from 2018; no evidence of ongoing maintenance or multiplayer support."
     },
     {
       "title": "Mininim",
