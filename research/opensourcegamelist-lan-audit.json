@@ -106897,10 +106897,10 @@
           "url": "https://github.com/jotd666/supercars3.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "two-player-local-racing-only-inactive",
+      "lan_evidence_url": "https://github.com/jotd666/supercars3",
+      "decision": "excluded-local-only",
+      "notes": "The Java Supercars III remake offers a 2-player mode, but no network or LAN mode is described; the project is halted and uses materials from commercial racing games."
     },
     {
       "title": "SuperFoulEgg",
