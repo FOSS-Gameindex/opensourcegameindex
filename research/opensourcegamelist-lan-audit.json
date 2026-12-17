@@ -98337,10 +98337,10 @@
           "url": "../developers/W.html#weaselchen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-self-hosted-network-server-and-client; LAN-suitable-but-stale",
+      "lan_evidence_url": "https://sourceforge.net/projects/skrupel/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The project documentation describes a browser-based multiplayer game for up to 10 players, with the PHP/MySQL server installed on webspace and downloadable server code. A privately hosted instance could be served to a LAN, but the project has been inactive since 2013, so it is excluded from new OSGI additions."
     },
     {
       "title": "SLASH'EM",
