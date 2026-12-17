@@ -105970,10 +105970,10 @@
           "url": "../developers/S.html#sebastian_dorda"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-coop-LAN-suitable-but-stale",
+      "lan_evidence_url": "https://happypenguin.yeold.org/games/stressfreezone.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Contemporary project/review sources explicitly describe cooperative multiplayer suitable for LAN parties; however, development stopped around 2007 and the project has no current maintenance."
     },
     {
       "title": "Strife: Veteran Edition",
