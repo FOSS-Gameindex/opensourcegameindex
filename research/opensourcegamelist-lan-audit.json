@@ -50559,10 +50559,10 @@
           "url": "../developers/T.html#todor_balabanov"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "two-player-Bluetooth-only; no-IP-or-LAN-mode-documented",
+      "lan_evidence_url": "https://github.com/VelbazhdSoftwareLLC/Ithaka-Board-Game",
+      "decision": "excluded-no-LAN",
+      "notes": "Ithaka is a two-player abstract board game. The Android app’s documented start menu offers “Join Bluetooth Game” and “Create Bluetooth Game”; F-Droid lists Bluetooth permissions. No LAN, Wi-Fi or IP connection mode is documented, so this is not LAN multiplayer. The project is maintained, with F-Droid version 1.5.1 added 2026-05-11. GPL-3.0."
     },
     {
       "title": "Jactorio",
