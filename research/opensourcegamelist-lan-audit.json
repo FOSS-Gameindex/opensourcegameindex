@@ -53342,10 +53342,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/killbots/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The current KDE application page describes the player outsmarting computer-controlled robots in an arcade puzzle game. It does not offer a multiplayer mode."
     },
     {
       "title": "Killer Crates",
