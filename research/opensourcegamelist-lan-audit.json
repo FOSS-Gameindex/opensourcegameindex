@@ -55332,10 +55332,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/kubrick/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Kubrick is a Rubik’s Cube puzzle simulator with solo puzzles, demos, and custom puzzles; no multiplayer mode is offered. KDE continues releasing updates, including version 1.1.26120 on 2026-12-10."
     },
     {
       "title": "Kuklomenos",
