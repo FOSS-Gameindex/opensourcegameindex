@@ -21803,10 +21803,10 @@
           "url": "../developers/W.html#wouter_van_oortmerssen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://sauerbraten.org/docs/config.html",
+      "decision": "exclude",
+      "notes": "Cube 2: Sauerbraten supports LAN multiplayer through dedicated or listen servers; clients can use LAN discovery/lanconnect. The latest official binaries are dated 2020-12-21/29 and OSGL marks development inactive since 2020. Game content is gratis but not libre, so it is excluded from OSGI under the maintenance and content openness criteria."
     },
     {
       "title": "Cube Composer",
