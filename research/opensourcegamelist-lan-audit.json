@@ -53776,10 +53776,10 @@
           "url": "../developers/L.html#lonami"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/LonamiWebs/Klooni1010",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project README describes Klooni as an open-source copy of the single-board 1010! puzzle and documents only desktop and Android play; no multiplayer mode is offered. The GitHub repository was archived by its owner on 2026-02-11, despite the OSGL entry still marking it active."
     },
     {
       "title": "KMahjongg",
