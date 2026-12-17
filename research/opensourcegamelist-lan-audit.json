@@ -72531,10 +72531,10 @@
           "url": "../developers/P.html#petr_jasicek"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-LAN-evidence-original-game-assets-required",
+      "lan_evidence_url": "https://github.com/pjasicek/OpenClaw",
+      "decision": "exclude-no-lan-and-proprietary-assets",
+      "notes": "OpenClaw is a C++ recreation of the original Captain Claw. Its official README requires the original game data file CLAW.REZ, and no LAN or network multiplayer mode is documented. Exclude from OSGI LAN additions."
     },
     {
       "title": "OpenClonk",
