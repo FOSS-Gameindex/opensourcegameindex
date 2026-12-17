@@ -112615,10 +112615,10 @@
           "url": "../developers/S.html#serge_van_den_boom"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://wiki.starcontrol.com/index.php/Netplay_howto",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official UQM guide confirms network SuperMelee over TCP/IP (port 21837), which can use LAN addresses. The base UQM project has had no recent active maintenance; its latest stable 0.8.0 release dates to 2021, so it does not meet the current-maintenance requirement."
     },
     {
       "title": "The Ur-Quan Masters HD MegaMod",
