@@ -65888,10 +65888,10 @@
           "url": "../developers/I.html#iliyas_jorio"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/jorio/Nanosaur",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The approved modern source port faithfully reproduces the original Nanosaur adventure. Its official README describes the protagonist and downloadable platforms, but no multiplayer mode; the separate Nanosaur II title is not this game. The port source is available, but the game content remains proprietary."
     },
     {
       "title": "Nanosaur II: Hatchling",
