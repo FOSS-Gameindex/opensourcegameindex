@@ -69694,10 +69694,10 @@
           "url": "../developers/U.html#undefined-darkness"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://zxstudio.org/blog/2016/07/25/open-horizon-progress-demonstration-7/",
+      "decision": "excluded-commercial-game-data",
+      "notes": "The project’s official progress demonstration explicitly says it can be played via LAN. However, the official repository states that resource files from the original commercial Ace Combat: Assault Horizon are required; OSGL also marks the content commercial. Excluded because the complete game data is not open and distributable for OSGI."
     },
     {
       "title": "Open Imperium Galactica",
