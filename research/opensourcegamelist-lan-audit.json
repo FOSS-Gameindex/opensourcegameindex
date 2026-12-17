@@ -68824,10 +68824,10 @@
           "url": "../developers/S.html#szilard_biro"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://davidgow.net/keen/omnispeak.html",
+      "decision": "excluded-no-multiplayer-commercial-content",
+      "notes": "Omnispeak is an actively maintained open-source reimplementation of Commander Keen 4–6, but its official page says it requires files from the original commercial games. The project documents single-player engine features only; no multiplayer or LAN mode is described. Excluded from OSGI."
     },
     {
       "title": "One Hour One Life",
