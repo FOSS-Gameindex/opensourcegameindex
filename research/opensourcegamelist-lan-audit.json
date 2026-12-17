@@ -94662,10 +94662,10 @@
           "url": "../developers/V.html#vixey"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/maxbittker/sandspiel",
+      "decision": "excluded-no-lan",
+      "notes": "Sandspiel is a browser-based falling-sand simulation; the official repository and project page describe no network multiplayer."
     },
     {
       "title": "Sarah-Maries Eierjagd",
