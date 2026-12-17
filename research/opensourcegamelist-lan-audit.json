@@ -49820,10 +49820,10 @@
           "url": "../developers/R.html#rocky_hill"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/qbancoffee/infinite-tux",
+      "decision": "excluded-no-LAN",
+      "notes": "The project describes a Mario-style, procedurally generated platform game with one player controlling Tux. The official README and release information document no multiplayer or networking feature. No LAN support was verified."
     },
     {
       "title": "Infon Battle Arena",
