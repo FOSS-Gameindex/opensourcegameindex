@@ -34298,10 +34298,10 @@
           "url": "../developers/W.html#wipe"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "faithful-single-player-reimplementation; no-network-mode",
+      "lan_evidence_url": "https://github.com/alexbatalov/fallout2-ce",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official README defines Community Edition as a reimplementation preserving the original Fallout 2 gameplay and does not list multiplayer. It requires the user to own original Fallout 2 game data. No LAN/network mode is documented in the project or release notes."
     },
     {
       "title": "Fallout Community Edition",
