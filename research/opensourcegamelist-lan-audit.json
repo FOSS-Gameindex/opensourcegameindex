@@ -10308,10 +10308,10 @@
           "url": "../developers/S.html#steffen_pohle"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-multiplayer; LAN documented with workaround to disable master-server notification",
+      "lan_evidence_url": "https://steffen.gulpe.de/gitea/steffen/bomberclone",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Network multiplayer is documented, and the developer README specifically says LAN games need master-server notification disabled. However, the same official repository states that development stopped many years ago; SourceForge last updated in 2015. The LAN workaround is not enough to meet OSGI active-maintenance criteria."
     },
     {
       "title": "Bombermaaan",
