@@ -36456,10 +36456,10 @@
           "url": "../developers/X.html#xenoveritas"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "LAN-in-current-Abuse-port; direct-IP-connection; fRaBs-campaign-restored",
+      "lan_evidence_url": "https://github.com/metinc/abuse",
+      "decision": "excluded-game-data-license-unclear",
+      "notes": "The original fRaBs project is inactive, but the currently maintained metinc/abuse port restored the fRaBs campaign selector in v1.0.7 and documents LAN/direct-IP network modes (including -net host/IP and -server). This means a LAN-capable fRaBs campaign can be played through the current Abuse port. However, the maintained port's README explicitly says its bundled game assets come from sources with varying licenses and historical records, and recommends replacing them with clearly licensed public-domain shareware data. The fRaBs content itself is not clearly licensed in the available sources, so it is excluded from the OSGI catalog pending clear game-data provenance."
     },
     {
       "title": "Free Allegiance",
