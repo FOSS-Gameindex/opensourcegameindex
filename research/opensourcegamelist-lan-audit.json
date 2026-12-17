@@ -97087,10 +97087,10 @@
           "url": "../developers/T.html#tuscan_knox"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-game-no-lan-evidence",
+      "lan_evidence_url": "https://codeberg.org/osgames/sdb",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The linked source is an inactive 2005 action game; its project description and source provide no LAN multiplayer evidence."
     },
     {
       "title": "Siege of Avalon : Open Source",
