@@ -18170,10 +18170,10 @@
           "url": "../developers/R.html#remi_verschelde"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-rpg-no-network-mode",
+      "lan_evidence_url": "https://www.spiderwebsoftware.com/blades/opensource.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a classic party-based RPG and adventure construction kit; neither its official source release page nor project listing documents multiplayer or LAN play. Exclude."
     },
     {
       "title": "ClassiCube",
