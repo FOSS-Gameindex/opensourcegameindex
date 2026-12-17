@@ -87586,10 +87586,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-sudoku",
+      "lan_evidence_url": "https://apps.kde.org/pumoku/",
+      "decision": "exclude",
+      "notes": "PuMoKu is a single-player Sudoku grid application; no multiplayer mode is documented."
     },
     {
       "title": "Pushover",
