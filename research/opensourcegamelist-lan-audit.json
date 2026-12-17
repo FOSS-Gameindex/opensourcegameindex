@@ -47970,10 +47970,10 @@
           "url": "../developers/B.html#bernhard_hobiger"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-user Sudoku generator, solver, trainer, and analyzer; official description documents no multiplayer/network mode.",
+      "lan_evidence_url": "https://hodoku.sourceforge.net/en/index.php; https://github.com/osgames/hodoku",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The official site describes HoDoKu as a Sudoku helper for generating, solving, and training; it has no multiplayer or LAN mode. Its latest listed release is version 2.2 from 2012, and OSGL marks it inactive since 2013. Excluded."
     },
     {
       "title": "Holtz",
