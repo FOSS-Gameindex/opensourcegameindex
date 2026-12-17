@@ -53049,10 +53049,10 @@
           "url": "../developers/R.html#russ_adams"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/K.html#key_runner",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The listed project is a single-character overhead action game about retrieving a key and returning to a lock; its archived official page and Codeberg project do not document multiplayer or LAN play. OSGL marks it inactive since 2013."
     },
     {
       "title": "KFourInLine",
