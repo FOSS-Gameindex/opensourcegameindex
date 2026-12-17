@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T02:34:51.255190Z",
+  "generated_at_utc": "2026-12-17T02:35:32.977941Z",
   "urls": [
     "http://a-nikolaev.github.io/curseofwar/",
     "http://abagames.sakura.ne.jp/16/consomaton/",
@@ -3471,6 +3471,11 @@
     "http://savannah.nongnu.org/projects/dragon-hunt",
     "https://codeberg.org/osgames/dragon-hunt",
     "https://trilarion.github.io/opensourcegames/games/D.html#drally",
-    "https://github.com/urxp/drally"
+    "https://github.com/urxp/drally",
+    "https://trilarion.github.io/opensourcegames/games/D.html#dreamchess",
+    "https://github.com/dreamchess/dreamchess",
+    "https://www.dreamchess.org/",
+    "https://www.dreamchess.org/releases",
+    "https://github.com/dreamchess/dreamchess/releases"
   ]
 }

@@ -27807,10 +27807,10 @@
           "url": "../developers/W.html#walter_van_niftrik"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-human-vs-human-only-no-lan-documented",
+      "lan_evidence_url": "https://github.com/dreamchess/dreamchess",
+      "decision": "excluded-local-only",
+      "notes": "The official project documents a chess game against the bundled Dreamer engine and XBoard-compatible engines, and 2-player use is documented only as local hotseat play; official materials document no LAN/network mode. GitHub lists GPLv3. The latest official release is 0.3.0 (2019), while project news records development activity through 2023. Excluded because it has no documented LAN play."
     },
     {
       "title": "DRL",
