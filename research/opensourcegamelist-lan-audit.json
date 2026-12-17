@@ -47300,10 +47300,10 @@
           "url": "../developers/M.html#matt_grimes"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player hex-grid strategy prototype; the repository contains no documented multiplayer or network mode and the latest commit is from 2018.",
+      "lan_evidence_url": "https://github.com/matthewgrimes/hexgame; https://hexgame.mtgrimes.com/",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The source repository README consists of screenshots and license text and the code contains no multiplayer/network implementation; it is a single-player prototype. Its latest commit is dated 2018-09-04, so it is not actively maintained. Excluded."
     },
     {
       "title": "Hex-a-hop",
