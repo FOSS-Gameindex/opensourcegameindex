@@ -96587,10 +96587,10 @@
           "url": "../developers/W.html#watabou"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/00-Evan/shattered-pixel-dungeon",
+      "decision": "excluded-no-lan",
+      "notes": "Shattered Pixel Dungeon is a single-player roguelike; the official project description documents no LAN or network multiplayer."
     },
     {
       "title": "Ship of Harkinian",
