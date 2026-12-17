@@ -66141,10 +66141,10 @@
           "url": "../developers/Z.html#zeck"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://thinnet.gg/games/blood",
+      "decision": "excluded-commercial-game-data",
+      "notes": "NBlood has a multiplayer host/join mode using direct IP, so it can play LAN matches. The maintained GPL source port does not include Blood: its official README requires proprietary Blood 1.21 game files (e.g. BLOOD.RFF and TILES*.ART). OSGI catalog additions here require open-source game content, so this commercial game/source port is not eligible as a new entry."
     },
     {
       "title": "NEO-RAW",
