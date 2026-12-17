@@ -69142,10 +69142,10 @@
           "url": "../developers/P.html#phkb"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://wiki.alioth.net/index.php/Oolite_FAQ",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Oolite is an actively maintained single-player space trader. Its FAQ says the developers have no plans to add multiplayer to Oolite or a separate online branch. A third-party Nexus expansion exists, but that is not native LAN support for Oolite. Excluded."
     },
     {
       "title": "Open Apocalypse",
