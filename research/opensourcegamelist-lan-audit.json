@@ -58789,10 +58789,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://store.steampowered.com/app/25010/Lugaru_HD/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official Steam listing identifies Lugaru HD as single-player, and the open-source project page documents the campaign and builds but no multiplayer or network mode. Upstream is currently maintained: the GitLab repository’s latest commit is dated 2026-05-05. Excluded because it has no LAN mode."
     },
     {
       "title": "Luola",
