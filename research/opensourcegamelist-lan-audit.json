@@ -28172,10 +28172,10 @@
           "url": "../developers/J.html#jean-michel_baudrey"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-maze-puzzle-no-multiplayer",
+      "lan_evidence_url": "https://artificialworlds.net/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The developer's project listing describes Duckmaze as a maze puzzle in which one duck moves walls; the gameplay description and source contain no multiplayer or networking mode. The listed GitLab repository is archived/read-only (moved to Codeberg), and SourceForge shows its last update in 2022. Excluded from the LAN catalog."
     },
     {
       "title": "Duel Commander",
