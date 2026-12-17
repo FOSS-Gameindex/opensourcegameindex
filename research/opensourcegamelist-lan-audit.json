@@ -92075,10 +92075,10 @@
           "url": "../developers/R.html#roux-serret_dominique"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://ri-li.sourceforge.net/index.html",
+      "decision": "excluded-no-lan",
+      "notes": "Official description is a single-player arcade train game; no network mode listed."
     },
     {
       "title": "RickyD",
