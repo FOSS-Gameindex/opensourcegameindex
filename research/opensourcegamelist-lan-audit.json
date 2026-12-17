@@ -87542,10 +87542,10 @@
           "url": "../developers/T.html#ts-miller"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-tcp-link-emulation",
+      "lan_evidence_url": "https://github.com/BodbDearg/PsyDoom/blob/master/README.md",
+      "decision": "add",
+      "notes": "The active PlayStation Doom backport emulates the original link-cable multiplayer over TCP for two players. Player 1 hosts; player 2 connects to the host IP. Requires a very low-latency network and a valid cue file from the original PlayStation disc; no commercial game data is bundled."
     },
     {
       "title": "PuMoKu",
