@@ -81562,10 +81562,10 @@
           "url": "../developers/X.html#xaphier"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-only",
+      "lan_evidence_url": "https://web.archive.org/web/20220307091549/http://www.other-life.com/",
+      "decision": "excluded-no-lan",
+      "notes": "Other-Life ist im OSGL-Eintrag als Client für das MMORPG Eternal Lands beschrieben. Es verbindet sich mit dessen Online-Spielwelt; ein eigener LAN-Modus oder lokaler Server wird nicht belegt."
     },
     {
       "title": "Our Personal Space",
