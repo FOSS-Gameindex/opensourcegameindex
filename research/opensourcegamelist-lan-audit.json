@@ -126948,10 +126948,10 @@
           "url": "../developers/A.html#adrien"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-capable-engine-but-incomplete",
+      "lan_evidence_url": "https://github.com/AdrienTD/wkbre2",
+      "decision": "excluded-unplayable",
+      "notes": "The README says multiplayer support exists and describes a client/server network architecture, but also states the reimplementation is early development and still not completely playable; unsuitable for OSGI as a usable game."
     },
     {
       "title": "Wograld",
