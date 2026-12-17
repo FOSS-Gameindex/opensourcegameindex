@@ -86880,10 +86880,10 @@
           "url": "../developers/T.html#tony_bark"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-self-hostable-lan-license-unclear",
+      "lan_evidence_url": "https://github.com/Afr0Games/Project-Dollhouse",
+      "decision": "exclude",
+      "notes": "Official README documents a Docker-hosted server listening on port 3077, so the server can be deployed on a LAN for networked play. Excluded from OSGI because the repository has no clearly stated open-source license; source review also notes an installed copy of The Sims Online is required."
     },
     {
       "title": "Project Helena",
