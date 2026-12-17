@@ -91967,10 +91967,10 @@
           "url": "../developers/T.html#the_diligent_circle"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/retux-game/retux",
+      "decision": "excluded-no-lan",
+      "notes": "Platformer README and project description show a solo game; no multiplayer mode documented."
     },
     {
       "title": "rfk-inform",
