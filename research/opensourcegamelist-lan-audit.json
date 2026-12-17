@@ -32468,10 +32468,10 @@
           "url": "../developers/R.html#roavin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "project-documents-no-multiplayer; network-play-was-planned-only; archived-source",
+      "lan_evidence_url": "https://download.tuxfamily.org/sdtraces/BottinHTML/Bottin_D-J_files/Epiar-10942.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The archived Epiar documentation explicitly says there is no multiplayer mode. An old development plan discussed implementing network play, but that is only a plan; the available game documentation describes single-player play. The listed GitHub source repository is no longer available, and SourceForge records its last update as 2017-01-23. It is not a LAN game and is inactive, so it is excluded."
     },
     {
       "title": "EPOH",
