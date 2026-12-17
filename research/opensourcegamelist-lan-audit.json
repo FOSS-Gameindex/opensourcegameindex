@@ -10148,10 +10148,10 @@
           "url": "../developers/W.html#wesen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-jezzball-clone; no-multiplayer-or-network-mode",
+      "lan_evidence_url": "https://github.com/bobthekingofegypt/BobBall",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The developer describes BobBall as an Android JezzBall clone with infinite levels and a top-scores table. The official README and F-Droid listing document no multiplayer, LAN, or network mode; the score table is not multiplayer."
     },
     {
       "title": "Bobby",
