@@ -117479,10 +117479,10 @@
           "url": "../developers/S.html#steve_baker"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://tuxkart.sourceforge.net/",
+      "decision": "excluded-local-only-maintenance-stale",
+      "notes": "The original TuxKart has local multiplayer on one device but no LAN mode; it is inactive since 2004 and has been superseded by active SuperTuxKart."
     },
     {
       "title": "TVTower",
