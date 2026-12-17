@@ -71397,10 +71397,10 @@
           "url": "https://en.wikipedia.org/wiki/Creative_Commons_license"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/openzelda/openzelda-source",
+      "decision": "excluded-game-development-software",
+      "notes": "The linked repository describes Open Zelda as game-development software that brings together an engine, quest designer, and content packages; it is not itself a playable game. Its listed assets also include proprietary content, and the project has been inactive for years. Multiplayer/LAN play is not documented, so this is not eligible for OSGI’s game catalog."
     },
     {
       "title": "Open76",
