@@ -123091,10 +123091,10 @@
           "url": "../developers/H.html#hugo_locurcio"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/Veraball/veraball",
+      "decision": "excluded-stale",
+      "notes": "Veraball ist ein Einzelspieler-Spiel zum Rollen eines Balls und Sammeln von Münzen; das Projekt wurde 2015 begonnen und dokumentiert keinen Netzwerkmodus."
     },
     {
       "title": "Vertigo",
