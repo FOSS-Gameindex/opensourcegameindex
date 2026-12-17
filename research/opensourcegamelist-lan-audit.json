@@ -89926,10 +89926,10 @@
           "url": "../developers/W.html#winston_lowe"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-source-reconstruction",
+      "lan_evidence_url": "https://github.com/skynettx/raptor",
+      "decision": "exclude-no-multiplayer",
+      "notes": "The project is a GPL-2.0 remake based on the reverse-engineered Raptor codebase; repository materials document the single-player scrolling shooter but no LAN or network multiplayer mode."
     },
     {
       "title": "Raptor: Call of the Shadows",
