@@ -87356,10 +87356,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-multiplayer-stale",
+      "lan_evidence_url": "https://quakeone.com/proquake/",
+      "decision": "exclude",
+      "notes": "ProQuake supports Quake network multiplayer and direct server connections. The official download page lists the final 4.93 release from 2012; no evidence of active source maintenance found, so excluded under active-maintenance criterion."
     },
     {
       "title": "proxx",
