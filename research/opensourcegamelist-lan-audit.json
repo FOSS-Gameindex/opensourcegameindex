@@ -27620,10 +27620,10 @@
           "url": "https://codeberg.org/osgames/dragon-history.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-adventure-no-multiplayer",
+      "lan_evidence_url": "https://www.ucw.cz/draci-historie/index-en.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official developer page describes Dragon History as a point-and-click adventure and documents single-player controls, with no multiplayer or network mode. A Czech game reference explicitly lists multiplayer as unavailable. The developer says the source release was made in 2006 and the project was last updated in 2010; it is now played through ScummVM or DOSBox. Excluded as both non-LAN and inactive."
     },
     {
       "title": "Dragon Hunt",

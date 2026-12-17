@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T02:33:32.128772Z",
+  "generated_at_utc": "2026-12-17T02:33:58.945134Z",
   "urls": [
     "http://a-nikolaev.github.io/curseofwar/",
     "http://abagames.sakura.ne.jp/16/consomaton/",
@@ -3461,6 +3461,10 @@
     "https://github.com/doukutsu-rs/doukutsu-rs",
     "https://github.com/doukutsu-rs/doukutsu-rs/releases",
     "https://doukutsu-rs.gitbook.io/docs/faq",
-    "https://docs.libretro.com/library/doukutsu-rs/"
+    "https://docs.libretro.com/library/doukutsu-rs/",
+    "https://trilarion.github.io/opensourcegames/games/D.html#dragon_history-draci_historie",
+    "http://www.ucw.cz/draci-historie/index-en.html",
+    "https://codeberg.org/osgames/dragon-history",
+    "https://mrakoplashgames.cz/games/draci_historie.php"
   ]
 }
