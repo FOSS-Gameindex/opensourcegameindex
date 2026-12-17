@@ -50365,10 +50365,10 @@
           "url": "../developers/L.html#laonious"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "pre-alpha-incomplete-no-multiplayer-or-LAN-mode-documented",
+      "lan_evidence_url": "https://sourceforge.net/projects/itbs/",
+      "decision": "excluded-incomplete",
+      "notes": "SourceForge describes Isometric Turn-Based Strategy as Pre-Alpha and says core RPG mechanics, AI and self-contained missions were still to come; the project’s last update is 2016-04-27. The linked GitHub source repository’s latest commit is 2018-09-04. No multiplayer or LAN mode is documented. Excluded because the project is incomplete and no LAN play is evidenced."
     },
     {
       "title": "Isometric-Minesweeper",
