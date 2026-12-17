@@ -124240,10 +124240,10 @@
           "url": "../developers/V.html#victor_geraldsson"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan",
+      "lan_evidence_url": "https://github.com/vicgeralds/vitetris",
+      "decision": "added",
+      "notes": "Das offizielle README beschreibt Netzwerkspiel mit einem Host, der auf einem Port lauscht, und einem zweiten Spieler, der per Host-IP und Port verbindet. Das eignet sich direkt für LAN-Partien zu zweit; das BSD-2-Clause-Projekt ist weiter gepflegt."
     },
     {
       "title": "vkQuake",
