@@ -28809,10 +28809,10 @@
           "url": "../developers/T.html#tarlanon"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-multiplayer-or-lan-mode-documented",
+      "lan_evidence_url": "https://github.com/grannypron/uaf",
+      "decision": "excluded-no-lan",
+      "notes": "The current official code repository describes Dungeon Craft as a Windows desktop emulator of Forgotten Realms: Unlimited Adventures and documents the game and editor, but no network or multiplayer mode. The official project and repository provide no LAN instructions; it is therefore excluded from the LAN catalog despite its open-source status."
     },
     {
       "title": "Dungeon Crawl Stone Soup",
