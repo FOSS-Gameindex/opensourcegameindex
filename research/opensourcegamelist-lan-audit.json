@@ -42752,10 +42752,10 @@
           "url": "../developers/D.html#daniel_champagne"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "2D platform game; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://sites.google.com/view/gilbert-and-the-doors; https://drive.google.com/uc?export=download&id=1oGlk9FTG7jr3navkz-A2yLeTzvgb-qC4",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official page currently presents version 3.0 and describes a 22-level 2D platform game with source and binaries for Windows/Linux; it does not document multiplayer or networking. The linked source archive could not be opened by the research browser, so no additional network feature was verified. Excluded from LAN-focused OSGI additions."
     },
     {
       "title": "Gish",
