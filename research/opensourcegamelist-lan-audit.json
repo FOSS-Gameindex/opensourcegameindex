@@ -50407,10 +50407,10 @@
           "url": "../developers/B.html#bit-sahil04"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/Bit-Sahil04/Isometric-Minesweeper",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes Isometric-Minesweeper as a Pygame twist on classic Minesweeper, with debug mode and adjustable bomb difficulty. It documents no multiplayer, networking or LAN features. MIT license. Excluded because LAN support is not present or documented."
     },
     {
       "title": "Iter Vehemens ad Necem",
