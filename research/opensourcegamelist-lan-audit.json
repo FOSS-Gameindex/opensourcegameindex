@@ -86287,10 +86287,10 @@
           "url": "../developers/G.html#gary_theilman"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-lan-unconfirmed",
+      "lan_evidence_url": "https://github.com/gtheilman/RxWars",
+      "decision": "exclude",
+      "notes": "README calls this a multiplayer variation used in pharmacy-school classes, but does not document network/LAN play or local-server connection. OSGL marks it inactive since 2016."
     },
     {
       "title": "Pretend You're Xyzzy",
