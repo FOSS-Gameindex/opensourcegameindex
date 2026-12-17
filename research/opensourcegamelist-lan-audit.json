@@ -52804,10 +52804,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/kdominate/",
+      "decision": "excluded-local-only",
+      "notes": "The current KDE application page says KDominate supports one or two players, but documents only local play and no network or LAN connection. It is actively released, but does not support LAN multiplayer."
     },
     {
       "title": "Keen Dreams",
