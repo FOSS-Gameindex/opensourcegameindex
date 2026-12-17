@@ -120926,10 +120926,10 @@
           "url": "../developers/M.html#michael_alexsander"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/unknown-horizons/godot-port",
+      "decision": "excluded-incomplete-no-multiplayer",
+      "notes": "The Godot port is actively developed but the official project says it is not playable yet; its source does not document an implemented LAN mode."
     },
     {
       "title": "UnNetHack",
