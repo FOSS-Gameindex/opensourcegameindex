@@ -57744,10 +57744,10 @@
           "url": "../developers/P.html#pierre-alexandre"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-local-split-screen-only-no-lan",
+      "lan_evidence_url": "https://lionheart.b3dgs.com/",
+      "decision": "excluded-local-only-no-lan",
+      "notes": "The current official site lists local multiplayer among the v1.3.0 features; current third-party release descriptions specify up to four players in split screen. This is same-device local play, not a LAN/network mode. The upstream repository has recent development commits (pushed 2026-08-13; README advertises v1.4.0 snapshot), but the latest stable release is v1.3.0 from 2023-05-12. Excluded from the LAN catalog because its verified multiplayer is local split-screen only."
     },
     {
       "title": "Lips of Suna",
