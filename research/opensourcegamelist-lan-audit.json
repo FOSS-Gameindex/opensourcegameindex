@@ -121451,10 +121451,10 @@
           "url": "../developers/Y.html#yohann_ferreira"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/ValyriaTear/ValyriaTear",
+      "decision": "excluded-no-lan",
+      "notes": "Valyria Tear ist ein Einzelspieler-JRPG; offizielle Projektquellen dokumentieren keinen Netzwerk-Mehrspielermodus."
     },
     {
       "title": "Vamos",
