@@ -58231,10 +58231,10 @@
           "url": "../developers/M.html#margitai_peter_mate"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-network-mode-found",
+      "lan_evidence_url": "https://github.com/Ma-Pe-Ma/Lode-Runner-2020",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official README describes a Lode Runner puzzle remake and lists single-game features, with no multiplayer or networking. The project is actively maintained and code is MIT-licensed, but OSGL notes its level data was extracted from the original Apple II game and labels content commercial. No LAN mode, so not an OSGI LAN addition."
     },
     {
       "title": "Lona",
