@@ -132490,10 +132490,10 @@
           "url": "../developers/A.html#09703977"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan-caveat",
+      "lan_evidence_url": "Zero-K supports player-hosted co-op campaign/skirmish connections that run peer-to-peer over the local network, but the normal invite flow uses Steam; this title is already in OSGI.",
+      "decision": "excluded-already-present",
+      "notes": "https://zero-k.info/Forum/Thread/24753"
     },
     {
       "title": "Zetawar",
