@@ -100631,10 +100631,10 @@
           "url": "../developers/T.html#thorbjorn_lindeijer"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-online-mmorpg-no-self-hosted-lan-mode",
+      "lan_evidence_url": "https://www.sourceoftales.org/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The game describes itself as a massive multiplayer online RPG, requiring online services; it is inactive since 2013 and no self-hosted LAN mode is documented."
     },
     {
       "title": "Sourcehold",
