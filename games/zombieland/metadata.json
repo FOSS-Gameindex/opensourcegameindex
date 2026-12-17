@@ -1,0 +1,72 @@
+{
+  "game_id": "zombieland",
+  "title": "Zombieland",
+  "description": {
+    "de": "Früher, quelloffener Zombie-Survival-Prototyp mit Client-Server-Mehrspieler. Der Entwickler bestätigt LAN-Betrieb; eigene Server und mehrere Clients lassen sich starten.",
+    "en": "Early open-source zombie survival prototype with client-server multiplayer. The developer confirms LAN play; self-hosted servers can accept multiple clients.",
+    "fr": "Prototype open source de survie face aux zombies, encore précoce, avec multijoueur client-serveur. Le développeur confirme le jeu en réseau local ; un serveur auto-hébergé accepte plusieurs clients."
+  },
+  "publisher": "Andrea Monaco",
+  "release_year": 2025,
+  "genre": "Survival",
+  "lan_supported": true,
+  "max_players": "Unspecified",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/andreamonaco/zombieland",
+  "community_url": "https://github.com/andreamonaco/zombieland/issues",
+  "download_url": "https://github.com/andreamonaco/zombieland",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/Z.html#zombieland",
+  "links": [
+    {
+      "label": "Source code, build and server instructions (GPL-3.0)",
+      "url": "https://github.com/andreamonaco/zombieland"
+    },
+    {
+      "label": "LAN and local multiplayer instructions",
+      "url": "https://github.com/andreamonaco/zombieland/blob/main/README.md"
+    },
+    {
+      "label": "Asset credits and licenses",
+      "url": "https://github.com/andreamonaco/zombieland/blob/main/ASSET-CREDITS"
+    },
+    {
+      "label": "Recent source changes",
+      "url": "https://github.com/andreamonaco/zombieland/commits/main/"
+    },
+    {
+      "label": "Open Source Game List entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/Z.html#zombieland"
+    }
+  ],
+  "category": "Survival",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
