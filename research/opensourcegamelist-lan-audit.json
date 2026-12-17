@@ -80157,10 +80157,10 @@
           "url": "../developers/S.html#stephan_kochen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-multiplayer-lan-unconfirmed",
+      "lan_evidence_url": "https://github.com/stephank/orona",
+      "decision": "excluded-maintenance-stale",
+      "notes": "orona ist ein browserbasierter Bolo-Klon mit Online-Spiel. Das Repository ist seit 2020 archiviert; kein LAN-Modus oder lokales Hosting ist dokumentiert."
     },
     {
       "title": "Ostrich Riders",
