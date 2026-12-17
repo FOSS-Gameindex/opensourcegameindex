@@ -98638,10 +98638,10 @@
           "url": "https://github.com/cricri-pingouin/SliLumns.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-game",
+      "lan_evidence_url": "https://github.com/cricri-pingouin/SliLumns",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The linked Columns/Tetris-style puzzle is a standalone game with no documented network multiplayer."
     },
     {
       "title": "Slime Volley",
