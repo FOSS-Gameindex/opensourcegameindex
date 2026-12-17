@@ -41042,10 +41042,10 @@
           "url": "../developers/J.html#jakub_pavlik"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-or-network-mode-documented",
+      "lan_evidence_url": "https://sourceforge.net/projects/freevikings/",
+      "decision": "excluded-incomplete",
+      "notes": "freeVikings is a Lost Vikings reimplementation in pre-alpha, last updated on SourceForge in 2017. Its project description and support pages provide no multiplayer or LAN mode, and no playable LAN evidence was found. Excluded as incomplete and inactive."
     },
     {
       "title": "Frets on Fire",
