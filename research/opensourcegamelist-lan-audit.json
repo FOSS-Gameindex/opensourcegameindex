@@ -10737,10 +10737,10 @@
           "url": "https://github.com/OneSleepyDev/boswars_osd_archive.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan; direct-hostname-or-IP-connect; UDP-port-6660-default",
+      "lan_evidence_url": "https://www.boswars.org/faq.html",
+      "decision": "added",
+      "notes": "The official site explicitly confirms human multiplayer over LAN and internet; players connect directly using a hostname or IP address, UDP 6660 by default. The current Codeberg repository has commits through 2026-09-14, meeting active-maintenance criteria; the latest packaged stable version on the official downloads page is 2.8 (2023-06-26). No image or video was added because reuse rights for official media were not clear from inspected sources. The official FAQ cautions that network play has no security guarantees and should be restricted to trusted networks."
     },
     {
       "title": "Boson",
