@@ -132541,10 +132541,10 @@
           "url": "../developers/T.html#tim_bedford"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "same-device-only",
+      "lan_evidence_url": "Zetawar supports two human players taking turns on one screen; it has no network mode, and its repository is inactive since 2019.",
+      "decision": "excluded-local-multiplayer",
+      "notes": "https://fredygames.com/games/zetawar/"
     },
     {
       "title": "ZGloom",
