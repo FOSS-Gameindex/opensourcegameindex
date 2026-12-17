@@ -67488,10 +67488,10 @@
           "url": "https://en.wikipedia.org/wiki/Microsoft_Visual_Studio"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.lemon64.com/doc/nodes-of-yesod/419",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The original Nodes of Yesod is explicitly a one-player platform adventure. The OSGL-listed MIT remake is an incomplete, buggy single-player project; its repository README does not describe multiplayer. Recent repository activity only updates the README and removes build artifacts. No LAN mode is documented. Excluded."
     },
     {
       "title": "noiz2-droid",
