@@ -19833,10 +19833,10 @@
           "url": "../developers/M.html#mark"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-ai-4x-game-inactive",
+      "lan_evidence_url": "https://conquests.sourceforge.net/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official manual describes new games with AI opponents and turn-based play, with no network or LAN multiplayer feature. The project is inactive; SourceForge last updated it in 2018. Exclude."
     },
     {
       "title": "Consomaton",
