@@ -9181,10 +9181,10 @@
           "url": "../developers/S.html#syll"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-evidence-found-network-mode-unconfirmed",
+      "lan_evidence_url": "https://blitzkrieg.sourceforge.net/",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "This OSGL entry is the small Java turn-based strategy game based on Pendulous, not Nival’s commercial real-time tactics game also titled Blitzkrieg. The official project page documents the rules but no multiplayer or LAN mode; a review of the source tree found no network/socket implementation. OSGL reports the project inactive since 2012."
     },
     {
       "title": "Blob Wars : Attrition",
