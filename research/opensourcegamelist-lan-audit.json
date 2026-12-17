@@ -104117,10 +104117,10 @@
           "url": "../developers/L.html#lucas7211"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-LAN-supported-multiplayer-up-to-28",
+      "lan_evidence_url": "https://www.pcgamingwiki.com/wiki/Star_Ruler_2",
+      "decision": "added",
+      "notes": "OpenSR community source fork is active and supports multiplayer; contemporary project materials recommend LAN for large matches, with up to 28 players. Open source code MIT; some game art is CC BY-NC and original music is not included."
     },
     {
       "title": "star-control2",
