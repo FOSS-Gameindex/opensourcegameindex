@@ -41841,10 +41841,10 @@
           "url": "../developers/R.html#ronnie_hedlund"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "LAN multiplayer supported; direct IP/hostname connection to host/server; TCP 1999; cooperative missions, races and dogfight",
+      "lan_evidence_url": "https://galaxyv2.sourceforge.io/; https://sourceforge.net/p/galaxyv2/wiki/Home/; https://sourceforge.net/p/galaxyv2/code/HEAD/tree/",
+      "decision": "added",
+      "notes": "Official instructions describe connecting to a server by IP address or hostname, joining/creating games, and hosting on TCP port 1999; the server starts with the game. Modes include cooperative missions, races and dogfight. Public-domain C++ source; builds documented for Windows, Linux and Mac (official site notes newer macOS OpenGL compatibility issue). SourceForge code revision r1849 was updated 2025-11-15, including build instructions. Official web services were reported broken in May 2025 after SourceForge removed PHP support; source and 2.00 binaries remain listed on SourceForge. Player cap is not stated consistently enough to record."
     },
     {
       "title": "GalaxyMage Redux",
