@@ -58284,10 +58284,10 @@
           "url": "../developers/J.html#javier_ayres"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/lufte/lona",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes Lona as a snake-like HTML5 game; its README and project overview document no multiplayer or network mode. F-Droid lists the Android package and GPL-3.0-or-later license, with its latest listed version 1.0.2 dated 2021-04-23. The repository latest commit is dated 2021-08-23. No LAN suitability found, so it is excluded from OSGI."
     },
     {
       "title": "Lords of the Fey",
