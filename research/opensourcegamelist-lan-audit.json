@@ -87222,10 +87222,10 @@
           "url": "../developers/R.html#ricardo_subtil"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-documented-incomplete",
+      "lan_evidence_url": "https://github.com/acedogblast/Project-Uranium-Godot",
+      "decision": "exclude",
+      "notes": "The official repository describes an incomplete Godot reimplementation of Pokémon Uranium and says only a limited portion is playable; it documents no multiplayer/LAN mode."
     },
     {
       "title": "Project: Starfighter",
