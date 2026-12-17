@@ -73270,10 +73270,10 @@
           "url": "../developers/P.html#phrohdoh"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-LAN-mode-documented-incomplete-commercial-game-remake",
+      "lan_evidence_url": "https://github.com/drogoganor/OpenDR",
+      "decision": "exclude-no-lan-incomplete",
+      "notes": "OpenDR is an incomplete reimplementation of Dark Reign. The project documentation does not establish a playable LAN mode, and no host/join instructions are available; exclude."
     },
     {
       "title": "OpenDrakan",
