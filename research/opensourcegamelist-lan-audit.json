@@ -32016,10 +32016,10 @@
           "url": "../developers/A.html#d10f0e79"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-space-sim; no-multiplayer-mode",
+      "lan_evidence_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=545464233",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The developer’s Official FAQ explicitly answers that Endless Sky is single-player. A feature request in the official repository also states that multiplayer is not currently available. The project is actively maintained, with stable releases through 0.11.4 in October 2026, but it has no LAN mode."
     },
     {
       "title": "Endless Waves Survival",
