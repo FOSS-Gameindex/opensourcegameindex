@@ -127831,10 +127831,10 @@
           "url": "../developers/A.html#alexandre_dantas"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-platformer-inactive",
+      "lan_evidence_url": "https://github.com/alexdantas/www",
+      "decision": "excluded-stale",
+      "notes": "OSGL describes WWW as a single-player 2D platform/puzzle remake and marks development inactive since 2014; no network mode is documented."
     },
     {
       "title": "wxLaserTank",
