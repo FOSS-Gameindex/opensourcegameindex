@@ -52076,10 +52076,10 @@
           "url": "../developers/C.html#collin_hover"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-inactive",
+      "lan_evidence_url": "https://github.com/collinhover/kaiopua",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The official repository describes Kaiopua as a web-native science-fiction builder/puzzle game and educational design tool, with no multiplayer or LAN mode documented. The repository dates the project to 2011–2012 and OSGL marks it inactive since 2013. Excluded from the LAN catalog."
     },
     {
       "title": "Kailius",
