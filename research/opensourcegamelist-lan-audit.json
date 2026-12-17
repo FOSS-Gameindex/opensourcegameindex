@@ -78760,10 +78760,10 @@
           "url": "../developers/B.html#benjamin_fuu"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-documented",
+      "lan_evidence_url": "https://github.com/benjaminfoo/OpenTriad",
+      "decision": "excluded-no-lan",
+      "notes": "OpenTriad ist eine Neuimplementierung des Kartenspiels Triple Triad. Die Projektquelle beschreibt kein Netzwerk- oder LAN-Spiel; das Repository ist nicht aktiv gepflegt."
     },
     {
       "title": "OpenTS2",
