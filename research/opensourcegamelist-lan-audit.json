@@ -90020,10 +90020,10 @@
           "url": "../developers/A.html#andres_villarreal"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-android-shooter",
+      "lan_evidence_url": "https://github.com/KaeruCT/RaumBaller",
+      "decision": "exclude-no-multiplayer",
+      "notes": "The official README describes a single-player Android scrolling shooter controlled by touch; it documents no multiplayer or network play. GPL-3.0 source and a browser build are available."
     },
     {
       "title": "Raze",
