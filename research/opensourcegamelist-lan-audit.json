@@ -63350,10 +63350,10 @@
           "url": "../developers/G.html#gnome"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-minesweeper-puzzle; no-multiplayer-or-network-mode",
+      "lan_evidence_url": "https://wiki.gnome.org/Apps/Mines",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official GNOME description presents Mines as a single-player Minesweeper puzzle: uncover all safe squares and mark the mines. No multiplayer or networking feature is documented. Excluded."
     },
     {
       "title": "Minesweeper (in C)",
