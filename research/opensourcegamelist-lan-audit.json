@@ -17979,10 +17979,10 @@
           "url": "../developers/W.html#william_deurwaarder"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-multiplayer-but-game-not-free-software",
+      "lan_evidence_url": "https://apolyton.net/articles/civilization-news/ctp2/info/docs/9312627-call-to-power-2-multiplayer-readme",
+      "decision": "excluded-not-open-source",
+      "notes": "The CTP2 manual documents LAN/IPX/TCP-IP multiplayer, and the Apolyton Edition remains maintained (latest release listed as 2025-01-20; community forum activity in 2026). However, the source project explicitly says Call to Power II is not free software and cannot be distributed as a standalone product; it also requires original commercial game files. Exclude from this open-source catalog despite LAN support."
     },
     {
       "title": "Civitas",
