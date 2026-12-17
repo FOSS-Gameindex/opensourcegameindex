@@ -91711,10 +91711,10 @@
           "url": "https://gradle.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle",
+      "lan_evidence_url": "https://cosmin.hume.ro/project/retro-stack-gdx",
+      "decision": "exclude-no-multiplayer",
+      "notes": "Retro Stack is an Android arcade skill game; its project page and source listing document no multiplayer or networking."
     },
     {
       "title": "Return of Dr. Destructo",
