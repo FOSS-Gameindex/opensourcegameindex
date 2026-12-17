@@ -36136,10 +36136,10 @@
           "url": "../developers/Z.html#zachary_kline"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-local-network-host-client; up-to-8-players; TCP-36743",
+      "lan_evidence_url": "https://github.com/Card-Forge/forge/wiki/Network-Play",
+      "decision": "included",
+      "notes": "The official Network Play guide explicitly documents local-network games over Wi-Fi, Wi-Fi Direct, or Ethernet. One host runs the server and up to seven remote clients connect by its local IP; default TCP port is 36743. The guide warns that networking is still a work in progress and can have gameplay bugs. The project is actively maintained: the GitHub release page showed 429 commits to master since release 2.0.16, and the wiki was edited on 2026-12-14. Forge is an unofficial GPL-3 rules engine and is not affiliated with Wizards of the Coast."
     },
     {
       "title": "Forsaken",
