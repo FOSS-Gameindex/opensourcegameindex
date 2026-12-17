@@ -118466,10 +118466,10 @@
           "url": "../developers/N.html#neil_zanella"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://ultimatestunts.nl/documentation/en/client.htm",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Ultimate Stunts has a LAN/network game mode with host server discovery and manual IP fallback. The last project release was years ago (inactive since 2013), so it is not eligible as a current addition."
     },
     {
       "title": "UltraStar Deluxe",
