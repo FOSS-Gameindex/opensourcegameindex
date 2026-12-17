@@ -32611,10 +32611,10 @@
           "url": "../developers/M.html#meltigator"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "graphic-adventure; no-multiplayer-or-network-mode",
+      "lan_evidence_url": "https://ettu.sourceforge.io/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official site describes Escape Towards The Unknown as a point-and-click graphic adventure and lists its story, controls, platforms and current development progress without multiplayer or network play. SourceForge confirms new releases in 2026, but the game remains a single-player adventure. It is not LAN-capable and is excluded."
     },
     {
       "title": "ET: Legacy",
