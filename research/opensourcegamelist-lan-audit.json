@@ -63723,10 +63723,10 @@
           "url": "../developers/Z.html#zichen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Luanti game package; LAN multiplayer works through the Luanti engine Host Server option or local server and clients connect using the host internal IP; default server port UDP 30000",
+      "lan_evidence_url": "https://docs.luanti.org/for-server-hosts/setup/",
+      "decision": "added-to-osgi-lan",
+      "notes": "Official repository describes it as a sandbox game package, LGPL-2.1 source with CC BY-SA 3.0 media, rolling release and maintenance-only. Official Luanti docs distinguish local LAN servers and document connecting via the internal IP. Requires Luanti engine; no project-specific player cap or official YouTube video found."
     },
     {
       "title": "Minicraft+",

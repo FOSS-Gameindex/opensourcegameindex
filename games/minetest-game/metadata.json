@@ -1,0 +1,74 @@
+{
+  "game_id": "minetest-game",
+  "title": "Minetest Game",
+  "description": {
+    "de": "Ein einfaches, friedliches Sandbox-Spiel für die Luanti-Engine, das sich mit Mods erweitern lässt und über einen lokalen Luanti-Server im LAN gespielt werden kann.",
+    "en": "A simple, peaceful sandbox game for the Luanti engine. It can be extended with mods and played over a local Luanti server on a LAN.",
+    "fr": "Un jeu bac à sable simple et paisible pour le moteur Luanti, extensible avec des mods et jouable sur un serveur Luanti local en réseau local."
+  },
+  "publisher": "Luanti community",
+  "genre": "Sandbox",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://github.com/luanti-org/minetest_game",
+  "community_url": "https://content.luanti.org/packages/luanti/minetest_game/",
+  "download_url": "https://content.luanti.org/packages/luanti/minetest_game/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/M.html#minetest_game",
+  "media": {
+    "image_url": "https://raw.githubusercontent.com/luanti-org/minetest_game/master/screenshot.png",
+    "image_source_url": "https://github.com/luanti-org/minetest_game/blob/master/LICENSE.txt"
+  },
+  "links": [
+    {
+      "label": "Projekt und Quellcode (LGPL-2.1; Medien CC BY-SA 3.0)",
+      "url": "https://github.com/luanti-org/minetest_game"
+    },
+    {
+      "label": "Lizenzangaben und Medienlizenz",
+      "url": "https://github.com/luanti-org/minetest_game/blob/master/LICENSE.txt"
+    },
+    {
+      "label": "Spielpaket installieren",
+      "url": "https://content.luanti.org/packages/luanti/minetest_game/"
+    },
+    {
+      "label": "LAN-Server einrichten (Luanti-Dokumentation)",
+      "url": "https://docs.luanti.org/for-server-hosts/setup/"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/M.html#minetest_game"
+    }
+  ],
+  "category": "Sandbox",
+  "version": "rolling release",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
