@@ -97724,10 +97724,10 @@
           "url": "../developers/T.html#todor_balabanov"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-solitaire",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/S.html#simple-solitaire",
+      "decision": "excluded-no-multiplayer",
+      "notes": "This is a solitaire card game with no multiplayer mode documented."
     },
     {
       "title": "Simsu",
