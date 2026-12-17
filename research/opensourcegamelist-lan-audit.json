@@ -92506,10 +92506,10 @@
           "url": "../developers/M.html#marex"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/tapika/rlvm",
+      "decision": "excluded-no-lan",
+      "notes": "Visual novel engine for Lost Files of Sherlock Holmes / RenPy? No network multiplayer features documented."
     },
     {
       "title": "Robbo",
