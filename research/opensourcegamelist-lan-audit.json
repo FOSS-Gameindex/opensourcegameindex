@@ -91446,10 +91446,10 @@
           "url": "../developers/X.html#xilmi"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-and-nonfree-license",
+      "lan_evidence_url": "https://github.com/rayfowler/rotp-public",
+      "decision": "exclude-no-multiplayer",
+      "notes": "Remnants of the Precursors is a single-player Master of Orion remake; the project license is CC BY-NC-ND, so it is also not suitable as an open-source OSGI entry."
     },
     {
       "title": "reone",
