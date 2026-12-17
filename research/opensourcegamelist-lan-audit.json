@@ -12611,10 +12611,10 @@
           "url": "../developers/M.html#maikmerten"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-playable-build; multiplayer-not-established",
+      "lan_evidence_url": "https://github.com/maikmerten/c64-nuclearreaction",
+      "decision": "excluded-maintenance-stale",
+      "notes": "OSGL marks development inactive since 2014. The linked GitHub repository describes a Commodore 64 remake, but its README is empty and OSGC currently lists the project as unplayable with halted development. No playable build or LAN mode could be verified."
     },
     {
       "title": "Cabbages and Kings",
