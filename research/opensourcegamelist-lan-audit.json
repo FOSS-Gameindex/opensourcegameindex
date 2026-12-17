@@ -58165,10 +58165,10 @@
           "url": "../developers/M.html#michael_speck"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-solo-puzzle-no-network-mode",
+      "lan_evidence_url": "https://lgames.sourceforge.io/LMarbles/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official description and manual show a single-player Atomix-style puzzle: solve marble arrangements against move or time limits. No network or multiplayer mode is documented. The project is actively maintained (LMarbles 1.2 released 2026-09-15), but it has no LAN multiplayer."
     },
     {
       "title": "Lode Runner 2020",
