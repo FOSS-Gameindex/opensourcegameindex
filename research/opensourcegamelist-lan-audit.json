@@ -70958,10 +70958,10 @@
           "url": "../developers/T.html#tomires"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://opensurge2d.org/",
+      "decision": "excluded-local-multiplayer-only",
+      "notes": "The official site describes Surge the Rabbit as having local multiplayer, and the project release notes mention Player 2 support; the official documentation and repository do not document network or LAN play. The game is actively maintained and its code is GPL-3.0, with game assets under Creative Commons licenses, but local multiplayer alone does not meet OSGI’s LAN-support criterion."
     },
     {
       "title": "Open Syobon Action",
