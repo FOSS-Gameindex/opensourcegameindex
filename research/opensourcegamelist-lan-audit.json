@@ -13490,10 +13490,10 @@
           "url": "../developers/G.html#gondur"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-retail-simulation-no-network-mode",
+      "lan_evidence_url": "https://store.steampowered.com/app/2324660/Cart_Life/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Cart Life is a single-player retail simulation. Steam lists it as single-player, and the released source repository documents no multiplayer or LAN mode. OSGL marks the game inactive since 2014."
     },
     {
       "title": "Castle of the Winds",
