@@ -34074,10 +34074,10 @@
           "url": "../developers/H.html#harm_geert_muller"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "chess-engine-only; no-player-network-mode-documented",
+      "lan_evidence_url": "https://home.hccnet.nl/h.g.muller/CVfairy.html",
+      "decision": "excluded-not-a-game",
+      "notes": "The official page describes Fairy-Max as an AI/chess engine that communicates with a graphical GUI over WinBoard protocol; it documents no multiplayer networking. It is not a standalone game, and the listed stable version dates to 2016."
     },
     {
       "title": "Fall of Imiryn",
