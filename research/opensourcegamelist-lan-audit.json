@@ -50869,10 +50869,10 @@
           "url": "../developers/W.html#wyatt_nulton"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/patorjk/JavaScript-Snake",
+      "decision": "excluded-no-multiplayer",
+      "notes": "JavaScript Snake is a browser-based, DOM-rendered Snake game. Its official README describes a single Snake board with optional AI control; the official live page exposes theme, mode and direction controls, but no second player, multiplayer or networking. The code is MIT-licensed and the repository remains active, but the game itself has no LAN mode."
     },
     {
       "title": "javascript-E.T.",
