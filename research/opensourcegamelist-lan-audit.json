@@ -99657,10 +99657,10 @@
           "url": "../developers/F.html#felix_c_stegerman"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-sokoban-puzzle",
+      "lan_evidence_url": "https://sokobang.obfusk.dev/#3_0",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The listed Sokoban app is a single-player puzzle game; its official page documents no LAN/network mode."
     },
     {
       "title": "SokoSolve",
