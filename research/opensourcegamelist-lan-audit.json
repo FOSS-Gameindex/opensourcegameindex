@@ -65999,7 +65999,7 @@
       "lan_audit": "verified",
       "lan_evidence_url": "https://apps.kde.org/knavalbattle/",
       "decision": "added",
-      "notes": "The official KDE guide documents hosting a network game on a chosen port and connecting by the host machine name; two players can play against each other. KDE published a new release on 2026-12-10.",
+      "notes": "The current KDE handbook explains the host and connect network-game workflow, including connecting by hostname; the official product page describes it as a network game against another player. Host and client on the same local network provide LAN play. It is GPL-2.0-or-later and receives regular KDE releases, including 2.1.26120 on 2026-12-10.",
       "osgi_id": "naval-battle"
     },
     {

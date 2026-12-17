@@ -2,41 +2,38 @@
   "game_id": "naval-battle",
   "title": "Naval Battle",
   "description": {
-    "de": "KDEs Schiffe-versenken-Spiel. Zwei Spieler treten über ein Netzwerk gegeneinander an: Ein Spieler hostet auf einem wählbaren Port, der andere verbindet sich mit Rechnername oder IP-Adresse des Hosts.",
-    "en": "KDE’s Battleship game. Two players can compete over a network: one hosts on a chosen port and the other connects using the host machine’s name or IP address.",
-    "fr": "Le jeu de bataille navale de KDE. Deux joueurs peuvent s’affronter en réseau : l’un héberge sur un port choisi et l’autre se connecte avec le nom ou l’adresse IP de l’hôte."
+    "de": "KDE-Umsetzung von Schiffe versenken für zwei Personen. Eine Person hostet das Netzwerkspiel; die andere verbindet sich über Hostname oder IP-Adresse. Das ermöglicht direkte LAN-Partien.",
+    "en": "KDE's Battleship game for two players. One player hosts a network game and the other connects by hostname or IP address, allowing direct LAN play.",
+    "fr": "Une version KDE de la bataille navale pour deux joueurs. Une personne héberge la partie en réseau et l'autre s'y connecte par nom d'hôte ou adresse IP, ce qui permet de jouer sur un réseau local."
   },
   "publisher": "KDE",
-  "genre": "Strategy",
+  "genre": "Strategy board game",
   "lan_supported": true,
   "max_players": "2",
-  "runtime_support": [
-    "native"
-  ],
+  "runtime_support": ["native"],
   "website_url": "https://apps.kde.org/knavalbattle/",
-  "community_url": "https://discuss.kde.org/",
   "download_url": "https://flathub.org/apps/org.kde.knavalbattle",
-  "page_url": "https://trilarion.github.io/opensourcegames/games/N.html#naval_battle",
+  "page_url": "https://apps.kde.org/knavalbattle/",
+  "media": {
+    "image_url": "https://cdn.kde.org/screenshots/knavalbattle/knavalbattle.png",
+    "image_source_url": "https://apps.kde.org/knavalbattle/"
+  },
   "links": [
     {
-      "label": "Official KDE page, releases, and network play instructions",
+      "label": "Website",
       "url": "https://apps.kde.org/knavalbattle/"
     },
     {
-      "label": "Source code (GPL-2.0-or-later)",
-      "url": "https://invent.kde.org/games/knavalbattle"
-    },
-    {
-      "label": "Flathub download",
+      "label": "Download (Flathub)",
       "url": "https://flathub.org/apps/org.kde.knavalbattle"
     },
     {
-      "label": "KDE community",
-      "url": "https://discuss.kde.org/"
+      "label": "Handbook",
+      "url": "https://docs.kde.org/stable_kf6/en/knavalbattle/knavalbattle/knavalbattle.pdf"
     },
     {
-      "label": "Open Source Game List entry",
-      "url": "https://trilarion.github.io/opensourcegames/games/N.html#naval_battle"
+      "label": "Source",
+      "url": "https://invent.kde.org/games/knavalbattle"
     }
   ],
   "category": "Strategy",
@@ -64,8 +61,5 @@
   },
   "size_gb": null,
   "master_required": null,
-  "game_start": {
-    "file": "",
-    "args": []
-  }
+  "game_start": {"file": "", "args": []}
 }
