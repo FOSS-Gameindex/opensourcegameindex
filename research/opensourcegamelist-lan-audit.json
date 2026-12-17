@@ -64566,10 +64566,10 @@
           "url": "https://git.code.sf.net/p/montymole/git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player 2D platform remake; official description is about collecting coal through mine shafts and lists no multiplayer or networking feature",
+      "lan_evidence_url": "https://sourceforge.net/projects/montymole/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "SourceForge currently labels the project Pre-Alpha; its last listed update is June 2024. The official site presents the remake as a single-player recreation and provides no LAN mode."
     },
     {
       "title": "Moon-buggy",
