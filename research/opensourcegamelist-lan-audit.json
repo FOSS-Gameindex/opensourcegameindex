@@ -42297,10 +42297,10 @@
           "url": "https://bitbucket.org/czirkoszoltan/gdash.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player Boulder Dash clone; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://github.com/meonwax/gdash; https://osgameclones.com/boulder-dash/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project README says GDash aims to reproduce the original Boulder Dash as closely as possible and documents cave editing and local controls, but no multiplayer or network play. The Boulder Dash clone catalog lists network/local multiplayer for other titles but not GDash. Excluded because it has no LAN multiplayer mode."
     },
     {
       "title": "GDHexGrid",
