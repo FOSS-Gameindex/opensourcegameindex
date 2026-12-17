@@ -127390,10 +127390,10 @@
           "url": "../developers/P.html#pablo_farias_navarro"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-strategy-inactive",
+      "lan_evidence_url": "https://sourceforge.net/projects/worldofheroes/",
+      "decision": "excluded-stale-single-player",
+      "notes": "OSGL documents a single-player strategy game and marks the project inactive since 2009; no multiplayer/LAN mode is documented."
     },
     {
       "title": "World of Phaos",
