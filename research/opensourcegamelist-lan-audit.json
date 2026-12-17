@@ -67601,10 +67601,10 @@
           "url": "../developers/K.html#kenta_cho"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.asahi-net.or.jp/~cs8k-cyu/windows/noiz2sa_e.html",
+      "decision": "excluded-no-multiplayer-and-inactive",
+      "notes": "The official ABA Games page describes Noiz2sa as a single-player abstract shoot-em-up with one ship controlled by one player; the Linux Game Tome explicitly marks multiplayer and network play as unsupported. The original project is inactive. Excluded."
     },
     {
       "title": "NorseWorld: Ragnarok",
