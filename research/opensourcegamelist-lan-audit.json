@@ -65432,10 +65432,10 @@
           "url": "../developers/D.html#dettus"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.dettus.net/n2048/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project describes n2048 as a sliding puzzle and lists its initial 0.1 release from 2014. It has no network or multi-player mode documented."
     },
     {
       "title": "Naev",
