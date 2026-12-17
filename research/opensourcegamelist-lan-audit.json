@@ -107912,10 +107912,10 @@
           "url": "../developers/E.html#eugene_loza"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-jigsaw-puzzle",
+      "lan_evidence_url": "https://decoherence.itch.io/swappy-jigsaw",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Swappy Jigsaw is a single-player jigsaw puzzle game; no multiplayer mode is documented."
     },
     {
       "title": "SWP",
