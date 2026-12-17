@@ -28221,10 +28221,10 @@
           "url": "../developers/T.html#tommi_helander"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-network-mode-documented",
+      "lan_evidence_url": "https://sourceforge.net/projects/duelcommander/",
+      "decision": "excluded-incomplete",
+      "notes": "SourceForge describes Duel Commander as a completely text-based turn-based command-line fighting game, marks it Pre-Alpha, and shows its last update as 2016-03-26. No multiplayer or networking mode is documented in the project listing or files page. Excluded as an incomplete, inactive project with no verified LAN mode."
     },
     {
       "title": "DUGA",
