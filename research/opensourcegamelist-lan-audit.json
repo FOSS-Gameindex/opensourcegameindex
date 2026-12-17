@@ -44580,10 +44580,10 @@
           "url": "../developers/W.html#william_r_buckley"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Cellular automata simulator; not a multiplayer game",
+      "lan_evidence_url": "https://golly.sourceforge.io/; https://golly.sourceforge.io/Help/intro.html",
+      "decision": "excluded-not-multiplayer-game",
+      "notes": "The official project describes Golly as an application for exploring Conway’s Game of Life and other cellular automata. It is actively maintained (official site announces Golly 5.1 in November 2026), but it has no multiplayer gameplay to host over LAN. Excluded because it is a simulator, not a LAN-capable game."
     },
     {
       "title": "Gorc",
