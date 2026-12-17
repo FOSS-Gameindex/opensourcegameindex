@@ -68264,10 +68264,10 @@
           "url": "../developers/E.html#exl"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/EXL/NXEngine",
+      "decision": "excluded-no-multiplayer",
+      "notes": "NXEngine is an open-source port/rewrite of the Cave Story engine. Its project description and README cover portability and supported platforms but do not document multiplayer or a LAN mode. The repository has code activity through 2022; LAN support is not shown. Excluded."
     },
     {
       "title": "NXEngine-evo",
