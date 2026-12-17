@@ -30626,10 +30626,10 @@
           "url": "../developers/R.html#richard_c_gobeille"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "mainline-multiplayer-nonfunctional; NetDuke32-separate-fork",
+      "lan_evidence_url": "https://wiki.eduke32.com/wiki/Multiplayer",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The current EDukeWiki explicitly says multiplayer is broken in mainline EDuke32 and recommends the separate NetDuke32 fork, which can host/join by IP over UDP. The official download area continues to publish current EDuke32 builds (latest observed 2026-12-11), but those are not the working multiplayer fork. Since this OSGL entry is EDuke32 itself, it does not meet the LAN criterion; NetDuke32 is a separate project."
     },
     {
       "title": "Egoboo",
