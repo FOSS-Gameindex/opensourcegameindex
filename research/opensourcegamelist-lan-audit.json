@@ -69806,10 +69806,10 @@
           "url": "../developers/S.html#spomspom"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://pypi.org/project/opengate-game/",
+      "decision": "added",
+      "notes": "The project is actively maintained: the official PyPI page lists version 0.3.1 released 2026-10-22 and links the current GitLab repository. Official setup instructions say to start a local game server, including via Docker, and connect clients by host address and UDP port 4242. The SourceForge project is GPL-2.0; the current package declares GPL-2.0. LAN hosting is supported by running the server on the local network and connecting clients directly. The title is pre-alpha; no current official gameplay screenshot or video was found."
     },
     {
       "title": "Open Kick-Off",
