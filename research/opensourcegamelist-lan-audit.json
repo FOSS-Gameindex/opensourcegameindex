@@ -106027,10 +106027,10 @@
           "url": "../developers/S.html#samuel"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-lobby-only-no-LAN",
+      "lan_evidence_url": "https://www.pcgamingwiki.com/wiki/Strife:_Veteran_Edition",
+      "decision": "excluded-no-lan",
+      "notes": "Strife: Veteran Edition has online multiplayer through platform matchmaking but no native LAN mode; it is also inactive as an open-source project."
     },
     {
       "title": "Stringrolled",
