@@ -74073,10 +74073,10 @@
           "url": "https://github.com/openfrontio/OpenFrontIO.git"
         }
       ],
-      "lan_audit": "not-confirmed",
-      "lan_evidence_url": "https://github.com/openfrontio/OpenFrontIO/blob/main/README.md",
-      "decision": "excluded-lan-unconfirmed",
-      "notes": "Official project is an actively maintained browser RTS, but documents only development servers and relies on a closed-source Cloudflare API for auth and game data. No supported self-hosted LAN game connection is documented; local dev mode alone does not establish a LAN mode."
+      "lan_audit": "online-browser-RTS-no-supported-LAN-deployment-documented",
+      "lan_evidence_url": "https://github.com/openfrontio/OpenFrontIO",
+      "decision": "exclude-no-LAN-mode-documented",
+      "notes": "OpenFront is an actively developed browser RTS designed for online play on the hosted service. The official development README runs a local client/server for development, but it does not document LAN deployment or local-network play as a supported game mode; exclude pending such support."
     },
     {
       "title": "OpenGGS",
