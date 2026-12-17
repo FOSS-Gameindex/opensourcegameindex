@@ -24387,10 +24387,10 @@
           "url": "../developers/H.html#henri_asseily"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player RPG rework; no network multiplayer documented",
+      "lan_evidence_url": "https://github.com/hasseily/Deathlord-Relorded",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The current project documentation describes Deathlord Relorded as a modernized presentation/emulation of the original Deathlord RPG. Its six-character party is controlled by one player; no network multiplayer or LAN mode is documented. The project is actively maintained, but does not fit the LAN filter."
     },
     {
       "title": "Decker",
