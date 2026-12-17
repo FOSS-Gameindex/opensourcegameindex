@@ -38931,10 +38931,10 @@
           "url": "../developers/U.html#ulf_lorenz"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Yes. The manual documents a client/server architecture, server port 7841, and multiple players connecting to the server; a server on another LAN machine can be addressed by its IP. However, the game is still alpha and the manual says armies cannot attack, only block.",
+      "lan_evidence_url": "https://sourceforge.net/p/freelords/wiki/Manual/",
+      "decision": "excluded-inactive-unplayable-despite-lan",
+      "notes": "FreeLords is GPL-2.0 and did have network multiplayer over a local client/server connection. Excluded because it has been inactive since 2017, remains alpha, and its documented gameplay is too incomplete for OSGI inclusion."
     },
     {
       "title": "Freeminer",
