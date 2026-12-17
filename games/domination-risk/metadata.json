@@ -1,0 +1,75 @@
+{
+  "game_id": "domination-risk",
+  "title": "Domination",
+  "description": {
+    "de": "Rundenbasiertes Strategiespiel nach dem Vorbild von Risk mit Netzwerk-Partien im Peer-to-Peer-Modus. Direkte Verbindungen im LAN nutzen laut FAQ Port 4444. GPL-3.0; Java erforderlich.",
+    "en": "Turn-based strategy game inspired by Risk, with peer-to-peer network matches. Direct LAN connections use port 4444 according to the FAQ. GPL-3.0; Java required.",
+    "fr": "Jeu de stratégie au tour par tour inspiré de Risk, avec des parties en réseau pair-à-pair. Selon la FAQ, les connexions LAN directes utilisent le port 4444. GPL-3.0 ; Java est nécessaire."
+  },
+  "publisher": "yura.net",
+  "release_year": 2003,
+  "genre": "Turn-based strategy",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://domination.sourceforge.io/",
+  "community_url": "https://sourceforge.net/p/domination/discussion/",
+  "download_url": "https://domination.sourceforge.io/download.shtml",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/D.html#domination",
+  "links": [
+    {
+      "label": "Official project site",
+      "url": "https://domination.sourceforge.io/"
+    },
+    {
+      "label": "Downloads (latest version 1.3.6)",
+      "url": "https://domination.sourceforge.io/download.shtml"
+    },
+    {
+      "label": "Network FAQ (P2P port 4444)",
+      "url": "https://domination.sourceforge.io/faq.shtml"
+    },
+    {
+      "label": "Project summary and GPL-3.0 license",
+      "url": "https://sourceforge.net/projects/domination/"
+    },
+    {
+      "label": "Source code (SVN)",
+      "url": "https://svn.code.sf.net/p/domination/code"
+    },
+    {
+      "label": "SourceForge discussion forum",
+      "url": "https://sourceforge.net/p/domination/discussion/"
+    }
+  ],
+  "category": "Strategy",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

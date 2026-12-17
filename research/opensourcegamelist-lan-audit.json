@@ -26557,10 +26557,10 @@
           "url": "../developers/Y.html#yura"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Network P2P play; direct LAN connection on documented port 4444",
+      "lan_evidence_url": "https://domination.sourceforge.io/faq.shtml",
+      "decision": "added",
+      "notes": "Official FAQ documents P2P network play on port 4444, allowing direct connections between peers on a LAN. SourceForge lists network multiplayer and GPLv3; version 1.3.6 was released on 2026-10-11. Added as domination-risk to distinguish it from similarly named games; Java is required."
     },
     {
       "title": "Domino On Acid",
