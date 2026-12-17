@@ -61669,10 +61669,10 @@
           "url": "https://gitlab.com/meritous/meritous.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-dungeon-crawl; no-multiplayer-or-network-mode; inactive",
+      "lan_evidence_url": "https://www.asceai.net/meritous/",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "The official developer page describes Meritous as an action-adventure dungeon crawl and documents single-player progression, Windows and source downloads, but no multiplayer or networking. The listed Switch port is also a single-commit port of the same game. OSGL marks the original inactive since 2008. Excluded."
     },
     {
       "title": "Metal Mech",
