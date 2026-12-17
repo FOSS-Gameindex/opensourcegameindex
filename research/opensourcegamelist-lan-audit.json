@@ -53580,10 +53580,10 @@
           "url": "../developers/A.html#ahmet_kasif"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/ahmetkasif/kmaxit",
+      "decision": "excluded-local-only",
+      "notes": "The repository describes two players alternating turns on the same Maxit board; it provides no network or LAN feature. Its About text explicitly says the project is outdated and will be rebuilt when the developer has free time; the OSGL status is beta active but the project is not currently maintained."
     },
     {
       "title": "KJumpingCube",
