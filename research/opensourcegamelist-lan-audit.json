@@ -51858,10 +51858,10 @@
           "url": "../developers/R.html#rsn8887"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/bvschaik/julius",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Julius is an active AGPL-3.0 reimplementation of Caesar III. Its official README states it preserves the original game logic and requires Caesar III game files; it documents no multiplayer or LAN gameplay. Excluded from the LAN catalog."
     },
     {
       "title": "Jump Don't Die",
