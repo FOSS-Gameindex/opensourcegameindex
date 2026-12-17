@@ -44460,10 +44460,10 @@
           "url": "../developers/N.html#neico"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-LAN dedicated server; LAN browser and LAN-focused tournament mode",
+      "lan_evidence_url": "https://docs.geshl2.com/server/getting-started/install/windows/; https://docs.geshl2.com/scenarios/; https://www.geshl2.com/download/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "GoldenEye: Source definitely supports LAN: the official server guide says a server on the same local network appears in the LAN tab, and Tournament Deathmatch is designed primarily for LAN games. However, the official download page still lists version 5.0.6 from August 2017 as the current version; OSGL marks the project inactive since 2018. It is not actively maintained, so it is excluded from new OSGI entries despite confirmed LAN support."
     },
     {
       "title": "Golly",
