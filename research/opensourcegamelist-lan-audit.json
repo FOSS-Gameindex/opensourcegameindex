@@ -20557,10 +20557,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://www.indiedb.com/downloads/coterminalapps2",
+      "decision": "exclude",
+      "notes": "CoTerminalApps is a collection of local ASCII arcade and puzzle games (including Space Invaders, Pacman, Frogger, and single-player puzzles); no network multiplayer is documented. The collection was split into successor projects in 2022, so the original project is also superseded."
     },
     {
       "title": "Cow's Revenge",
