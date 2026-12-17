@@ -76006,10 +76006,10 @@
           "url": "../developers/Z.html#zhguyu"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-documented",
+      "lan_evidence_url": "https://github.com/OpenNefia/OpenNefia",
+      "decision": "excluded-no-lan",
+      "notes": "OpenNefia ist eine moddable Engine-Neuimplementierung von Elona. Die offiziellen Repository- und Release-Informationen dokumentieren keinen Netzwerk- oder LAN-Mehrspieler; ein LAN-Modus ist nicht bestätigt."
     },
     {
       "title": "OpenNitemare3D",
