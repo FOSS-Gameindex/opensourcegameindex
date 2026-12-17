@@ -52568,10 +52568,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://apps.kde.org/kblackbox/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The current KDE application page describes a single-player logic puzzle in which one player deduces hidden ball positions. No multiplayer mode is documented."
     },
     {
       "title": "KBlocks",
