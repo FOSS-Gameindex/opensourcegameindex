@@ -13133,10 +13133,10 @@
           "url": "../developers/S.html#stefan_huchler"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "karaoke-single-player-no-network-multiplayer-implementation",
+      "lan_evidence_url": "https://github.com/spiderbit/canta",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a free karaoke application. Its README and Python source tree contain no multiplayer or LAN implementation; one network mention is only a comment about a possible future use. The latest source commit is from 2011."
     },
     {
       "title": "canvas-tetris",
