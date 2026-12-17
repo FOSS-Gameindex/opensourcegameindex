@@ -65336,10 +65336,10 @@
           "url": "../developers/V.html#visvardis_marios"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://musosu.sourceforge.net/en/index.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "MUSoSu is a Sudoku solver and generator. The official page lists network/distributed play only as a future idea; the project has not been updated since 2013. There is no implemented LAN mode."
     },
     {
       "title": "n-gon",
