@@ -73503,10 +73503,10 @@
           "url": "../developers/Y.html#yohann_ferreira"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-lobby-but-upstream-inactive",
+      "lan_evidence_url": "https://github.com/OpenDungeons/OpenDungeons",
+      "decision": "exclude-inactive",
+      "notes": "OpenDungeons has playable skirmish and hosted/joined multiplayer, but its official repository states that the project is no longer actively developed. The multiplayer discovery uses a master server and LAN mode is not separately documented; exclude under OSGI maintenance criteria."
     },
     {
       "title": "OpenDungeonsPlus",
