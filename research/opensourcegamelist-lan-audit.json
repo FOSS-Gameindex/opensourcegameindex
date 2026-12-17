@@ -16436,10 +16436,10 @@
           "url": "https://github.com/institution/cc94.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-network-mode-documented",
+      "lan_evidence_url": "https://github.com/institution/cc94",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The project is an early-preview Colonization remake and documents a browser version plus single-player controls. The Linux instructions mention a bin/server/test target, but neither README nor game instructions describe multiplayer or a LAN game mode; this appears to be a test binary, not a playable network server. No current releases or recent maintenance were found (last indexed activity around 2018). Excluded."
     },
     {
       "title": "CCCP",
