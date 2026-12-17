@@ -114682,10 +114682,10 @@
           "url": "../developers/D.html#daniel_darias"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/Dariasteam/TowerJumper",
+      "decision": "excluded-no-multiplayer",
+      "notes": "TowerJumper is a single-player Android arcade game; no multiplayer or LAN mode is documented."
     },
     {
       "title": "Trackballs",
