@@ -90962,10 +90962,10 @@
           "url": "../developers/N.html#ny00123"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-engine-ports",
+      "lan_evidence_url": "https://github.com/ReflectionHLE/ReflectionHLE",
+      "decision": "exclude-no-multiplayer",
+      "notes": "ReflectionHLE ports classic single-player games such as Commander Keen and Catacomb; the project documents no network or LAN mode."
     },
     {
       "title": "REGoth",
