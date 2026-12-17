@@ -88447,10 +88447,10 @@
           "url": "https://svn.code.sf.net/p/pysolfc/code/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-solitaire",
+      "lan_evidence_url": "https://pysolfc.sourceforge.io/",
+      "decision": "exclude",
+      "notes": "PySol Fan Club edition is a collection of solitaire games for one player; no multiplayer or LAN mode is documented."
     },
     {
       "title": "Python Kye",
