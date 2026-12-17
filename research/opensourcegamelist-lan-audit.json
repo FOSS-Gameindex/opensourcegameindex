@@ -49980,10 +49980,10 @@
           "url": "../developers/O.html#omar_chehab"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/omarchehab98/io-reboot",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official repository describes IO Reboot as an infinite progressive puzzle in which one player rotates pipes to guide the balls; no multiplayer or network mode is documented. GitHub marks the repository archived and read-only since 2018-05-14. MIT license."
     },
     {
       "title": "iortcw",
