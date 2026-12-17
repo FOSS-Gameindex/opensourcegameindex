@@ -30968,10 +30968,10 @@
           "url": "../developers/V.html#vorlent"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-rpg-variant; no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/elonafoobar/elonafoobar",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes ElonaFoobar as an Elona variant and documents no multiplayer or networking. The repository was archived by its owner on 2021-09-19 and points contributors to OpenNefia instead. No LAN mode is available in this entry."
     },
     {
       "title": "Emilia Pinball",
