@@ -9832,10 +9832,10 @@
           "url": "../developers/P.html#pascal_van_der_heiden"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan; dedicated-server; up-to-10-players",
+      "lan_evidence_url": "https://bloodmasters.com/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official site explicitly advertises LAN play; the server manual documents a dedicated server and a maximum of 10 players. However, the OSGL entry marks the project inactive since 2008, and the official download page still lists version 1.2; SourceForge reports its last update as 2014-03-18. It meets LAN requirements but not OSGI active-maintenance criteria."
     },
     {
       "title": "Bloodworks",
