@@ -65017,10 +65017,10 @@
           "url": "../developers/V.html#vinod"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://sourceforge.net/projects/mpango/",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "Mpango is described as a web-based massive multiplayer, turn-based strategy game; the available project page identifies it as pre-alpha and last updated in 2013, and its archive was frozen in 2019. No LAN mode or locally hostable game server is documented."
     },
     {
       "title": "Mr. Rescue",
