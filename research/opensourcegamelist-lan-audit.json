@@ -48259,10 +48259,10 @@
           "url": "../developers/R.html#ryan_curtin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Network multiplayer supports up to ten direct-connected racers; Steam also lists LAN PvP. A LAN session is feasible over local IP networking, though the official site focuses on internet multiplayer.",
+      "lan_evidence_url": "https://www.hoverrace.com/; https://store.steampowered.com/app/1862020/HoverRace/; https://github.com/HoverRace/HoverRace",
+      "decision": "excluded-lan-capable-inactive",
+      "notes": "The official site describes HoverRace as a network multiplayer racing game; Steam identifies LAN PvP and says up to ten racers connect directly without a dedicated race server. However, the official source repository’s latest commit is 2016-08-08, so the open-source code is not actively maintained. The Steam release is a separate current distribution. Excluded from OSGI under its active-maintenance criterion."
     },
     {
       "title": "Hovertank 3D",
