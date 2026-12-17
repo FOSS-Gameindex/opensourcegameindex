@@ -18638,10 +18638,10 @@
           "url": "../developers/S.html#steve_tall"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "commercial-game-has-lan-but-source-repo-incomplete",
+      "lan_evidence_url": "https://steamcommunity.com/app/1213210/announcements/",
+      "decision": "excluded-not-open-source",
+      "notes": "The official Steam announcement confirms an implemented LAN mode. However, the GitHub repository only contains source for TiberianDawn.dll, RedAlert.dll and the map editor; its README says the commercial game must be owned and describes the repository as an archived preservation copy without support. Exclude because the playable game is proprietary and this is not an actively maintained open-source game."
     },
     {
       "title": "Colditz Escape",
