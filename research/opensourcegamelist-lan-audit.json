@@ -46180,10 +46180,10 @@
           "url": "../developers/T.html#turkeystuffer"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "LAN-capable: Hexen II and HexenWorld support network co-op/competitive games; the Hexen II host can allow up to 16 players",
+      "lan_evidence_url": "https://uhexen2.sourceforge.net/readme.html; https://sourceforge.net/p/uhexen2/uhexen2/ci/master/tree/engine/hexen2/quakedef.h",
+      "decision": "added",
+      "notes": "The official README documents -listen N, local broadcast-based LAN server discovery, and -ip behavior; source sets MAX_CLIENTS to 16. The project supplies a free Hexen II demo package, while the full game and Portal of Praevus require original data. Maintenance is current: the official SourceForge master branch had code changes through 2026-03 and documentation updates through 2026-11. Added as an actively maintained GPL-2.0 source port; no media was included because the project does not clearly license its game imagery/video for reuse."
     },
     {
       "title": "Hardwar",
