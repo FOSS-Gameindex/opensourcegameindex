@@ -43864,10 +43864,10 @@
           "url": "../developers/S.html#steve_leonard"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Multiplayer mit Client und Server; konkrete LAN-Nutzung nicht bestätigt",
+      "lan_evidence_url": "https://github.com/Gnomescroll/Gnomescroll; https://news.softpedia.com/news/Download-Gnomescroll-OS-X-Minecraft-Like-Multiplayer-Voxel-Game-308220.shtml",
+      "decision": "excluded-maintenance-stale-and-lan-unconfirmed",
+      "notes": "Das offizielle Repository beschreibt Gnomescroll als Multiplayer-Voxelspiel und enthält getrennte netclient- und server-Verzeichnisse. Eine ausdrückliche Anleitung für LAN-Spiel oder lokal gehostete Server fand sich nicht; historische Download-Berichte beschreiben eine Registrierung und Verbindung zu Gnomescroll-Servern. Das Projekt ist seit 2013 inaktiv; das Repository nennt GPLv3 und eine proprietäre Doppellizenz. Ausgeschlossen, weil LAN nicht belegt ist und die aktive Pflege fehlt."
     },
     {
       "title": "GNU FreeDink",
