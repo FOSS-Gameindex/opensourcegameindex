@@ -86468,10 +86468,10 @@
           "url": "../developers/J.html#jason_rohrer"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle",
+      "lan_evidence_url": "https://primrose.sourceforge.net/",
+      "decision": "exclude",
+      "notes": "Official Primrose site presents a single-player abstract puzzle game; no multiplayer or LAN mode is documented. Project inactive since 2009."
     },
     {
       "title": "Prince-Monogame",
