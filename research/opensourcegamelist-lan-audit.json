@@ -58884,10 +58884,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-in-lzwolf-fork; development-discontinued-2023",
+      "lan_evidence_url": "https://wolfenstein3d.nl/faq/",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "LZWolf is forked from ECWolf 1.3, but the Wolf3D modding FAQ states that LZWolf does not support multiplayer and its maintainer has no plans to add it. ECWolf 1.4 separately supports LAN, but that feature is not in this fork. Bitbucket shows the latest LZWolf source commit on 2023-11-06, and the community wiki records development as discontinued in 2023. Excluded."
     },
     {
       "title": "M.A.R.S.",
