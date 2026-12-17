@@ -75871,10 +75871,10 @@
           "url": "../developers/W.html#wouter_vermaelen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-a-game",
+      "lan_evidence_url": "https://openmsx.org/docs.html",
+      "decision": "excluded-not-a-game",
+      "notes": "openMSX ist laut offizieller Dokumentation ein MSX-Emulator und damit selbst kein Spiel. Mehrspieler hängt von den jeweils emulierten Titeln und deren Hardware ab; kein eigenständiger LAN-Spieltitel für den Katalog."
     },
     {
       "title": "OpenMW for Android",
