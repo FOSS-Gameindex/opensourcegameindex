@@ -75117,10 +75117,10 @@
           "url": "../developers/V.html#vanfanel2"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/XProger/OpenLara",
+      "decision": "excluded-no-multiplayer",
+      "notes": "OpenLara ist eine Tomb-Raider-Reimplementierung für Einzelspieler. In den offiziellen Projektquellen ist kein Mehrspieler- oder LAN-Modus dokumentiert; Originalspiel-Daten werden benötigt."
     },
     {
       "title": "OpenLiero",
