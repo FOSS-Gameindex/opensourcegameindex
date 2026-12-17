@@ -71958,10 +71958,10 @@
           "url": "../developers/Z.html#zturtleman"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-engine-available-but-entry-is-engine-only-and-stale",
+      "lan_evidence_url": "https://github.com/openarena/engine",
+      "decision": "exclude-engine-only-inactive",
+      "notes": "The listed project is the OpenArena modification of the ioquake3 engine, not a standalone playable game entry. The SourceForge engine source release dates to 2012; OpenArena itself is separately represented in the source list. Exclude this engine-only, inactive entry from the game catalog."
     },
     {
       "title": "OpenAWE",
