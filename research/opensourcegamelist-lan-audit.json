@@ -47520,10 +47520,10 @@
           "url": "../developers/L.html#luckey_productions"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Local same-device multiplayer for up to four players; the official page labels it local multiplayer and documents no LAN or network mode.",
+      "lan_evidence_url": "https://luckeyproductions.itch.io/hexon; https://gitlab.com/luckeyproductions/games/heXon/-/tree/master",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The developer lists heXon as local multiplayer for 1–4 players and provides a currently maintained Linux/Windows/Android build, but this is same-device local play rather than LAN. No network play is documented. Excluded from the LAN catalog."
     },
     {
       "title": "Hexoshi",
