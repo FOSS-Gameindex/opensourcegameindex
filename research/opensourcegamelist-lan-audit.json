@@ -61734,10 +61734,10 @@
           "url": "../developers/S.html#s600"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-only-browser-game; no-LAN-mode-documented; inactive",
+      "lan_evidence_url": "https://sourceforge.net/projects/metalmech/",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "SourceForge describes Metal Mech as a free online multiplayer, turn-based war game delivered through a web server, and marks it pre-alpha with its last update in 2013. No LAN or local-hosting mode is documented. Excluded."
     },
     {
       "title": "Metar Sweeper",
