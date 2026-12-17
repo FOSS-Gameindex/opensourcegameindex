@@ -73541,10 +73541,10 @@
           "url": "https://github.com/tomluchowski/OpenDungeonsPlus.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "playable-and-active-multiplayer-but-master-server-only-no-LAN-mode-confirmed",
+      "lan_evidence_url": "https://github.com/tomluchowski/OpenDungeonsPlus",
+      "decision": "exclude-lan-unconfirmed",
+      "notes": "OpenDungeonsPlus is a currently active, playable Dungeon Keeper-inspired RTS with host/join multiplayer. The current game presents multiplayer through a master-server lobby; inspected official docs and code do not document offline or LAN discovery/direct-IP play, so LAN support is unconfirmed and it is not added."
     },
     {
       "title": "OpenE2140",
