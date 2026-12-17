@@ -90609,10 +90609,10 @@
           "url": "../developers/H.html#hasan_bayat"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-endless-runner",
+      "lan_evidence_url": "https://bayat.itch.io/red-runner",
+      "decision": "exclude-no-multiplayer",
+      "notes": "The official game page describes a single-player infinite runner focused on score and high-score tracking. It lists no multiplayer mode; the source is MIT licensed."
     },
     {
       "title": "RedneckGDX",
