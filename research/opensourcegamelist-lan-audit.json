@@ -71275,10 +71275,10 @@
           "url": "https://gitea.it/rixty/OpenValley.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://holarse.de/wiki/open_valley",
+      "decision": "excluded-no-multiplayer-inactive-incomplete",
+      "notes": "The linked Open Valley is an early-alpha Flare mod; the latest documented build only lets the player walk around. Holarse reports the project stalled in June 2022 and that its Gitea source and Mastodon account are gone. No multiplayer or LAN mode is documented. Community discussion also raised unresolved licensing concerns about Stardew Valley-derived artwork, so the project is not suitable for OSGI."
     },
     {
       "title": "Open Yahtzee",
