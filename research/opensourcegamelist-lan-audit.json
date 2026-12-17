@@ -12854,10 +12854,10 @@
           "url": "../developers/V.html#vladislav_rassokhin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player; network-play-listed-as-future-plan",
+      "lan_evidence_url": "https://store.steampowered.com/app/327640/CaesarIA/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The current open-source remake repository is active and licensed GPL-3.0. Steam lists the game as single-player; its Early Access description places network play under future plans, so no implemented LAN mode is documented."
     },
     {
       "title": "Candy Box 2",
