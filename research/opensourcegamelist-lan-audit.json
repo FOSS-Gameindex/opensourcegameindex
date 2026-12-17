@@ -26934,10 +26934,10 @@
           "url": "../developers/W.html#wesley_johnson"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "LAN play documented; broadcast discovery or direct IP; default UDP port 5029; up to 32 players",
+      "lan_evidence_url": "https://doomlegacy.sourceforge.net/docs/legacy.html",
+      "decision": "added",
+      "notes": "The official manual documents LAN server setup, broadcast discovery, direct-IP joining, and the default UDP port 5029. SourceForge lists up to 32 players, and the project is current through source revision 1749 / version 1.48.18 in August 2026. A Doom-family IWAD is required; free replacements such as FreeDoom work. Added as doom-legacy."
     },
     {
       "title": "DOOM Retro",
