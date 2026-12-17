@@ -83407,10 +83407,10 @@
           "url": "https://github.com/AnotherFoxGuy/Peragro-Tempus.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-mmo-project-inactive; no-LAN-self-hosting-documented",
+      "lan_evidence_url": "https://web.archive.org/web/20120606045222/http://peragro.org/",
+      "decision": "excluded-inactive-no-lan",
+      "notes": "Peragro Tempus was an online persistent-world MMORPG project, abandoned by 2012. No current client/server or LAN hosting instructions are documented."
     },
     {
       "title": "Performous",
