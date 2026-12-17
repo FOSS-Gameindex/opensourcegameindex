@@ -109377,10 +109377,10 @@
           "url": "../developers/T.html#thomas_perl"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "two-player-same-device-only",
+      "lan_evidence_url": "https://thp.itch.io/tennix",
+      "decision": "excluded-local-only",
+      "notes": "Tennix supports two players on one device; no network or LAN mode is documented. The upstream code had a 2026 update, but multiplayer is local only."
     },
     {
       "title": "TermFrogger",
