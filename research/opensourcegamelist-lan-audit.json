@@ -42184,10 +42184,10 @@
           "url": "../developers/Y.html#yuri_delia"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player arithmetic-training game; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://www.thregr.org/wavexx/software/garith/; https://gitlab.com/wavexx/garith",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The developer describes Garith as a single-player arithmetic practice game with local statistics and lists only solo play modes. No multiplayer or network feature is documented. OSGL marks it inactive since 2013, so it is not an OSGI LAN candidate."
     },
     {
       "title": "GCompris",
