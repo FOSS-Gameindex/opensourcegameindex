@@ -26247,10 +26247,10 @@
           "url": "https://github.com/pixeljam/DinoRunDX.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Multiplayer depended on retired external servers; no LAN mode; game source no longer compiles per developer",
+      "lan_evidence_url": "https://store.steampowered.com/news/posts/?appgroupname=Dino+Run+DX&appids=248330&enddate=1674147692&feed=steam_community_announcements",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "The developer stated on 2023-01-12 that Dino Run DX multiplayer no longer works because its external server was shut down. The game used server-based multiplayer, not a documented LAN mode; the developer also said the legacy Flash game could not be compiled on their systems. Excluded from OSGI."
     },
     {
       "title": "Divercity",
