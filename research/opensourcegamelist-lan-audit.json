@@ -84612,10 +84612,10 @@
           "url": "../developers/Y.html#yevgeny_gurevich"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-self-hosted-network-server-and-client; LAN-suitable-but-stale",
+      "lan_evidence_url": "https://pio.sourceforge.net/manual/ch03.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Official FAQ confirms players on an intranet join a private locally hosted server by IP address and port, so LAN is supported. However, the last upstream release was 15.6 on 2020-08-02; no newer release or active development was found, so it is stale for OSGI’s active-maintenance criterion."
     },
     {
       "title": "Pipe Puzzle",
