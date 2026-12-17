@@ -92323,10 +92323,10 @@
           "url": "../developers/C.html#collin_smith"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/riiablo/riiablo",
+      "decision": "excluded-not-playable",
+      "notes": "README describes TCP/IP listen-server multiplayer, but explicitly says the game is not playable yet and development is inactive; exclude from playable catalog."
     },
     {
       "title": "Riichi Advanced",
