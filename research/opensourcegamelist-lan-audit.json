@@ -72009,10 +72009,10 @@
           "url": "../developers/P.html#patrick_dworski"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-network-mode-found-engine-reimplementation",
+      "lan_evidence_url": "https://github.com/OpenAWE-Project/OpenAWE",
+      "decision": "exclude-engine-project-no-lan-and-original-game-context",
+      "notes": "The project identifies itself as a reimplementation of the Alan Wake/Northlight engine, not a standalone multiplayer game. Its README has no multiplayer/network mode, and its context is a proprietary commercial game engine recreation. No LAN candidate for OSGI."
     },
     {
       "title": "OpenBiohazard2",
