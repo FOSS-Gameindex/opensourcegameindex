@@ -51913,10 +51913,10 @@
           "url": "../developers/N.html#nelson"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-prototype",
+      "lan_evidence_url": "https://github.com/danirod/jumpdontdie",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes Jump Don’t Die as a libGDX/Scene2D/Box2D prototype and Android programming tutorial project. It documents no multiplayer or LAN mode. Excluded from the LAN catalog."
     },
     {
       "title": "Jump'n'Bump",
