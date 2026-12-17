@@ -24528,10 +24528,10 @@
           "url": "../developers/U.html#ukata"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local multiplayer for 1-4 players; network/LAN play not implemented",
+      "lan_evidence_url": "https://github.com/deerportal/deerportal",
+      "decision": "excluded-no-lan",
+      "notes": "Deer Portal supports local multiplayer for up to four players, but the inspected current source contains no network socket implementation; project design notes list network multiplayer as a future item. This is local shared-device multiplayer rather than LAN. The game is actively developed and released in 2025, but is excluded from LAN additions."
     },
     {
       "title": "Defendguin",
