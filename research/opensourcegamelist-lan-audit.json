@@ -50238,10 +50238,10 @@
           "url": "../developers/J.html#jazztickets"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://irrlamb.gitlab.io/game-guide/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official game guide describes one player controlling a ball through levels, saving and replaying that player’s inputs; no multiplayer or network mode is documented. The official download/news pages show current version 1.0.7 released 2025-05-15. GPL-3.0 source and CC-BY-SA 3.0 content are reported by LibreGameWiki; excluded because it has no LAN/multiplayer mode."
     },
     {
       "title": "Isleward",
