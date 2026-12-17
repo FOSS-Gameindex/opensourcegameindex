@@ -26157,10 +26157,10 @@
           "url": "https://codeberg.org/osgames/digitalalovestory.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player computer mystery/romance; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://scoutshonour.com/digital/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The creator’s official page describes Digital as a computer mystery/romance and offers downloadable Windows, Linux, and macOS versions. Neither the official page nor the listed source repository documents multiplayer or LAN functionality. Excluded from the LAN catalog."
     },
     {
       "title": "Dink Smallwood HD",
