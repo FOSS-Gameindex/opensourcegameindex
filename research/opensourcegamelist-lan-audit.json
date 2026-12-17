@@ -114478,10 +114478,10 @@
           "url": "../developers/Z.html#zuzuf"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github-wiki-see.page/m/PHLF/TA3D/wiki/Multiplayer",
+      "decision": "excluded-inactive-commercial-game-data",
+      "notes": "TA3D has network multiplayer with local hosting and join-by-IP, but the project is inactive and requires original Total Annihilation game data, so it is not eligible for a new OSGI entry."
     },
     {
       "title": "Tower Building Game",
