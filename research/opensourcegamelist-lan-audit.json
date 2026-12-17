@@ -13072,10 +13072,10 @@
           "url": "../developers/S.html#santhosh_raju"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-out-run-reimplementation-no-network-mode",
+      "lan_evidence_url": "https://github.com/djyt/cannonball/wiki/Cannonball-Manual",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a portable C++ reimplementation of the single-player arcade OutRun game. Its official manual documents time-trial/continuous modes and the required original ROMs, but no multiplayer or LAN mode; source inspection found no networking implementation."
     },
     {
       "title": "Canta",
