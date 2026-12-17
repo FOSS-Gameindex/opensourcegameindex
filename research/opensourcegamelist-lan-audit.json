@@ -83883,10 +83883,10 @@
           "url": "../developers/T.html#taco"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-baby-piano-app-no-multiplayer-mode",
+      "lan_evidence_url": "https://github.com/nicolasbrailo/PianOli",
+      "decision": "excluded-not-multiplayer-game",
+      "notes": "PianOli is an Android baby piano/toy app; no multiplayer game mode or network gameplay is documented."
     },
     {
       "title": "Picmi",
