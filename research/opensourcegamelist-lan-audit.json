@@ -58379,10 +58379,10 @@
           "url": "https://en.wikipedia.org/wiki/Autoconf"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-self-hosted-network-server-and-client; LAN-suitable-but-stale",
+      "lan_evidence_url": "https://www.nongnu.org/lordsawar/manual/0.3.2/lordsawar.html",
+      "decision": "excluded-inactive",
+      "notes": "The official 0.3.2 manual documents network play with one player hosting, clients joining by IP address, up to 8 players, and game traffic on port 14998; this supports play over a local network. The official site still identifies version 0.3.2 as current, and the official release archive dates that source tarball to 2020-04-23. No current upstream maintenance evidence found, so it is excluded under OSGI’s active-maintenance criterion despite LAN suitability."
     },
     {
       "title": "Lose Your Marbles",
