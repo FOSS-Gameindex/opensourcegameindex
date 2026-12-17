@@ -43218,10 +43218,10 @@
           "url": "../developers/H.html#harry_wood"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player Android shooter; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://mobile.zame-dev.org/gloomy/?hl=en; https://github.com/restorer/gloomy-dungeons-3d",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The official game page describes a solo shooter with new game, save and load options and no multiplayer mode. The developer marked it discontinued on 2020-04-20, and the source repository was archived in February 2020. Excluded because it has no LAN multiplayer and is inactive."
     },
     {
       "title": "Gloomy Dungeons 2",
