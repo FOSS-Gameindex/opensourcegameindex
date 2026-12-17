@@ -54555,10 +54555,10 @@
           "url": "../developers/Z.html#z9484"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://sourceforge.net/projects/kqlives/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "KQ is a console-style single-player RPG; neither the SourceForge project description nor the archived project page documents multiplayer or LAN play. SourceForge lists the last update as 2014-08-19, so it is also inactive."
     },
     {
       "title": "Krank",
