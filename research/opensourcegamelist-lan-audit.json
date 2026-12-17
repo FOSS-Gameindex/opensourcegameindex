@@ -126205,10 +126205,10 @@
           "url": "../developers/T.html#triang3l"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://triang3l.github.io/WebQuake/",
+      "decision": "excluded-duplicate-engine",
+      "notes": "WebQuake bringt Quake ins Browser-Frontend und bietet Online-Server; eine lokal gehostete LAN-Funktion wurde in den offiziellen Informationen nicht bestätigt. Zudem wäre es ein weiterer Port desselben Quake-Titels, der bereits durch QuakeSpasm im OSGI repräsentiert ist."
     },
     {
       "title": "Which Way Is Up?",
