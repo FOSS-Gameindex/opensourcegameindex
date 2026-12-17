@@ -46896,10 +46896,10 @@
           "url": "https://github.com/Helion-Engine/Helion.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Doom-compatible single-player engine; current project documentation does not offer LAN multiplayer. Netplay is described as a possible future feature.",
+      "lan_evidence_url": "https://github.com/Helion-Engine/Helion; https://wadazine.com/2024/10/helion-the-rising-star/",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The official repository presents Helion as a Doom engine and documents no multiplayer mode. In a 2024 interview, a developer described split-screen and lockstep netplay as possible future features, not available capabilities. The project is actively maintained but does not currently qualify for LAN filtering."
     },
     {
       "title": "Help Hannah's Horse",
