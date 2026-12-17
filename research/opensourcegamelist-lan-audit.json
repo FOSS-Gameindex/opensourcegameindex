@@ -110241,10 +110241,10 @@
           "url": "../developers/E.html#uel_gueve"
         }
       ],
-      "lan_audit": "not-confirmed",
-      "lan_evidence_url": "https://github.com/TES3MP/TES3MP/releases",
-      "decision": "excluded-source-already-crawled",
-      "notes": "The official release URL is already present in crawled_urls.json. Per repository rules, this title is excluded without repeating that crawl; no new LAN audit was performed."
+      "lan_audit": "confirmed-local-server-direct-IP-LAN",
+      "lan_evidence_url": "https://github.com/TES3MP/TES3MP/issues/501",
+      "decision": "excluded-commercial-game-data",
+      "notes": "TES3MP supports a locally hosted server; clients can connect directly using the host’s LAN IP. The multiplayer mode works on a LAN, but TES3MP is an OpenMW-based multiplayer implementation that requires proprietary The Elder Scrolls III: Morrowind game data, so it is not suitable for a self-contained OSGI entry."
     },
     {
       "title": "TetraForce",
