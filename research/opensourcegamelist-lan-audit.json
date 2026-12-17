@@ -114240,10 +114240,10 @@
           "url": "../developers/R.html#rene_puls"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://kiza.eu/software/tornado/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Tornado supports two-player TCP network play on port 3000, so it can be used over LAN; its upstream README dates to 2002 and the project is inactive. It fails the current-maintenance requirement."
     },
     {
       "title": "Torrega Race",
