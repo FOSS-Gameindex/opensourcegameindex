@@ -26473,10 +26473,10 @@
           "url": "https://github.com/dozingcat/dodge-android.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player Android arcade game; no multiplayer or LAN mode",
+      "lan_evidence_url": "https://github.com/dozingcat/dodge-android",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes a solo arcade game in which one player steers a ball around enemies. F-Droid likewise describes the single-player goal and controls. The GPL-3.0 app does not document multiplayer or LAN support."
     },
     {
       "title": "Domination",
