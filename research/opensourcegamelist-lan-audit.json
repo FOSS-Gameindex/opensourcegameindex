@@ -33590,10 +33590,10 @@
           "url": "../developers/V.html#vyacheslav_rachek"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-platform-shooter-remake; no-network-multiplayer; upstream-stale",
+      "lan_evidence_url": "https://github.com/newagebegins/exolon",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes Exolon as a JavaScript remake of the 1987 single-player ZX Spectrum shooter. The browser build documents only local movement and firing controls; no multiplayer or networking is implemented. Its latest commit is 2021-11-27, so it is inactive. It is not LAN-capable and is excluded."
     },
     {
       "title": "Extreme Tux Racer",
