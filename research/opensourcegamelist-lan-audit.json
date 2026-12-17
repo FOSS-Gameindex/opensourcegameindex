@@ -97331,10 +97331,10 @@
           "url": "../developers/R.html#riperiperi"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-version",
+      "lan_evidence_url": "https://github.com/riperiperi/Simitone",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project explicitly describes Simitone as a single-player-only version of FreeSO."
     },
     {
       "title": "Simon Tatham's Portable Puzzle Collection",
