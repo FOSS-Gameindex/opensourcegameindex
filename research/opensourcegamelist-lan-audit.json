@@ -114939,10 +114939,10 @@
           "url": "../developers/W.html#william_weilep"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://blood.sourceforge.net/transfusion.php",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Transfusion is a multiplayer total conversion of Blood with host/client network play that is LAN-capable, but its last activity was in 2007; it is not actively maintained and is ineligible for a new entry."
     },
     {
       "title": "TransLines",
