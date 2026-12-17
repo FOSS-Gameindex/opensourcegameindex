@@ -73324,10 +73324,10 @@
           "url": "../developers/Z.html#zalasus"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "historical-original-had-LAN-but-current-engine-recreation-unplayable",
+      "lan_evidence_url": "https://github.com/Zalasus/opendrakan",
+      "decision": "exclude-current-project-incomplete-original-assets",
+      "notes": "The original Drakan supported LAN, but OpenDrakan is an early-stage Riot Engine recreation that requires original game files and cannot yet play the full game. Its repository contains protocol research, not a confirmed playable LAN mode, so exclude."
     },
     {
       "title": "OpenDUNE",
