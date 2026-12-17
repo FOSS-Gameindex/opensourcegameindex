@@ -1,43 +1,45 @@
 {
   "game_id": "crack-attack",
-  "title": "Crack Attack!",
-  "description":   {
-    "de": "Ein schnelles, quelloffenes Puzzlespiel mit Online-Mehrspieler.",
-    "en": "A fast-paced open-source puzzle game with online multiplayer support.",
-    "fr": "Un jeu de réflexion open source et rapide avec multijoueur en ligne."
+  "title": "Crack Attack! (Back From The Stack)",
+  "description": {
+    "de": "Aktuelle Rust-Neufassung des GPL-Puzzlespiels Crack Attack!: Verbinde gleichfarbige Blöcke und spiele Duelle gegen den Computer oder eine Person im LAN. Automatische lokale Spielersuche oder direkte Verbindung per Adresse.",
+    "en": "A current Rust rewrite of the GPL puzzle game Crack Attack!: match colored blocks and duel the computer or another player over LAN, with automatic local discovery or direct address entry.",
+    "fr": "Une nouvelle version en Rust du jeu de puzzle libre Crack Attack ! : alignez les blocs de même couleur et affrontez l’ordinateur ou une autre personne en réseau local, avec découverte automatique ou connexion par adresse."
   },
-  "publisher": "Crack Attack! Project",
+  "publisher": "Thiosaur",
+  "release_year": 2001,
   "genre": "Puzzle",
   "lan_supported": true,
   "max_players": "2",
   "runtime_support": [
     "native"
   ],
-  "website_url": "https://www.nongnu.org/crack-attack/",
-  "community_url": "https://savannah.nongnu.org/projects/crack-attack/",
-  "download_url": "https://www.nongnu.org/crack-attack/",
-  "media": {
-    "image_url": "https://www.nongnu.org/crack-attack/gui-1.1.14-normal.png",
-    "image_source_url": "https://www.nongnu.org/crack-attack/screenshots.html",
-    "video_url": "",
-    "video_title": ""
-  },
+  "website_url": "https://thiosaur.github.io/crackattack/",
+  "download_url": "https://github.com/thiosaur/crackattack/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/C.html#crack_attack",
   "links": [
     {
-      "label": "Website",
+      "label": "Project website",
+      "url": "https://thiosaur.github.io/crackattack/"
+    },
+    {
+      "label": "Downloads and releases",
+      "url": "https://github.com/thiosaur/crackattack/releases"
+    },
+    {
+      "label": "Source code (GPL-3.0)",
+      "url": "https://github.com/thiosaur/crackattack"
+    },
+    {
+      "label": "Network play documentation",
+      "url": "https://github.com/thiosaur/crackattack#network-play"
+    },
+    {
+      "label": "Original Crack Attack! project",
       "url": "https://www.nongnu.org/crack-attack/"
-    },
-    {
-      "label": "Screenshots",
-      "url": "https://www.nongnu.org/crack-attack/screenshots.html"
-    },
-    {
-      "label": "Source",
-      "url": "https://savannah.nongnu.org/projects/crack-attack/"
     }
   ],
   "category": "Puzzle",
-
   "version": "",
   "game_provider_type": "",
   "runner": "",
@@ -62,5 +64,8 @@
   },
   "size_gb": null,
   "master_required": null,
-  "game_start": {"file": "","args": []}
+  "game_start": {
+    "file": "",
+    "args": []
+  }
 }

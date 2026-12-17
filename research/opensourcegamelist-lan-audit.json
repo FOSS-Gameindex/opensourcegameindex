@@ -20672,10 +20672,10 @@
           "url": "https://en.wikipedia.org/wiki/Autoconf"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://github.com/thiosaur/crackattack",
+      "decision": "include",
+      "notes": "The original Crack Attack! is inactive, but the current GPL-3.0 Rust rewrite “Back From The Stack” preserves the game and has active releases. Its README documents automatic mDNS LAN discovery or direct-address TCP play (port 45678); release 2.0.0-beta.7 was published 2026-11-20 with Windows, macOS, and Linux builds. Cataloged specifically as the current rewrite."
     },
     {
       "title": "Craft",
