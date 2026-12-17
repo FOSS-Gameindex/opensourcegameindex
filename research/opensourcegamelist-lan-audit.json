@@ -130802,10 +130802,10 @@
           "url": "../developers/U.html#up-left"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-platformer-no-network",
+      "lan_evidence_url": "https://github.com/youkaicountry/yknytt",
+      "decision": "excluded-single-player",
+      "notes": "Official README describes a Knytt Stories platformer reimplementation for individual play; no multiplayer or LAN mode documented. The active 2026 releases add no network play."
     },
     {
       "title": "Yo Frankie!",
