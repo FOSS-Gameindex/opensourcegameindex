@@ -90776,10 +90776,10 @@
           "url": "../developers/Z.html#zeck"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "source-port-no-documentation-of-lan",
+      "lan_evidence_url": "https://github.com/NBlood/NBlood",
+      "decision": "exclude-no-lan-evidence",
+      "notes": "Rednukem is one of several Build-engine source ports in the NBlood repository. The repository documentation does not document working LAN play for this port; the catalog also lists its license as custom, so it is not a suitable OSGI addition based on available evidence."
     },
     {
       "title": "REDriver2",
