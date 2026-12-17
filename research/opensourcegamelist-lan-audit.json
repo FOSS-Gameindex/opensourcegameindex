@@ -67212,10 +67212,10 @@
           "url": "../developers/S.html#sonke_hahn"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/nikki-and-the-robots/nikki",
+      "decision": "excluded-no-multiplayer-and-inactive",
+      "notes": "The official repository describes Nikki and the Robots as a 2D platform game and says it is more or less abandoned; development ended in 2012 and the last stable release was 1.1.1 in 2018. No multiplayer or LAN mode is documented. Excluded."
     },
     {
       "title": "Nikwi",
