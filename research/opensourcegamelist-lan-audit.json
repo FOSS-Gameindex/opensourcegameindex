@@ -100579,10 +100579,10 @@
           "url": "../developers/J.html#jornand_de_buisonje"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-remake-lan-unconfirmed",
+      "lan_evidence_url": "https://www.wingkong.net/sopwith2b/sopwith3.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The project page describes Sopwith 3 as a planned improvement and says network play was not available in earlier Sopwith; it does not confirm a working LAN feature in this project. The project is inactive since 2003."
     },
     {
       "title": "Source of Tales",
