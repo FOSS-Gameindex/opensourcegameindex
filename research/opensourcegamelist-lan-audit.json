@@ -131918,10 +131918,10 @@
           "url": "../developers/X.html#xander-haj"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network",
+      "lan_evidence_url": "zelda3 is a native reimplementation of A Link to the Past and requires original ROM data; no multiplayer mode is documented.",
+      "decision": "excluded-no-network",
+      "notes": "https://github.com/snesrev/zelda3"
     },
     {
       "title": "Zelda: Mystery of Solarus DX",
