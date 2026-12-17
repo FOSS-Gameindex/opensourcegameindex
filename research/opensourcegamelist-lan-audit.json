@@ -30287,10 +30287,10 @@
           "url": "../developers/F.html#felipe_bergo"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-direct-tcp-ip-peer-to-peer; 2-player-chess",
+      "lan_evidence_url": "https://github.com/fbergo/eboard",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official README explicitly documents direct play between two eboard clients over TCP/IP, which works on a LAN. However, the upstream repository’s latest commit is from 2021, its changelog tops out at version 1.1.4, and GitHub has no published releases; the archived project website also conflicts with OSGL’s “active” status. Current package builds do not demonstrate upstream maintenance. It therefore meets LAN capability but is excluded under OSGI’s active-maintenance criterion."
     },
     {
       "title": "Ecksdee",
