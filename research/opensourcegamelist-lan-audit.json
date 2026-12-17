@@ -51174,10 +51174,10 @@
           "url": "../developers/X.html#xlava"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-linux-port; multiplayer-not-supported-by-this-project",
+      "lan_evidence_url": "https://jochen.subliminal.at/private-projects/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "JediAcademyLinux is an unofficial Linux port of Jedi Academy, but the project's author explicitly describes it as a single-player Linux port. The repository README documents a VR-enhanced Jedi Academy binary and says original game files are required; it does not document multiplayer. GitHub archived the repository on 2024-06-21. The original commercial Jedi Academy supports LAN multiplayer through other builds, but that mode is not evidenced for this project entry. GPL-2.0 engine code; original game data required."
     },
     {
       "title": "Jet-Story",
