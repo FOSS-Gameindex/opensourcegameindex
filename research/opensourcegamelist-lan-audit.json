@@ -95173,10 +95173,10 @@
           "url": "../developers/H.html#hugh_robinson"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://happypenguin.yeold.org/games/sdl-asylum.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "SDL Asylum is a single-player port of a 1994 platform shooter; historical game record explicitly marks multiplayer and network play unavailable. Project inactive since 2009."
     },
     {
       "title": "SDL Bomber",
