@@ -1,0 +1,47 @@
+{
+  "game_id": "uqm-megamod",
+  "title": "The Ur-Quan Masters HD MegaMod",
+  "description": {
+    "de": "Aktiver, plattformübergreifender Fork von The Ur-Quan Masters mit überarbeiteter Grafik und zusätzlichen Funktionen. Das Zwei-Spieler-SuperMelee unterstützt Netzwerkspiel; für LAN verbindet sich ein Spieler mit der lokalen Adresse des Hosts. Beide benötigen kompatible Versionen.",
+    "en": "An actively maintained, cross-platform fork of The Ur-Quan Masters with enhanced graphics and extra features. Two-player SuperMelee supports network play; for LAN, one player connects to the host's local address. Both need compatible versions.",
+    "fr": "Fork multiplateforme et activement maintenu de The Ur-Quan Masters, avec des graphismes améliorés et des fonctions supplémentaires. Le mode SuperMelee à deux joueurs prend en charge le jeu en réseau ; en LAN, un joueur se connecte à l’adresse locale de l’hôte. Les deux joueurs doivent utiliser des versions compatibles."
+  },
+  "publisher": "UQM-MegaMod contributors",
+  "genre": "Action, strategy",
+  "lan_supported": true,
+  "max_players": "2",
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://uqm-mods.sourceforge.net/",
+  "community_url": "https://github.com/JHGuitarFreak/UQM-MegaMod/issues",
+  "download_url": "https://sourceforge.net/projects/uqm-mods/files/MegaMod/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/T.html#the_ur_quan_masters_hd_megamod",
+  "links": [
+    {
+      "label": "Project website",
+      "url": "https://uqm-mods.sourceforge.net/"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://sourceforge.net/projects/uqm-mods/files/MegaMod/"
+    },
+    {
+      "label": "Source (GPL-2.0)",
+      "url": "https://github.com/JHGuitarFreak/UQM-MegaMod"
+    },
+    {
+      "label": "Network play guide (UQM)",
+      "url": "https://wiki.starcontrol.com/index.php/Netplay_howto"
+    },
+    {
+      "label": "Project issues and community",
+      "url": "https://github.com/JHGuitarFreak/UQM-MegaMod/issues"
+    },
+    {
+      "label": "OpenSourceGameList entry",
+      "url": "https://trilarion.github.io/opensourcegames/games/T.html#the_ur_quan_masters_hd_megamod"
+    }
+  ],
+  "category": "Action"
+}
