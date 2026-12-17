@@ -65952,9 +65952,9 @@
         }
       ],
       "lan_audit": "verified",
-      "lan_evidence_url": "https://pangeasoft.net/nano2/files/localizedmanuals/Nanosaur%202%20Instructions.pdf",
-      "decision": "excluded-local-only",
-      "notes": "Official manual describes Nano vs. Nano modes with both players on the same computer in split screen; no LAN mode documented. Modern source port maintains the original game."
+      "lan_evidence_url": "https://jorio.itch.io/nanosaur2",
+      "decision": "excluded-local-multiplayer-only",
+      "notes": "The modern port is actively maintained and has two-player racing, capture-the-flag, and battle levels, but the official itch.io listing explicitly classifies the mode as local multiplayer (1–2 players), with no LAN or network mode. Its source/content license is CC BY-NC-SA 4.0."
     },
     {
       "title": "Naval Battle",
