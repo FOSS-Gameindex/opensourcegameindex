@@ -24630,10 +24630,10 @@
           "url": "../developers/H.html#hassan_heydari_nasab"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player tower defense game; no multiplayer mode documented",
+      "lan_evidence_url": "https://github.com/HassanHeydariNasab/defendo",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes Defendo as a Godot tower defense game and documents no network or local multiplayer. The OSGL entry marks it inactive since 2018; the current repository content also has no LAN mode evidence."
     },
     {
       "title": "Deflektor X4",
