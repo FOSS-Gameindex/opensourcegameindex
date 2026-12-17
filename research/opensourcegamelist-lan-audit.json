@@ -93287,10 +93287,10 @@
           "url": "../developers/S.html#sonny-cao"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/Grimmys/rpg_tactical_fantasy_game",
+      "decision": "excluded-no-lan",
+      "notes": "Open, actively updated turn-based tactical RPG README describes play and controls for a solo party; no network multiplayer feature documented."
     },
     {
       "title": "RPG-X",
