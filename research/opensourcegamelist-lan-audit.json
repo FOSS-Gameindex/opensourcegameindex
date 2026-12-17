@@ -90558,10 +90558,10 @@
           "url": "../developers/Z.html#zaquest"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "already-in-osgi",
+      "lan_evidence_url": "https://redeclipse.net/docs/server-how-to/",
+      "decision": "exclude-already-listed",
+      "notes": "Red Eclipse is an active, LAN-capable arena shooter with a dedicated server and LAN hosting instructions; it is already present in OSGI as games/redeclipse, so no duplicate entry is needed."
     },
     {
       "title": "Red Runner",
