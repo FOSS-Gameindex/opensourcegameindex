@@ -94793,10 +94793,10 @@
           "url": "../developers/L.html#lukasz_mroz"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/fr0zi/sccopter",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Sccopter is an unfinished SimCopter remake; no multiplayer/LAN mode is documented and the repository is inactive since 2019."
     },
     {
       "title": "Scorched Moon",
