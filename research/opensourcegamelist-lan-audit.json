@@ -99858,10 +99858,10 @@
           "url": "../developers/P.html#pete_shinners"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-arcade-no-network-mode",
+      "lan_evidence_url": "https://www.pygame.org/shredwheat/solarwolf/index.shtml",
+      "decision": "excluded-maintenance-stale",
+      "notes": "SolarWolf is a single-player arcade game; its documentation provides no network multiplayer mode. The project is inactive since 2004."
     },
     {
       "title": "Soldank",
