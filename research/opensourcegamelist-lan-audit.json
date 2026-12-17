@@ -41728,10 +41728,10 @@
           "url": "../developers/S.html#sebastien_jean_robert_doeraene"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-lan-mode-documented",
+      "lan_evidence_url": "https://sjrd.developpez.com/programmes/funlaby/docv5/comment-jouer.htm; https://sourceforge.net/projects/funlaby/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The official how-to-play guide describes choosing a maze and playing as one character; the project description's challenge with friends refers to creating and sharing mazes, not simultaneous multiplayer. No network/LAN mode is documented. SourceForge records the last update as 2012-09-14. Excluded because it has no LAN multiplayer mode and is inactive."
     },
     {
       "title": "Future Cop: MIT",
