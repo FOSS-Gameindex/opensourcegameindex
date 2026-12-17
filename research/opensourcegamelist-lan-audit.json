@@ -51404,10 +51404,10 @@
           "url": "../developers/J.html#jonathon_fowler"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-supported",
+      "lan_evidence_url": "https://jonof.id.au/jfsw/readme.html",
+      "decision": "included-lan",
+      "notes": "The current official documentation describes hosted host/IP multiplayer and peer-to-peer play explicitly suited to LAN-like environments, using UDP 23513 by default. Source code is GPL-2.0-or-later and the official site offers Windows/macOS builds dated 2026-01-05; Linux/BSD can be built from source. The port requires separate original or shareware game data. Source code supports up to 8 registered-game players; shareware is limited to 4. OSGL status “inactive since 2005” is stale for the current upstream project."
     },
     {
       "title": "JQuest",
