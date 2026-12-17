@@ -42465,10 +42465,10 @@
           "url": "../developers/J.html#jwvhewitt"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player mecha roguelike RPG; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://gearheadrpg.com/wp/downloads/; https://github.com/jwvhewitt/gearhead-2/releases",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official downloads page identifies GearHead 2 as a single-player series RPG and links its source/releases; the release notes describe solo RPG content, with no network or multiplayer mode. The game has source/releases available but no LAN mode to catalog."
     },
     {
       "title": "Gee Whiz",
