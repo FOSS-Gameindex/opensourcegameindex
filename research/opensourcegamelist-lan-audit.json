@@ -120867,10 +120867,10 @@
           "url": "../developers/Z.html#zappaman"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/unknown-horizons/unknown-horizons/wiki/FAQ",
+      "decision": "excluded-no-current-supported-lan-build",
+      "notes": "Unknown Horizons’s legacy FIFE version has a documented self-hosted LAN server, but the official site says that build is no longer supported and its latest release is 2019.1; the current Godot version has no playable build yet."
     },
     {
       "title": "Unknown Horizons Godot Engine Port",
