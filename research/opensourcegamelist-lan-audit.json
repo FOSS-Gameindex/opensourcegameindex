@@ -73798,10 +73798,10 @@
           "url": "../developers/K.html#kain"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-mode-found-inactive-Amiga-project",
+      "lan_evidence_url": "https://github.com/Last-Minute-Creations/openFire",
+      "decision": "exclude-no-lan-and-inactive",
+      "notes": "The listed openFire project is an Amiga game inspired by Fire Power/Return Fire. It is an old inactive project and the official repository provides no documented network or LAN mode."
     },
     {
       "title": "OpenFly",
