@@ -58468,10 +58468,10 @@
           "url": "../developers/A.html#aldo_nunez"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-remake-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/aldonunez/Loz",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes a remake of the single-player Legend of Zelda and documents extraction of game resources from the original ROM; it contains no multiplayer or network mode documentation. Its latest commit is dated 2021-03-17. No LAN support found; excluded."
     },
     {
       "title": "LPairs",
