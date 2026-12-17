@@ -43085,10 +43085,10 @@
           "url": "../developers/T.html#tucho_fernandez"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "LAN and Internet multiplayer supported for up to 4 players",
+      "lan_evidence_url": "https://glest.org/en/engine.php; https://sourceforge.net/projects/glest/files/",
+      "decision": "excluded-inactive",
+      "notes": "The official engine page explicitly documents online play over LAN or the Internet for up to four players. The original Glest release line is not actively maintained: the official download page still identifies version 3.2.2, and SourceForge shows the final source release dated 2009-04-03. It is LAN-capable, but excluded from current OSGI additions under the active-maintenance criterion; its maintained forks are separate titles."
     },
     {
       "title": "GLKeeper (GrimLands Keeper)",
