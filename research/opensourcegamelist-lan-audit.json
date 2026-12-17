@@ -116513,10 +116513,10 @@
           "url": "../developers/T.html#tenk"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://tuxfootball.sourceforge.net/",
+      "decision": "excluded-local-only-maintenance-stale",
+      "notes": "Tux Football supports two players on one computer, but no network or LAN multiplayer. It has been inactive since 2012."
     },
     {
       "title": "Tux Memory",
