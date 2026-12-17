@@ -130990,9 +130990,9 @@
         }
       ],
       "lan_audit": "confirmed-lan-server",
-      "lan_evidence_url": "Zandronum supports client/server network play and can host local servers, but the project is marked inactive in OSGL; its upstream source/site has already been crawled in OSGI.",
+      "lan_evidence_url": "https://zandronum.com/",
       "decision": "excluded-already-crawled",
-      "notes": "https://zandronum.com/"
+      "notes": "Zandronum supports client/server network play and can host local servers, but the project is marked inactive in OSGL; its upstream source/site has already been crawled in OSGI."
     },
     {
       "title": "ZAngband",
@@ -131062,9 +131062,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "ZAngband is a single-player roguelike; no LAN or network multiplayer is documented.",
+      "lan_evidence_url": "https://github.com/angband/angband",
       "decision": "excluded-no-network",
-      "notes": "https://github.com/angband/angband"
+      "notes": "ZAngband is a single-player roguelike; no LAN or network multiplayer is documented."
     },
     {
       "title": "Zatacka",
@@ -131179,9 +131179,9 @@
         }
       ],
       "lan_audit": "same-device-only",
-      "lan_evidence_url": "Zatacka X explicitly has no network mode; it is for multiple players sharing one computer.",
+      "lan_evidence_url": "https://fredygames.com/games/zatacka-x/",
       "decision": "excluded-local-multiplayer",
-      "notes": "https://fredygames.com/games/zatacka-x/"
+      "notes": "Zatacka X explicitly has no network mode; it is for multiple players sharing one computer."
     },
     {
       "title": "Zauberer",
@@ -131234,9 +131234,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "Zauberer is an open Hexen asset replacement project, not a standalone multiplayer game; no LAN mode is documented.",
+      "lan_evidence_url": "https://github.com/CireG/Zauberer",
       "decision": "excluded-inactive-project",
-      "notes": "https://github.com/CireG/Zauberer"
+      "notes": "Zauberer is an open Hexen asset replacement project, not a standalone multiplayer game; no LAN mode is documented."
     },
     {
       "title": "Zaz",
@@ -131298,9 +131298,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "Zaz is a single-player ball-matching puzzle game; no network mode is documented and the project is inactive.",
+      "lan_evidence_url": "https://zaz.sourceforge.net/",
       "decision": "excluded-inactive-project",
-      "notes": "https://zaz.sourceforge.net/"
+      "notes": "Zaz is a single-player ball-matching puzzle game; no network mode is documented and the project is inactive."
     },
     {
       "title": "ZDoom",
@@ -131726,9 +131726,9 @@
         }
       ],
       "lan_audit": "engine-multiplayer",
-      "lan_evidence_url": "ZDoom supports network play as an engine, but upstream ZDoom development ended in 2017 and its code is superseded by forks; the listed project is not suitable as a maintained OSGI game entry.",
+      "lan_evidence_url": "https://zdoom.org/index",
       "decision": "excluded-stale-engine",
-      "notes": "https://zdoom.org/index"
+      "notes": "ZDoom supports network play as an engine, but upstream ZDoom development ended in 2017 and its code is superseded by forks; the listed project is not suitable as a maintained OSGI game entry."
     },
     {
       "title": "Zed Online",
@@ -131864,9 +131864,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "Zelda Classic is a single-player action-adventure engine/game; no LAN multiplayer is documented.",
+      "lan_evidence_url": "https://www.zeldaclassic.com/",
       "decision": "excluded-no-network",
-      "notes": "https://www.zeldaclassic.com/"
+      "notes": "Zelda Classic is a single-player action-adventure engine/game; no LAN multiplayer is documented."
     },
     {
       "title": "zelda3",
@@ -131919,9 +131919,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "zelda3 is a native reimplementation of A Link to the Past and requires original ROM data; no multiplayer mode is documented.",
+      "lan_evidence_url": "https://github.com/snesrev/zelda3",
       "decision": "excluded-no-network",
-      "notes": "https://github.com/snesrev/zelda3"
+      "notes": "zelda3 is a native reimplementation of A Link to the Past and requires original ROM data; no multiplayer mode is documented."
     },
     {
       "title": "Zelda: Mystery of Solarus DX",
@@ -131998,9 +131998,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "Zelda: Mystery of Solarus DX is a single-player fan adventure; no multiplayer or LAN play is documented. The game also uses Zelda-derived assets.",
+      "lan_evidence_url": "https://gitlab.com/solarus-games/games/zsdx",
       "decision": "excluded-no-network",
-      "notes": "https://gitlab.com/solarus-games/games/zsdx"
+      "notes": "Zelda: Mystery of Solarus DX is a single-player fan adventure; no multiplayer or LAN play is documented. The game also uses Zelda-derived assets."
     },
     {
       "title": "Zen!",
@@ -132045,9 +132045,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "Zen! is a meditation app, not a multiplayer game.",
+      "lan_evidence_url": "https://f-droid.org/de/packages/zen.meditation.android/",
       "decision": "excluded-not-game",
-      "notes": "https://f-droid.org/de/packages/zen.meditation.android/"
+      "notes": "Zen! is a meditation app, not a multiplayer game."
     },
     {
       "title": "ZEQ2 Lite",
@@ -132092,9 +132092,9 @@
         }
       ],
       "lan_audit": "confirmed-self-hosted-server",
-      "lan_evidence_url": "ZEQ2 Lite can host a multiplayer server locally/LAN, but its source and server instructions are legacy and the game uses Dragon Ball-derived content with rights/provenance unclear; no current maintained game source could be verified.",
+      "lan_evidence_url": "https://zeq2.com/lite/",
       "decision": "excluded-unmaintained-content-rights",
-      "notes": "https://zeq2.com/lite/"
+      "notes": "ZEQ2 Lite can host a multiplayer server locally/LAN, but its source and server instructions are legacy and the game uses Dragon Ball-derived content with rights/provenance unclear; no current maintained game source could be verified."
     },
     {
       "title": "Zero Ballistics",
@@ -132167,9 +132167,9 @@
         }
       ],
       "lan_audit": "confirmed-lan-server",
-      "lan_evidence_url": "Zero Ballistics is multiplayer-only and has a dedicated server that can be joined over LAN/direct IP, but project development ended around 2011; it is not an actively maintained OSGI addition.",
+      "lan_evidence_url": "http://www.zeroballistics.com/",
       "decision": "excluded-stale",
-      "notes": "http://www.zeroballistics.com/"
+      "notes": "Zero Ballistics is multiplayer-only and has a dedicated server that can be joined over LAN/direct IP, but project development ended around 2011; it is not an actively maintained OSGI addition."
     },
     {
       "title": "Zero-K",
@@ -132491,9 +132491,9 @@
         }
       ],
       "lan_audit": "confirmed-lan-caveat",
-      "lan_evidence_url": "Zero-K supports player-hosted co-op campaign/skirmish connections that run peer-to-peer over the local network, but the normal invite flow uses Steam; this title is already in OSGI.",
+      "lan_evidence_url": "https://zero-k.info/Forum/Thread/24753",
       "decision": "excluded-already-present",
-      "notes": "https://zero-k.info/Forum/Thread/24753"
+      "notes": "Zero-K supports player-hosted co-op campaign/skirmish connections that run peer-to-peer over the local network, but the normal invite flow uses Steam; this title is already in OSGI."
     },
     {
       "title": "Zetawar",
@@ -132542,9 +132542,9 @@
         }
       ],
       "lan_audit": "same-device-only",
-      "lan_evidence_url": "Zetawar supports two human players taking turns on one screen; it has no network mode, and its repository is inactive since 2019.",
+      "lan_evidence_url": "https://fredygames.com/games/zetawar/",
       "decision": "excluded-local-multiplayer",
-      "notes": "https://fredygames.com/games/zetawar/"
+      "notes": "Zetawar supports two human players taking turns on one screen; it has no network mode, and its repository is inactive since 2019."
     },
     {
       "title": "ZGloom",
@@ -132591,9 +132591,9 @@
         }
       ],
       "lan_audit": "unverified-engine",
-      "lan_evidence_url": "ZGloom reimplements Gloom, whose original release had network multiplayer, but the current reimplementation does not document networking. Its project license is unclear and depends on original game data.",
+      "lan_evidence_url": "https://github.com/Swizpig/ZGloom",
       "decision": "excluded-unverified",
-      "notes": "https://github.com/Swizpig/ZGloom"
+      "notes": "ZGloom reimplements Gloom, whose original release had network multiplayer, but the current reimplementation does not document networking. Its project license is unclear and depends on original game data."
     },
     {
       "title": "Znax",
@@ -132639,9 +132639,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "Znax is a single-player puzzle game with no LAN or network multiplayer documented.",
+      "lan_evidence_url": "https://joyrider3774.github.io/Znax/",
       "decision": "excluded-no-network",
-      "notes": "https://joyrider3774.github.io/Znax/"
+      "notes": "Znax is a single-player puzzle game with no LAN or network multiplayer documented."
     },
     {
       "title": "Zombieland",
@@ -132690,9 +132690,9 @@
         }
       ],
       "lan_audit": "confirmed-self-hosted-lan-server",
-      "lan_evidence_url": "Project README documents a self-hostable server, clients connecting by server IP, and successful LAN testing. It also documents local clients and states that any number of players can join. Current source history shows active 2026 development; GPL-3.0 source and asset credits/licenses are documented. The game is an early prototype.",
+      "lan_evidence_url": "https://github.com/andreamonaco/zombieland",
       "decision": "added-zombieland",
-      "notes": "https://github.com/andreamonaco/zombieland"
+      "notes": "Project README documents a self-hostable server, clients connecting by server IP, and successful LAN testing. It also documents local clients and states that any number of players can join. Current source history shows active 2026 development; GPL-3.0 source and asset credits/licenses are documented. The game is an early prototype."
     },
     {
       "title": "Zone of Control",
@@ -132739,9 +132739,9 @@
         }
       ],
       "lan_audit": "same-device-only",
-      "lan_evidence_url": "Zone of Control offers local two-player turn-based multiplayer, but the development page says work has been on hold since 2017; no LAN/network mode is documented.",
+      "lan_evidence_url": "https://ozkriff.itch.io/zoc",
       "decision": "excluded-inactive-local-multiplayer",
-      "notes": "https://ozkriff.itch.io/zoc"
+      "notes": "Zone of Control offers local two-player turn-based multiplayer, but the development page says work has been on hold since 2017; no LAN/network mode is documented."
     },
     {
       "title": "zorkClone",
@@ -132784,9 +132784,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "zorkClone is an incomplete Zork reimplementation; its README says the project has just started and nothing works yet. No multiplayer is documented.",
+      "lan_evidence_url": "https://github.com/vatbub/zorkClone",
       "decision": "excluded-incomplete-project",
-      "notes": "https://github.com/vatbub/zorkClone"
+      "notes": "zorkClone is an incomplete Zork reimplementation; its README says the project has just started and nothing works yet. No multiplayer is documented."
     },
     {
       "title": "Zugspiel",
@@ -132823,9 +132823,9 @@
         }
       ],
       "lan_audit": "unverified",
-      "lan_evidence_url": "Zugspiel is a GPL-2 C++ train simulation. The legacy homepage and download are unavailable, and no reliable LAN/multiplayer documentation could be verified.",
+      "lan_evidence_url": "http://www.ph2.net/zugspiel/",
       "decision": "excluded-unavailable-legacy-source",
-      "notes": "http://www.ph2.net/zugspiel/"
+      "notes": "Zugspiel is a GPL-2 C++ train simulation. The legacy homepage and download are unavailable, and no reliable LAN/multiplayer documentation could be verified."
     },
     {
       "title": "zztgo",
@@ -132864,9 +132864,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "zztgo is an active Go reimplementation of the ZZT engine, a single-player game format; no network multiplayer is documented.",
+      "lan_evidence_url": "https://benhoyt.com/writings/zzt-in-go/",
       "decision": "excluded-single-player",
-      "notes": "https://benhoyt.com/writings/zzt-in-go/"
+      "notes": "zztgo is an active Go reimplementation of the ZZT engine, a single-player game format; no network multiplayer is documented."
     },
     {
       "title": "0 A.D.",
@@ -133054,9 +133054,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "1255 Burgomaster is a single-player browser city-building game; it has no multiplayer mode.",
+      "lan_evidence_url": "https://github.com/Areso/1255-burgomaster",
       "decision": "excluded-single-player",
-      "notes": "https://github.com/Areso/1255-burgomaster"
+      "notes": "1255 Burgomaster is a single-player browser city-building game; it has no multiplayer mode."
     },
     {
       "title": "1oom",
@@ -133108,9 +133108,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "1oom is a finished single-player recreation of Master of Orion 1 and requires original LBX files; no multiplayer/network mode is documented.",
+      "lan_evidence_url": "https://kilgoretroutmaskreplicant.gitlab.io/plain-html/",
       "decision": "excluded-finished-single-player",
-      "notes": "https://kilgoretroutmaskreplicant.gitlab.io/plain-html/"
+      "notes": "1oom is a finished single-player recreation of Master of Orion 1 and requires original LBX files; no multiplayer/network mode is documented."
     },
     {
       "title": "2004scape",
@@ -133150,9 +133150,9 @@
         }
       ],
       "lan_audit": "confirmed-self-hosted-lan-server",
-      "lan_evidence_url": "The current Lost City project provides an actively maintained MIT setup repository, an embedded web client, and a one-command self-hosting workflow. LAN players can access the host local web address. This is a recreation of commercial RuneScape content.",
+      "lan_evidence_url": "https://github.com/LostCityRS/Server",
       "decision": "added-2004scape",
-      "notes": "https://github.com/LostCityRS/Server"
+      "notes": "The current Lost City project provides an actively maintained MIT setup repository, an embedded web client, and a one-command self-hosting workflow. LAN players can access the host local web address. This is a recreation of commercial RuneScape content."
     },
     {
       "title": "2006scape",
@@ -133280,9 +133280,9 @@
         }
       ],
       "lan_audit": "confirmed-self-hosted-lan-server",
-      "lan_evidence_url": "The maintained open-source server can be run locally; the client supports an explicit server IP (-s/-ip/-server), so LAN clients can connect to the host address. Java 8 and game cache content are required; the source recreates commercial RuneScape content.",
+      "lan_evidence_url": "https://github.com/2006-Scape/2006Scape",
       "decision": "added-2006scape",
-      "notes": "https://github.com/2006-Scape/2006Scape"
+      "notes": "The maintained open-source server can be run locally; the client supports an explicit server IP (-s/-ip/-server), so LAN clients can connect to the host address. Java 8 and game cache content are required; the source recreates commercial RuneScape content."
     },
     {
       "title": "2009scape",
@@ -133386,9 +133386,9 @@
         }
       ],
       "lan_audit": "confirmed-self-hosted-lan-server",
-      "lan_evidence_url": "The active AGPL server can be built and started locally; a self-hosting reference documents changing the client target to the local server IP. Project documentation says self-hosting is unsupported and original game client/cache data is required, so setup is for experienced users.",
+      "lan_evidence_url": "https://gitlab.com/2009scape/2009scape",
       "decision": "added-2009scape",
-      "notes": "https://gitlab.com/2009scape/2009scape"
+      "notes": "The active AGPL server can be built and started locally; a self-hosting reference documents changing the client target to the local server IP. Project documentation says self-hosting is unsupported and original game client/cache data is required, so setup is for experienced users."
     },
     {
       "title": "2048",
@@ -133475,9 +133475,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "2048 is a single-player puzzle game.",
+      "lan_evidence_url": "https://play2048.co/",
       "decision": "excluded-single-player",
-      "notes": "https://play2048.co/"
+      "notes": "2048 is a single-player puzzle game."
     },
     {
       "title": "2048 Python",
@@ -133512,9 +133512,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "2048 Python is a single-player puzzle game.",
+      "lan_evidence_url": "https://github.com/yangshun/2048-python",
       "decision": "excluded-single-player",
-      "notes": "https://github.com/yangshun/2048-python"
+      "notes": "2048 Python is a single-player puzzle game."
     },
     {
       "title": "2048-in-terminal",
@@ -133553,9 +133553,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "2048-in-terminal is a single-player terminal puzzle game.",
+      "lan_evidence_url": "https://github.com/alewmoose/2048-in-terminal",
       "decision": "excluded-single-player",
-      "notes": "https://github.com/alewmoose/2048-in-terminal"
+      "notes": "2048-in-terminal is a single-player terminal puzzle game."
     },
     {
       "title": "2D Platformer Hunter",
@@ -133597,9 +133597,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "2D Platformer Hunter is an inactive, single-player platformer with no LAN mode documented.",
+      "lan_evidence_url": "https://github.com/ta-david-yu/2D-Platformer-Hunter",
       "decision": "excluded-inactive-single-player",
-      "notes": "https://github.com/ta-david-yu/2D-Platformer-Hunter"
+      "notes": "2D Platformer Hunter is an inactive, single-player platformer with no LAN mode documented."
     },
     {
       "title": "2H4U",
@@ -133653,9 +133653,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "2H4U is a single-player block-dropping and wall-breaker puzzle game; its recent OS/2 port does not add multiplayer.",
+      "lan_evidence_url": "https://sourceforge.net/projects/toohardforyou/",
       "decision": "excluded-single-player",
-      "notes": "https://sourceforge.net/projects/toohardforyou/"
+      "notes": "2H4U is a single-player block-dropping and wall-breaker puzzle game; its recent OS/2 port does not add multiplayer."
     },
     {
       "title": "3D Pong",
@@ -133698,9 +133698,9 @@
         }
       ],
       "lan_audit": "confirmed-network-excluded-stale",
-      "lan_evidence_url": "http://www.newbreedsoftware.com/3dpong/",
-      "decision": "The original New Breed Software 3D Pong supports two-player network play via X11 displays, but the project has been inactive since 2004 and the mode relies on remote X display rather than a standalone LAN client/server setup.",
-      "notes": "https://happypenguin.yeold.org/games/3d-pong.html"
+      "lan_evidence_url": "https://happypenguin.yeold.org/games/3d-pong.html",
+      "decision": "excluded-stale",
+      "notes": "The original New Breed Software 3D Pong supports two-player network play via X11 displays, but the project has been inactive since 2004 and the mode relies on remote X display rather than a standalone LAN client/server setup."
     },
     {
       "title": "3d.city",
@@ -133751,9 +133751,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "3d.city is a single-player city-building simulation and has been inactive since 2016.",
+      "lan_evidence_url": "https://lo-th.github.io/3d.city/index.html",
       "decision": "excluded-inactive-single-player",
-      "notes": "https://lo-th.github.io/3d.city/index.html"
+      "notes": "3d.city is a single-player city-building simulation and has been inactive since 2016."
     },
     {
       "title": "3Dc",
@@ -133802,9 +133802,9 @@
         }
       ],
       "lan_audit": "confirmed-x11-display",
-      "lan_evidence_url": "3Dc has a network option that opens the other player display over X11; this is remote X display, not a native LAN game session, and the project has been inactive since 2000.",
+      "lan_evidence_url": "https://packages.debian.org/sid/3dchess",
       "decision": "excluded-stale-non-game-network",
-      "notes": "https://packages.debian.org/sid/3dchess"
+      "notes": "3Dc has a network option that opens the other player display over X11; this is remote X display, not a native LAN game session, and the project has been inactive since 2000."
     },
     {
       "title": "4D Maze Game",
@@ -133857,9 +133857,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "4D Maze Game is a single-player maze puzzle and has been inactive since 2008.",
+      "lan_evidence_url": "http://www.urticator.net/maze",
       "decision": "excluded-inactive-single-player",
-      "notes": "http://www.urticator.net/maze"
+      "notes": "4D Maze Game is a single-player maze puzzle and has been inactive since 2008."
     },
     {
       "title": "4D-TRIS",
@@ -133914,9 +133914,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "4D-TRIS is a single-player 4D Tetris puzzle; its SourceForge project is inactive.",
+      "lan_evidence_url": "https://sourceforge.net/projects/dtris/",
       "decision": "excluded-inactive-single-player",
-      "notes": "https://sourceforge.net/projects/dtris/"
+      "notes": "4D-TRIS is a single-player 4D Tetris puzzle; its SourceForge project is inactive."
     },
     {
       "title": "54321",
@@ -133943,9 +133943,9 @@
         }
       ],
       "lan_audit": "no-network",
-      "lan_evidence_url": "54321 is a single-player collection of five multidimensional puzzle games.",
+      "lan_evidence_url": "http://old.nklein.com/products/54321/",
       "decision": "excluded-single-player",
-      "notes": "http://old.nklein.com/products/54321/"
+      "notes": "54321 is a single-player collection of five multidimensional puzzle games."
     }
   ]
 }
