@@ -11209,10 +11209,10 @@
           "url": "../developers/D.html#daniel_bengtsson"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/Zitrax/brainblast",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project describes a memory puzzle in which a player memorizes and rebuilds a pattern. Its README provides build instructions but documents no multiplayer, network, or LAN mode. The repository has no releases and OSGL marks it inactive since 2018."
     },
     {
       "title": "bratwurst",
