@@ -73406,10 +73406,10 @@
           "url": "../developers/X.html#xaroth"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-reimplementation-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/OpenDUNE/OpenDUNE",
+      "decision": "exclude-no-lan-mode",
+      "notes": "OpenDUNE is a Dune II reimplementation; official project materials describe the game and platform support but do not document network multiplayer. No LAN mode is confirmed."
     },
     {
       "title": "OpenDungeons",
