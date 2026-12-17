@@ -85529,10 +85529,10 @@
           "url": "https://github.com/moechofe/lowresnx-poink.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-documented",
+      "lan_evidence_url": "https://github.com/moechofe/lowresnx-poink",
+      "decision": "exclude",
+      "notes": "The official project is a single-player Breakout-style arcade game; its documentation does not describe multiplayer or networking."
     },
     {
       "title": "Point & Hit",
