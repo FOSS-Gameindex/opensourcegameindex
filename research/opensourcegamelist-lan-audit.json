@@ -38592,10 +38592,10 @@
           "url": "../developers/W.html#wouter_wijsman"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "No. The project is a single-player match-three puzzle game; its current documentation lists Timetrial and Endless modes and contains no multiplayer or LAN mode.",
+      "lan_evidence_url": "https://github.com/JoseTomasTocino/freegemas",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is actively maintained and cross-platform, but it does not offer multiplayer."
     },
     {
       "title": "freegish",
