@@ -125599,10 +125599,10 @@
           "url": "../developers/M.html#matias_olivera"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://warriorjs.com/",
+      "decision": "excluded-no-lan",
+      "notes": "WarriorJS ist ein browserbasiertes Programmier-/Puzzle-Einzelspiel, in dem man KI-Steuerung durch Code lernt. Kein LAN-Modus."
     },
     {
       "title": "Warzone 2100",
