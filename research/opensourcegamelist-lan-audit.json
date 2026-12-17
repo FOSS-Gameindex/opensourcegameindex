@@ -90342,10 +90342,10 @@
           "url": "../developers/P.html#pierre-eric_pelloux-prayer"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-runner-stale",
+      "lan_evidence_url": "https://github.com/SoupeauCaillou/recursive-runner",
+      "decision": "exclude-maintenance-stale",
+      "notes": "Recursive Runner is a free runner game; the project README documents builds and platforms but no multiplayer. The OSGL entry marks it inactive since 2017."
     },
     {
       "title": "Red Eclipse",
