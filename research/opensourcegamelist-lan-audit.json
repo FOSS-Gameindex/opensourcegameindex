@@ -42404,10 +42404,10 @@
           "url": "../developers/P.html#paulotten"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player roguelike RPG; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://gearheadrpg.com/wp/downloads/; https://github.com/jwvhewitt/gearhead-1/releases",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official site identifies GearHead Caramel as the newest series title and links GearHead 1 and GearHead 2 downloads; the GearHead 1 release notes describe solo RPG content and controls, with no multiplayer/network mode. Development is active, but there is no LAN mode to catalog."
     },
     {
       "title": "GearHead 2",
