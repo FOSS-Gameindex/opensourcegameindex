@@ -61934,10 +61934,10 @@
           "url": "../developers/G.html#graeme_mccutcheon"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-browser-city-simulator; no-multiplayer-or-network-mode",
+      "lan_evidence_url": "https://www.graememcc.co.uk/micropolisJS/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official live game offers a solo city simulator with local save/load and map generation. Its feature set and interface document no multiplayer, networking or shared-city mode. Excluded."
     },
     {
       "title": "Microracers",
