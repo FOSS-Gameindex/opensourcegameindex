@@ -93188,10 +93188,10 @@
           "url": "../developers/T.html#tamas_hamor"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/h4mu/rott94",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "Rott94 is a Rise of the Triad source port, but its current project documentation does not confirm functioning LAN/network multiplayer. Original game support cannot be assumed to work in this port."
     },
     {
       "title": "rottexpr",
