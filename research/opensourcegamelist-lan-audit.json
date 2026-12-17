@@ -11416,10 +11416,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/ufrshubham/Brick-Buster",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The creator describes Brick Buster as a simple 2D breakout game and the README contains no multiplayer or networking feature. No LAN mode is documented. OSGL marks the project inactive since 2021."
     },
     {
       "title": "Brickbyte",
