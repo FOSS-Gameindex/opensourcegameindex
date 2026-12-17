@@ -69371,10 +69371,10 @@
           "url": "../developers/R.html#rhys_rustad-elliott"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/GunshipPenguin/open_flood",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "Open Flood is a single-player Android flood-fill puzzle. The project description and F-Droid listing document no multiplayer or LAN mode. Its upstream code has been inactive since 2018. Excluded."
     },
     {
       "title": "Open Fodder",
