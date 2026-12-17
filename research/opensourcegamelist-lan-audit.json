@@ -48776,10 +48776,10 @@
           "url": "../developers/B.html#bill_kendrick"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://newbreedsoftware.com/icbm3d/features/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The developer’s features page identifies ICBM3D as a 1-player action game. The Linux Game Tome explicitly marks multiplayer and network play as unavailable. OSGL lists the project as beta and inactive since 1998; the last release was version 0.4 in 1998. It does not qualify for the actively maintained LAN catalog."
     },
     {
       "title": "Ice Breaker",
