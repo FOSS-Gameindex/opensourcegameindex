@@ -55745,10 +55745,10 @@
           "url": "../developers/S.html#stephen_ostermiller"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified-solo-game-no-network-mode",
+      "lan_evidence_url": "https://ladder.ostermiller.org/instructions.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The current official site describes Ladder as an ASCII arcade game and the instructions describe one lad controlled by a single set of keys; no multiplayer or network mode is documented. The current source repository has Java and JavaScript versions and ongoing recent maintenance, so OSGL's 'inactive since 2020' label is stale. Excluded because it has no LAN multiplayer."
     },
     {
       "title": "LambdaRogue: The Book of Stars",
