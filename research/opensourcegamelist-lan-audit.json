@@ -52426,10 +52426,10 @@
           "url": "../developers/M.html#martin"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/sandsmark/kart#readme",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The repository describes a 2015 AI programming competition prototype; its control interface connects to a server at localhost:31337 for local AI clients. It does not document a LAN multiplayer mode for players, and OSGL marks the project inactive since 2015, so it does not meet the active-maintenance criterion."
     },
     {
       "title": "KAtomic",
