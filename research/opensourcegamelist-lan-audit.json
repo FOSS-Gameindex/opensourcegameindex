@@ -81486,10 +81486,10 @@
           "url": "../developers/0.html#e074e09b"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-multiplayer-lan-unconfirmed",
+      "lan_evidence_url": "https://osu.ppy.sh/home",
+      "decision": "excluded-lan-unconfirmed",
+      "notes": "osu! bietet Online-Mehrspieler über seinen Netzwerkdienst. Die offiziellen Spiel- und Downloadseiten belegen keinen LAN-Modus oder lokalen Spielserver."
     },
     {
       "title": "Other-Life",
