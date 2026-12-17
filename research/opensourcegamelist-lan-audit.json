@@ -17468,10 +17468,10 @@
           "url": "../developers/S.html#sam_hocevar"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-arcade-shooter-no-multiplayer",
+      "lan_evidence_url": "https://chromium-bsu.sourceforge.io/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official project describes an arcade-style single-player shoot-em-up and documents keyboard/mouse control; no network or LAN multiplayer feature is listed. Exclude."
     },
     {
       "title": "Chronoshift",
