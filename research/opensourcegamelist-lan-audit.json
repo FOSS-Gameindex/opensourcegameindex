@@ -55801,10 +55801,10 @@
           "url": "../developers/M.html#mario_donick"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-multiplayer-documented;last-update-2016",
+      "lan_evidence_url": "https://sourceforge.net/projects/lambdarogue/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "SourceForge describes LambdaRogue as a roguelike RPG and lists its last update as 2016-01-13. The project summary and available SourceForge page do not document multiplayer or network play. OSGL marks it inactive since 2012, and the listed Codeberg mirror was inaccessible during review. Excluded because LAN multiplayer is not evidenced and the project is inactive."
     },
     {
       "title": "Land of Fire",
