@@ -52520,10 +52520,10 @@
           "url": "../developers/J.html#jens_hoefkens"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://carta.tech/man/kbackgammon/6",
+      "decision": "excluded-no-lan",
+      "notes": "KBackgammon supports opponent play online through the First Internet Backgammon Server (FIBS), a public internet service; no self-hosted or local-network mode is documented. OSGL marks the KDE 3.5.10 application inactive since 2008, so it is also no longer actively maintained."
     },
     {
       "title": "KBlackBox",
