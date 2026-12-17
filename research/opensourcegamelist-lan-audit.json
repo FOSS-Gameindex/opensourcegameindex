@@ -108296,10 +108296,10 @@
           "url": "../developers/C.html#carrutstick"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-play-documented-in-inactive-project",
+      "lan_evidence_url": "https://github.com/apsillers/Taggem",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Taggem is an inactive browser word game; the project documents no network or LAN multiplayer."
     },
     {
       "title": "Taisei Project",
