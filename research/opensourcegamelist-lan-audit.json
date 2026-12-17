@@ -50994,10 +50994,10 @@
           "url": "../developers/A.html#alex_henry"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-current-multiplayer-or-LAN-mode-documented",
+      "lan_evidence_url": "https://github.com/tukkek/javelin/releases",
+      "decision": "excluded-no-LAN",
+      "notes": "Javelin is a party-based strategic roguelike with AI opponents. OSGL's 'inactive since 2016' label is stale: the official repository carries a 2026 copyright notice and its latest listed 1.7 beta release includes recent feature and bug-fix notes. Those current release notes document no multiplayer or LAN mode. The project's older official site describes Internet multiplayer only as a future 3.0 goal, not an available feature. No LAN feature is documented or evidenced, so the game is excluded. GPL-2.0 code; game data also uses OGL material."
     },
     {
       "title": "Jazz² Resurrection",
