@@ -28128,10 +28128,10 @@
           "url": "../developers/M.html#mike_bachmann"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "incomplete-single-player-prototype-no-network-mode",
+      "lan_evidence_url": "https://github.com/Serioussam24/Duck-Rehunt",
+      "decision": "excluded-incomplete",
+      "notes": "The official GitHub README describes an incomplete Duck Hunt recreation with broken scoring and no victory condition, and it documents no multiplayer or LAN mode. It is an old Python 2.6/Pygame 1.9.1 prototype; the README also says most graphics are Nintendo property, so the media/game-content provenance is not catalog-ready. Excluded as incomplete and non-LAN."
     },
     {
       "title": "Duckmaze",
