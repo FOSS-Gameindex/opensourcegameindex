@@ -46577,10 +46577,10 @@
           "url": "../developers/F.html#francois_bissey"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player isometric puzzle adventure; no multiplayer or LAN mode is documented in the project README or official game description.",
+      "lan_evidence_url": "https://github.com/dougmencken/HeadOverHeels; https://hoh.helmantika.com/en/",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The remake describes Head and Heels as two playable characters in a single-player puzzle adventure; the project README and linked game description provide no network or multiplayer mode. The repository shows ongoing activity, but the absence of LAN multiplayer excludes it from OSGI."
     },
     {
       "title": "Heart of the Alien",
