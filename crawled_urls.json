@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T05:13:03Z",
+  "generated_at_utc": "2026-12-17T00:00:00Z",
   "urls": [
     "http://a-nikolaev.github.io/curseofwar/",
     "http://abagames.sakura.ne.jp/16/consomaton/",
@@ -2346,6 +2346,11 @@
     "https://github.com/tgstation/tgui/blob/master/README.md",
     "https://github.com/the3dfxdude/7kaa.git",
     "https://github.com/the3dfxdude/7kaa/releases",
+    "https://github.com/theZiz/hase",
+    "https://github.com/theZiz/hase/blob/master/hase_readme.txt",
+    "https://github.com/theZiz/hase/blob/master/server.md",
+    "https://github.com/theZiz/hase/blob/master/src/client.c",
+    "https://github.com/theZiz/hase/blob/master/src/lobby.c",
     "https://github.com/themanaworld/tmwa.git",
     "https://github.com/themuffinator/dm-engine",
     "https://github.com/themuffinator/dm-engine/releases",
@@ -2705,6 +2710,7 @@
     "https://libregamewiki.org/GalaxyMage",
     "https://libregamewiki.org/Gilbert_and_the_doors",
     "https://libregamewiki.org/Harris",
+    "https://libregamewiki.org/Hase",
     "https://libregamewiki.org/List_of_games",
     "https://libregamewiki.org/Puzzle_games",
     "https://linuxconsulting.ro/openpanzer/index.html",
@@ -2870,6 +2876,7 @@
     "https://openhub.net/p/asc-hq",
     "https://openhub.net/p/catchchallenger",
     "https://openhub.net/p/deliantra_client",
+    "https://openhub.net/p/hase",
     "https://openhub.net/p/space-nerds-in-space",
     "https://openhv.net",
     "https://openjdk.org/",
@@ -3995,6 +4002,7 @@
     "https://trilarion.github.io/opensourcegames/games/H.html#harmony_blocks",
     "https://trilarion.github.io/opensourcegames/games/H.html#harris",
     "https://trilarion.github.io/opensourcegames/games/H.html#harvest_moon_2_0",
+    "https://trilarion.github.io/opensourcegames/games/H.html#hase",
     "https://trilarion.github.io/opensourcegames/games/H.html#hexwar",
     "https://trilarion.github.io/opensourcegames/games/I.html",
     "https://trilarion.github.io/opensourcegames/games/I.html#ilarion",
@@ -4843,6 +4851,7 @@
     "https://zero-k.info/Download",
     "https://zippy-egoboo.sourceforge.net/manual.htm",
     "https://zippy-egoboo.sourceforge.net/what_is_egoboo.htm",
+    "https://ziz.gp2x.de/hase/index.htm",
     "https://zone.com.do/allegiance/downloads.asp",
     "https://zzone.lewe.com/zed-online-game/"
   ]

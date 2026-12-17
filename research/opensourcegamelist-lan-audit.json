@@ -46508,10 +46508,10 @@
           "url": "../developers/T.html#theziz"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Network multiplayer is implemented through a configurable Hase web server and IRC; the web server can be self-hosted, so LAN use is technically feasible if the required services are hosted locally, but no dedicated LAN flow is documented.",
+      "lan_evidence_url": "https://ziz.gp2x.de/hase/index.htm; https://github.com/theZiz/hase/blob/master/server.md; https://github.com/theZiz/hase",
+      "decision": "excluded-lan-capable-inactive",
+      "notes": "The official site explicitly lists network play, including mixed network and hotseat play. The server guide explains how to self-host the PHP/MySQL service and configure clients to use it; the same guide defaults to an external IRC server, so a fully local setup also needs a locally reachable IRC service. LAN play is feasible with local infrastructure but is not presented as a dedicated LAN mode. The official download page lists version 1.6.8 updated 2020-08-07, and the repository has no sustained recent maintenance. Excluded under OSGI’s active-maintenance criterion."
     },
     {
       "title": "Head over Heels",
