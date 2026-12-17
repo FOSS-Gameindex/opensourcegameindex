@@ -67164,10 +67164,10 @@
           "url": "../developers/J.html#jason_nunn"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://night-hawk.sourceforge.io/",
+      "decision": "excluded-no-multiplayer-and-inactive",
+      "notes": "Nighthawk is a single-player Paradroid-inspired action game about clearing levels of enemy droids. No multiplayer or LAN mode is documented in the project description or manuals. SourceForge last updated the project in 2020; its GitHub mirror has no commits after 2020 despite the README still mentioning a 4.1 development version. Not a current maintained LAN title."
     },
     {
       "title": "Nikki and the Robots",
