@@ -1,0 +1,73 @@
+{
+  "game_id": "sonic-robo-blast-2",
+  "title": "Sonic Robo Blast 2",
+  "description": {
+    "de": "Ein quelloffenes 3D-Jump-'n'-Run mit kooperativen, Renn- und Kampfmodi. Netzwerkpartien unterstützen bis zu 32 Spieler und lassen sich im LAN hosten.",
+    "en": "An open-source 3D platform game with cooperative, race, and battle modes. Network games support up to 32 players and can be hosted on a LAN.",
+    "fr": "Un jeu de plateforme 3D open source avec des modes coopératif, course et combat. Les parties en réseau accueillent jusqu'à 32 joueurs et peuvent être hébergées sur un réseau local."
+  },
+  "publisher": "Sonic Team Junior",
+  "release_year": 1998,
+  "genre": "Platformer",
+  "lan_supported": true,
+  "max_players": "32",
+  "runtime_support": [
+    "native",
+    "wine"
+  ],
+  "website_url": "https://www.srb2.org/",
+  "community_url": "https://wiki.srb2.org/wiki/Multiplayer",
+  "download_url": "https://www.srb2.org/download/",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/S.html#sonic_robo_blast_2",
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://www.srb2.org/"
+    },
+    {
+      "label": "Downloads",
+      "url": "https://www.srb2.org/download/"
+    },
+    {
+      "label": "LAN and multiplayer guide",
+      "url": "https://wiki.srb2.org/wiki/Multiplayer"
+    },
+    {
+      "label": "Source (GPL-2.0)",
+      "url": "https://github.com/STJr/SRB2"
+    },
+    {
+      "label": "Open Source Game List",
+      "url": "https://trilarion.github.io/opensourcegames/games/S.html#sonic_robo_blast_2"
+    }
+  ],
+  "category": "Platform",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}
