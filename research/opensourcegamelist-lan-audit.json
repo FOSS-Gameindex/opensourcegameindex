@@ -11545,10 +11545,10 @@
           "url": "../developers/W.html#whoopsie"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.bridgecommand.co.uk/Doc/Current/multiplayer.html",
+      "decision": "added",
+      "notes": "Official documentation confirms multiplayer for users on a single wired or wireless network: run a multiplayer hub, connect Bridge Command clients by hostname/IP, and use UDP port 18304 by default. The official site reported version 5.11.0 in July 2026 and says the project is under continual development. Maximum player count is scenario-dependent and not specified. No media added because ship-model and image reuse rights are restricted."
     },
     {
       "title": "Brikx",
