@@ -126732,10 +126732,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-no-network-mode",
+      "lan_evidence_url": "https://wl.lariennalibrary.com/index.php?n=Main.Download",
+      "decision": "excluded-single-player",
+      "notes": "The project describes a Wizardry remake; its game listing specifies one player, and the project is halted."
     },
     {
       "title": "Wizards Magic",
