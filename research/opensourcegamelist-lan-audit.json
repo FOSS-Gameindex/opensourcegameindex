@@ -75004,10 +75004,10 @@
           "url": "../developers/T.html#taryn"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://www.moddb.com/mods/openkrush",
+      "decision": "added",
+      "notes": "The project-authored ModDB milestone says this release focuses on online and LAN gameplay and describes multiplayer as its current focus. The official GitHub releases page shows a playtest released 2026-12-11, confirming current maintenance. It is an early alpha OpenRA mod, not standalone, and requires a legal KKND or KKND Xtreme installation for game assets."
     },
     {
       "title": "OpenLara",
