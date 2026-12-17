@@ -108067,10 +108067,10 @@
           "url": "../developers/M.html#matthew_d_steele"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-narrative-puzzle",
+      "lan_evidence_url": "https://web.archive.org/web/20210506000028/https://mdsteele.games/syzygy/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "System Syzygy is a narrative puzzle adventure for one player; no network or LAN mode is documented."
     },
     {
       "title": "T-Bots",
