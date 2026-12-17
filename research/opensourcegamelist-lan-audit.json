@@ -68762,10 +68762,10 @@
           "url": "../developers/N.html#nina_satragno"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/movitto/omega",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Omega is an AGPL-3.0 universe simulator with player-controlled ships and a client-server architecture. Its documentation explains how to run omega-server locally and configure clients to connect over TCP/IP, so it can be self-hosted for play on a LAN. However, the latest upstream code commit is dated 2015-01-03, so active maintenance is not verified despite OSGL’s “active” label. LAN-capable in principle, but excluded from new OSGI entries as stale."
     },
     {
       "title": "Omnispeak",
