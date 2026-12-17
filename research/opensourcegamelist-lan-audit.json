@@ -22861,10 +22861,10 @@
           "url": "../developers/X.html#xjdhdr"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "official-game-single-player-community-coop-fork-has-lan",
+      "lan_evidence_url": "https://github.com/Interkarma/daggerfall-unity",
+      "decision": "excluded-no-multiplayer-in-base-game",
+      "notes": "The OSGL-listed official Daggerfall Unity project is a single-player recreation; its official README describes the game and required free Daggerfall assets but no multiplayer. A separate community fork, Daggerfall Unity Co-op, is based on DFU 1.1.1 and adds KCP direct LAN play, but that is a distinct, heavily modified project rather than a mode in the listed official build. Audit the fork separately if OSGI wants community multiplayer variants."
     },
     {
       "title": "Daimonin",
