@@ -44322,10 +44322,10 @@
           "url": "https://en.wikipedia.org/wiki/MIT_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Playable single-player demo; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://github.com/godotengine/tps-demo; https://godotengine.org/asset-library/asset/678",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The official Godot repository presents this as a third-person shooter demo and lists controls for one player, with no network or multiplayer mode. The project is actively maintained and openly licensed, but it is a technology/demo project without LAN gameplay."
     },
     {
       "title": "Gods Deluxe",
