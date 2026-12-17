@@ -87860,10 +87860,10 @@
           "url": "../developers/G.html#gino"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-breakout-clone-stale",
+      "lan_evidence_url": "https://sourceforge.net/projects/pybreak360/",
+      "decision": "exclude",
+      "notes": "PyBreak360 is an Arkanoid/Breakout-style solo game. The SourceForge project is inactive since 2015 and no multiplayer mode is documented."
     },
     {
       "title": "PyChess",
