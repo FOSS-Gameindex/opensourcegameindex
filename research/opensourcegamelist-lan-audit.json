@@ -27655,10 +27655,10 @@
           "url": "https://codeberg.org/osgames/dragon-hunt.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-rpg-no-network-mode-documented",
+      "lan_evidence_url": "https://emhsoft.com/dh.html",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official page presents Dragon Hunt as a traditional RPG and documents a GPL source release, but no multiplayer or network mode. Its latest listed release is version 3.56 from 2007; the source's Savannah CVS project is also the historical development route. Excluded as both non-LAN and inactive."
     },
     {
       "title": "dRally",
