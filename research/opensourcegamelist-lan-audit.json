@@ -21019,10 +21019,10 @@
           "url": "../developers/B.html#bob_winckelmans"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://sourceforge.net/projects/critterding/",
+      "decision": "exclude",
+      "notes": "Critterding is an evolving artificial-life simulation in a 3D “Petri dish,” not a multiplayer game; its documentation records no multiplayer or network play. SourceForge lists the last update as 2013, consistent with the OSGL inactive status."
     },
     {
       "title": "Cro-Mag Rally",
