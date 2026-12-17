@@ -28087,10 +28087,10 @@
           "url": "../developers/S.html#simon_larsen"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-same-device-only",
+      "lan_evidence_url": "https://tangramgames.dk/games/duckmarines/",
+      "decision": "excluded-local-only",
+      "notes": "The official Tangram Games page describes Duck Marines as recreating ChuChu Rocket's local multiplayer, with each player using local keyboard, mouse, or controller input. A browser port's help page explicitly says multiplayer is local to the same device. No LAN/network mode is documented. Excluded from the LAN catalog."
     },
     {
       "title": "Duck Rehunt",
