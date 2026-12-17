@@ -58040,10 +58040,10 @@
           "url": "https://github.com/2point21/lba2-classic.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-multiplayer-in-current-engine",
+      "lan_evidence_url": "https://github.com/LBALab/lba2-classic-community",
+      "decision": "excluded-no-multiplayer;proprietary-assets-required",
+      "notes": "The actively maintained community port reproduces the original single-player LBA2 engine. Its README, platform documentation, and source describe no multiplayer or networking; the original game was single-player. The engine is GPL-2.0, but requires a legitimate LBA2 copy because retail game assets are not included. Active engine project, but not a LAN game."
     },
     {
       "title": "Lix",
