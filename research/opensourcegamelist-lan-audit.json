@@ -74161,10 +74161,10 @@
           "url": "../developers/A.html#anton_gerdelan"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-racing-remake-inactive",
+      "lan_evidence_url": "https://antongerdelan.net/blog/formatted/2014_12_10_test_drive.html",
+      "decision": "exclude-no-lan-and-inactive",
+      "notes": "The OpenGL Test Drive Remake is a small, inactive, single-player driving project. Its official development write-up documents no multiplayer or LAN functionality."
     },
     {
       "title": "Openglad",
