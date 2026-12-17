@@ -13011,10 +13011,10 @@
           "url": "../developers/Y.html#yotsuya_san"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-direct-lan-server-client-1v1",
+      "lan_evidence_url": "https://cannonsmash.sourceforge.net/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The official manual explicitly documents LAN play between two PCs: one hosts as server and the other connects as client. It is an open-source GPL-2.0 3D table-tennis game, but the official page records its last update/release as 2003-11-23 (version 0.6.6); SourceForge shows no more recent project development. Excluded because active maintenance cannot be verified."
     },
     {
       "title": "Cannonball",
