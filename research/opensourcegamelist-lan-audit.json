@@ -34405,10 +34405,10 @@
           "url": "https://github.com/Vakarias/farcolony.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-evidence; inactive-abandoned-project",
+      "lan_evidence_url": "https://github.com/Vakarias/farcolony",
+      "decision": "excluded-inactive-lan-unconfirmed",
+      "notes": "The legacy Google Code project is inactive. The available mirror is a code-only repository with no multiplayer instructions or network-mode documentation; searches for the listed historical title did not establish LAN play. Excluded as inactive and unconfirmed."
     },
     {
       "title": "Faur",
