@@ -63392,10 +63392,10 @@
           "url": "../developers/S.html#stephen_brennan"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-command-line-minesweeper; no-multiplayer-or-network-mode",
+      "lan_evidence_url": "https://github.com/brenns10/minesweeper",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The upstream README describes a command-line Minesweeper game in C with individual dig/flag/reveal commands. No multiplayer or networking feature is documented. Excluded."
     },
     {
       "title": "minesweeper-rs",
