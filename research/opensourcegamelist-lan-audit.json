@@ -95366,10 +95366,10 @@
           "url": "../developers/Q.html#quinton_reeves"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://sourceforge.net/projects/sdl-ball/files/sdl-ball/",
+      "decision": "excluded-no-lan",
+      "notes": "SDL-Ball is a solo brick-breaking game; project data and the historical gameplay record document no multiplayer or network play. Last release/update was 2020."
     },
     {
       "title": "SDLPoP",
