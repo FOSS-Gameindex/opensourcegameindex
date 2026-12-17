@@ -79750,10 +79750,10 @@
           "url": "../developers/H.html#hardlyacoolperson"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/Evilpersonwithnosoul/OpenYandere",
+      "decision": "excluded-no-multiplayer",
+      "notes": "OpenYandere ist eine unvollständige Neuimplementierung von Yandere Simulator als Einzelspielertitel. Die offizielle Quelle dokumentiert keine Netzwerk- oder LAN-Funktion."
     },
     {
       "title": "Operation Citadel",
