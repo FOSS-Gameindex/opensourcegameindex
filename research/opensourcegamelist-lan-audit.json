@@ -106945,10 +106945,10 @@
           "url": "../developers/A.html#ant"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-puzzle-no-network-mode",
+      "lan_evidence_url": "https://github.com/ant512/SuperFoulEgg",
+      "decision": "excluded-no-multiplayer",
+      "notes": "SuperFoulEgg is a Puyo Puyo-style puzzle game; project documentation does not describe LAN multiplayer."
     },
     {
       "title": "SuperTux",
