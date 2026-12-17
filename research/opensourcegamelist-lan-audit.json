@@ -56075,10 +56075,10 @@
           "url": "../developers/J.html#jim_kindley"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-solo-puzzle-web-features-not-multiplayer",
+      "lan_evidence_url": "https://laser-tank.com/game.html",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The official download page identifies LaserTank 4.1.2 as the latest original release (2005) and describes its browser version's online features as level sharing and high scores, not multiplayer gameplay. The historical source mirror is archived. No LAN or network multiplayer mode is documented; excluded as an inactive single-player puzzle game."
     },
     {
       "title": "LastTry",
