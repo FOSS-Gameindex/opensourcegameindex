@@ -41636,10 +41636,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "same-project-alias-of-fte-quakeworld; LAN-compatible",
+      "lan_evidence_url": "https://www.fteqw.org/; https://github.com/fte-team/fteqw",
+      "decision": "excluded-source-already-crawled",
+      "notes": "FTEQW is an alternate listing name for the same FTE QuakeWorld engine/client, with the same official site, source repository, and downloads. The FTE QuakeWorld entry has already been audited and added, so this duplicate listing is not added separately."
     },
     {
       "title": "Fujo",
