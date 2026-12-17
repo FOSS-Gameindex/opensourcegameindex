@@ -23577,10 +23577,10 @@
           "url": "../developers/S.html#stratege"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "incomplete browser remake; no multiplayer mode documented",
+      "lan_evidence_url": "https://github.com/darkf/darkfo",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes DarkFO as an incomplete browser-based reimplementation of Fallout 2, with major functionality still missing. Its README and source project overview document no multiplayer or LAN mode. GitHub marks the repository archived since 2020; OSGL reports it inactive since 2019."
     },
     {
       "title": "Data Storm",
