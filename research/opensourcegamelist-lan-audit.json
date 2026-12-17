@@ -34160,10 +34160,10 @@
           "url": "https://code.google.com/archive/p/fallenspire/source/default/source"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-mode-found; abandoned-2009-game",
+      "lan_evidence_url": "https://github.com/BGCX067/fallenspire-svn-to-git",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The available project/archive materials identify Fallen Spire as an unfinished GPL-3 single-player RPG. No multiplayer or networking mode is documented. The only GitHub mirror contains a single imported commit and provides no evidence of ongoing maintenance."
     },
     {
       "title": "Falling Time",
