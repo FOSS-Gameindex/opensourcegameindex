@@ -126570,10 +126570,10 @@
           "url": "../developers/C.html#camongrel"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/CAMongrel/WinWar",
+      "decision": "excluded-stale",
+      "notes": "Official repository is archived and the project is no longer maintained; no current LAN mode verified."
     },
     {
       "title": "Witch Blast",
