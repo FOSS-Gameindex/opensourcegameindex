@@ -57924,10 +57924,10 @@
           "url": "../developers/X.html#xenris"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-local-wifi-host-client-up-to-six-players",
+      "lan_evidence_url": "https://xenris-liquidwars.andro.io/de",
+      "decision": "excluded-lan-capable-but-inactive-provenance-review-needed",
+      "notes": "The listed Android remake supports multiplayer over local Wi-Fi for up to six players; source code includes host/client activities and reports the shared SSID and host IP. The current repository’s latest code commit is 2025-08-19, and F-Droid’s latest listed app version (1.43) was added 2024-10-01, with Android 8+ required. Not sufficiently active for a new entry as of 2026-12. License metadata conflicts: F-Droid says GPL-3-or-later while the linked GitHub repository declares MIT; resolve provenance before cataloging."
     },
     {
       "title": "Little Big Adventure 1 - Engine source code",
