@@ -44955,10 +44955,10 @@
           "url": "../developers/L.html#las30"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player platform game; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://hcsoftware.sourceforge.net/gravitation/",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The linked project is Jason Rohrer’s Gravitation (version 3, 2008), an eight-minute single-player platform game with one set of movement/jump controls. The official page documents no multiplayer or network play. It is public domain but has not been updated since 2008. Excluded because it has no LAN multiplayer and is inactive."
     },
     {
       "title": "Gravity Defied",
