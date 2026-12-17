@@ -23725,10 +23725,10 @@
           "url": "https://github.com/iamCode/Dawn.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "2D fantasy RPG; no multiplayer mode documented",
+      "lan_evidence_url": "https://github.com/iamCode/Dawn",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official repository describes Dawn as a 2D RPG and documents local controls and gameplay only. Neither its README nor project wiki describes multiplayer or LAN play. The repository has been inactive since 2011 according to OSGL."
     },
     {
       "title": "DDraceNetwork",
