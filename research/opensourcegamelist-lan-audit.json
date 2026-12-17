@@ -72136,10 +72136,10 @@
           "url": "../developers/S.html#sandy"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-multiplayer-documented-engine-reimplementation",
+      "lan_evidence_url": "https://github.com/openblack/openblack",
+      "decision": "exclude-engine-project-no-lan-and-original-game-required",
+      "notes": "The project describes itself as an open-source game engine for playing Black & White (2001), not a standalone game. Its documentation does not describe multiplayer or networking, and it depends on original commercial game files. Exclude from the LAN game catalog."
     },
     {
       "title": "OpenBlok",
