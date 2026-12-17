@@ -106559,10 +106559,10 @@
           "url": "../developers/V.html#victords"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-platformer",
+      "lan_evidence_url": "https://github.com/victords/super-bombinhas",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Super Bombinhas is a single-player platformer; official descriptions list story levels and no multiplayer."
     },
     {
       "title": "Super Mario Bros. X",
