@@ -109257,10 +109257,10 @@
           "url": "https://gitlab.com/m210/TekwarGDX.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-commercial-game-source-port",
+      "lan_evidence_url": "http://m210.duke4.net/",
+      "decision": "excluded-commercial-game-data",
+      "notes": "TekwarGDX is a source port for the commercial TekWar game and requires its proprietary game data; no LAN mode is documented for this OSGL entry."
     },
     {
       "title": "Tenes Empanadas Graciela",
