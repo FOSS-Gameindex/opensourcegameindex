@@ -122391,10 +122391,10 @@
           "url": "../developers/V.html#vegar"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-lan",
+      "lan_evidence_url": "https://github.com/VDrift/vdrift",
+      "decision": "added",
+      "notes": "Das aktuelle offizielle Repository enthält Netzwerk-Client sowie dedizierten Server (ENet) und wurde 2026 weiter gepflegt; mit dem selbst gehosteten Server ist eine direkte Verbindung im LAN möglich. OSGLs Hinweis auf Inaktivität seit 2014 bezieht sich nicht auf den aktuellen Quellcode-Stand."
     },
     {
       "title": "Vector Pinball",
