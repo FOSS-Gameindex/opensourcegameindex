@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T04:58:16Z",
+  "generated_at_utc": "2026-12-17T04:58:44Z",
   "urls": [
     "http://a-nikolaev.github.io/curseofwar/",
     "http://abagames.sakura.ne.jp/16/consomaton/",
@@ -222,6 +222,7 @@
     "https://apps.kde.org/blinken/",
     "https://apps.kde.org/bomber/",
     "https://apps.kde.org/bovo/",
+    "https://apps.kde.org/games/org.kde.granatier/",
     "https://apps.kde.org/gcompris/",
     "https://apps.kde.org/granatier/",
     "https://apps.kde.org/kajongg/",
@@ -650,6 +651,8 @@
     "https://docs.geshl2.com/server/getting-started/requirements/",
     "https://docs.kde.org/?application=bovo",
     "https://docs.kde.org/index.php?language=en&package=granatier",
+    "https://docs.kde.org/stable5/en/granatier/granatier/granatier.pdf#page=13",
+    "https://docs.kde.org/stable5/en/granatier/granatier/granatier.pdf#page=6",
     "https://docs.kde.org/stable5/en/knavalbattle/knavalbattle/index.html",
     "https://docs.kde.org/stable_kf6/en/gcompris/gcompris/gcompris.pdf",
     "https://docs.kde.org/stable_kf6/en/knetwalk/knetwalk/knetwalk.pdf",
@@ -1257,6 +1260,7 @@
     "https://github.com/KDE/atlantik",
     "https://github.com/KDE/blinken",
     "https://github.com/KDE/blinken.git",
+    "https://github.com/KDE/granatier",
     "https://github.com/KDE/kspaceduel",
     "https://github.com/KScl/opentyrian2000",
     "https://github.com/KScl/opentyrian2000/releases",

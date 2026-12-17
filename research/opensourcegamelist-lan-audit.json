@@ -44895,10 +44895,10 @@
           "url": "https://invent.kde.org/games/granatier.git"
         }
       ],
-      "lan_audit": "verified",
-      "lan_evidence_url": "https://apps.kde.org/granatier/",
+      "lan_audit": "Multiplayer is local same-device (up to 5 players); no LAN mode documented",
+      "lan_evidence_url": "https://docs.kde.org/stable5/en/granatier/granatier/granatier.pdf#page=6; https://docs.kde.org/stable5/en/granatier/granatier/granatier.pdf#page=13",
       "decision": "excluded-local-only",
-      "notes": "The KDE project describes Granatier as a Bomberman clone for local play; handbook/game controls are local, and no network mode/server is documented. Current KDE releases exist, but its multiplayer is same-device only."
+      "notes": "The official handbook documents player-specific keyboard controls and selecting participants on one game instance; it does not describe network play. Granatier supports local same-device multiplayer for up to five players, but no LAN mode is documented. The project is actively maintained by KDE; excluded because its multiplayer is local only."
     },
     {
       "title": "Gravitation",
