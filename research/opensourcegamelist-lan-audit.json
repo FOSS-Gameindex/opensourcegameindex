@@ -99200,10 +99200,10 @@
           "url": "../developers/J.html#jean-baptiste_jiba_lamy"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-peer-to-peer-tcp-multiplayer; maintenance-stale",
+      "lan_evidence_url": "https://carta.tech/man/slune",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Slune documents peer-to-peer multiplayer over TCP (default port 36079), including joining a host by address. It is inactive since 2007, so it is LAN-capable but excluded from current OSGI additions."
     },
     {
       "title": "Smash",
