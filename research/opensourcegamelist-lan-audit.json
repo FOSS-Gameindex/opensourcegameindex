@@ -106860,10 +106860,10 @@
           "url": "../developers/S.html#santiago_ontanon"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-arcade-no-network-mode",
+      "lan_evidence_url": "https://web.archive.org/web/20190426224042/http://www.braingames.getput.com/stransball2/default.asp",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Super Transball 2 is a single-player Thrust-style arcade game; its archived official project page documents no multiplayer."
     },
     {
       "title": "Supercars III",
