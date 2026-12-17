@@ -42508,10 +42508,10 @@
           "url": "https://codeberg.org/osgames/gwiz.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Wizardry-style single-player RPG prototype; no multiplayer or LAN mode documented",
+      "lan_evidence_url": "https://www.icculus.org/gwiz/; https://www.icculus.org/gwiz/download.php",
+      "decision": "excluded-no-multiplayer-inactive-incomplete",
+      "notes": "The project page describes Gee Whiz as an homage to classic Wizardry and states in 2004 that the new branch was not yet remotely playable. Its download page warns that pre-0.10 versions may not work and says old downloads were removed; no multiplayer/network mode is documented. OSGL marks it inactive since 2004. Excluded as an incomplete, inactive single-player project."
     },
     {
       "title": "Gem Drop X",
