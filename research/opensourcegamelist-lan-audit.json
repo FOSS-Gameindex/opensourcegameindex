@@ -15844,10 +15844,10 @@
           "url": "../developers/R.html#rdmandel"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/CatacombGames/Catacomb3D",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official open-source source repository describes the original Catacomb 3-D source and notes that users must acquire game data separately. No multiplayer or LAN mode is documented. The game is a 1991 single-player title; its source release is archival rather than an actively maintained multiplayer game."
     },
     {
       "title": "CatacombGL",
