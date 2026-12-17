@@ -126528,10 +126528,10 @@
           "url": "../developers/I.html#ingo_ruhnke"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://web.archive.org/web/20131221000058/http://windstille.berlios.de/",
+      "decision": "excluded-stale",
+      "notes": "Windstille ist seit 2017 inaktiv und kein LAN-Mehrspielermodus ist dokumentiert."
     },
     {
       "title": "WinWar",
