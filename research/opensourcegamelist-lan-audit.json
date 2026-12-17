@@ -111861,10 +111861,10 @@
           "url": "../developers/A.html#artur_kot"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-browser-adventure",
+      "lan_evidence_url": "https://github.com/arturkot/the-house-game",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The House is a short single-player point-and-click browser adventure; no multiplayer or network mode is documented."
     },
     {
       "title": "The hunt for the lost rainbow jewels (Jewelhunt)",
