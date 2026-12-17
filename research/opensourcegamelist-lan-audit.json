@@ -112689,10 +112689,10 @@
           "url": "https://en.wikipedia.org/wiki/Make_(software)"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://wiki.starcontrol.com/index.php/Netplay_howto",
+      "decision": "added",
+      "notes": "MegaMod inherits UQM network SuperMelee; the official UQM guide documents peer connection on port 21837 and its changelog fixes netplay. It is current (v0.8.5 released June 2026), cross-platform, and GPL-2.0 code; include it as a distinct actively maintained MegaMod entry."
     },
     {
       "title": "The-Trail",
