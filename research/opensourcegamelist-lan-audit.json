@@ -43658,10 +43658,10 @@
           "url": "../developers/T.html#todd_kirby"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Supports up to 4 local players on one computer; network multiplayer is not supported in the documented release",
+      "lan_evidence_url": "https://happypenguin.yeold.org/games/gltron.html; https://ibiblio.org/pub/Linux/docs/LDP/linuxfocus/English/May2001/article194.shtml",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The documented glTron 0.70 release supports one to four players on the same computer, while contemporary Linux Game Tome data says network play is unavailable and a 2001 review explicitly says multiplayer races over the network are unsupported. OSGL marks the project inactive since 2017. Excluded because it has local multiplayer but no supported LAN mode and is inactive."
     },
     {
       "title": "GLXY",
