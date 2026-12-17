@@ -35434,10 +35434,10 @@
           "url": "../developers/Y.html#yuri_delia"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-score-attack; no-multiplayer-mode",
+      "lan_evidence_url": "https://www.thregr.org/wavexx/software/regame/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The official page describes a solo arcade game with a worldwide high-score table, not networked play between players. The project is inactive (OSGL last activity 2014); its GitLab mirror contains no current maintenance evidence. Not eligible for the LAN catalog."
     },
     {
       "title": "FLTrator",
