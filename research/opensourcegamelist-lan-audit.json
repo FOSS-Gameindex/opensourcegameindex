@@ -11945,10 +11945,10 @@
           "url": "../developers/N.html#neilpa"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-mode-found",
+      "lan_evidence_url": "https://sourceforge.net/projects/brutalchess/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official project description highlights chess against several levels of AI. The available source contains no network or socket implementation, and neither the official project description nor archived home page documents LAN play. The latest SourceForge update was in 2013; excluded because no multiplayer LAN mode is available."
     },
     {
       "title": "BStone",
