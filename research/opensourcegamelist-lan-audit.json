@@ -22139,10 +22139,10 @@
           "url": "../developers/A.html#anton_balashov"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-multiplayer-confirmed-inactive",
+      "lan_evidence_url": "https://a-nikolaev.github.io/curseofwar/",
+      "decision": "excluded-inactive-lan-supported",
+      "notes": "The official documentation confirms LAN-capable client-server play: host with `curseofwar -E 2`, then connect clients by the host IP; default server/client UDP ports are 19140/19150. The GPL-3.0 project has no formal releases and its latest official repository commit is 2021-10-07; OSGL marks it inactive since 2014. Exclude because it is no longer actively maintained, despite LAN support."
     },
     {
       "title": "Curvytron",
