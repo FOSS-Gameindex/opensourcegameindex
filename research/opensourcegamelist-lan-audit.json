@@ -11739,10 +11739,10 @@
           "url": "../developers/J.html#jonadab_the_unsightly_one"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://sites.google.com/site/broguegame/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official game page describes a single-character roguelike quest to descend the dungeon and recover the Amulet of Yendor; no multiplayer mode is documented. The current maintained continuation is Brogue: Community Edition, audited separately."
     },
     {
       "title": "Brogue: Community Edition",
