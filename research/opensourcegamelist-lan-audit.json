@@ -72050,10 +72050,10 @@
           "url": "../developers/S.html#samuel_yuan"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-multiplayer-documented-original-game-required",
+      "lan_evidence_url": "https://github.com/OpenBiohazard2/OpenBiohazard2",
+      "decision": "exclude-no-lan-and-proprietary-original-assets-required",
+      "notes": "The project is an engine reimplementation of Resident Evil 2 and its official setup requires users to supply their own original game data. Project documentation describes a single-player game and provides no LAN or network multiplayer evidence."
     },
     {
       "title": "openblack",
