@@ -18964,10 +18964,10 @@
           "url": "../developers/P.html#peter_kocsis"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "pre-alpha-abandoned-lan-unconfirmed",
+      "lan_evidence_url": "https://sourceforge.net/projects/coltoo/",
+      "decision": "excluded-inactive-lan-unconfirmed",
+      "notes": "The project is a pre-alpha sequel design project last updated in 2013, with files last modified in 2004. There is no verified playable release or LAN multiplayer documentation. Exclude."
     },
     {
       "title": "Colorful",
