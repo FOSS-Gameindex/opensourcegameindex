@@ -38408,10 +38408,10 @@
           "url": "../developers/X.html#xenux"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "No. FreedroidRPG is a single-player action RPG; the official documentation describes a campaign for one player and no network or LAN multiplayer mode.",
+      "lan_evidence_url": "https://www.freedroid.org/download/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project remains maintained and publishes current downloads, but it does not offer a multiplayer mode. Do not confuse it with Freedroid Classic."
     },
     {
       "title": "FrEee",

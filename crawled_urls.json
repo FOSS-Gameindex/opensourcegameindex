@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T03:54:43Z",
+  "generated_at_utc": "2026-12-17T03:55:29Z",
   "urls": [
     "http://a-nikolaev.github.io/curseofwar/",
     "http://abagames.sakura.ne.jp/16/consomaton/",
@@ -2193,6 +2193,7 @@
     "https://gitlab.com/evol/hercules.git",
     "https://gitlab.com/fdroid/fdroiddata/-/blob/master/metadata/com.alaskalinuxuser.criticalvelocity.yml",
     "https://gitlab.com/flightgear/flightgear",
+    "https://gitlab.com/freedroid/freedroid-src",
     "https://gitlab.com/kart-krew-dev/ring-racers",
     "https://gitlab.com/lecarore/breakout71",
     "https://gitlab.com/luckeyproductions/games/AmazingUrho",
@@ -3805,6 +3806,10 @@
     "https://www.freebsdsoftware.org/games/cube.html",
     "https://www.freeciv.org/",
     "https://www.freecol.org/",
+    "https://www.freedroid.org/",
+    "https://www.freedroid.org/download/",
+    "https://www.freedroid.org/news/",
+    "https://www.freedroid.org/player-section/reporting-bugs/",
     "https://www.freeorion.org/",
     "https://www.freeorion.org/download/",
     "https://www.freshports.org/games/afternoonstalker/",
