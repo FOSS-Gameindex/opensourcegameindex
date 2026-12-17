@@ -83609,10 +83609,10 @@
           "url": "../developers/X.html#xaldyz"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-same-device-only; no-network-gameplay-mode",
+      "lan_evidence_url": "http://performous.org/about",
+      "decision": "excluded-local-only",
+      "notes": "Performous supports multiple singers/instruments on one device, but official descriptions do not document a network game mode or LAN matches."
     },
     {
       "title": "Perimeter",
