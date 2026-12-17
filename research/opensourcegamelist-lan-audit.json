@@ -116963,10 +116963,10 @@
           "url": "../developers/X.html#xandru_armesto"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://tuxpaint.org/",
+      "decision": "excluded-not-a-game",
+      "notes": "Tux Paint is an educational drawing program, not a game; network multiplayer is not applicable."
     },
     {
       "title": "Tux Racer",
