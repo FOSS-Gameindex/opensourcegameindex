@@ -53294,10 +53294,10 @@
           "url": "../developers/T.html#thorsten_kohnhorst"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://sourceforge.net/projects/kiki/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The official project and SourceForge describe kiki as a 3D puzzle game mixing Sokoban and Kula-World; no multiplayer or LAN mode is documented. SourceForge lists its last update as 2012-09-17, and OSGL marks the project inactive since 2007."
     },
     {
       "title": "Killbots",
