@@ -51543,10 +51543,10 @@
           "url": "../developers/R.html#robert_thomas"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "self-hosted-lan-server",
+      "lan_evidence_url": "https://github.com/jdmonin/JSettlers2/blob/main/Readme.md",
+      "decision": "excluded-source-already-crawled",
+      "notes": "JSettlers supports LAN play through its self-hosted client/server mode: host a server locally and clients connect by IP/DNS over TCP (default port 8880). The project lists 1–6 players. The GPL-3.0 repository was pushed as recently as 2026-12-12. Not added because the official source repository and its README were already present in crawled_urls.json, which this audit is instructed to exclude."
     },
     {
       "title": "jsFO",
