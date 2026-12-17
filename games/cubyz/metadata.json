@@ -1,0 +1,78 @@
+{
+  "game_id": "cubyz",
+  "title": "Cubyz",
+  "description": {
+    "de": "Aktives quelloffenes Voxel-Sandboxspiel mit prozedural erzeugten Welten, nahezu unbegrenzter Höhe und Tiefe sowie Mehrspieler über Serververbindungen. Für LAN-Partien können Mitspielende direkt zur lokalen IP des Hosts verbinden.",
+    "en": "An actively developed open-source voxel sandbox with procedurally generated worlds, virtually unlimited height and depth, and server-based multiplayer. For LAN play, players can connect directly to the host's local IP address.",
+    "fr": "Jeu bac à sable libre en voxels, activement développé, avec des mondes générés de façon procédurale, une hauteur et une profondeur pratiquement illimitées et un mode multijoueur par serveur. En réseau local, les joueurs peuvent se connecter directement à l'adresse IP locale de l'hôte."
+  },
+  "publisher": "PixelGuys",
+  "release_year": 2018,
+  "genre": "Sandbox",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "https://pixelguys.github.io/Cubyz-Website/",
+  "community_url": "https://discord.com/invite/XtqCRRG",
+  "discord_url": "https://discord.com/invite/XtqCRRG",
+  "download_url": "https://github.com/PixelGuys/Cubyz/releases",
+  "page_url": "https://trilarion.github.io/opensourcegames/games/C.html#cubyz",
+  "media": {
+    "image_url": "https://img.youtube.com/vi/jm_0nRQEn_o/hqdefault.jpg",
+    "image_source_url": "https://www.youtube.com/watch?v=jm_0nRQEn_o",
+    "video_url": "https://www.youtube.com/watch?v=jm_0nRQEn_o",
+    "video_title": "After 6 years... Cubyz 0.0.0 is finally here"
+  },
+  "links": [
+    {
+      "label": "Project website",
+      "url": "https://pixelguys.github.io/Cubyz-Website/"
+    },
+    {
+      "label": "Downloads and releases",
+      "url": "https://github.com/PixelGuys/Cubyz/releases"
+    },
+    {
+      "label": "Source code (GPL-3.0)",
+      "url": "https://github.com/PixelGuys/Cubyz"
+    },
+    {
+      "label": "Community (Discord)",
+      "url": "https://discord.com/invite/XtqCRRG"
+    },
+    {
+      "label": "Multiplayer announcement",
+      "url": "https://www.youtube.com/watch?v=jm_0nRQEn_o"
+    }
+  ],
+  "category": "Sandbox",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {
+    "file": "",
+    "args": []
+  }
+}

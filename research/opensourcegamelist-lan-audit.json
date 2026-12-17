@@ -22013,10 +22013,10 @@
           "url": "../developers/Z.html#zen1th"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "direct-server-multiplayer-lan-address-supported",
+      "lan_evidence_url": "https://github.com/PixelGuys/Cubyz/releases",
+      "decision": "eligible-added-to-osgi",
+      "notes": "The official game has client-server multiplayer. Its launch-era release notes describe direct networking with hole punching or port forwarding; players on the same LAN can connect to the host through its local IP, without public port forwarding. The official YouTube devlog demonstrates the multiplayer feature. The repository is GPL-3.0, supports Windows and Linux, and has current releases (0.4.2, 2026-11-08) and ongoing commits."
     },
     {
       "title": "Cultivation",
