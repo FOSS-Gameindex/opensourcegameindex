@@ -67039,10 +67039,10 @@
           "url": "../developers/S.html#seienabunae"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://sourceforge.net/projects/nexuiz/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The original GPL-2 Nexuiz is a multiplayer FPS with LAN mode, but its latest 2.5.2 release dates to 2013 and development ended after the project split in 2010. The official Xonotic project states that it continued development as the free successor. Excluded as an inactive title; Xonotic is a separate actively maintained candidate and must be evaluated under its own OSGL entry if present."
     },
     {
       "title": "NFSIISE",
