@@ -85757,10 +85757,10 @@
           "url": "../developers/M.html#mateusz_szostak"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "checked-single-player",
+      "lan_evidence_url": "https://f-droid.org/packages/pl.sanszo.pcis/",
+      "decision": "exclude",
+      "notes": "The official F-Droid description explains a solo Android arcade game about bouncing a ball upward; no multiplayer is described."
     },
     {
       "title": "Polis",
