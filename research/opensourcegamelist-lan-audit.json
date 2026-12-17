@@ -98246,10 +98246,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-sokoban-clone",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/S.html#skladnik",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project is a Sokoban clone; no LAN multiplayer mode is documented."
     },
     {
       "title": "Skrupel - Tribute Compilation",
