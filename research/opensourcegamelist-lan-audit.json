@@ -63190,10 +63190,10 @@
           "url": "../developers/B.html#benjamin_kyd"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-multiplayer-or-network-mode-documented; upstream-textures-are-proprietary",
+      "lan_evidence_url": "https://github.com/benkyd/Minecraft",
+      "decision": "excluded-no-multiplayer-and-content-not-open",
+      "notes": "The listed repository is a C++/OpenGL Minecraft clone. Its README documents no multiplayer/networking and explicitly states that textures in resources/textures are Mojang’s copyrighted work. It therefore has neither a verified LAN mode nor clearly open game assets. Excluded."
     },
     {
       "title": "MineCraft-One-Week-Challenge",
