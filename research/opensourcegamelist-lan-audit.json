@@ -27201,10 +27201,10 @@
           "url": "../developers/Z.html#zohar_malamant"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Experimental network multiplayer can connect by IP, but official FAQ calls it highly unstable",
+      "lan_evidence_url": "https://doom64ex.wordpress.com/faq/",
+      "decision": "excluded-multiplayer-unstable-and-stale",
+      "notes": "Doom64 EX has a somewhat functional network mode and a community guide describes hosting/joining by IP (UDP 2342), so it can be attempted over LAN. The project’s own FAQ says multiplayer is highly unstable and not recommended; the listed project has no recent feature development and requires extracting game data from a Doom 64 ROM. Excluded from OSGI."
     },
     {
       "title": "Doomsday Engine",
