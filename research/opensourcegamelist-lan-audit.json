@@ -51448,10 +51448,10 @@
           "url": "../developers/R.html#rhaden"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-network-multiplayer",
+      "lan_evidence_url": "https://sourceforge.net/projects/jquest/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "JQuest is a Java/Swing clone of KDE Konquest. Its archived 2006 source contains local game logic and UI but no network socket/client/server implementation or network mode; no LAN support is documented. SourceForge reports last update 2016-02-16. Excluded from the LAN catalog."
     },
     {
       "title": "JSettlers",
