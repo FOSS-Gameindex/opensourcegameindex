@@ -125171,10 +125171,10 @@
           "url": "../developers/P.html#pierre-alexandre"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://github.com/b3dgs/warcraft-remake",
+      "decision": "excluded-no-lan",
+      "notes": "Warcraft Remake ist ein Warcraft-1-Hommage/Prototyp für Einzelspieler gegen KI; die Projektinformationen führen keinen LAN-Modus auf."
     },
     {
       "title": "Wargamer",
