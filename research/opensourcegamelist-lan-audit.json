@@ -30781,10 +30781,10 @@
           "url": "../developers/M.html#magnus_wolffelt"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-programming-puzzle; no-multiplayer-mode",
+      "lan_evidence_url": "https://github.com/magwo/elevatorsaga",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official site and repository describe a browser programming puzzle where one player writes JavaScript to control elevators. No multiplayer or network mode is documented. The repository README says the project is not actively maintained; exclude from the LAN catalog."
     },
     {
       "title": "EliFUT Android",
