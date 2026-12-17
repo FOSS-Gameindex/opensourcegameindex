@@ -50511,10 +50511,10 @@
           "url": "../developers/T.html#tuukka_virtaperko"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/Attnam/ivan",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The current Attnam continuation presents IVAN as a graphical roguelike and its README, manual links and inspected repository documentation describe no multiplayer or network play. Historical forum posts discuss multiplayer only as a proposed idea, not an implemented mode. The official continuation is actively maintained (GitHub activity through 2026) and released v0.60 in November 2026, but it has no LAN feature. GPL-2.0."
     },
     {
       "title": "Ithaka Board Game",
