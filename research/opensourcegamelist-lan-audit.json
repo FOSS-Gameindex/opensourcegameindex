@@ -132689,10 +132689,10 @@
           "url": "../developers/A.html#andreamonaco"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-self-hosted-lan-server",
+      "lan_evidence_url": "Project README documents a self-hostable server, clients connecting by server IP, and successful LAN testing. It also documents local clients and states that any number of players can join. Current source history shows active 2026 development; GPL-3.0 source and asset credits/licenses are documented. The game is an early prototype.",
+      "decision": "added-zombieland",
+      "notes": "https://github.com/andreamonaco/zombieland"
     },
     {
       "title": "Zone of Control",
