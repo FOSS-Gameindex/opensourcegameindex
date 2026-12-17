@@ -64406,10 +64406,10 @@
           "url": "../developers/D.html#dennis_payne"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Mojotron: Robot Wars is a single-player twin-stick survival shooter; the earlier Mojotron had a two-player mode but its documented multiplayer is local/shared controls, not network or LAN",
+      "lan_evidence_url": "https://identicalsoftware.com/mojotron/",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The project is open-source and has had a modern Linux/X Windows revival, but no network multiplayer mode is documented."
     },
     {
       "title": "Monsters and Mushrooms",
