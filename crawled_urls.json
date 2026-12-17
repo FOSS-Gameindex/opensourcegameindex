@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T02:39:27.554443Z",
+  "generated_at_utc": "2026-12-17T02:39:56.046272Z",
   "urls": [
     "http://a-nikolaev.github.io/curseofwar/",
     "http://abagames.sakura.ne.jp/16/consomaton/",
@@ -3509,6 +3509,10 @@
     "https://trilarion.github.io/opensourcegames/games/D.html#duel_commander",
     "https://sourceforge.net/projects/duelcommander/",
     "https://sourceforge.net/projects/duelcommander/files/",
-    "https://codeberg.org/osgames/duelcommander"
+    "https://codeberg.org/osgames/duelcommander",
+    "https://trilarion.github.io/opensourcegames/games/D.html#duga",
+    "https://github.com/MaxwellSalmon/DUGA/",
+    "https://www.pygame.org/project/3657",
+    "https://itch.io/t/172618/duga-tech-demo-a-raycaster-first-person-shooter"
   ]
 }

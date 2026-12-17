@@ -28267,10 +28267,10 @@
           "url": "../developers/M.html#maxwellsalmon"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "multiplayer-explicitly-discarded",
+      "lan_evidence_url": "https://github.com/MaxwellSalmon/DUGA",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "The project README says its initial local multiplayer goal was discarded; the current DUGA build has no multiplayer mode. The developer's 2017 tech-demo announcement had only described LAN multiplayer as a future plan, not an implemented feature. The repository has been inactive since 2018. Excluded from OSGI."
     },
     {
       "title": "Duke 2 Reconstructed",
