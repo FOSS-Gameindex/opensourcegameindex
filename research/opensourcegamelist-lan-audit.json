@@ -82252,10 +82252,10 @@
           "url": "../developers/0.html#bff70bf0"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://github.com/mumuy/pacman",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Der gelistete HTML5-Pac-Man-Klon ist ein Einzelspielertitel. Es gibt keinen Netzwerk- oder LAN-Modus."
     },
     {
       "title": "pacman-canvas",
