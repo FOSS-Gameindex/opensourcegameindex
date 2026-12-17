@@ -17580,10 +17580,10 @@
           "url": "../developers/P.html#pawel_biernacki"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-maze-game-no-multiplayer",
+      "lan_evidence_url": "https://www.pawelbiernacki.net/software/chrzaszcz/",
+      "decision": "excluded-inactive-no-multiplayer",
+      "notes": "The author describes CHRZĄSZCZ as a maze puzzle game for one player; the page documents no multiplayer feature. It identifies version 0.0.9 from 2013 as the recent release, so exclude."
     },
     {
       "title": "Circus Linux!",
