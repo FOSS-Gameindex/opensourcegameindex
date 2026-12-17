@@ -45140,10 +45140,10 @@
           "url": "../developers/V.html#valerii_malov"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "LAN-capable client/server game; clients connect to a self-hosted server by host IP",
+      "lan_evidence_url": "https://github.com/griefly/griefly; https://github.com/griefly/griefly/blob/master/LICENSE_ASSETS.md",
+      "decision": "excluded-maintenance-stale-and-restricted-assets",
+      "notes": "The official README provides a self-hosted server and lets clients connect directly using an IP address (localhost is the default), so it can be played over a LAN. However, the repository has no recent development (last commit reported around 2019), despite the stale OSGL “beta active” label. Its code is MIT, but its own asset-license file places all sprites, images, sounds, and music under CC-BY-NC-SA. Excluded because active maintenance is not evidenced and the game assets are noncommercial."
     },
     {
       "title": "Grimsonland",
