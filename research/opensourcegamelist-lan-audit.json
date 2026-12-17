@@ -107226,10 +107226,10 @@
           "url": "../developers/Z.html#zwatotem"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "local-multiplayer-only",
+      "lan_evidence_url": "https://www.supertux.org/",
+      "decision": "excluded-local-only",
+      "notes": "The latest SuperTux release adds local multiplayer on one device; no network or LAN play is documented."
     },
     {
       "title": "SuperTux Classic",
