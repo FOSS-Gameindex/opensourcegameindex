@@ -70302,10 +70302,10 @@
           "url": "../developers/P.html#pierre-yves"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/pierreyoda/o2r",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The project is a single-player C++ remake of Rodent’s Revenge. Its official README lists puzzle gameplay, level editing, mods and a launcher, but no network or LAN mode. The author says the unfinished rewrite is incomplete and outdated; the latest beta 0.7 dates to 2010, and SourceForge lists its last update as 2018."
     },
     {
       "title": "Open RSC",
