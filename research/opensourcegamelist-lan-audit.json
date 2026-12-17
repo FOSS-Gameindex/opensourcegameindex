@@ -78481,10 +78481,10 @@
           "url": "../developers/K.html#konstantin_oblaukhov"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-lan-documented",
+      "lan_evidence_url": "https://github.com/ObKo/OpenSR",
+      "decision": "excluded-maintenance-stale",
+      "notes": "OpenSR ist eine Neuimplementierung von Space Rangers 2. Das offizielle Repository wurde 2019 archiviert; ein LAN-Modus ist nicht dokumentiert."
     },
     {
       "title": "OpenSupaplex",
