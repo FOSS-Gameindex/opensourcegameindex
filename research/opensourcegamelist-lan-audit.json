@@ -130097,10 +130097,10 @@
           "url": "../developers/S.html#scott_mcclaugherty"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "incomplete-single-player-remake-no-lan",
+      "lan_evidence_url": "https://github.com/prophile/xsera",
+      "decision": "excluded-incomplete",
+      "notes": "Xsera is an inactive, incomplete remake of the Ares space RTS; the available development build is not playable and no multiplayer mode is documented."
     },
     {
       "title": "XSkat",
