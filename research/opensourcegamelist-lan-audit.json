@@ -57803,10 +57803,10 @@
           "url": "../developers/R.html#ryan_swart"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-network-coop-manual-address-join-local-host-port-10101",
+      "lan_evidence_url": "https://git.code.sf.net/p/lipsofsuna/code",
+      "decision": "excluded-lan-capable-but-inactive",
+      "notes": "Source code implements host and join multiplayer, a configurable server address, a locally hosted server entry, and the default port 10101; players can join a host by LAN IP. SourceForge confirms multiplayer/co-op and dates the last update 2014-06-29; the latest source commit is 2016-08-29. It has LAN-capable multiplayer but is inactive and not eligible for new OSGI content."
     },
     {
       "title": "Liquid War",
