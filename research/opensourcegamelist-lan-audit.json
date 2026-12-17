@@ -119651,10 +119651,10 @@
           "url": "https://github.com/Mukarillo/UnityTetris.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/Mukarillo/UnityTetris",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Unity Tetris is a simple single-player puzzle project; its repository provides no network or LAN mode. It is inactive since 2024."
     },
     {
       "title": "UnityPacmania",
