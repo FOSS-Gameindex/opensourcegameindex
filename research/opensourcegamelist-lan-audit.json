@@ -45381,10 +45381,10 @@
           "url": "../developers/S.html#setrodox"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "LAN, online, one-on-one, and bot matches are explicitly listed on the archived official project site; SourceForge confirms networking capabilities",
+      "lan_evidence_url": "https://a-sf-mirror.github.io/gusanos/; https://sourceforge.net/projects/gusanos/news/",
+      "decision": "excluded-lan-capable-inactive",
+      "notes": "The archived official site explicitly says the game can be played on a LAN, online, one-on-one, and against bots; SourceForge news confirms network support in 0.8. The project is nevertheless inactive: OSGL dates inactivity to 2006 and SourceForge lists its last update as 2013-03-22. LAN-positive, but excluded from OSGI because it is not actively maintained."
     },
     {
       "title": "Gusty's Serpents",
