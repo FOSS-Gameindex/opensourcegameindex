@@ -128533,10 +128533,10 @@
           "url": "../developers/A.html#alexander_lang"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-arcade-game-inactive",
+      "lan_evidence_url": "https://man.freebsd.org/cgi/man.cgi?query=xdigger",
+      "decision": "excluded-no-lan",
+      "notes": "Official Unix manual describes xdigger as a single-player Digger-style arcade game; no multiplayer or networking mode documented. The OSGL entry is inactive since 1999."
     },
     {
       "title": "xDuke",
