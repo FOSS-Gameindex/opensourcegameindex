@@ -20319,10 +20319,10 @@
           "url": "https://github.com/DataRealms/CCOSS.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "reviewed",
+      "lan_evidence_url": "https://store.steampowered.com/news/posts/?enddate=1562897257&feed=steam_community_announcements",
+      "decision": "exclude",
+      "notes": "The official Build 33 announcement explicitly confirms LAN multiplayer. The open-source code repository itself is no longer actively maintained (last repository activity shown in 2023), and its README says the required game data are not included and must come from the commercial Steam beta branch. Excluded under OSGI’s active-maintenance criterion; audit the separately listed Cortex Command Community Project on its own merits."
     },
     {
       "title": "Cortex Command Community Project",
