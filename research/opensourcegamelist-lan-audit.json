@@ -24287,10 +24287,10 @@
           "url": "../developers/L.html#lars_pontoppidan"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player point-and-click adventure; no multiplayer mode documented",
+      "lan_evidence_url": "https://github.com/larpon/DeadAscend",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official developer page offers Dead Ascend as an Android and iOS adventure game. Its source repository describes a 2D point-and-click-style adventure; no network or LAN multiplayer is documented. This is not a LAN candidate."
     },
     {
       "title": "Deathchase 3D",
