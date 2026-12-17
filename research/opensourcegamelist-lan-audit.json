@@ -35341,10 +35341,10 @@
           "url": "../developers/X.html#xdraconian"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "confirmed-network-multiplayer-private-server-and-local-ip",
+      "lan_evidence_url": "https://wiki.flightgear.org/Howto:Multiplayer",
+      "decision": "added",
+      "notes": "The FlightGear multiplayer guide documents configurable IP/port channels and private multiplayer servers; the official server guide describes running FGMS in local-LAN mode. The official project has current supported releases (2024.1.8 published 2026-12-14) for Windows, Linux, and macOS. OSGI had no existing FlightGear entry."
     },
     {
       "title": "Floppy Birb",
