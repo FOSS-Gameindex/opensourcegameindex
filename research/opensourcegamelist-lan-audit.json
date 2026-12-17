@@ -111575,10 +111575,10 @@
           "url": "https://github.com/CatacombGames/TheCatacomb.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-source-port-requires-commercial-assets",
+      "lan_evidence_url": "https://github.com/CatacombGames/TheCatacomb",
+      "decision": "excluded-commercial-game-data",
+      "notes": "The Catacomb source release is a single-player game port and does not include proprietary art, maps, music or sound assets; no LAN multiplayer is documented."
     },
     {
       "title": "The Clans",
