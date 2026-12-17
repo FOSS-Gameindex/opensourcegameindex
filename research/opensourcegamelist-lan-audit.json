@@ -34373,10 +34373,10 @@
           "url": "https://git.tuxfamily.org/fanwor/fanwor.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-adventure; no-multiplayer-documented; inactive",
+      "lan_evidence_url": "https://fanwor.tuxfamily.org/",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The official site describes a solo Zelda-style action adventure and explicitly says the game has not seen real changes for years and is mainly provided for historical reasons. No multiplayer or network play is documented."
     },
     {
       "title": "FAR Colony",
