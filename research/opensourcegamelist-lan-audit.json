@@ -24735,10 +24735,10 @@
           "url": "../developers/S.html#steve_richter"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "browser MMORPG; hosted online service, no LAN/self-hosted mode verified",
+      "lan_evidence_url": "https://delaford.com/",
+      "decision": "excluded-no-lan",
+      "notes": "The official site describes Delaford as a browser-based medieval RPG with online clans, highscores, and a shared persistent world. No LAN or self-hosted game-server mode is documented. The OSGL-listed GitHub repository was unavailable/not found at crawl time, so a LAN-capable local server could not be verified; exclude from OSGI LAN additions."
     },
     {
       "title": "Deliantra",
