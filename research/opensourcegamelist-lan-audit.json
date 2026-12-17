@@ -115417,10 +115417,10 @@
           "url": "../developers/Y.html#yill"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://web.archive.org/web/20131209073248/http://trinity-reign.com/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "Trinity Reign is an incomplete/inactive single-player game project with no documented multiplayer or LAN mode."
     },
     {
       "title": "TrinityCore",
