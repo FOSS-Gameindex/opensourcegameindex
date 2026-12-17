@@ -111782,10 +111782,10 @@
           "url": "../developers/C.html#christian_duta"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "cooperative-description-network-mode-unconfirmed-inactive",
+      "lan_evidence_url": "https://sourceforge.net/projects/epicheroes/",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The project describes cooperative gameplay, but I found no evidence that players can connect over LAN or network. Development is inactive since 2015, so it is excluded as stale."
     },
     {
       "title": "The Gates of Skeldal",
