@@ -80013,10 +80013,10 @@
           "url": "https://code.ur.gs/lupine/ordoor.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "unplayable",
+      "lan_evidence_url": "https://code.ur.gs/lupine/ordoor",
+      "decision": "excluded-no-current-multiplayer",
+      "notes": "Ordoor ist eine unvollständige Neuimplementierung von Warhammer 40,000: Chaos Gate, die laut Projektübersicht nicht spielbar ist. Kein LAN-Modus dokumentiert."
     },
     {
       "title": "OREGON 77",
