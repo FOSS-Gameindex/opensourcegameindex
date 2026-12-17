@@ -30343,10 +30343,10 @@
           "url": "../developers/V.html#vincent_knecht"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "no-networking-or-multiplayer",
+      "lan_evidence_url": "https://happypenguin.yeold.org/games/ecksdee.html",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project’s archived game listing says there is no networking or multiplayer and that the playable build only races against the clock. SourceForge still lists it as pre-alpha with its last update in 2016, and OSGL marks it inactive since 2009. No LAN-capable mode is documented."
     },
     {
       "title": "ECWolf",
