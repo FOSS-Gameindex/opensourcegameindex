@@ -126793,10 +126793,10 @@
           "url": "../developers/A.html#73c10ba4"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "network-multiplayer-but-stale",
+      "lan_evidence_url": "https://www.pygame.org/project/1801/3166",
+      "decision": "excluded-stale",
+      "notes": "The project documents hot-seat and client/server multiplayer, which can run on a local network, but the latest release is from 2014 and maintenance is inactive."
     },
     {
       "title": "Wizznic!",
