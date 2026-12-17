@@ -130711,10 +130711,10 @@
           "url": "https://github.com/YARC-Official/YARG.git"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "online-play-not-implemented-in-official-build",
+      "lan_evidence_url": "https://github.com/YARC-Official/YARG",
+      "decision": "excluded-no-lan",
+      "notes": "The official stable build documents local play only. Official YARG news says online multiplayer is planned, not merged; no LAN network mode is implemented in the listed project."
     },
     {
       "title": "Yet Another Doom Clone",
