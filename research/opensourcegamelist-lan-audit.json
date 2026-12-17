@@ -35576,10 +35576,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-shoot-em-up; no-multiplayer-mode",
+      "lan_evidence_url": "https://www.moddb.com/games/flukz",
+      "decision": "excluded-no-multiplayer-inactive",
+      "notes": "The available third-party game listing explicitly identifies Flukz as single-player; it describes a shoot-em-up with editable levels and no network mode. The official site is archived and the project is inactive since 2014."
     },
     {
       "title": "FOnline",
