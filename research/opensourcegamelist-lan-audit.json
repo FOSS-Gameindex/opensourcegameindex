@@ -87320,10 +87320,10 @@
           "url": "../developers/T.html#the_diligent_circle"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-shoot-em-up",
+      "lan_evidence_url": "https://pr-starfighter.github.io/",
+      "decision": "exclude",
+      "notes": "Official site describes a GPL side-scrolling shoot-em-up with 26 levels; it does not document multiplayer. This is distinct from an unrelated Unity co-op game with the same title that surfaced in search."
     },
     {
       "title": "ProQuake 4",
