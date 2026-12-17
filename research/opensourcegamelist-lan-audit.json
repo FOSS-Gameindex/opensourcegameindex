@@ -48114,10 +48114,10 @@
           "url": "../developers/V.html#vymdiesel_david"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player 2D isometric action RPG; official project descriptions list story/classes/items and no multiplayer/network mode.",
+      "lan_evidence_url": "https://sourceforge.net/projects/lechemindeladam/; https://www.moddb.com/games/holyspirit",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The project is a 2D isometric hack-and-slash action RPG focused on a player character and campaign; the official project listing documents no multiplayer or LAN mode. Last update was 2015-12-17 and OSGL marks it inactive since 2013. Excluded."
     },
     {
       "title": "Honey Town",
