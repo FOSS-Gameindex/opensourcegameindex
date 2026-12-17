@@ -121511,10 +121511,10 @@
           "url": "../developers/S.html#sam_varner"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "not-confirmed",
+      "lan_evidence_url": "https://vamos.sourceforge.net/",
+      "decision": "excluded-stale",
+      "notes": "Vamos ist ein inzwischen inaktives Fahrzeugsimulations-Framework (OSGL führt Inaktivität seit 2014); zudem ist kein LAN-Spielmodus als vollständiges Spiel belegt."
     },
     {
       "title": "Vange-rs",
