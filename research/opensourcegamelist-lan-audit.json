@@ -48484,10 +48484,10 @@
           "url": "../developers/H.html#harmen_van_der_wal"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Single-player golf-like puzzle game set around a four-dimensional hypercube; no multiplayer or LAN mode is documented.",
+      "lan_evidence_url": "https://trilarion.github.io/opensourcegames/games/H.html#hypercube; https://harmen.vanderwal.eu/hypercube; https://codeberg.org/osgames/hypercube",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The OSGL entry describes Hypercube as a golf-like puzzle game around a tesseract; the official homepage and source mirror were unavailable to the browser. No multiplayer or LAN mode appears in the available project description, and OSGL marks it inactive since 2016. Excluded."
     },
     {
       "title": "HyperRogue",
