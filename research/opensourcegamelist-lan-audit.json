@@ -50182,10 +50182,10 @@
           "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only-no-network-mode-documented",
+      "lan_evidence_url": "https://github.com/mnalis/ironseed_fpc",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The open-source Free Pascal port README describes Iron Seed as a 1994 real-time space strategy game and documents no multiplayer or network play. The game is listed as single-player by MobyGames and the browser edition also identifies it as single-player. The FPC fork says it receives ongoing bug fixes and its latest commit is 2024-09-07, despite OSGL’s older inactive status. Excluded because it has no multiplayer/LAN mode."
     },
     {
       "title": "irrlamb",
