@@ -19334,10 +19334,10 @@
           "url": "../developers/V.html#vi"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "inactive-alpha-network-multiplayer-unverified",
+      "lan_evidence_url": "https://sourceforge.net/projects/csp/",
+      "decision": "excluded-inactive-lan-unconfirmed",
+      "notes": "SourceForge describes an alpha combat flight simulator, last updated in 2013, with the newest demo files dating from 2007. No official LAN or network multiplayer mode is documented. Exclude because the project is inactive and LAN support is unverified."
     },
     {
       "title": "Command Series Engine",
