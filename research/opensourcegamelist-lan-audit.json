@@ -26775,10 +26775,10 @@
           "url": "https://cmake.org/"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "Original Doom 3 code supports TCP/IP LAN multiplayer; source release is unmaintained",
+      "lan_evidence_url": "https://help.steampowered.com/en/wizard/HelpWithGameTechnicalIssue/?appid=9050",
+      "decision": "excluded-maintenance-stale",
+      "notes": "The original Doom 3 supports TCP/IP LAN play, and its source was released under GPL-3.0. However, the listed source repository is the 2011-era release and is not actively maintained; its README itself recommends improved community engines. The maintained dhewm3 source port is already included separately (with its security warning and original-data requirement)."
     },
     {
       "title": "Doom Legacy",
