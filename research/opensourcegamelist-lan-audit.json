@@ -84999,10 +84999,10 @@
           "url": "../developers/T.html#tony_granberg"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-management-game-no-network-mode-documented; maintenance-inactive-since-2003",
+      "lan_evidence_url": "https://pizza-business.sourceforge.net/",
+      "decision": "excluded-single-player",
+      "notes": "Pizza Business is a solo restaurant-management game; no multiplayer or network mode is documented. Project inactive since 2003."
     },
     {
       "title": "planes",
