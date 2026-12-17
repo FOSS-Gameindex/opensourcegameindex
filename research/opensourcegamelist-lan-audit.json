@@ -97007,10 +97007,10 @@
           "url": "../developers/W.html#wladimir_j_van_der_laan"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-source-port-no-network-mode",
+      "lan_evidence_url": "https://github.com/Interrupt/systemshock",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The official Shockolate README describes a cross-platform single-player System Shock source port and does not document multiplayer/network play."
     },
     {
       "title": "Shotgun Debugger",
