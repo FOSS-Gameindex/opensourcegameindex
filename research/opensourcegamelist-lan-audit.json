@@ -43004,10 +43004,10 @@
           "url": "../developers/T.html#thomas_drexl"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "No network multiplayer; single-player flight simulator",
+      "lan_evidence_url": "https://archivegame.org/gl117/; https://happypenguin.yeold.org/games/gl-117.html; https://sourceforge.net/projects/gl-117/",
+      "decision": "excluded-no-lan-multiplayer-inactive",
+      "notes": "The archive description explicitly says GL-117 has no network support and is single-player; the historical Linux Game Tome independently lists both multiplayer and network play as unsupported. OSGL marks development inactive since 2005, and SourceForge notes it had not been updated in a long time by 2017. Excluded because it has neither LAN multiplayer nor current maintenance."
     },
     {
       "title": "Glest",
