@@ -91894,10 +91894,10 @@
           "url": "../developers/W.html#wichern"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "lan-supported",
+      "lan_evidence_url": "https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game",
+      "decision": "add-return-to-the-roots",
+      "notes": "The official hosting guide describes three host methods and specifically recommends the Network/LAN mode for players on the same local network; it works without internet or account, uses TCP (default port 3665), and the host runs the built-in server. Original Settlers II Gold Edition data is required."
     },
     {
       "title": "ReTux",
