@@ -69865,10 +69865,10 @@
           "url": "../developers/S.html#sebastien_senegas"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/ssenegas/kickoff",
+      "decision": "excluded-no-lan-multiplayer",
+      "notes": "The project is a Java/libGDX football remake. Its official README describes the project and pre-release but no multiplayer mode; a source review found no networking or LAN implementation. The user-manual page linked during research describes the original commercial Kick Off 2, not this remake, so its local two-player modes are not evidence for Open Kick-Off. The latest upstream commit shown is 2024-08-01."
     },
     {
       "title": "Open Legend RPG",
