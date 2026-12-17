@@ -65224,10 +65224,10 @@
           "url": "../developers/V.html#vianney_lecroart"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://github.com/thomas-illiet/mtp-target-forever",
+      "decision": "added",
+      "notes": "The original MTP Target was inactive and its servers went offline, but this actively maintained GPL-2.0-or-later community revival provides a working game server and client. Its README documents a LAN launch without the login service (`--lan localhost`); 32 of 62 levels and up to 16 players are supported. Images/video were not added because usable media with clearly stated provenance was not verified."
     },
     {
       "title": "Murder In The Public Domain",

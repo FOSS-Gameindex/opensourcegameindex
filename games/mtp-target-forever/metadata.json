@@ -1,0 +1,58 @@
+{
+  "game_id": "mtp-target-forever",
+  "title": "MTP Target Forever",
+  "description": {
+    "de": "Aktive Community-Wiederbelebung des Mehrspieler-Actionspiels MTP Target: Rollen, fliegen und auf Zielen landen. Mit eigenem Spielserver und LAN-Modus ohne Login-Dienst; derzeit sind 32 von 62 Levels spielbar.",
+    "en": "An active community revival of the multiplayer action game MTP Target: roll, glide, and land on targets. It supports self-hosted game servers and LAN play without a login service; 32 of 62 levels are currently playable.",
+    "fr": "Une reprise communautaire active du jeu d'action multijoueur MTP Target : rouler, planer et atterrir sur des cibles. Le jeu prend en charge les serveurs auto-hébergés et le LAN sans service de connexion ; 32 niveaux sur 62 sont actuellement jouables."
+  },
+  "publisher": "MTP Target Forever community",
+  "release_year": 2003,
+  "genre": "Action",
+  "lan_supported": true,
+  "max_players": "16",
+  "runtime_support": ["native"],
+  "website_url": "https://github.com/thomas-illiet/mtp-target-forever",
+  "download_url": "https://github.com/thomas-illiet/mtp-target-forever#download-latest-build",
+  "page_url": "https://github.com/thomas-illiet/mtp-target-forever",
+  "links": [
+    {
+      "label": "Project and LAN instructions",
+      "url": "https://github.com/thomas-illiet/mtp-target-forever"
+    },
+    {
+      "label": "Source",
+      "url": "https://github.com/thomas-illiet/mtp-target-forever"
+    },
+    {
+      "label": "License (GPL-2.0-or-later)",
+      "url": "https://github.com/thomas-illiet/mtp-target-forever/blob/main/COPYING"
+    }
+  ],
+  "category": "Action",
+  "version": "",
+  "game_provider_type": "",
+  "runner": "",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "",
+      "format": "",
+      "sha256": "",
+      "version_file": ""
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "",
+      "read_token": "",
+      "info_hash": "",
+      "editable_files": []
+    }
+  },
+  "size_gb": null,
+  "master_required": null,
+  "game_start": {"file": "", "args": []}
+}
