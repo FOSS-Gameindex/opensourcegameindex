@@ -115545,10 +115545,10 @@
           "url": "../developers/P.html#puskutraktori"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified",
+      "lan_evidence_url": "https://funnyboat.sourceforge.net/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "Trip on the Funny Boat is a single-player action game; its official page and source document no network or LAN mode. The project is inactive since 2020."
     },
     {
       "title": "TripleA",
