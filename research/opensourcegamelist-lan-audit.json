@@ -11687,10 +11687,10 @@
           "url": "../developers/B.html#bert_beckwith"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-only",
+      "lan_evidence_url": "https://sourceforge.net/projects/britbingo/",
+      "decision": "excluded-no-multiplayer",
+      "notes": "The project page explicitly says to play by yourself and that the game simulates the other bingo players. Its web version can be played in a browser but those opponents are computer-controlled, not LAN users. The project is currently updated, but has no multiplayer mode."
     },
     {
       "title": "Brogue",
