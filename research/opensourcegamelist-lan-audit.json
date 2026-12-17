@@ -62119,10 +62119,10 @@
           "url": "../developers/O.html#obani_gemini"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "single-player-infinite-runner; no-multiplayer-or-network-mode; inactive",
+      "lan_evidence_url": "https://github.com/alketii/mighty-knight",
+      "decision": "excluded-no-lan-and-inactive",
+      "notes": "The upstream repository describes Mighty Knight as an infinite runner and lists single-player development tasks such as audio, obstacles and Android publishing. It documents no multiplayer or networking. OSGL marks the project inactive since 2018. Excluded."
     },
     {
       "title": "Mindustry",
