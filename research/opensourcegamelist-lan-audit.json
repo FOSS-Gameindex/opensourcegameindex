@@ -30056,10 +30056,10 @@
           "url": "../developers/Z.html#ziplantil"
         }
       ],
-      "lan_audit": "pending",
-      "lan_evidence_url": "",
-      "decision": "pending",
-      "notes": ""
+      "lan_audit": "verified-lan-udp-ip-default-port-42424; up-to-8-competitive-and-up-to-4-cooperative-in-descent-ii",
+      "lan_evidence_url": "https://github.com/dxx-rebirth/dxx-rebirth",
+      "decision": "added",
+      "notes": "The current community source repository documents UDP/IP multiplayer on LAN and the internet, with default UDP port 42424. Descent II supports up to 8 in competitive modes and 4 in cooperative mode (original manual). The repository was explicitly linked from the original project site; the original maintainer retired in 2020, while the linked GitHub repository is the continuing community fork and shows recent 2026 activity in the public repository mirrors. Added as DXX-Rebirth covering Descent and Descent II. Requires separately obtained game data; free shareware/demo data is available. The source combines GPLv3 contributions with an exception and original Parallax code under additional non-commercial terms, recorded in README."
     },
     {
       "title": "DynaDungeons",
