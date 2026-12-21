@@ -1,0 +1,33 @@
+{
+  "game_id": "llng-game-system",
+  "kind": "tool",
+  "tool_type": "netboot-image",
+  "title": "LLNG Game System",
+  "description": {
+    "de": "Netzwerk-Boot-Image für LAN-Partys: ein Linux-Spielesystem mit KDE Plasma, Wine, Proton und LANLauncherNG, das LAN-Rechner über den LLNG Server per PXE/iPXE starten.",
+    "en": "Network boot image for LAN parties: a Linux game system with KDE Plasma, Wine, Proton and LANLauncherNG that LAN computers boot over PXE/iPXE from an LLNG server.",
+    "fr": "Image de démarrage réseau pour LAN parties : un système de jeu Linux avec KDE Plasma, Wine, Proton et LANLauncherNG, démarré en PXE/iPXE depuis un serveur LLNG."
+  },
+  "publisher": "LANLauncherNG",
+  "genre": "Tool",
+  "category": "Tool",
+  "lan_supported": true,
+  "runtime_support": [
+    "native"
+  ],
+  "website_url": "",
+  "version": "2026.12.26",
+  "game_provider_type": "iroh",
+  "runner": "native",
+  "installer_tasks": [],
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "iroh",
+      "token": "llng1:ad718d94901cdf96bb623b02e22d13e99afe09617f88d589c57d7f73a965d21fe16bcfdc89bce8aa591ed9dfac2fc1e58a95a51c3a640c0443b7dda1d45bf7eb",
+      "editable_files": []
+    }
+  },
+  "size_gb": 3.4,
+  "master_required": false
+}

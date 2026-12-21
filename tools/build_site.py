@@ -161,6 +161,10 @@ def build_index(root: Path) -> dict:
                 "media": metadata.get("media", {}),
                 "links": links if isinstance(links, list) else [],
             }
+        # Tools (for example a network boot image) are listed apart from the games by LLNG.
+        if str(metadata.get("kind", "")).strip().lower() == "tool":
+            game_entry["kind"] = "tool"
+            game_entry["tool_type"] = str(metadata.get("tool_type", "")).strip().lower()
         game_start = metadata.get("game_start")
         if isinstance(game_start, dict) and (
             str(game_start.get("file", "") or "").strip()

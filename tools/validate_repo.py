@@ -124,7 +124,7 @@ def validate_llng_distribution(metadata: dict, metadata_path: Path) -> list[str]
             errors.append(f"{metadata_path}: LLNG distribution metadata requires game_provider_type 'iroh'")
         if not str(metadata.get("version", "")).strip():
             errors.append(f"{metadata_path}: LLNG Share games require a non-empty version")
-        if archive_distribution is None:
+        if archive_distribution is None and str(metadata.get("kind", "")).strip().lower() != "tool":
             errors.append(f"{metadata_path}: LLNG Share games require distribution.archive metadata")
         if not isinstance(llng, dict) or llng.get("schema_version") != 1:
             errors.append(f"{metadata_path}: LLNG Share games require llng.schema_version 1")
