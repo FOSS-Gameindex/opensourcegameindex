@@ -1,0 +1,16 @@
+{
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://www.beyondallreason.info"
+    },
+    {
+      "label": "Source",
+      "url": "https://github.com/beyond-all-reason/Beyond-All-Reason"
+    },
+    {
+      "label": "Engine",
+      "url": "https://github.com/beyond-all-reason/RecoilEngine"
+    }
+  ]
+}

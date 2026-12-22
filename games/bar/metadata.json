@@ -1,0 +1,81 @@
+{
+  "game_id": "bar",
+  "title": "Beyond All Reason",
+  "description": {
+    "en": "A free, open-source real-time strategy game in the spirit of Total Annihilation, built on the Recoil engine (successor of Spring). This package plays on a LAN without internet: the LLNG server starts a SPADS lobby and game host (no master server), players connect with the Chobby lobby.",
+    "de": "Ein freies, quelloffenes Echtzeitstrategiespiel im Geiste von Total Annihilation auf der Recoil-Engine (Nachfolger von Spring). Dieses Paket läuft im LAN ohne Internet: Der LLNG-Server startet eine SPADS-Lobby mit Spielhost (ohne Master-Server), die Spieler verbinden sich mit der Chobby-Lobby.",
+    "fr": "Un jeu de stratégie en temps réel libre et open source dans l'esprit de Total Annihilation, sur le moteur Recoil (successeur de Spring). Ce paquet fonctionne en LAN sans internet : le serveur LLNG lance un lobby SPADS avec hébergement des parties, sans serveur maître."
+  },
+  "publisher": "Beyond All Reason community",
+  "release_year": 2021,
+  "genre": "Strategy",
+  "lan_supported": true,
+  "max_players": "16",
+  "runtime_support": [
+    "native",
+    "windows"
+  ],
+  "website_url": "https://www.beyondallreason.info",
+  "community_url": "https://discord.gg/beyond-all-reason",
+  "download_url": "https://github.com/beyond-all-reason/Beyond-All-Reason",
+  "media": {
+    "image_source_url": "https://www.beyondallreason.info/",
+    "video_url": "https://www.youtube.com/watch?v=8K_fSWfOC1w",
+    "video_title": "Beyond All Reason Trailer 2024"
+  },
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://www.beyondallreason.info"
+    },
+    {
+      "label": "Source",
+      "url": "https://github.com/beyond-all-reason/Beyond-All-Reason"
+    },
+    {
+      "label": "Engine",
+      "url": "https://github.com/beyond-all-reason/RecoilEngine"
+    },
+    {
+      "label": "SPADS LAN server",
+      "url": "https://github.com/Yaribz/SPADS/wiki/Beyond-All-Reason-LAN-server-quick-install-guide-(Linux)"
+    }
+  ],
+  "category": "Strategy",
+  "version": "20261223",
+  "game_provider_type": "iroh",
+  "runner": "native",
+  "installer_tasks": [],
+  "distribution": {
+    "schema_version": 1,
+    "archive": {
+      "file": "bar.tar.gz",
+      "format": "tar.gz",
+      "sha256": "9124fa6a2da298e090e4b5ec6b1ad84401905ee7c1ae8d37402dc2502e09fc2c",
+      "version_file": "version.ini"
+    }
+  },
+  "llng": {
+    "schema_version": 1,
+    "distribution": {
+      "provider": "iroh",
+      "token": "llng1:3951cd344c81615e4903a42a48b4147fa3d30d868567b9d6d98fcf63c072953ee16bcfdc89bce8aa591ed9dfac2fc1e58a95a51c3a640c0443b7dda1d45bf7eb",
+      "editable_files": [
+        "game_start.cmd",
+        "game_start.sh",
+        "server_start.cmd",
+        "server_start.sh"
+      ]
+    }
+  },
+  "size_gb": 7.1,
+  "master_required": false,
+  "game_start": {
+    "file": "",
+    "args": [],
+    "join_args": [
+      "--server",
+      "${SERVER_ADDRESS}"
+    ]
+  }
+}
